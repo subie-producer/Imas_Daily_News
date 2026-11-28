@@ -755,5 +755,74 @@
   "src_candidate_id": "202611160221-grok-43",
   "companion_of": "sched-2027-02-27-gaku-update-2026-13-発売",
   "src_dedup_key": "gaku-update-2026-13"
+ },
+ {
+  "id": "sched-2027-02-27-battle-spirits-gakumas-collab-products-2027-発売",
+  "dedup_key": "battle-spirits-gakumas-collab-products-2027",
+  "brand": "gaku",
+  "subject": "バトルスピリッツ×学園アイドルマスター コラボスターター・ブースター発売",
+  "kind": "発売",
+  "note": "スターター(1,980円)とブースター(363円)が発売され、店頭などで購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2027-02-27",
+  "title": "バトルスピリッツ学園アイドルマスターコラボ商品を2027年春頃発売予定",
+  "url": "https://x.com/bs_official/status/2126617106795901018",
+  "source_type": "当事者",
+  "facts": [
+   "14日連続でコラボ描き下ろしイラストを毎日投稿中で、当該投稿は13日目。",
+   "13日目の描き下ろしイラストは姫崎莉波。",
+   "氷渡香名江の描き下ろしイラストも投稿された。",
+   "『バトルスピリッツ コラボスターター 始まりのステップ』は2027年春頃発売予定。",
+   "『バトルスピリッツ コラボブースター 輝けるアイドル』は2027年春頃発売予定。",
+   "エンゲージメント: 中",
+   "言及アイドル: 姫崎莉波、氷渡香名江"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-131"
+ },
+ {
+  "id": "sched-2027-02-27-battle-spirits-gakumas-collab-products-2027-発売-src1",
+  "dedup_key": "battle-spirits-gakumas-collab-products-2027",
+  "brand": "gaku",
+  "subject": "バトルスピリッツ×学園アイドルマスター コラボスターター・ブースター発売",
+  "kind": "発売",
+  "note": "スターター(1,980円)とブースター(363円)が発売され、店頭などで購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2027-02-27",
+  "title": "Battle Spirits バトルスピリッツ トレーディングカードゲーム「コラボスターター 学園アイドルマスター 始まりのステップ」",
+  "url": "https://www.battlespirits.com/product/starter/starter-26rsd13.php",
+  "source_type": "当事者",
+  "facts": [
+   "『バトルスピリッツ コラボスターター 学園アイドルマスター 始まりのステップ』は2027年2月27日発売予定、メーカー希望小売価格1,980円（税込）、全19種。",
+   "スターターの内容は構築済みカード40枚、ボーナスカード1枚、プレイシート1枚、コア30個、ソウルコア1個。ボーナスカードはXレア加工と金色箔を使用し、商品に必ず同梱。収録カードは2027年2月27日以降に公認大会で使用可能。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-131",
+  "companion_of": "sched-2027-02-27-battle-spirits-gakumas-collab-products-2027-発売",
+  "src_dedup_key": "battle-spirits-gakumas-collab-products-2027"
+ },
+ {
+  "id": "sched-2027-02-27-battle-spirits-gakumas-collab-products-2027-発売-src2",
+  "dedup_key": "battle-spirits-gakumas-collab-products-2027",
+  "brand": "gaku",
+  "subject": "バトルスピリッツ×学園アイドルマスター コラボスターター・ブースター発売",
+  "kind": "発売",
+  "note": "スターター(1,980円)とブースター(363円)が発売され、店頭などで購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2027-02-27",
+  "title": "Battle Spirits バトルスピリッツ トレーディングカードゲーム「コラボブースター 学園アイドルマスター 輝けるアイドル」",
+  "url": "https://www.battlespirits.com/product/booster/booster-26rcb03.php",
+  "source_type": "当事者",
+  "facts": [
+   "『バトルスピリッツ コラボブースター 学園アイドルマスター 輝けるアイドル』は2027年2月27日発売予定、メーカー希望小売価格363円（税込）、全104種で1パック6枚入り。",
+   "ブースターはスターターデッキの強化に加えて新たなデッキタイプを構築でき、各アイドルを収録して担当アイドルを軸にしたデッキを組める。Xレアにはオリジナル衣装の新規イラストを使用。収録カードは2027年2月27日以降に公認大会で使用可能。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-131",
+  "companion_of": "sched-2027-02-27-battle-spirits-gakumas-collab-products-2027-発売",
+  "src_dedup_key": "battle-spirits-gakumas-collab-products-2027"
  }
 ]

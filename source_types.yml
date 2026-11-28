@@ -725,6 +725,11 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - xxxkmswxxx          # 合議で追加: 個人アカウントによる二次創作イラストの投稿
+    - exvsfb0205          # 合議で追加: 個人アカウントによる聖地巡礼の投稿
+    - DannyTyler1118      # 合議で追加: 個人アカウントによる氷渡香名江の動画投稿
+    - 88kr3               # 合議で追加: 個人アカウントによる歌枠リレーの感想投稿
+    - 87bishi_87bsp       # 合議で追加: 個人アカウントによる誕生日を祝うファン投稿
     - yana__Mas12         # 合議で追加: 個人による劇場版の鑑賞感想と応援上映の報告
     - shishishishio_      # 合議で追加: 北千住ハンズでのSideMアイドルとの交流を伝える個人の活動
     - pikadaripenta       # 合議で追加: 公式グッズに対する個人のファン反応の投稿
@@ -1188,6 +1193,8 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - otakumode_jp        # 合議で追加: 多作品を扱う販売サービスによる予約締切の告知
+    - VVwapo              # 合議で追加: コラボ商品の完売告知は販売側の一次発信
     - namco_nagoyaeki     # 合議で追加: namco名古屋駅前店(ゲームセンター)の催し告知で、販売・会場側の一次発信
     - Taito_Olcrane       # 合議で追加: タイクレ(タイトーのクレーンゲーム)での景品展開の告知
     - CAPCOM_CAPTORE      # 合議で追加: ほわぬいの取り扱い先の店舗・ゲームセンター側の告知
@@ -1415,6 +1422,17 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=NOnBrwzURpE: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/DannyTyler1118/status/2126721044413333926(ファン)。氷渡香名江ファン動画(カシオペア版)と同じYouTube動画
+  youtube.com/watch?v=3jLIWtblQCQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2126602010929803346(公式)。上水流宇宙のPang Pang Pang踊ってみたShortsそのもの
+  www.tiktok.com/@sidem_315production/video/7712761890715340053?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126565502956826824(公式)。神速一魂動画告知と同じSideM公式TikTok動画(取得時点の内容)
+  www.tiktok.com/@sidem_315production/video/7712760737134841094?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126530270819987496(公式)。神速一魂ダンスver.告知と同じSideM公式TikTok動画(取得時点の内容)
+  music.youtube.com/playlist?list=RDCLAK5uy_m1h6RaRmM8e_3k7ec4ZVJzfo2pXdLrY_k: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2126518948602519814(公式)。氷渡香名江が選ばれたThe Hit Listプレイリストそのもの
+  music.youtube.com/playlist?list=PLYYNZfhPlaoY: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2126669760180162576(公式)。15周年PARTY DAY1歌唱曲の告知と同じプレイリストのページ
+  colleize.com/lineup/400?name=%E5%AD%A6%E5%9C%92%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC&type=RESERVATION&sortType=RECOMMEND&pno=1: 当事者 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/colleize/status/2126662398807269405(当事者)。学マス予約告知と同じ学園アイドルマスターの予約品一覧ページ
+  shop.asobistore.jp/products/detail/249849-00-00-t_as_sp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2099127708563484823(公式)。告知のLive Blu-ray特装版の予約先と同じ商品ページ
+  youtube.com/watch?v=kMGWOyHvOi0: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2126302520293077336(公式)。リンク元がアンバランスのMV公開を告知し、リンク先はその同じMVのページ
+  youtube.com/watch?v=tH_z4e2wVC8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2125790778190610838(公式)。告知された灯里愛夏と十河ののはの深夜雑談配信の動画
+  youtube.com/watch?v=D8nRMAkHK1Q: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2126327663820435756(公式)。同じ11/27の『ACE COMBAT ZERO』配信の動画で、告知と一致
   www.segaluckykujionline.net/kuji/imas-cinderella_vol2: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20457(公式)。くじ発売の告知。リンク先は同じくじの販売ページ
   shop.asobistore.jp/feature/cg_15th_fyo: 公式  # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20435(公式)。PARTY開催記念グッズ告知の特設サイトと同じページ
   asobiticket2.asobistore.jp/receptions/bebd8d4b-9a4f-4c9f-b224-35d1808ddc84: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20333(公式)。告知のオケコン一般先行受付と同じ受付URLのページ

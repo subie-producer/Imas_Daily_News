@@ -1,0 +1,162 @@
+{
+ "collect": [
+  {
+   "at": "2026-11-29T02:34:50+09:00",
+   "edition": "2026-11-29",
+   "started_at": "2026-11-29T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 356,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 1,
+      "deferred": 0
+     }
+    },
+    "new": 1,
+    "facted": 21,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 4,
+    "explore:million": 0,
+    "explore:shiny": 1,
+    "explore:sidem": 2,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 0,
+    "explore:trend": 0,
+    "explore_failed:trend": 1,
+    "grok:765as": 3,
+    "grok:cinderella": 64,
+    "grok:million": 3,
+    "grok:shiny": 46,
+    "grok:sidem": 28,
+    "grok:gakuen": 18,
+    "grok:dsva": 21,
+    "grok:joint-other": 8,
+    "grok:trend": 4,
+    "grok_searches:million": 5,
+    "grok_searches:gaku": 6,
+    "grok_searches:765": 5,
+    "grok_searches:sidem": 7,
+    "grok_searches:joint": 5,
+    "grok_searches:general": 9,
+    "grok_searches:cg": 11,
+    "grok_searches:dsva": 8,
+    "grok_searches:shiny": 10
+   },
+   "normalized": 224,
+   "added": 185,
+   "verify": {
+    "confirmed": 193,
+    "unconfirmed": 30,
+    "failed": 1
+   },
+   "duration_s": 2069
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-11-29T02:36:18+09:00",
+   "edition": "2026-11-29",
+   "started_at": "2026-11-29T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 611,
+   "elapsed_s": 90
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-11-29T04:15:08+09:00",
+   "edition": "2026-11-29",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 68,
+   "written": 62,
+   "roundups": 3,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 204,
+    "covered": 204,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "cg-15th-anniversary-party-2026",
+    "cg-x-com-imas-cgofficial-status-2100963067651576145",
+    "shiny-lisani-tokyo-2027"
+   ],
+   "stages_min": {
+    "選定": 2.257413872083028,
+    "執筆": 26.385297381877898,
+    "出典の判定": 1.6207216739654542,
+    "組版": 1.2600893020629882,
+    "校閲": 0.9724236766497294,
+    "校閲1波": 0.9724236766497294
+   },
+   "target_min": 60,
+   "over_target": true,
+   "aborted": [
+    "cg-onmyoji-kyomafu-goods-2027",
+    "million-kunoichi-goods-reservation-2026",
+    "sidem-renaissance-campaign2-2026"
+   ],
+   "duration_s": 4487
+  }
+ ]
+}

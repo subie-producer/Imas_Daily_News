@@ -1,0 +1,217 @@
+{
+ "decisions": {
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28号で受付期間・当落・入金まで報道済み。締切は12月13日で3日以内でもない"
+  },
+  "cg-million-clash-cardfolio-mr-reveal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注12月6日まで・仕様・りあむ/亜利沙MRは11-27/28号で報道済み。新事実なし"
+  },
+  "tours-rhythm-live-festival-2027-preliminaries": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の更新日は11/27のままで11-28号の記事と同内容。読者に関わる変更なし"
+  },
+  "va-liv-3rdlive-qonnect-goods-preorder-2026": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE公式グッズの事前受注は本日11月29日が最終日で、注文品は名古屋公演に間に合わない",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "受注締切が当日。チケット入金とは別の行動"
+  },
+  "sidem-shinycolors-sparkle-showdown-2027-ticket": {
+   "action": "article",
+   "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行は本日23時59分が最終申込",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切3主題をここに統合"
+  },
+  "tours-prime-match-fes-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "prime-match-fes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第1マッチング終了の話題"
+  },
+  "cardfolio-clash-match-mika-kotoha": {
+   "action": "article",
+   "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックの新規MRに城ヶ崎美嘉と田中琴葉のコラボビジュアルが公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11-28号はりあむ・亜利沙MRまで。美嘉・琴葉は新しい事実"
+  },
+  "sidem-shiny-sparkle-showdown-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の本日締切(続報予約)"
+  },
+  "sidem-shiny-sparkle-showdown": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の本日締切(続報予約)"
+  },
+  "prime-match-fes-2026": {
+   "action": "article",
+   "angle": "ツアマス第1回プライムマッチフェスの第1マッチングは本日25時59分(翌1時59分)で終了し、第2マッチングは30日7時開始",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の終了。当日のトリガーあり"
+  },
+  "valiv-3rdlive-meeting-2027": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE＆MEETING先行当選分の入金締切は12月2日23時59分で、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切前。締切3日以内"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-va-liv-3rdlive-qonnect-goods-preorder-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE公式グッズの事前受注は本日11月29日が最終日で、注文品は名古屋公演に間に合わない",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "va-liv-3rdlive-qonnect-goods-preorder-2026",
+    "candidate_ids": [
+     "202611281236-watch-0",
+     "202611290229-grok-134",
+     "202611290229-grok-213",
+     "202611290229-grok-217",
+     "sched-2026-11-29-va-liv-3rdlive-qonnect-goods-preorder-2026-締切"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行は本日23時59分が最終申込",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "candidate_ids": [
+     "202611281236-watch-6",
+     "202611290229-grok-207",
+     "sched-2026-11-29-sidem-shiny-sparkle-showdown-2027-締切",
+     "sched-2026-11-29-sidem-shiny-sparkle-showdown-締切",
+     "sched-2026-11-29-sidem-shiny-sparkle-showdown-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-cardfolio-clash-match-mika-kotoha",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックの新規MRに城ヶ崎美嘉と田中琴葉のコラボビジュアルが公開された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cardfolio-clash-match-mika-kotoha",
+    "candidate_ids": [
+     "202611290229-grok-154"
+    ]
+   },
+   {
+    "slug": "joint-prime-match-fes-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス第1回プライムマッチフェスの第1マッチングは本日25時59分(翌1時59分)で終了し、第2マッチングは30日7時開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "prime-match-fes-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-prime-match-fes-2026-終了",
+     "sched-2026-11-29-prime-match-fes-2026-終了-src1",
+     "202611290229-grok-147"
+    ]
+   },
+   {
+    "slug": "joint-valiv-3rdlive-meeting-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "vα-liv 3rdLIVE＆MEETING先行当選分の入金締切は12月2日23時59分で、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "valiv-3rdlive-meeting-2027",
+    "candidate_ids": [
+     "sched-2026-11-29-valiv-3rdlive-meeting-2027-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "reason": "既報",
+    "note": "11-28号で受付期間・当落・入金まで報道済み。締切は12月13日で3日以内でもない"
+   },
+   {
+    "dedup_key": "cg-million-clash-cardfolio-mr-reveal-2026",
+    "reason": "既報",
+    "note": "受注12月6日まで・仕様・りあむ/亜利沙MRは11-27/28号で報道済み。新事実なし"
+   },
+   {
+    "dedup_key": "tours-rhythm-live-festival-2027-preliminaries",
+    "reason": "既報",
+    "note": "出典の更新日は11/27のままで11-28号の記事と同内容。読者に関わる変更なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

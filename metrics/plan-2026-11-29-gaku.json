@@ -1,0 +1,419 @@
+{
+ "decisions": {
+  "gaku-kaigo-story-event-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号で記事化済み。新事実なし、終了12/8で3日以内でもない"
+  },
+  "gaku-unbalance-music-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27・11/28号でMV公開とスタッフまで記事化済み"
+  },
+  "gaku-unbalance-streaming-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で配信開始を記事化済み"
+  },
+  "gaku-kaigou-story-event-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号の乖轟イベント記事と同内容"
+  },
+  "twinkle-rabbit-poster-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "source_changeの差分は反応数の表示のみ。ポスター展示・グッズ発売は11/27号で既報"
+  },
+  "gaku-unbalance-digital-release-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で配信開始を記事化済み"
+  },
+  "gaku-kaigou-unbalance-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号で乖轟ガシャを記事化済み"
+  },
+  "gaku-steampunk-gearbeat-goods-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concertoの予約受付先に、あみあみ・Amazon・アニメイト・ゲーマーズが追加された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式ページの更新(11/25付)による販売店追加。既報は店舗への問い合わせ案内のみ"
+  },
+  "gaku-radio-archive-2026-11-25": {
+   "action": "roundup",
+   "angle": "初星学園放送部の「メタモルフォーゼ」収録裏話の切り抜き公開(定常運営まとめ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アーカイブ本体は11/26号で既報。切り抜きは新規だが定常運営"
+  },
+  "kanae-youtube-music-hit-list-cover-2026": {
+   "action": "article",
+   "angle": "氷渡香名江がYouTube Music「The Hit List」プレイリストのカバーに選ばれた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式X発信"
+  },
+  "metamorphose-mv-5-million-2026": {
+   "action": "article",
+   "angle": "「メタモルフォーゼ」MVが500万再生を突破した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "400万突破は11/26号。500万は新しい節目"
+  },
+  "kaigo-short-anime-tsubasa-2026": {
+   "action": "article",
+   "angle": "乖轟実装記念ショートアニメが公開され、燕 ver.と麻央 ver.の2本が投稿された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "麻央 ver.を同じ記事に統合"
+  },
+  "kaigo-short-anime-mao-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kaigo-short-anime-tsubasa-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じショートアニメ施策の麻央 ver."
+  },
+  "kaigo-unbalance-first-single-special-edition-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・ショルダーバッグ仕様・予約期限は11/16・11/28号の本文にある"
+  },
+  "gaku-update-2026-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "MVスタッフは11/28号で既報"
+  },
+  "kaigo-story-event-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号の乖轟イベント記事と同内容"
+  },
+  "kaigo-unbalance-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号の乖轟ガシャ記事と同内容"
+  },
+  "gakumas-comic-182-2026": {
+   "action": "roundup",
+   "angle": "学マス4コマ漫画 第182話「曲がらない美学」の公開(定常運営まとめ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定期更新"
+  },
+  "hatsuboshi-joysound-song-additions-2026": {
+   "action": "roundup",
+   "angle": "JOYSOUNDへの初星学園楽曲5曲の追加配信(定常運営まとめ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "楽曲追加は定常運営"
+  },
+  "battle-spirits-gakumas-collab-products-2027": {
+   "action": "article",
+   "angle": "バトルスピリッツ×学マスのコラボスターター・コラボブースターが2027年春頃発売予定と公表された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "主催はバンダイ公式。14日連続の描き下ろしイラスト投稿中"
+  },
+  "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026": {
+   "action": "article",
+   "angle": "colleizeでTシャツ(36℃ U・B・U ver.)とGO MY WAY!!トレーディング缶バッジの予約が12月13日まで受付中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格は税込5,500円ほか"
+  },
+  "gakumas-seibu-chichibu-yukemuri-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-seibu-chichibu-yukemuri-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ祭の湯コラボ最終日の続報予約"
+  },
+  "gaku-seibu-chichibu-yukemuri-2026": {
+   "action": "article",
+   "angle": "学マス×祭の湯コラボは本日11月29日が最終日で、スタンプラリーは23時59分、記念乗車券の販売も今日まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。メニュー・グッズ・手ぬぐいセットも今日まで"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-steampunk-gearbeat-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concertoの予約受付先に、あみあみ・Amazon・アニメイト・ゲーマーズが追加された",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-steampunk-gearbeat-goods-2026",
+    "candidate_ids": [
+     "update-91e48a962f98"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-youtube-music-hit-list-cover-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江がYouTube Music「The Hit List」プレイリストのカバーに選ばれた",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "kanae-youtube-music-hit-list-cover-2026",
+    "candidate_ids": [
+     "202611290229-grok-120"
+    ]
+   },
+   {
+    "slug": "gaku-metamorphose-mv-5-million-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「メタモルフォーゼ」MVが500万再生を突破した",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "metamorphose-mv-5-million-2026",
+    "candidate_ids": [
+     "202611290229-grok-121"
+    ]
+   },
+   {
+    "slug": "gaku-kaigo-short-anime-tsubasa-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "乖轟実装記念ショートアニメが公開され、燕 ver.と麻央 ver.の2本が投稿された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "kaigo-short-anime-tsubasa-2026",
+    "candidate_ids": [
+     "202611290229-grok-122",
+     "202611290229-grok-123"
+    ]
+   },
+   {
+    "slug": "gaku-battle-spirits-gakumas-collab-products-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトルスピリッツ×学マスのコラボスターター・コラボブースターが2027年春頃発売予定と公表された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "battle-spirits-gakumas-collab-products-2027",
+    "candidate_ids": [
+     "202611290229-grok-131"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "colleizeでTシャツ(36℃ U・B・U ver.)とGO MY WAY!!トレーディング缶バッジの予約が12月13日まで受付中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "candidate_ids": [
+     "202611290229-grok-132"
+    ]
+   },
+   {
+    "slug": "gaku-seibu-chichibu-yukemuri-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "学マス×祭の湯コラボは本日11月29日が最終日で、スタンプラリーは23時59分、記念乗車券の販売も今日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "gaku-seibu-chichibu-yukemuri-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-gaku-seibu-chichibu-yukemuri-2026-終了",
+     "sched-2026-11-29-gaku-seibu-chichibu-yukemuri-2026-終了-src1",
+     "sched-2026-11-29-gakumas-seibu-chichibu-yukemuri-2026-終了"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "初星学園放送部の「メタモルフォーゼ」収録裏話の切り抜き公開(定常運営まとめ)",
+    "lead_score": 0,
+    "dedup_key": "gaku-radio-archive-2026-11-25",
+    "candidate_ids": [
+     "202611290229-grok-119",
+     "202611290229-grok-129",
+     "202611290229-grok-130"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-kaigo-story-event-2026",
+    "reason": "既報",
+    "note": "11/27号で記事化済み。新事実なし、終了12/8で3日以内でもない"
+   },
+   {
+    "dedup_key": "gaku-unbalance-music-video-2026",
+    "reason": "既報",
+    "note": "11/27・11/28号でMV公開とスタッフまで記事化済み"
+   },
+   {
+    "dedup_key": "gaku-unbalance-streaming-2026",
+    "reason": "既報",
+    "note": "11/28号で配信開始を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-kaigou-story-event-2026",
+    "reason": "既報",
+    "note": "11/27号の乖轟イベント記事と同内容"
+   },
+   {
+    "dedup_key": "twinkle-rabbit-poster-2026",
+    "reason": "既報",
+    "note": "source_changeの差分は反応数の表示のみ。ポスター展示・グッズ発売は11/27号で既報"
+   },
+   {
+    "dedup_key": "gaku-unbalance-digital-release-2026",
+    "reason": "既報",
+    "note": "11/28号で配信開始を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-kaigou-unbalance-gacha-2026",
+    "reason": "既報",
+    "note": "11/27号で乖轟ガシャを記事化済み"
+   },
+   {
+    "dedup_key": "kaigo-unbalance-first-single-special-edition-2027",
+    "reason": "既報",
+    "note": "価格・ショルダーバッグ仕様・予約期限は11/16・11/28号の本文にある"
+   },
+   {
+    "dedup_key": "gaku-update-2026-23",
+    "reason": "既報",
+    "note": "MVスタッフは11/28号で既報"
+   },
+   {
+    "dedup_key": "kaigo-story-event-2026",
+    "reason": "既報",
+    "note": "11/27号の乖轟イベント記事と同内容"
+   },
+   {
+    "dedup_key": "kaigo-unbalance-gasha-2026",
+    "reason": "既報",
+    "note": "11/27号の乖轟ガシャ記事と同内容"
+   }
+  ],
+  "cross_brand": []
+ }
+}

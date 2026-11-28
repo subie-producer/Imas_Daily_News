@@ -1,0 +1,520 @@
+{
+ "decisions": {
+  "sidem-idolish7-special-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で12月1日21時公開を報道済み。新事実なし、トリガーは明後日"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶販売場所マップに、12月18日から販売開始の店舗が新たに載った",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。既報はアニメイト5店の12/8〜24のみ"
+  },
+  "sidem-film-who-goes-first-stage-greeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/24号の舞台挨拶記事と同じ公演、終了済み"
+  },
+  "sidem-dramatic-stars-itsunui-2026": {
+   "action": "article",
+   "angle": "DRAMATIC STARSの「一緒に暮らすぬい」SideM版(全3種)の予約が始まった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトMフェス対象商品に虎牙道のクリアファイル(440円)とアクリルブロックが再掲載され、Beit CDが外れた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。品目の追加・変更。11/27号の本文に虎牙道の再掲載は無い"
+  },
+  "sidem-kitamura-sora-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で同じ誕生日メッセージを報道済み"
+  },
+  "sidem-11th-live-bluray": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/26号『11th Blu-ray、特典映像の内容公開』と同じ商品。発売2027年7月で当日のトリガー無し"
+  },
+  "sidem-315mode-vol2-spring": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/22・24号で受注開始を報道済み。締切12/6は3日以内でない"
+  },
+  "sidem-producer-meeting-2027-report": {
+   "action": "article",
+   "angle": "プロデューサー業務報告書2027の回答締切は明日11月30日23時59分",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切まで1日"
+  },
+  "sidem-right-way-soul-mate-cat-ver": {
+   "action": "article",
+   "angle": "神速一魂『RIGHT WAY, SOUL MATE』の猫ver.とダンスver.の動画がTikTokで公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ダンスver.を統合した1記事"
+  },
+  "sidem-wsi-story-w-2026": {
+   "action": "article",
+   "angle": "Wanna step in長野公演連動のストーリーにWとBeitの2作が加わり、12月10日に公開・販売開始",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Beitを統合。Altessimo・Jupiterは既報"
+  },
+  "sidem-wsi-story-beit-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-wsi-story-w-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-right-way-soul-mate-dance-ver": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-right-way-soul-mate-cat-ver",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315-episode-one-scene-update-2026-11-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号と11/23号で『アイドルたちの1コマ』更新を報道済み"
+  },
+  "sidem-mfes-radio-public-recording": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "公開録音の日時・会場・参加方法が素材に無い"
+  },
+  "sidem-wgf-amber-color-oasis-seiji-version-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号『Amber Color Oasis』3人のver.公開で報道済み"
+  },
+  "sidem-wsi-story-altessimo-daregatameni-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で12月10日公開を報道済み"
+  },
+  "sidem-howanui-vol6-vol7-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25・11/28号で報道済み"
+  },
+  "sidem-sora-birthday-fan-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの個人投稿"
+  },
+  "kitamura-sora-birthday-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "誕生日は28日で終了、11/28号で誕生日を報道済み"
+  },
+  "sidem-315nya-shop-goods-2026": {
+   "action": "article",
+   "angle": "「315にゃお店屋さん」の受注は明日11月30日まで、新商品は各100個限定",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切まで1日"
+  },
+  "sidem-renaissance-315-fitness-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-fitness-project-renaissance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-renaissance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-fitness-project-renaissance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315-fitness-project-renaissance-2026": {
+   "action": "article",
+   "angle": "SideM×ルネサンス「315 Fitness Project」は本日が最終日で、49店舗の映像レッスン・館内ボイス・等身大スタンディを体験できる最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。素材5件以上"
+  },
+  "315-fitness-renaissance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-fitness-project-renaissance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-renaissance-campaign2-2026": {
+   "action": "article",
+   "angle": "315 Fitness ProjectのSNSキャンペーン第2弾は本日が応募最終日で、ウォールステッカーが抽選で4名に当たる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。読者の行動が店舗訪問と別(応募)"
+  },
+  "sidem-cold-fight-live-signed-shikishi-2026": {
+   "action": "article",
+   "angle": "SideM生配信出演キャストのサイン色紙プレゼントは12月2日23時59分まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "article",
+   "angle": "SideM×クッピーラムネの店頭受取予約(eeo Store)は12月2日までで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶販売場所マップに、12月18日から販売開始の店舗が新たに載った",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "update-249f61d6b42e"
+    ]
+   },
+   {
+    "slug": "sidem-dramatic-stars-itsunui-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "DRAMATIC STARSの「一緒に暮らすぬい」SideM版(全3種)の予約が始まった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-dramatic-stars-itsunui-2026",
+    "candidate_ids": [
+     "202611281834-explore-11"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトMフェス対象商品に虎牙道のクリアファイル(440円)とアクリルブロックが再掲載され、Beit CDが外れた",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-f56d3689f425"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-2027-report",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "プロデューサー業務報告書2027の回答締切は明日11月30日23時59分",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-producer-meeting-2027-report",
+    "candidate_ids": [
+     "202611290229-grok-101",
+     "202611290229-grok-203"
+    ]
+   },
+   {
+    "slug": "sidem-right-way-soul-mate-cat-ver",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "神速一魂『RIGHT WAY, SOUL MATE』の猫ver.とダンスver.の動画がTikTokで公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-right-way-soul-mate-cat-ver",
+    "candidate_ids": [
+     "202611290229-grok-102",
+     "202611290229-grok-105"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-story-w-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Wanna step in長野公演連動のストーリーにWとBeitの2作が加わり、12月10日に公開・販売開始",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-wsi-story-w-2026",
+    "candidate_ids": [
+     "202611290229-grok-103",
+     "202611290229-grok-104"
+    ]
+   },
+   {
+    "slug": "sidem-315nya-shop-goods-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315にゃお店屋さん」の受注は明日11月30日まで、新商品は各100個限定",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-315nya-shop-goods-2026",
+    "candidate_ids": [
+     "202611290229-grok-206"
+    ]
+   },
+   {
+    "slug": "sidem-315-fitness-project-renaissance-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM×ルネサンス「315 Fitness Project」は本日が最終日で、49店舗の映像レッスン・館内ボイス・等身大スタンディを体験できる最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-315-fitness-project-renaissance-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-sidem-315-fitness-project-renaissance-2026-終了",
+     "sched-2026-11-29-sidem-renaissance-315-fitness-2026-終了",
+     "sched-2026-11-29-sidem-renaissance-315-fitness-2026-終了-src1",
+     "sched-2026-11-29-sidem-renaissance-315-fitness-2026-終了-src2",
+     "sched-2026-11-29-sidem-renaissance-2026-終了",
+     "sched-2026-11-29-315-fitness-renaissance-2026-終了",
+     "sched-2026-11-29-315-fitness-renaissance-2026-終了-src1"
+    ]
+   },
+   {
+    "slug": "sidem-renaissance-campaign2-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315 Fitness ProjectのSNSキャンペーン第2弾は本日が応募最終日で、ウォールステッカーが抽選で4名に当たる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-renaissance-campaign2-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-sidem-renaissance-campaign2-2026-締切"
+    ]
+   },
+   {
+    "slug": "sidem-cold-fight-live-signed-shikishi-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM生配信出演キャストのサイン色紙プレゼントは12月2日23時59分まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-cold-fight-live-signed-shikishi-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-sidem-cold-fight-live-signed-shikishi-2026-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-kuppyramune-collab-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM×クッピーラムネの店頭受取予約(eeo Store)は12月2日までで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "candidate_ids": [
+     "sched-2026-11-29-sidem-kuppyramune-collab-2027-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-idolish7-special-story-2026",
+    "reason": "既報",
+    "note": "11/28号で12月1日21時公開を報道済み。新事実なし、トリガーは明後日"
+   },
+   {
+    "dedup_key": "sidem-film-who-goes-first-stage-greeting-2026",
+    "reason": "既報",
+    "note": "11/24号の舞台挨拶記事と同じ公演、終了済み"
+   },
+   {
+    "dedup_key": "sidem-kitamura-sora-birthday-2026",
+    "reason": "既報",
+    "note": "11/28号で同じ誕生日メッセージを報道済み"
+   },
+   {
+    "dedup_key": "sidem-11th-live-bluray",
+    "reason": "既報",
+    "note": "11/26号『11th Blu-ray、特典映像の内容公開』と同じ商品。発売2027年7月で当日のトリガー無し"
+   },
+   {
+    "dedup_key": "sidem-315mode-vol2-spring",
+    "reason": "既報",
+    "note": "11/22・24号で受注開始を報道済み。締切12/6は3日以内でない"
+   },
+   {
+    "dedup_key": "sidem-315-episode-one-scene-update-2026-11-28",
+    "reason": "既報",
+    "note": "11/28号と11/23号で『アイドルたちの1コマ』更新を報道済み"
+   },
+   {
+    "dedup_key": "sidem-mfes-radio-public-recording",
+    "reason": "出典不足",
+    "note": "公開録音の日時・会場・参加方法が素材に無い"
+   },
+   {
+    "dedup_key": "sidem-wgf-amber-color-oasis-seiji-version-2026",
+    "reason": "既報",
+    "note": "11/28号『Amber Color Oasis』3人のver.公開で報道済み"
+   },
+   {
+    "dedup_key": "sidem-wsi-story-altessimo-daregatameni-2026",
+    "reason": "既報",
+    "note": "11/28号で12月10日公開を報道済み"
+   },
+   {
+    "dedup_key": "sidem-howanui-vol6-vol7-2026",
+    "reason": "既報",
+    "note": "11/25・11/28号で報道済み"
+   },
+   {
+    "dedup_key": "sidem-sora-birthday-fan-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファンの個人投稿"
+   },
+   {
+    "dedup_key": "kitamura-sora-birthday-video-2026",
+    "reason": "既報",
+    "note": "誕生日は28日で終了、11/28号で誕生日を報道済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

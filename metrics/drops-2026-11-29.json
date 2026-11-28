@@ -1,0 +1,61 @@
+{
+ "cg-onmyoji-kyomafu-goods-2027": {
+  "title": "京まふ2026と有楽町マルイで先行販売された陰陽師姿の描き下ろしグッズが2027年2月下旬に一般発売される",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 二次情報では、京まふ2026などで先行販売された陰陽師姿のグッズの一般発売時期と予約期間を確認できました。公式販売元の案内ページは取得できた本文がアクセス拒否の表示のみで、一般発売の情報を確かめられませんでした。",
+  "candidate_ids": [
+   "202611270225-explore-2"
+  ]
+ },
+ "million-kunoichi-goods-reservation-2026": {
+  "title": "ミリオンライブ！グッズ12点、予約は本日締切",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式・準公式の告知または公式発表を報じた報道を確認できませんでした。Tokyo Otaku ModeのX投稿は fetch_page.py で確認しましたが、出典の種別は「当事者」です。公式サイト・公式Xと報道を検索しましたが、予約締切・ポイント10倍・お届け時期を裏付ける該当ページ",
+  "candidate_ids": [
+   "202611290229-grok-59"
+  ]
+ },
+ "sidem-renaissance-campaign2-2026": {
+  "title": "SideM、ステッカー抽選は本日応募最終日",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE スポーツクラブルネサンスの2026年9月17日付コラボ告知を確認しましたが、SNSキャンペーン第2弾の応募方法・賞品・期間は掲載されていません。第2弾の内容を載せた公式X投稿は当事者の出典で、R5の要件を満たしません。キャンペーン内容を裏づける公式・準公式の告知または報道を確認できな",
+  "candidate_ids": [
+   "sched-2026-11-29-sidem-renaissance-campaign2-2026-締切"
+  ]
+ },
+ "cg-15th-anniversary-party-2026": {
+  "title": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERS",
+  "stage": "校閲ブロック",
+  "why": "R16 見出し（frontmatter の title）が \"ANNIVERS\" で途切れている。機械的に壊れたテキストで、正式名称の途中で切れている（R16）。",
+  "candidate_ids": [
+   "202611290229-grok-45",
+   "sched-2026-11-29-cg-15th-anniversary-party-2026-開幕",
+   "sched-2026-11-29-cg-15th-anniversary-party-2026-千秋楽",
+   "sched-2026-11-29-cg-15th-anniversary-party-2026-千秋楽-src1",
+   "202611280734-explore-19",
+   "202611281834-explore-19",
+   "202611290229-grok-49",
+   "sched-2026-11-29-cinderella-15th-anniversary-party-2026-千秋楽",
+   "sched-2026-11-29-cg-15th-party-2026-千秋楽",
+   "sched-2026-11-29-cg-15th-party-2026-千秋楽-src1",
+   "sched-2026-11-29-cg-15th-party-2026-千秋楽-src2",
+   "sched-2026-11-29-cg-15th-party-2026-千秋楽-src3"
+  ]
+ },
+ "cg-x-com-imas-cgofficial-status-2100963067651576145": {
+  "title": "シンデレラガール総選挙2026、結果は本日最速発表へ",
+  "stage": "校閲ブロック",
+  "why": "R17 リードで催しの名前を『シンデレラ15thPARTY』と略している。公式の催し名は『THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~』で、本",
+  "candidate_ids": [
+   "sched-2026-11-29-x-com-imas-cgofficial-status-2100963067651576145-結果"
+  ]
+ },
+ "shiny-lisani-tokyo-2027": {
+  "title": "アイドルマスター シャイニーカラーズ出演、LISANI！TOKYO 2027 2次先行締切",
+  "stage": "校閲ブロック",
+  "why": "R4 リードが、2次先行の申込を「2月21日公演」のチケットだけに限って書いている。出典(https://www.lisani.jp/live/ の現行版、2026-11-29 04:05 に読み直した版)の「チケット2次先行」は、2月20日(S",
+  "candidate_ids": [
+   "sched-2026-11-29-lisani-tokyo-2027-締切"
+  ]
+ }
+}

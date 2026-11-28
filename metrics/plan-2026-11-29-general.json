@@ -1,0 +1,74 @@
+{
+ "decisions": {
+  "cg-15th-party-fan-flower-stands-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "CG面が同じ15thPARTYのフラワースタンド記事(cg-15th-anniversary-party-2026-flower-stand)を立てている。11/28の展示で当日の新事実なし"
+  },
+  "kanae-casiopea-fan-video-2026": {
+   "action": "article",
+   "angle": "氷渡香名江「メタモルフォーゼ」にCASIOPEAのバックバンドを想像したファン動画など、界隈のファン創作と反応をまとめて紹介する",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン創作。投稿者個人は主役にせず作品と界隈の盛り上がりとして書く"
+  },
+  "general-noctchill-goods-fan-reactions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kanae-casiopea-fan-video-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "noctchillグッズへのファンの反応は単体では記事にせずファン面の1本に統合"
+  },
+  "live-theater-performance-08-13th-anniversary-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kanae-casiopea-fan-video-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "LIVE THE@TER PERFORMANCE 08の13周年の記念日の盛り上がりとしてファン面の1本に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-kanae-casiopea-fan-video-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "氷渡香名江「メタモルフォーゼ」にCASIOPEAのバックバンドを想像したファン動画など、界隈のファン創作と反応をまとめて紹介する",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "kanae-casiopea-fan-video-2026",
+    "candidate_ids": [
+     "202611290229-grok-133",
+     "202611280237-grok-84",
+     "202611270225-grok-52"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-15th-party-fan-flower-stands-2026",
+    "reason": "重複",
+    "note": "CG面が同じ15thPARTYのフラワースタンド記事(cg-15th-anniversary-party-2026-flower-stand)を立てている。11/28の展示で当日の新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

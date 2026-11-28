@@ -1,0 +1,1016 @@
+{
+ "decisions": {
+  "cg-15th-party-ticket-update-2026": {
+   "action": "article",
+   "angle": "DAY2当日券は本日0時から開場3時間前の12時30分まで先着で申し込める(公式リセール・一般販売の情報も同記事に統合)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-memory-post-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28に応募条件・賞品・締切まで掲載済み。新事実なし、締切も12/4で3日以内でない"
+  },
+  "imas-cinderella-vol2-cool-sega-kuji": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28に販売開始を記事化済み、新事実なし"
+  },
+  "cg-15th-party-original-cd-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "会場物販の商品として統合"
+  },
+  "cinderella-girls-15th-anniversary-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "15周年当日の公式投稿はDAY2開幕記事の導入に統合"
+  },
+  "cg-15th-anniversary-party-2026-flower-stand": {
+   "action": "article",
+   "angle": "Cygamesフラワースタンド「Piece of Magic!!!!」は本日DAY2が最終日で、9:30から開演まで体験でき限定ステッカーがもらえる(キャストサインパネルも統合)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_changeは表示のみの変化で、当日トリガーで採用"
+  },
+  "cg-15th-anniversary-cygames-flower-stand-signpanel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026-flower-stand",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-girls-15th-anniversary-fan-celebration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン面(culture)は general 面だけの扱い"
+  },
+  "cg-voice-earphone-restock-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-27に再受注開始を記事化済み、新事実・当日トリガーなし"
+  },
+  "cinderella-15th-party-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-musical-new-work-3-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "実際の内容はミュージカル第3弾の発表(キャスト情報)"
+  },
+  "cg-15th-party-day1-setlist-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-15th-party-day1-setlist",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "article",
+   "angle": "CINDERELLA GIRLS MUSICAL完全新作第3弾が2027年4月24日・25日に大阪・オリックス劇場で開催決定し、出演キャストも発表された",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発表の3主題を統合"
+  },
+  "cg-new-casual-visual-2026": {
+   "action": "article",
+   "angle": "アイドル190名の新私服ビジュアルが公開され、第二弾として99名が追加された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-of-my-eye-support-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-apple-of-my-eye-songs-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-of-my-eye-songs-2026": {
+   "action": "article",
+   "angle": "ATHOME xR LIVE「Apple of my アイ」の新曲2曲制作、山形のおいしい山形推進機構の後援、KADOKAWA「メクリメクル」でのスペシャルノベル連載がまとめて発表された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の追加情報3件を統合"
+  },
+  "cg-apple-of-my-eye-novel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-apple-of-my-eye-songs-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」公式グッズの事前受注は本日11月29日が最終日で、ASOBI STOREで注文できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-party-watchalong-2026": {
+   "action": "article",
+   "angle": "15thPARTYの同時視聴上映会がDAY1は12月5日、DAY2は12月6日の17時に開催され、オーディオコメンタリー参加キャストも発表された",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材9件"
+  },
+  "cinderella-15th-orchestra-concert": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-concert-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-memory-pict-february-2026": {
+   "action": "article",
+   "angle": "Memory Pict.第9弾「February」(一ノ瀬志希・成宮由愛)の受注は本日11月29日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carriedの2件を統合"
+  },
+  "cg-15th-memory-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28の記事と同じキャンペーン"
+  },
+  "cg-15th-anniversary-party-2026": {
+   "action": "article",
+   "angle": "15周年記念PARTY DAY2が本日Kアリーナ横浜で17時開演(15時30分開場)、FABULOUS-Party・MIRACLE-Partyが披露され、深川芹亜も出演する",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY2開幕の各続報予約・同公演の主題を統合。深川芹亜出演は未確認情報なので扱いに注意"
+  },
+  "cg-motomachi-doria-soldout-2026": {
+   "action": "roundup",
+   "angle": "運営まとめ: 元町ドリア・横浜マリンタワーのコラボ商品の完売告知とシンデレラフェス ブランの終了間近の情報",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-day1-archive-delay-2026": {
+   "action": "article",
+   "angle": "ASOBI STAGEでのDAY1最速版アーカイブの当日公開が見送られ、公開時期は後日告知となった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-toybox-novel-xr-revival-2026": {
+   "action": "article",
+   "angle": "池袋晶葉とウサちゃんロボの小説(400ページ超・挿絵6点・書き下ろし1本)がxRリバイバル公演で先行販売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-anniversary-party-for-your-one-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-memory-pict-february-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-february-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-anniversary-orchestra-goods-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートの数量限定公式グッズ(Tシャツ・キーホルダー・トートなど)はASOBI STOREで本日が最終販売日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-yokohama-marine-tower-goods-soldout-2026": {
+   "action": "roundup",
+   "angle": "運営まとめ: 元町ドリア・横浜マリンタワーのコラボ商品の完売告知とシンデレラフェス ブランの終了間近の情報",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-party-day1-setlist": {
+   "action": "article",
+   "angle": "15thPARTY DAY1(LOVE-Party・CHILL-Party)のセットリストが公開され、歌唱曲のYouTube Musicプレイリストも公開、DAY2のFABULOUS-Party・MIRACLE-Partyが告知された",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY1終了関連の4主題を統合"
+  },
+  "cinderella-15th-party-day1-bakustage-archive": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-bakusute-talk-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-party-day1-playlist": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-15th-party-day1-setlist",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-party-day1-wrap": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-15th-party-day1-setlist",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-musical-third-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-musical-new-work-3-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-onmyoji-kyomafu-goods-2027": {
+   "action": "article",
+   "angle": "京まふ2026と有楽町マルイで先行販売された陰陽師姿の描き下ろしグッズが2027年2月下旬に一般発売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried、新事実として採用"
+  },
+  "cg-cinderella-fes-blanc-2026-11": {
+   "action": "roundup",
+   "angle": "運営まとめ: 元町ドリア・横浜マリンタワーのコラボ商品の完売告知とシンデレラフェス ブランの終了間近の情報",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "30日23:59終了。既報11-25は開催中案内"
+  },
+  "cg-memory-pict-9th-february-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-february-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "x-com-imas-cgofficial-status-2100963067651576145": {
+   "action": "article",
+   "angle": "シンデレラガール総選挙2026の結果が、本日のシンデレラ15thPARTY DAY2公演内で最速発表される",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "結果の中身は素材にないため、発表の場と日の知らせとして書く"
+  },
+  "cg-15th-anniversary-party-bakusute-talk-2026": {
+   "action": "article",
+   "angle": "DAY2終了後にYouTubeアイドルマスターチャンネルで振り返り生配信「ばくすて！とーく」が配信され、DAY1の回はアーカイブで視聴できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-anniversary-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-athome-xr-live-apple-of-my-ai": {
+   "action": "article",
+   "angle": "「Apple of my アイ」現地チケット先行の当選者の入金期限は12月2日23時59分で、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-anniversary-party-2026-general": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-ticket-update-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-sousenkyo-2026-15th-popup": {
+   "action": "article",
+   "angle": "総選挙＆15周年POP UP SHOP(横浜ランドマークホール)は本日が最終日で、10時から15時まで営業する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-election-15th-invitational-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-sousenkyo-2026-15th-popup",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-orchestra-concert-2027": {
+   "action": "article",
+   "angle": "15周年記念オーケストラコンサート(パシフィコ横浜、2027年1月)のアソビストア一般会員先行は本日23時59分が締切",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "4主題を統合"
+  },
+  "cg-15th-anniversary-party-2026-venue-goods": {
+   "action": "article",
+   "angle": "15th PARTY DAY2の会場物販(グッズ・CD・映像、会場オリジナルCD含む)が本日10時から17時までKアリーナ横浜で開かれ最終日となる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材8件"
+  },
+  "cg-15th-party-resale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-ticket-update-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-karena-shop-goods-2026": {
+   "action": "article",
+   "angle": "Kアリーナ×シンデレラガールズのコラボグッズとコラボドリンクの販売期間は本日が最終日(在庫次第で延長の場合あり)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ施策の3主題を統合"
+  },
+  "cg-15th-karena-drink-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-karena-shop-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-orchestra-general-member-lottery-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-concert-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-k-arena-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-karena-shop-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-orchestra-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-orchestra-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_changeは無関係なサービス終了告知で読者に関わらない"
+  },
+  "cg-15th-orchestra-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-concert-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-yokohama-cosmoworld-collab-2026": {
+   "action": "article",
+   "angle": "シンデレラ横浜物販の29日(11〜15時)分の先着整理券は14時40分まで申し込める",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-15th-party-ticket-update-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "DAY2当日券は本日0時から開場3時間前の12時30分まで先着で申し込める(公式リセール・一般販売の情報も同記事に統合)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-15th-party-ticket-update-2026",
+    "candidate_ids": [
+     "202611280734-explore-0",
+     "202611290229-grok-41",
+     "202611290229-grok-178",
+     "202611290229-grok-180",
+     "sched-2026-11-29-cg-15th-party-ticket-update-2026-千秋楽",
+     "sched-2026-11-29-cg-15th-party-ticket-update-2026-開始",
+     "sched-2026-11-29-cg-15th-party-ticket-update-2026-開始-src1",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-general-千秋楽",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-general-千秋楽-src1",
+     "sched-2026-11-29-cg-15th-party-resale-2026-千秋楽",
+     "sched-2026-11-29-cg-15th-party-resale-2026-千秋楽-src1"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-party-2026-flower-stand",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Cygamesフラワースタンド「Piece of Magic!!!!」は本日DAY2が最終日で、9:30から開演まで体験でき限定ステッカーがもらえる(キャストサインパネルも統合)",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "cg-15th-anniversary-party-2026-flower-stand",
+    "candidate_ids": [
+     "update-d9d8d5fa6712",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-flower-stand-千秋楽",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-flower-stand-終了",
+     "202611281236-watch-10",
+     "202611290229-grok-223"
+    ]
+   },
+   {
+    "slug": "cg-musical-new-work-3-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "CINDERELLA GIRLS MUSICAL完全新作第3弾が2027年4月24日・25日に大阪・オリックス劇場で開催決定し、出演キャストも発表された",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "candidate_ids": [
+     "202611290229-grok-33",
+     "202611290229-grok-165",
+     "202611282335-watch-0",
+     "202611290229-explore-23",
+     "202611290229-grok-30",
+     "202611290229-grok-52",
+     "202611290229-grok-162",
+     "202611290229-grok-173",
+     "202611290229-grok-179",
+     "202611290229-grok-181",
+     "202611290229-grok-182",
+     "202611290229-grok-222"
+    ]
+   },
+   {
+    "slug": "cg-new-casual-visual-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アイドル190名の新私服ビジュアルが公開され、第二弾として99名が追加された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-new-casual-visual-2026",
+    "candidate_ids": [
+     "202611290229-grok-34",
+     "202611290229-grok-166"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-eye-songs-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "ATHOME xR LIVE「Apple of my アイ」の新曲2曲制作、山形のおいしい山形推進機構の後援、KADOKAWA「メクリメクル」でのスペシャルノベル連載がまとめて発表された",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-apple-of-my-eye-songs-2026",
+    "candidate_ids": [
+     "202611290229-grok-36",
+     "202611290229-grok-35",
+     "202611290229-grok-167",
+     "202611290229-grok-37"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」公式グッズの事前受注は本日11月29日が最終日で、ASOBI STOREで注文できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "candidate_ids": [
+     "202611290229-grok-38",
+     "202611290229-grok-187",
+     "202611280237-grok-156",
+     "sched-2026-11-29-cg-apple-of-my-ai-goods-2026-締切",
+     "sched-2026-11-29-cg-apple-of-my-ai-goods-2026-締切-src1",
+     "sched-2026-11-29-cg-apple-of-my-ai-goods-2026-締切-src2"
+    ]
+   },
+   {
+    "slug": "cg-15th-party-watchalong-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15thPARTYの同時視聴上映会がDAY1は12月5日、DAY2は12月6日の17時に開催され、オーディオコメンタリー参加キャストも発表された",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cg-15th-party-watchalong-2026",
+    "candidate_ids": [
+     "202611290229-grok-40",
+     "202611290229-grok-164",
+     "202611290229-grok-168",
+     "202611290229-grok-169",
+     "202611290229-grok-170",
+     "202611290229-grok-171",
+     "202611290229-grok-172",
+     "202611290229-grok-184",
+     "202611290229-grok-186"
+    ]
+   },
+   {
+    "slug": "cg-memory-pict-february-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Memory Pict.第9弾「February」(一ノ瀬志希・成宮由愛)の受注は本日11月29日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-memory-pict-february-2026",
+    "candidate_ids": [
+     "202611290229-grok-43",
+     "202611290229-grok-175",
+     "sched-2026-11-29-cg-memory-pict-february-2026-締切",
+     "sched-2026-11-29-cg-memory-pict-february-2026-締切-src1",
+     "sched-2026-11-29-cg-memory-pict-february-2026-締切-src2",
+     "sched-2026-11-29-cg-memory-pict-february-2026-締切-src3",
+     "202611290229-grok-50",
+     "202611280237-grok-157"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-party-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "15周年記念PARTY DAY2が本日Kアリーナ横浜で17時開演(15時30分開場)、FABULOUS-Party・MIRACLE-Partyが披露され、深川芹亜も出演する",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-15th-anniversary-party-2026",
+    "candidate_ids": [
+     "202611290229-grok-45",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-開幕",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-千秋楽",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-千秋楽-src1",
+     "202611280734-explore-19",
+     "202611281834-explore-19",
+     "202611290229-grok-49",
+     "sched-2026-11-29-cinderella-15th-anniversary-party-2026-千秋楽",
+     "sched-2026-11-29-cg-15th-party-2026-千秋楽",
+     "sched-2026-11-29-cg-15th-party-2026-千秋楽-src1",
+     "sched-2026-11-29-cg-15th-party-2026-千秋楽-src2",
+     "sched-2026-11-29-cg-15th-party-2026-千秋楽-src3"
+    ]
+   },
+   {
+    "slug": "cg-15th-day1-archive-delay-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "ASOBI STAGEでのDAY1最速版アーカイブの当日公開が見送られ、公開時期は後日告知となった",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-15th-day1-archive-delay-2026",
+    "candidate_ids": [
+     "202611290229-grok-47"
+    ]
+   },
+   {
+    "slug": "cg-toybox-novel-xr-revival-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "池袋晶葉とウサちゃんロボの小説(400ページ超・挿絵6点・書き下ろし1本)がxRリバイバル公演で先行販売される",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-toybox-novel-xr-revival-2026",
+    "candidate_ids": [
+     "202611290229-grok-48"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-orchestra-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラコンサートの数量限定公式グッズ(Tシャツ・キーホルダー・トートなど)はASOBI STOREで本日が最終販売日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-15th-anniversary-orchestra-goods-2026",
+    "candidate_ids": [
+     "202611290229-grok-51",
+     "202611290229-grok-177",
+     "sched-2026-11-29-cg-15th-anniversary-orchestra-goods-2026-終了",
+     "sched-2026-11-29-cg-15th-anniversary-orchestra-goods-2026-終了-src1",
+     "sched-2026-11-29-cg-15th-anniversary-orchestra-goods-2026-締切",
+     "sched-2026-11-29-cg-15th-anniversary-orchestra-goods-2026-締切-src1",
+     "sched-2026-11-29-cinderella-15th-orchestra-goods-2026-終了",
+     "sched-2026-11-29-cinderella-15th-orchestra-goods-2026-終了-src1"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-15th-party-day1-setlist",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15thPARTY DAY1(LOVE-Party・CHILL-Party)のセットリストが公開され、歌唱曲のYouTube Musicプレイリストも公開、DAY2のFABULOUS-Party・MIRACLE-Partyが告知された",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cinderella-15th-party-day1-setlist",
+    "candidate_ids": [
+     "202611290229-grok-149",
+     "202611290229-grok-31",
+     "202611290229-grok-163",
+     "202611290229-grok-159",
+     "202611290229-grok-160"
+    ]
+   },
+   {
+    "slug": "cg-onmyoji-kyomafu-goods-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "京まふ2026と有楽町マルイで先行販売された陰陽師姿の描き下ろしグッズが2027年2月下旬に一般発売される",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-onmyoji-kyomafu-goods-2027",
+    "candidate_ids": [
+     "202611270225-explore-2"
+    ]
+   },
+   {
+    "slug": "cg-x-com-imas-cgofficial-status-2100963067651576145",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "シンデレラガール総選挙2026の結果が、本日のシンデレラ15thPARTY DAY2公演内で最速発表される",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "x-com-imas-cgofficial-status-2100963067651576145",
+    "candidate_ids": [
+     "sched-2026-11-29-x-com-imas-cgofficial-status-2100963067651576145-結果"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-party-bakusute-talk-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "DAY2終了後にYouTubeアイドルマスターチャンネルで振り返り生配信「ばくすて！とーく」が配信され、DAY1の回はアーカイブで視聴できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-15th-anniversary-party-bakusute-talk-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-cg-15th-anniversary-party-bakusute-talk-2026-開始",
+     "202611290229-grok-158"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-athome-xr-live-apple-of-my-ai",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」現地チケット先行の当選者の入金期限は12月2日23時59分で、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-athome-xr-live-apple-of-my-ai",
+    "candidate_ids": [
+     "sched-2026-11-29-cinderella-athome-xr-live-apple-of-my-ai-締切前",
+     "sched-2026-11-29-cinderella-athome-xr-live-apple-of-my-ai-締切前-src1",
+     "sched-2026-11-29-cinderella-athome-xr-live-apple-of-my-ai-締切前-src2"
+    ]
+   },
+   {
+    "slug": "cg-sousenkyo-2026-15th-popup",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "総選挙＆15周年POP UP SHOP(横浜ランドマークホール)は本日が最終日で、10時から15時まで営業する",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-sousenkyo-2026-15th-popup",
+    "candidate_ids": [
+     "sched-2026-11-29-cg-sousenkyo-2026-15th-popup-千秋楽",
+     "sched-2026-11-29-cg-sousenkyo-2026-15th-popup-終了",
+     "sched-2026-11-29-cg-election-15th-invitational-party-2026-千秋楽"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-orchestra-concert-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年記念オーケストラコンサート(パシフィコ横浜、2027年1月)のアソビストア一般会員先行は本日23時59分が締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-orchestra-concert-2027",
+    "candidate_ids": [
+     "sched-2026-11-29-cinderella-orchestra-concert-2027-締切",
+     "sched-2026-11-29-cinderella-orchestra-concert-2027-締切-src1",
+     "202611290229-grok-42",
+     "sched-2026-11-29-cinderella-15th-orchestra-general-member-lottery-2026-締切",
+     "sched-2026-11-29-cg-15th-orchestra-ticket-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-party-2026-venue-goods",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15th PARTY DAY2の会場物販(グッズ・CD・映像、会場オリジナルCD含む)が本日10時から17時までKアリーナ横浜で開かれ最終日となる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-15th-anniversary-party-2026-venue-goods",
+    "candidate_ids": [
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-千秋楽",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-千秋楽-src1",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-千秋楽-src2",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-開始",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-開始-src1",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-開始-src2",
+     "sched-2026-11-29-cg-15th-anniversary-party-2026-venue-goods-開始-src3",
+     "202611280734-explore-3"
+    ]
+   },
+   {
+    "slug": "cg-15th-karena-shop-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Kアリーナ×シンデレラガールズのコラボグッズとコラボドリンクの販売期間は本日が最終日(在庫次第で延長の場合あり)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-15th-karena-shop-goods-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-cg-15th-karena-shop-goods-2026-終了",
+     "sched-2026-11-29-cg-15th-karena-shop-goods-2026-終了-src1",
+     "sched-2026-11-29-cg-15th-karena-shop-goods-2026-終了-src2",
+     "sched-2026-11-29-cg-15th-karena-drink-2026-終了",
+     "sched-2026-11-29-cg-15th-karena-drink-2026-終了-src1",
+     "sched-2026-11-29-cg-15th-karena-drink-2026-終了-src2",
+     "sched-2026-11-29-cinderella-k-arena-collab-2026-終了",
+     "sched-2026-11-29-cinderella-k-arena-collab-2026-終了-src1",
+     "sched-2026-11-29-cinderella-k-arena-collab-2026-終了-src2"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-yokohama-cosmoworld-collab-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラ横浜物販の29日(11〜15時)分の先着整理券は14時40分まで申し込める",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-yokohama-cosmoworld-collab-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-cinderella-yokohama-cosmoworld-collab-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-ops-roundup",
+    "brand": "cg",
+    "rank": "roundup",
+    "angle": "運営まとめ: 元町ドリア・横浜マリンタワーのコラボ商品の完売告知とシンデレラフェス ブランの終了間近の情報",
+    "lead_score": 0,
+    "dedup_key": "cg-motomachi-doria-soldout-2026",
+    "candidate_ids": [
+     "202611290229-grok-46",
+     "202611290229-grok-54",
+     "sched-2026-11-27-cg-cinderella-fes-blanc-2026-11-締切前",
+     "sched-2026-11-27-cg-cinderella-fes-blanc-2026-11-締切前-src1",
+     "sched-2026-11-27-cg-cinderella-fes-blanc-2026-11-締切前-src2",
+     "sched-2026-11-27-cg-cinderella-fes-blanc-2026-11-締切前-src3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-15th-memory-post-campaign-2026",
+    "reason": "既報",
+    "note": "11-28に応募条件・賞品・締切まで掲載済み。新事実なし、締切も12/4で3日以内でない"
+   },
+   {
+    "dedup_key": "imas-cinderella-vol2-cool-sega-kuji",
+    "reason": "既報",
+    "note": "11-28に販売開始を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-girls-15th-anniversary-fan-celebration-2026",
+    "reason": "面違い",
+    "note": "ファン面(culture)は general 面だけの扱い"
+   },
+   {
+    "dedup_key": "cg-voice-earphone-restock-2026",
+    "reason": "既報",
+    "note": "11-27に再受注開始を記事化済み、新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "cg-15th-memory-campaign-2026",
+    "reason": "既報",
+    "note": "11-28の記事と同じキャンペーン"
+   }
+  ],
+  "cross_brand": []
+ }
+}

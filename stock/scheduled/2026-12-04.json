@@ -1462,5 +1462,93 @@
   "via": "grok",
   "verify": "confirmed",
   "src_candidate_id": "202611280237-grok-138"
+ },
+ {
+  "id": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前",
+  "dedup_key": "cg-15th-party-day1-setlist-2026",
+  "brand": "cg",
+  "subject": "15th PARTY 配信チケット販売期間",
+  "kind": "締切前",
+  "note": "12月7日18:00(予定)の販売終了前に配信チケットを購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-07",
+  "title": "シンデレラ15thPARTY DAY1のセットリスト公開",
+  "url": "https://x.com/imas_CGofficial/status/2126674264543912355",
+  "source_type": "公式",
+  "facts": [
+   "シンデレラ15thPARTY DAY1「LOVE-Party・CHILL-Party」のセットリストが公開された。",
+   "DAY2は「FABULOUS-Party」「MIRACLE-Party」と告知された。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202611290229-grok-31"
+ },
+ {
+  "id": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src1",
+  "dedup_key": "cg-15th-party-day1-setlist-2026",
+  "brand": "cg",
+  "subject": "15th PARTY 配信チケット販売期間",
+  "kind": "締切前",
+  "note": "12月7日18:00(予定)の販売終了前に配信チケットを購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-07",
+  "title": "15周年PARTY DAY1歌唱曲のYouTube Musicプレイリスト",
+  "url": "https://x.com/imas_ch/status/2126669760180162576",
+  "source_type": "公式",
+  "facts": [
+   "公演で歌唱された楽曲のプレイリストをYouTube Musicで公開",
+   "YouTube: https://music.youtube.com/playlist?list=PLYYNZfhPlaoY",
+   "リンク: https://music.youtube.com/playlist?list=PLYYNZfhPlaoY",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-11-28",
+  "src_candidate_id": "202611290229-grok-159",
+  "companion_of": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前",
+  "src_dedup_key": "cinderella-15th-party-day1-playlist"
+ },
+ {
+  "id": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src2",
+  "dedup_key": "cg-15th-party-day1-setlist-2026",
+  "brand": "cg",
+  "subject": "15th PARTY 配信チケット販売期間",
+  "kind": "締切前",
+  "note": "12月7日18:00(予定)の販売終了前に配信チケットを購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-07",
+  "title": "公式サイト「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~」(2026-11-24)",
+  "url": "https://idolmaster-official.jp/live_event/cg_15th_for_your_one/",
+  "source_type": "公式",
+  "facts": [
+   "配信チケット販売期間は2026年11月12日12:00～12月7日18:00（予定）。DAY2配信チケットはマルチアングル8,500円、通常6,500円、通常配信チケット購入者向けの追加チケット2,000円。両日配信チケットはマルチアングル17,000円、通常13,000円、追加4,000円。価格はいずれも税込・機能利用料込。追加券は通常配信チケットを持つ人がマルチアングル配信へ切り替える場合に購入できる。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-31",
+  "companion_of": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前",
+  "src_dedup_key": "cg-15th-party-day1-setlist-2026"
+ },
+ {
+  "id": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src3",
+  "dedup_key": "cg-15th-party-day1-setlist-2026",
+  "brand": "cg",
+  "subject": "15th PARTY 配信チケット販売期間",
+  "kind": "締切前",
+  "note": "12月7日18:00(予定)の販売終了前に配信チケットを購入できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-07",
+  "title": "アイドルマスター ポータル「【シンデレラ】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~DAY1のご鑑賞ありがとうございました！本日の「告知内容まとめ」と「セットリスト」はこちら！！！」(2026-11-28)",
+  "url": "https://idolmaster-official.jp/news/01_20087",
+  "source_type": "公式",
+  "facts": [
+   "DAY2冒頭はASOBI STAGEとYouTube「アイドルマスターチャンネル」で無料配信予定。視聴チケット購入者はリアルタイム配信とアーカイブを視聴できる。最速版アーカイブはDAY2ライブ本編終了1時間後から2026年11月30日18:00まで、正式版アーカイブは11月30日18:00～12月7日23:59（予定）。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-31",
+  "companion_of": "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前",
+  "src_dedup_key": "cg-15th-party-day1-setlist-2026"
  }
 ]

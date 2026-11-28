@@ -1048,5 +1048,48 @@
   "src_candidate_id": "202611280237-grok-50",
   "companion_of": "sched-2026-12-03-imas-cardfolio-clash-match-premium-pack-2026-締切前",
   "src_dedup_key": "deremilli-clash-match-cardfolio-premium-pack-2027"
+ },
+ {
+  "id": "sched-2026-12-03-cardfolio-clash-match-mika-kotoha-締切前",
+  "dedup_key": "cardfolio-clash-match-mika-kotoha",
+  "brand": "joint",
+  "subject": "CLASH M@TCH!! アソビストア受注締切まで3日",
+  "kind": "締切前",
+  "note": "アソビストアで予約受注できる(12月6日まで)",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-06",
+  "title": "カードフォリオ「CLASH M@TCH!!」MR公開：城ヶ崎美嘉・田中琴葉",
+  "url": "https://x.com/imas_official/status/2126541601417691286",
+  "source_type": "公式",
+  "facts": [
+   "「CLASH M@TCH!!」プレミアムパックのMRを公開",
+   "デレミリ合同ライブ開催記念のコラボビジュアルに城ヶ崎美嘉と田中琴葉を収録",
+   "エンゲージメント: 中",
+   "言及アイドル: 城ヶ崎美嘉、田中琴葉"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202611290229-grok-154"
+ },
+ {
+  "id": "sched-2026-12-03-cardfolio-clash-match-mika-kotoha-締切前-src1",
+  "dedup_key": "cardfolio-clash-match-mika-kotoha",
+  "brand": "joint",
+  "subject": "CLASH M@TCH!! アソビストア受注締切まで3日",
+  "kind": "締切前",
+  "note": "アソビストアで予約受注できる(12月6日まで)",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-06",
+  "title": "アイドルマスター カードフォリオ公式サイト「CLASH M@TCH!! プレミアムパック発売決定！アソビストアで受注中！（受注期間：2026/12/6(日)まで）」(2026-11-26)",
+  "url": "https://cardfolio.idolmaster-official.jp/news/?p=1193",
+  "source_type": "公式",
+  "facts": [
+   "アソビストアでの受注期間は2026年12月6日まで。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611290229-grok-154",
+  "companion_of": "sched-2026-12-03-cardfolio-clash-match-mika-kotoha-締切前",
+  "src_dedup_key": "cardfolio-clash-match-mika-kotoha"
  }
 ]

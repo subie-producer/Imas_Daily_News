@@ -1,0 +1,113 @@
+{
+ "decisions": {
+  "million-november-jewel-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月7日の9.5周年生配信は11/27号で記事化済み。新事実も当日・3日以内のトリガーも無い"
+  },
+  "million-platinum-star-treasure-dance-dance-dance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で開始日・報酬を記事化済み。開始は明日で当日トリガーではなく新事実も無い"
+  },
+  "million-scratch-second-2026": {
+   "action": "article",
+   "angle": "DMMスクラッチ第二弾は12月2日17時59分に販売終了、あと3日で買い逃しを確認できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。価格・賞品・Wチャンス賞の残り期間を伝え直す"
+  },
+  "million-kunoichi-goods-reservation-2026": {
+   "action": "article",
+   "angle": "くのいちVer.デカアクリルスタンドなどミリオンライブ！グッズ12点の予約は本日11月29日が締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "今日が予約締切。出典は未確認の投稿のため、執筆・校閲で出典を確認する"
+  },
+  "million-thanksgiving-login-bonus-2026": {
+   "action": "article",
+   "angle": "勤労感謝スペシャルログインボーナスは本日最終日で、ログインすると期間合計でミリオンジュエル500個を受け取れる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。最終日のトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-scratch-second-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "DMMスクラッチ第二弾は12月2日17時59分に販売終了、あと3日で買い逃しを確認できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-scratch-second-2026",
+    "candidate_ids": [
+     "202611290229-grok-58",
+     "sched-2026-11-29-million-scratch-second-2026-締切前"
+    ]
+   },
+   {
+    "slug": "million-kunoichi-goods-reservation-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "くのいちVer.デカアクリルスタンドなどミリオンライブ！グッズ12点の予約は本日11月29日が締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "million-kunoichi-goods-reservation-2026",
+    "candidate_ids": [
+     "202611290229-grok-59"
+    ]
+   },
+   {
+    "slug": "million-thanksgiving-login-bonus-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "勤労感謝スペシャルログインボーナスは本日最終日で、ログインすると期間合計でミリオンジュエル500個を受け取れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "million-thanksgiving-login-bonus-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-million-thanksgiving-login-bonus-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-november-jewel-bonus-2026",
+    "reason": "既報",
+    "note": "12月7日の9.5周年生配信は11/27号で記事化済み。新事実も当日・3日以内のトリガーも無い"
+   },
+   {
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-2026",
+    "reason": "既報",
+    "note": "11/28号で開始日・報酬を記事化済み。開始は明日で当日トリガーではなく新事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

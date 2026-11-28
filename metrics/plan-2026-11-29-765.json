@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "hangetsu-revival-2026-general-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/22に同じ一般先着販売(12/5 23:59まで)を記事化済み。新事実なし、締切も3日以内でない。"
+  },
+  "imas-radio-2026-12-08-broadcast": {
+   "action": "article",
+   "angle": "IM＠S RADIO 12月8日20時放送のゲスト(シンデレラガールズのキャスト)が本日11月29日に発表予定",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。本日がゲスト発表予定日。発表内容が確認できない場合は校閲で判断。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-imas-radio-2026-12-08-broadcast",
+    "brand": "765",
+    "rank": "small",
+    "angle": "IM＠S RADIO 12月8日20時放送のゲスト(シンデレラガールズのキャスト)が本日11月29日に発表予定",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "imas-radio-2026-12-08-broadcast",
+    "candidate_ids": [
+     "sched-2026-11-29-imas-radio-2026-12-08-broadcast-結果"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "hangetsu-revival-2026-general-sale",
+    "reason": "既報",
+    "note": "11/22に同じ一般先着販売(12/5 23:59まで)を記事化済み。新事実なし、締切も3日以内でない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

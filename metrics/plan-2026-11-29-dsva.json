@@ -1,0 +1,525 @@
+{
+ "decisions": {
+  "letora-datsumo-salon-stream-2026-11-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号でACE COMBAT配信を記事化済み"
+  },
+  "valiv-november-activity-survey-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-activity-survey-2026-11",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ11月度アンケート"
+  },
+  "tomori-manaka-kpf2026-stage": {
+   "action": "article",
+   "angle": "KPF2026最終日の本日14:10から、グリーンステージで灯里愛夏の無料スペシャルトーク&ライブ(〜14:55)を観覧できる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典更新(朝の整列案内)も反映"
+  },
+  "cosmo-cool-beauty-relay-2026": {
+   "action": "article",
+   "angle": "上水流宇宙が歌枠リレー「クールビューティ」の4番手で出演し、オリジナル曲やカバー曲を歌った",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "recapを統合"
+  },
+  "valiv-official-space-2026-11-29": {
+   "action": "article",
+   "angle": "本日12時からヴイアラ公式Xで、3rdLIVE&MEETING事前物販終了直前の公式スペース配信が行われる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開始のトリガー"
+  },
+  "valiv-online-1on1-round14-results-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号で当落発表を記事化済み、新事実なし"
+  },
+  "tomori-manaka-birthday-online-live-2026-archive": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ延期公演の配信券・アーカイブ"
+  },
+  "letora-birthday-live-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/26号で記事化済み、期限は12/13で当日トリガーなし"
+  },
+  "valiv-manaka-soran-short-2026-11-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27・28号で記事化済み"
+  },
+  "cosmo-pang-pang-pang-short-2026-11-28": {
+   "action": "article",
+   "angle": "上水流宇宙が蛇宵ティア、レイン・パターソン、マリア・マリオネットと踊る「Pang Pang Pang」ショート動画を公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cosmo-cool-beauty-relay-recap-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cosmo-cool-beauty-relay-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出演の報告"
+  },
+  "fan-cosmo-cool-beauty-relay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿単体"
+  },
+  "dsva-3rdlive-qonnect-as-one-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+  },
+  "valiv-machine-party-2026-11-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25号で配信告知を記事化済み、終了済みで新事実なし"
+  },
+  "valiv-machine-party-result-2026-11-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25の配信結果で既報と同内容、当日トリガーなし"
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/26号で記事化済み、新事実なし"
+  },
+  "dsva-manaka-kpf2026-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tomori-manaka-kpf2026-stage",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じKPF2026ステージ"
+  },
+  "topic-ghfbbbcede": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "va-liv-manaka-birthday-live-2026": {
+   "action": "article",
+   "angle": "灯里愛夏の延期公演は本日18時で配信チケット販売が終わり、アーカイブ視聴は23:59まで(Z-aN)",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の配信券・アーカイブ・配信先変更・上映会・リポートを統合"
+  },
+  "dsva-manaka-birthday-online-live-2026-platform-change": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "manaka-birthday-live-platform-change-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-tomori-birthday-voice-2026-reissue": {
+   "action": "article",
+   "angle": "灯里愛夏バースデー記念ボイス2026の再販は本日23:59まで、特設BOOTHで3,300円で購入できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケットとは別の購入行動"
+  },
+  "dsva-manaka-birthday-live-report-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "manaka-birthday-online-live-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-comic-episode-36": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "合同面が先行当選分の入金締切(12/2)を記事化(joint-valiv-3rdlive-meeting-2027)"
+  },
+  "valiv-tomori-birthday-live-2026-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "上映会は11/23に終了済み、延期公演記事に統合"
+  },
+  "manaka-birthday-archive-watch-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rdlive-goods-preorder-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+  },
+  "valiv-manaka-birthday-live-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-manaka-birthday-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-activity-survey-2026-11": {
+   "action": "article",
+   "angle": "ヴイアライヴ11月度活動アンケートの回答締切(12月2日23:59)まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "va-liv-3rd-live-qonnect-as-one-goods-preorder-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-tomori-manaka-kpf2026-stage",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "KPF2026最終日の本日14:10から、グリーンステージで灯里愛夏の無料スペシャルトーク&ライブ(〜14:55)を観覧できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tomori-manaka-kpf2026-stage",
+    "candidate_ids": [
+     "update-d6374f86b0d3",
+     "sched-2026-11-29-tomori-manaka-kpf2026-stage-開始",
+     "sched-2026-11-29-tomori-manaka-kpf2026-stage-千秋楽",
+     "sched-2026-11-29-dsva-manaka-kpf2026-2026-開幕"
+    ]
+   },
+   {
+    "slug": "dsva-cosmo-cool-beauty-relay-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が歌枠リレー「クールビューティ」の4番手で出演し、オリジナル曲やカバー曲を歌った",
+    "purpose": "新情報",
+    "lead_score": 0,
+    "dedup_key": "cosmo-cool-beauty-relay-2026",
+    "candidate_ids": [
+     "202611290229-grok-135",
+     "202611290229-grok-215",
+     "202611290229-grok-216",
+     "202611290229-grok-144"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-official-space-2026-11-29",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "本日12時からヴイアラ公式Xで、3rdLIVE&MEETING事前物販終了直前の公式スペース配信が行われる",
+    "purpose": "期日の知らせ",
+    "lead_score": 0,
+    "dedup_key": "valiv-official-space-2026-11-29",
+    "candidate_ids": [
+     "202611290229-grok-136",
+     "sched-2026-11-29-valiv-official-space-2026-11-29-開始"
+    ]
+   },
+   {
+    "slug": "dsva-cosmo-pang-pang-pang-short-2026-11-28",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が蛇宵ティア、レイン・パターソン、マリア・マリオネットと踊る「Pang Pang Pang」ショート動画を公開した",
+    "purpose": "新情報",
+    "lead_score": 0,
+    "dedup_key": "cosmo-pang-pang-pang-short-2026-11-28",
+    "candidate_ids": [
+     "202611290229-grok-143"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-manaka-birthday-live-2026",
+    "brand": "dsva",
+    "rank": "large",
+    "angle": "灯里愛夏の延期公演は本日18時で配信チケット販売が終わり、アーカイブ視聴は23:59まで(Z-aN)",
+    "purpose": "期日の知らせ",
+    "lead_score": 90,
+    "dedup_key": "va-liv-manaka-birthday-live-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-va-liv-manaka-birthday-live-2026-締切",
+     "202611290229-grok-140",
+     "202611290229-grok-218",
+     "202611290229-grok-219",
+     "sched-2026-11-29-tomori-manaka-birthday-online-live-2026-archive-締切",
+     "sched-2026-11-29-tomori-manaka-birthday-online-live-2026-archive-締切-src1",
+     "sched-2026-11-29-topic-ghfbbbcede-終了",
+     "sched-2026-11-29-dsva-manaka-birthday-online-live-2026-platform-change-締切",
+     "sched-2026-11-29-manaka-birthday-live-platform-change-2026-締切",
+     "sched-2026-11-29-manaka-birthday-live-platform-change-2026-締切-src1",
+     "sched-2026-11-29-manaka-birthday-live-platform-change-2026-締切-src2",
+     "sched-2026-11-29-dsva-manaka-birthday-live-report-2026-締切",
+     "sched-2026-11-29-manaka-birthday-online-live-archive-2026-終了",
+     "sched-2026-11-29-manaka-birthday-online-live-archive-2026-終了-src1",
+     "sched-2026-11-29-manaka-birthday-online-live-archive-2026-締切",
+     "sched-2026-11-29-manaka-birthday-online-live-archive-2026-締切-src1",
+     "sched-2026-11-29-valiv-tomori-birthday-live-2026-screening-締切",
+     "sched-2026-11-29-valiv-tomori-birthday-live-2026-screening-締切-src1",
+     "sched-2026-11-29-manaka-birthday-archive-watch-2026-締切",
+     "sched-2026-11-29-manaka-birthday-archive-watch-2026-締切-src1",
+     "sched-2026-11-29-valiv-manaka-birthday-live-archive-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-tomori-birthday-voice-2026-reissue",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏バースデー記念ボイス2026の再販は本日23:59まで、特設BOOTHで3,300円で購入できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 0,
+    "dedup_key": "valiv-tomori-birthday-voice-2026-reissue",
+    "candidate_ids": [
+     "sched-2026-11-29-valiv-tomori-birthday-voice-2026-reissue-終了",
+     "sched-2026-11-29-valiv-tomori-birthday-voice-2026-reissue-締切"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-activity-survey-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴ11月度活動アンケートの回答締切(12月2日23:59)まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 0,
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "candidate_ids": [
+     "sched-2026-11-29-valiv-activity-survey-2026-11-締切前",
+     "202611281834-explore-17"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "letora-datsumo-salon-stream-2026-11-26",
+    "reason": "既報",
+    "note": "11/28号でACE COMBAT配信を記事化済み"
+   },
+   {
+    "dedup_key": "valiv-online-1on1-round14-results-2026",
+    "reason": "既報",
+    "note": "11/27号で当落発表を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "letora-birthday-live-archive-2026",
+    "reason": "既報",
+    "note": "11/26号で記事化済み、期限は12/13で当日トリガーなし"
+   },
+   {
+    "dedup_key": "valiv-manaka-soran-short-2026-11-27",
+    "reason": "既報",
+    "note": "11/27・28号で記事化済み"
+   },
+   {
+    "dedup_key": "fan-cosmo-cool-beauty-relay-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿単体"
+   },
+   {
+    "dedup_key": "dsva-3rdlive-qonnect-as-one-goods-2026",
+    "reason": "重複",
+    "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+   },
+   {
+    "dedup_key": "valiv-machine-party-2026-11-25",
+    "reason": "既報",
+    "note": "11/25号で配信告知を記事化済み、終了済みで新事実なし"
+   },
+   {
+    "dedup_key": "valiv-machine-party-result-2026-11-25",
+    "reason": "既報",
+    "note": "11/25の配信結果で既報と同内容、当日トリガーなし"
+   },
+   {
+    "dedup_key": "letora-birthday-online-live-archive-2026",
+    "reason": "既報",
+    "note": "11/26号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "valiv-comic-episode-36",
+    "reason": "重複",
+    "note": "合同面が先行当選分の入金締切(12/2)を記事化(joint-valiv-3rdlive-meeting-2027)"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-goods-preorder-2026",
+    "reason": "重複",
+    "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-qonnect-as-one-goods-preorder-2026",
+    "reason": "重複",
+    "note": "合同面が同じグッズ受注最終日を記事化(joint-va-liv-3rdlive-qonnect-goods-preorder-2026)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

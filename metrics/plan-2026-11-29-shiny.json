@@ -1,0 +1,774 @@
+{
+ "decisions": {
+  "shiny-winter-campaign-free-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28記事に同内容。新事実・当日トリガー無し"
+  },
+  "shiny-tsutaya-yujo-fumetsu-popup-2026": {
+   "action": "article",
+   "angle": "「友情不滅宣言」SHIBUYA TSUTAYA会場は明日30日まで。等身大パネルのオンライン受注は2027年2月28日まで、京都は12月11日から",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更(パネル)は11-28既報。終了が翌日のトリガーで記事化"
+  },
+  "noctchill-sendai-live-2027": {
+   "action": "article",
+   "angle": "ノクチル単独ライブ(2027年3月27・28日仙台)のアソビストア一般会員先行は12月1日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切2日前のトリガー"
+  },
+  "shiny-casting-collection-gal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28記事に同内容。12月17日まででトリガー無し"
+  },
+  "shiny-illuminationstars-itsunui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28『一緒に暮らすぬい』予約開始と同じ施策"
+  },
+  "shiny-web4koma-671": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28に記事化済み"
+  },
+  "shiny-zankou-tanaka-mamimi-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28記事に同内容"
+  },
+  "shiny-relight-axe8-illumination-stars-i-we-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28に配信・2DMVを記事化済み"
+  },
+  "shiny-style-collection-vol-3-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第3弾受注"
+  },
+  "shiny-style-collection-3-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION第3弾(FumageのClassical Twinと彼岸流)のASOBI STORE受注は本日29日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第3弾関連6主題を1記事に統合(同じ受注行動)"
+  },
+  "shiny-song-3rd-anniv-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-3rd-anniv-x-campaign",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3周年セリフ投稿キャンペーン"
+  },
+  "shiny-winter-campaign-wave1-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28記事に同内容"
+  },
+  "shiny-winter-festival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-27記事に同内容。12月8日まででトリガー無し"
+  },
+  "shiny-zanko-mamimi-stamp-gacha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28記事に同内容"
+  },
+  "shiny-costume-gacha-2019-2022-revival": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-costume-gacha-2023-revival": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-antica-guaranteed-stepup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-antica-taikanshiki-song": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-slang-award-2026": {
+   "action": "article",
+   "angle": "シャニマス流行語大賞2026の募集は本日23:59(予定)まで。#シャニマス流行語大賞を付けて投稿できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "shiny-webcomic-672-2026": {
+   "action": "article",
+   "angle": "web4コマ第672話「ギャルボイス」が公開され、緋田美琴の話が掲載された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第671話の記事とは別の新話"
+  },
+  "shiny-msp-fuwa-face-restock-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-fan-art-osaki-sisters-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作は general 面のculture記事の対象。個人の投稿は単体で記事にしない"
+  },
+  "shiny-fan-pilgrimage-mention-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン面(general)の話題。個人のSNS投稿"
+  },
+  "shiny-prism-juri-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "juri-birthday-gasha-song-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ樹里誕生日記念ガシャ"
+  },
+  "shiny-song-cutie-finder-gacha-2026": {
+   "action": "roundup",
+   "angle": "シャニソン・シャニマスの開催中ガシャ・紹介動画・雑誌情報の運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "I'm a Cutie Finderピックアップガシャ"
+  },
+  "shiny-twinkle-collection-s-ticket-pack": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-twinkle-collection-p-ticket-pack": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-283-stage-asahi-costume": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-match-live-update-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-grefes-mikoto-ssr-update": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-feather-jewel-sale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28運営情報まとめで既報"
+  },
+  "shiny-maintenance-2026-11-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済みのメンテナンス。27日に記事化済み"
+  },
+  "shiny-tarira-december-2026": {
+   "action": "roundup",
+   "angle": "シャニソン・シャニマスの開催中ガシャ・紹介動画・雑誌情報の運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "たりラ12月号の特集"
+  },
+  "shiny-mikoto-sunshower-introduction-2026": {
+   "action": "roundup",
+   "angle": "シャニソン・シャニマスの開催中ガシャ・紹介動画・雑誌情報の運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "美琴【SUNSHOWER】登場時動画"
+  },
+  "shiny-rinze-sign-introduction-2026": {
+   "action": "roundup",
+   "angle": "シャニソン・シャニマスの開催中ガシャ・紹介動画・雑誌情報の運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "凛世【しるしひとつ】登場時動画"
+  },
+  "shiny-sweets-paradise-goods-online-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "通販開始・期間は既報。注文遅延の案内は削除済みで新事実を確認できない"
+  },
+  "shiny-prelude-collection-chiyuki-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "開催は11月27日11:59で終了済み"
+  },
+  "shiny-song-for-prism-3rd-anniv-x-campaign": {
+   "action": "article",
+   "angle": "シャニソン3周年「心に残るセリフ」Xキャンペーンの応募は本日23:59まで。引用リポストでBIGアクリルスタンド30名に当たる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。3周年キャンペーン主題を統合"
+  },
+  "shiny-phrase-award-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-slang-award-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ流行語大賞の募集"
+  },
+  "shiny-style-collection-higanryu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第3弾の彼岸流分。同じ受注"
+  },
+  "lisani-tokyo-2027": {
+   "action": "article",
+   "angle": "LISANI！TOKYO 2027(2月21日、ストレイライト出演)のチケット2次先行は本日23:59が締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "shiny-style-collection-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第3弾のClassical Twin分。同じ受注"
+  },
+  "juri-birthday-gasha-song-2026": {
+   "action": "article",
+   "angle": "シャニソン西城樹里の誕生日記念ガシャは12月2日23:59の終了まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。樹里ガシャ関連2主題を統合"
+  },
+  "shiny-style-collection-vol3": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第3弾受注"
+  },
+  "shiny-style-collection-wave3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第3弾受注"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「友情不滅宣言」SHIBUYA TSUTAYA会場は明日30日まで。等身大パネルのオンライン受注は2027年2月28日まで、京都は12月11日から",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "candidate_ids": [
+     "update-384d117bbfc4"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-sendai-live-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチル単独ライブ(2027年3月27・28日仙台)のアソビストア一般会員先行は12月1日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "noctchill-sendai-live-2027",
+    "candidate_ids": [
+     "202611281236-watch-3",
+     "202611290229-grok-199"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-3-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "SHINY Style COLLECTION第3弾(FumageのClassical Twinと彼岸流)のASOBI STORE受注は本日29日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-style-collection-3-2026",
+    "candidate_ids": [
+     "202611290229-grok-61",
+     "202611290229-grok-192",
+     "202611290229-grok-193",
+     "202611290229-grok-194",
+     "202611290229-grok-195",
+     "sched-2026-11-29-shiny-style-collection-3-2026-締切",
+     "sched-2026-11-29-shiny-style-collection-3-2026-締切-src1",
+     "202611290229-explore-25",
+     "sched-2026-11-29-shiny-style-collection-higanryu-2026-締切",
+     "sched-2026-11-29-shiny-style-collection-higanryu-2026-締切-src1",
+     "sched-2026-11-29-shiny-style-collection-higanryu-2026-締切-src2",
+     "sched-2026-11-29-shiny-style-collection-2026-締切",
+     "sched-2026-11-29-shiny-style-collection-2026-締切-src1",
+     "sched-2026-11-29-shiny-style-collection-vol3-締切",
+     "sched-2026-11-29-shiny-style-collection-vol3-締切-src1",
+     "sched-2026-11-29-shiny-style-collection-wave3-2026-締切",
+     "sched-2026-11-29-shiny-style-collection-wave3-2026-締切-src1",
+     "sched-2026-11-29-shiny-style-collection-wave3-2026-締切-src2",
+     "sched-2026-11-29-shiny-style-collection-wave3-2026-締切-src3"
+    ]
+   },
+   {
+    "slug": "shiny-slang-award-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス流行語大賞2026の募集は本日23:59(予定)まで。#シャニマス流行語大賞を付けて投稿できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-slang-award-2026",
+    "candidate_ids": [
+     "202611290229-grok-76",
+     "sched-2026-11-29-shiny-phrase-award-2026-締切",
+     "sched-2026-11-29-shiny-phrase-award-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-webcomic-672-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "web4コマ第672話「ギャルボイス」が公開され、緋田美琴の話が掲載された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-webcomic-672-2026",
+    "candidate_ids": [
+     "202611290229-grok-78"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-3rd-anniv-x-campaign",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン3周年「心に残るセリフ」Xキャンペーンの応募は本日23:59まで。引用リポストでBIGアクリルスタンド30名に当たる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-song-for-prism-3rd-anniv-x-campaign",
+    "candidate_ids": [
+     "sched-2026-11-29-shiny-song-for-prism-3rd-anniv-x-campaign-締切",
+     "sched-2026-11-29-shiny-song-for-prism-3rd-anniv-x-campaign-締切-src1",
+     "sched-2026-11-29-shiny-song-for-prism-3rd-anniv-x-campaign-締切-src2",
+     "202611290229-grok-62"
+    ]
+   },
+   {
+    "slug": "shiny-lisani-tokyo-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "LISANI！TOKYO 2027(2月21日、ストレイライト出演)のチケット2次先行は本日23:59が締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "lisani-tokyo-2027",
+    "candidate_ids": [
+     "sched-2026-11-29-lisani-tokyo-2027-締切"
+    ]
+   },
+   {
+    "slug": "shiny-juri-birthday-gasha-song-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン西城樹里の誕生日記念ガシャは12月2日23:59の終了まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "juri-birthday-gasha-song-2026",
+    "candidate_ids": [
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src1",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src2",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src3",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src4",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src5",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src6",
+     "sched-2026-11-29-juri-birthday-gasha-song-2026-締切前-src7",
+     "202611290229-grok-82",
+     "202611290229-grok-91"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソン・シャニマスの開催中ガシャ・紹介動画・雑誌情報の運営まとめ",
+    "lead_score": 0,
+    "dedup_key": "shiny-song-cutie-finder-gacha-2026",
+    "candidate_ids": [
+     "202611290229-grok-83",
+     "202611290229-grok-94",
+     "202611290229-grok-95",
+     "202611290229-grok-96"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-winter-campaign-free-gacha-2026",
+    "reason": "既報",
+    "note": "11-28記事に同内容。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "shiny-casting-collection-gal-2026",
+    "reason": "既報",
+    "note": "11-28記事に同内容。12月17日まででトリガー無し"
+   },
+   {
+    "dedup_key": "shiny-illuminationstars-itsunui-2026",
+    "reason": "既報",
+    "note": "11-28『一緒に暮らすぬい』予約開始と同じ施策"
+   },
+   {
+    "dedup_key": "shiny-web4koma-671",
+    "reason": "既報",
+    "note": "11-28に記事化済み"
+   },
+   {
+    "dedup_key": "shiny-zankou-tanaka-mamimi-gasha-2026",
+    "reason": "既報",
+    "note": "11-28記事に同内容"
+   },
+   {
+    "dedup_key": "shiny-relight-axe8-illumination-stars-i-we-2026",
+    "reason": "既報",
+    "note": "11-28に配信・2DMVを記事化済み"
+   },
+   {
+    "dedup_key": "shiny-winter-campaign-wave1-2026",
+    "reason": "既報",
+    "note": "11-28記事に同内容"
+   },
+   {
+    "dedup_key": "shiny-winter-festival-2026",
+    "reason": "既報",
+    "note": "11-27記事に同内容。12月8日まででトリガー無し"
+   },
+   {
+    "dedup_key": "shiny-zanko-mamimi-stamp-gacha",
+    "reason": "既報",
+    "note": "11-28記事に同内容"
+   },
+   {
+    "dedup_key": "shiny-costume-gacha-2019-2022-revival",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-costume-gacha-2023-revival",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-antica-guaranteed-stepup-2026",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-antica-taikanshiki-song",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-msp-fuwa-face-restock-2026",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-fan-art-osaki-sisters-2026",
+    "reason": "面違い",
+    "note": "ファン創作は general 面のculture記事の対象。個人の投稿は単体で記事にしない"
+   },
+   {
+    "dedup_key": "shiny-fan-pilgrimage-mention-2026",
+    "reason": "面違い",
+    "note": "ファン面(general)の話題。個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-twinkle-collection-s-ticket-pack",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-twinkle-collection-p-ticket-pack",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-283-stage-asahi-costume",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-match-live-update-2026",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-grefes-mikoto-ssr-update",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-feather-jewel-sale-2026",
+    "reason": "既報",
+    "note": "11-28運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-maintenance-2026-11-27",
+    "reason": "既報",
+    "note": "終了済みのメンテナンス。27日に記事化済み"
+   },
+   {
+    "dedup_key": "shiny-sweets-paradise-goods-online-2026",
+    "reason": "既報",
+    "note": "通販開始・期間は既報。注文遅延の案内は削除済みで新事実を確認できない"
+   },
+   {
+    "dedup_key": "shiny-prelude-collection-chiyuki-2026-11",
+    "reason": "その他",
+    "note": "開催は11月27日11:59で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

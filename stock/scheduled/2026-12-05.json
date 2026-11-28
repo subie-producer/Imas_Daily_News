@@ -582,5 +582,29 @@
   "src_candidate_id": "202611270225-grok-63",
   "companion_of": "sched-2026-12-05-shiny-winter-festival-2026-締切前",
   "src_dedup_key": "shiny-winter-festival-2026"
+ },
+ {
+  "id": "sched-2026-12-05-cg-15th-party-watchalong-2026-開始",
+  "dedup_key": "cg-15th-party-watchalong-2026",
+  "brand": "cg",
+  "subject": "シンデレラ15th PARTY DAY1同時視聴上映会",
+  "kind": "開始",
+  "note": "17:00開始のDAY1同時視聴上映会に参加できる",
+  "reserved_on": "2026-11-29",
+  "occurs_on": "2026-12-05",
+  "title": "シンデレラ15thPARTY同時視聴上映会",
+  "url": "https://x.com/imas_CGofficial/status/2126638651144835566",
+  "source_type": "公式",
+  "facts": [
+   "DAY1同時視聴上映会: 12月5日(土)17:00開始。",
+   "DAY2同時視聴上映会: 12月6日(日)17:00開始。",
+   "オーディオコメンタリー参加キャストも発表された。",
+   "リンク: https://mainte.asobistore.jp/",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-05",
+  "src_candidate_id": "202611290229-grok-40"
  }
 ]

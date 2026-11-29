@@ -1,0 +1,794 @@
+{
+ "decisions": {
+  "shiny-illumination-stars-itsunui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号で予約開始を記事化済み。新事実なし"
+  },
+  "shiny-hbt-k-noctchill-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の更新は表示差のみで、読者に関わる変更なし"
+  },
+  "shiny-style-collection-vol3-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は11/29で終了済み。29日号まで記事化済み"
+  },
+  "shiny-style-collection-3-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注終了済み。出典の更新はSNS表示のみ"
+  },
+  "shiny-shinrai-tekka-3dmv-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shanison-jinrai-tekka-3dmv-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ『迅雷鉄火』3DMV追加"
+  },
+  "shiny-winter-festival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の更新は投稿表示の変化のみ。11/27号で開始を記事化済み"
+  },
+  "shanison-jinrai-tekka-3dmv-2026": {
+   "action": "article",
+   "angle": "『迅雷鉄火』の3DMV版が本日12時に追加され、新曲イベント「極熱狂鳴 - Overdrive -」が近日開催される",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日12:00のトリガーあり。イベント予告も統合"
+  },
+  "shanison-gokunekkyo-meiky-overdrive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shanison-jinrai-tekka-3dmv-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ施策(3DMV追加とイベント)"
+  },
+  "shanison-halo-around-04-hokakust-2026": {
+   "action": "article",
+   "angle": "ガシャ「“円環 -Halo around-” #04 放クラ×ストレイライト」が近日開催、【サンダラスエクソダス】の4人が登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shanison-fumage-macabre-adiacopa-rerun-2026": {
+   "action": "article",
+   "angle": "Fumageの透と霧子が登場する【マカブルアディアコーパ】ピックアップガシャが近日復刻",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-ticket-2027": {
+   "action": "article",
+   "angle": "noctchillライブのアソビストア一般会員先行は12月1日23:59締切、結果発表は12月12日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切まで2日で3日以内のトリガー"
+  },
+  "song-3rd-anniversary-sales-deadline-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "song-3rd-anniversary-packs-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ販売終了案内"
+  },
+  "shiny-costume-gacha-2019-2022-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "復刻有償限定コスチュームガシャ"
+  },
+  "shiny-costume-gacha-2023-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "復刻有償限定コスチュームガシャ"
+  },
+  "song-3rd-anniversary-packs-2026": {
+   "action": "article",
+   "angle": "シャニソン3周年記念のセレチケ・ガシャチケット・LvMAXパックの販売は本日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "販売終了日の期日記事"
+  },
+  "song-cutie-finder-login-pass-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-cutie-finder-login-pass-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じログインボーナスパス販売終了"
+  },
+  "song-3rd-anniversary-select-packs-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "song-3rd-anniversary-packs-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3周年パック販売終了"
+  },
+  "song-3rd-limited-guaranteed-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "確定ガシャ最終日"
+  },
+  "song-cutie-finder-rerun-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "復刻ガシャ最終日"
+  },
+  "song-hitohira-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ひとひらガシャ最終日"
+  },
+  "song-asobi-jewel-pack-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-3rd-anniversary-jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3周年ジュエル商品販売終了"
+  },
+  "shiny-web4koma-673-2026-11-29": {
+   "action": "article",
+   "angle": "web4コマ第673話「リーダーの不在」が公開、主役は田中摩美々",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "juri-birthday-gasha-song-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "樹里誕生日ガシャ・フォトパック(12/2終了)"
+  },
+  "shiny-slang-award-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "募集は11/29で終了済み"
+  },
+  "shiny-mikoto-sunshower-introduction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29号で紹介動画を記事化済み"
+  },
+  "shiny-rinze-sign-introduction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29号で紹介動画を記事化済み"
+  },
+  "shiny-winter-festival-reward-juri-2026": {
+   "action": "article",
+   "angle": "「ウィンター・フェスティバル」のイベント報酬はSRサポート【伝えたいこと、伝わるもの】西城樹里",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の本文に報酬アイドルの記載なし"
+  },
+  "fan-noctchill-youtube-video-2026-11-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "個人の動画共有。ファン面(general)の素材"
+  },
+  "shiny-noctchill-goods-2027": {
+   "action": "article",
+   "angle": "noctchillライブ公式グッズに名刺ケース(3,200円)とトレーディングアクリルカード(500円・全12種)、受注は12月6日まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は受注期限のみ。商品の価格・仕様は新事実"
+  },
+  "shiny-noctchill-business-card-case-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-goods-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公式グッズ事前販売"
+  },
+  "shiny-noctchill-trading-acrylic-card-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-goods-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公式グッズ事前販売"
+  },
+  "fan-shiny-song-for-prism-ar-kamakura-2026-11-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面(general)の素材"
+  },
+  "shiny-tarira-december-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29号でたりラ12月号の特集を記事化済み"
+  },
+  "shiny-song-for-prism-3rd-anniv-x-campaign": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "応募は11/29で終了済み"
+  },
+  "song-gasha-category-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャカテゴリ画面は本日23:59まで"
+  },
+  "shiny-tsutaya-yujo-fumetsu-popup-2026": {
+   "action": "article",
+   "angle": "『友情不滅宣言』POP UP SHOP東京会場(SHIBUYA TSUTAYA)は本日が最終日、後半特典も本日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "京都会場は12/11開始"
+  },
+  "shiny-3rd-anniv-login-bonus-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第1〜3弾とも23:59終了"
+  },
+  "shiny-alstroemeria-gotoken-xmas-2026": {
+   "action": "article",
+   "angle": "アルストロメリア×五島軒のクリスマスオードブル予約は本日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-3rd-anniversary-jewel-sale-2026": {
+   "action": "article",
+   "angle": "シャニソン3周年記念プリズムジュエル商品(WEB STORE・ASOBI STORE限定12,000個含む)は本日23:59:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ジュエル商品の販売最終日"
+  },
+  "shiny-song-3rd-limited-guaranteed-gasha": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "確定ガシャ(重複キー)"
+  },
+  "shiny-song-cutie-finder-login-pass-2026": {
+   "action": "article",
+   "angle": "シャニソン「I'm a Cutie Finder」ログインボーナスパスは本日23:59まで、Fumage版は12月1日0:00販売開始",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "パス販売終了と次回パス予告"
+  },
+  "shiny-song-3rd-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-3rd-anniversary-jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3周年ジュエル商品"
+  },
+  "shiny-birthday-plate-2026-vol2": {
+   "action": "article",
+   "angle": "バースデープレート第2弾(全8種・各5,000円)のASOBI STORE受注は本日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-3rd-anniversary-login-bonus-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第2弾ログボ終了"
+  },
+  "shiny-song-im-a-cutie-finder-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "復刻ガシャ最終日"
+  },
+  "shiny-song-cutie-finder-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ピックアップガシャ最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-shanison-jinrai-tekka-3dmv-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "『迅雷鉄火』の3DMV版が本日12時に追加され、新曲イベント「極熱狂鳴 - Overdrive -」が近日開催される",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shanison-jinrai-tekka-3dmv-2026",
+    "candidate_ids": [
+     "202611300220-explore-8",
+     "202611291832-explore-7",
+     "202611300220-explore-9"
+    ]
+   },
+   {
+    "slug": "shiny-shanison-halo-around-04-hokakust-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ガシャ「“円環 -Halo around-” #04 放クラ×ストレイライト」が近日開催、【サンダラスエクソダス】の4人が登場",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shanison-halo-around-04-hokakust-2026",
+    "candidate_ids": [
+     "202611300220-explore-10"
+    ]
+   },
+   {
+    "slug": "shiny-shanison-fumage-macabre-adiacopa-rerun-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Fumageの透と霧子が登場する【マカブルアディアコーパ】ピックアップガシャが近日復刻",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shanison-fumage-macabre-adiacopa-rerun-2026",
+    "candidate_ids": [
+     "202611300220-explore-11"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-ticket-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "noctchillライブのアソビストア一般会員先行は12月1日23:59締切、結果発表は12月12日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-noctchill-ticket-2027",
+    "candidate_ids": [
+     "202611300220-grok-33",
+     "202611300220-grok-110",
+     "202611300220-grok-115"
+    ]
+   },
+   {
+    "slug": "shiny-song-3rd-anniversary-packs-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソン3周年記念のセレチケ・ガシャチケット・LvMAXパックの販売は本日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "song-3rd-anniversary-packs-2026",
+    "candidate_ids": [
+     "202611300220-grok-38",
+     "202611300220-grok-35",
+     "202611300220-grok-40"
+    ]
+   },
+   {
+    "slug": "shiny-web4koma-673-2026-11-29",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "web4コマ第673話「リーダーの不在」が公開、主役は田中摩美々",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-web4koma-673-2026-11-29",
+    "candidate_ids": [
+     "202611300220-grok-49"
+    ]
+   },
+   {
+    "slug": "shiny-winter-festival-reward-juri-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「ウィンター・フェスティバル」のイベント報酬はSRサポート【伝えたいこと、伝わるもの】西城樹里",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-winter-festival-reward-juri-2026",
+    "candidate_ids": [
+     "202611300220-grok-55"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "noctchillライブ公式グッズに名刺ケース(3,200円)とトレーディングアクリルカード(500円・全12種)、受注は12月6日まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-noctchill-goods-2027",
+    "candidate_ids": [
+     "202611300220-grok-59",
+     "202611300220-grok-60",
+     "202611300220-grok-61"
+    ]
+   },
+   {
+    "slug": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『友情不滅宣言』POP UP SHOP東京会場(SHIBUYA TSUTAYA)は本日が最終日、後半特典も本日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-shiny-tsutaya-yujo-fumetsu-popup-2026-千秋楽",
+     "sched-2026-11-30-shiny-tsutaya-yujo-fumetsu-popup-2026-終了"
+    ]
+   },
+   {
+    "slug": "shiny-alstroemeria-gotoken-xmas-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "アルストロメリア×五島軒のクリスマスオードブル予約は本日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-alstroemeria-gotoken-xmas-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-shiny-alstroemeria-gotoken-xmas-2026-締切"
+    ]
+   },
+   {
+    "slug": "shiny-3rd-anniversary-jewel-sale-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソン3周年記念プリズムジュエル商品(WEB STORE・ASOBI STORE限定12,000個含む)は本日23:59:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-3rd-anniversary-jewel-sale-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-shiny-3rd-anniversary-jewel-sale-2026-締切",
+     "202611300220-grok-44",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src1",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src2",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src3",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src4",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src5",
+     "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src6"
+    ]
+   },
+   {
+    "slug": "shiny-song-cutie-finder-login-pass-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン「I'm a Cutie Finder」ログインボーナスパスは本日23:59まで、Fumage版は12月1日0:00販売開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-song-cutie-finder-login-pass-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src1",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src2",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src3",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src4",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src5",
+     "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src6",
+     "202611300220-grok-39"
+    ]
+   },
+   {
+    "slug": "shiny-birthday-plate-2026-vol2",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "バースデープレート第2弾(全8種・各5,000円)のASOBI STORE受注は本日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-birthday-plate-2026-vol2",
+    "candidate_ids": [
+     "sched-2026-11-30-shiny-birthday-plate-2026-vol2-締切",
+     "sched-2026-11-30-shiny-birthday-plate-2026-vol2-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中・本日終了のシャニマス/シャニソンのガシャ・ログインボーナス・表示期間",
+    "lead_score": 0,
+    "dedup_key": "shiny-costume-gacha-2019-2022-2026",
+    "candidate_ids": [
+     "202611300220-grok-36",
+     "202611300220-grok-37",
+     "202611300220-grok-41",
+     "202611300220-grok-42",
+     "202611300220-grok-43",
+     "202611300220-grok-50",
+     "sched-2026-11-30-song-gasha-category-2026-終了",
+     "sched-2026-11-30-shiny-3rd-anniv-login-bonus-2026-終了",
+     "sched-2026-11-30-shiny-3rd-anniv-login-bonus-2026-締切",
+     "sched-2026-11-30-shiny-song-3rd-limited-guaranteed-gasha-締切",
+     "sched-2026-11-30-shiny-song-for-prism-3rd-anniversary-login-bonus-2026-終了",
+     "sched-2026-11-30-shiny-song-for-prism-3rd-anniversary-login-bonus-2026-終了-src1",
+     "sched-2026-11-30-shiny-song-for-prism-3rd-anniversary-login-bonus-2026-終了-src2",
+     "sched-2026-11-30-shiny-song-for-prism-3rd-anniversary-login-bonus-2026-終了-src3",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-終了",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-終了-src1",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-終了-src2",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-締切",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-締切-src1",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-締切-src2",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-締切-src3",
+     "sched-2026-11-30-shiny-song-im-a-cutie-finder-rerun-2026-締切-src4",
+     "sched-2026-11-30-shiny-song-cutie-finder-gacha-2026-終了",
+     "sched-2026-11-30-shiny-song-cutie-finder-gacha-2026-終了-src1",
+     "sched-2026-11-30-shiny-song-cutie-finder-gacha-2026-終了-src2",
+     "sched-2026-11-30-shiny-song-cutie-finder-gacha-2026-終了-src3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-illumination-stars-itsunui-2026",
+    "reason": "既報",
+    "note": "11/28号で予約開始を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-hbt-k-noctchill-2026",
+    "reason": "既報",
+    "note": "出典の更新は表示差のみで、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "shiny-style-collection-vol3-goods",
+    "reason": "既報",
+    "note": "受注は11/29で終了済み。29日号まで記事化済み"
+   },
+   {
+    "dedup_key": "shiny-style-collection-3-2026",
+    "reason": "既報",
+    "note": "受注終了済み。出典の更新はSNS表示のみ"
+   },
+   {
+    "dedup_key": "shiny-winter-festival-2026",
+    "reason": "既報",
+    "note": "出典の更新は投稿表示の変化のみ。11/27号で開始を記事化済み"
+   },
+   {
+    "dedup_key": "shiny-slang-award-2026",
+    "reason": "既報",
+    "note": "募集は11/29で終了済み"
+   },
+   {
+    "dedup_key": "shiny-mikoto-sunshower-introduction-2026",
+    "reason": "既報",
+    "note": "11/29号で紹介動画を記事化済み"
+   },
+   {
+    "dedup_key": "shiny-rinze-sign-introduction-2026",
+    "reason": "既報",
+    "note": "11/29号で紹介動画を記事化済み"
+   },
+   {
+    "dedup_key": "fan-noctchill-youtube-video-2026-11-30",
+    "reason": "面違い",
+    "note": "個人の動画共有。ファン面(general)の素材"
+   },
+   {
+    "dedup_key": "fan-shiny-song-for-prism-ar-kamakura-2026-11-30",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面(general)の素材"
+   },
+   {
+    "dedup_key": "shiny-tarira-december-2026",
+    "reason": "既報",
+    "note": "11/29号でたりラ12月号の特集を記事化済み"
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-3rd-anniv-x-campaign",
+    "reason": "既報",
+    "note": "応募は11/29で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

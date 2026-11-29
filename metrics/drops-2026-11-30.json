@@ -1,0 +1,68 @@
+{
+ "cg-cinderella-fes-blanc-2026-11": {
+  "title": "デレステのシンデレラフェス ブラン・ノワール、セレクトピックアップガシャとプレミアムオーディションガシャは本日23:59まで",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材の二次情報ページは確認できましたが、今回のシンデレラフェス ブランおよびプレミアムオーディションガシャ ブランの開催期間・締切を確かめられる公式・準公式・報道の出典を確認できませんでした。",
+  "candidate_ids": [
+   "sched-2026-11-30-cg-cinderella-fes-blanc-2026-11-締切",
+   "sched-2026-11-30-cg-cinderella-fes-blanc-2026-11-締切-src1",
+   "sched-2026-11-30-cg-cinderella-fes-blanc-2026-11-締切-src2",
+   "sched-2026-11-30-cg-cinderella-fes-blanc-2026-11-締切-src3",
+   "sched-2026-11-30-cg-premium-audition-blanc-2026-11-締切",
+   "sched-2026-11-30-cg-premium-audition-blanc-2026-11-締切-src1",
+   "sched-2026-11-30-cg-premium-audition-blanc-2026-11-締切-src2",
+   "sched-2026-11-30-cg-premium-audition-blanc-2026-11-締切-src3"
+  ]
+ },
+ "sidem-315pronight-episode-587-archive": {
+  "title": "「315プロNight!」第587回(42分01秒)のアーカイブがニコニコチャンネルで有料配信",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材のニコニコ動画ページは本文を取得できず、公式・準公式または報道の出典で第587回アーカイブの配信内容を確認できませんでした。",
+  "candidate_ids": [
+   "202611291235-explore-11"
+  ]
+ },
+ "shiny-3rd-anniversary-jewel-sale-2026": {
+  "title": "シャニソン3周年ジュエル、販売は本日23:59終了",
+  "stage": "校閲ブロック",
+  "why": "P1 P1: 同じ知らせ。シャニソン3周年記念のWEB STOREプリズムジュエル商品（11/30 23:59:59締切）の告知が、shiny-ops-roundup の同じ事実（3周年記念ジュエル商品4種、11月30日23時59分59秒まで）と",
+  "candidate_ids": [
+   "sched-2026-11-30-shiny-3rd-anniversary-jewel-sale-2026-締切",
+   "202611300220-grok-44",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src1",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src2",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src3",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src4",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src5",
+   "sched-2026-11-30-shiny-song-3rd-jewel-sale-2026-締切-src6"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "shiny-ops-roundup"
+   ]
+  }
+ },
+ "shiny-song-cutie-finder-login-pass-2026": {
+  "title": "シャニソン「I'm a Cutie Finder ログインボーナスパス」本日まで",
+  "stage": "校閲ブロック",
+  "why": "P1 P1: 同じ知らせ。「I'm a Cutie Finder ログインボーナスパス」の本日23時59分の販売終了は、shiny-ops-roundup の同じ告知（同パスの販売は11月30日23時59分まで）と重複している。",
+  "candidate_ids": [
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src1",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src2",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src3",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src4",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src5",
+   "sched-2026-11-30-shiny-song-cutie-finder-login-pass-2026-締切-src6",
+   "202611300220-grok-39"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "shiny-ops-roundup"
+   ]
+  }
+ }
+}

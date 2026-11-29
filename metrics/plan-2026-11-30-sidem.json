@@ -1,0 +1,365 @@
+{
+ "decisions": {
+  "sidem-idolish7-special-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号と同内容。配信は明日12/1で当日トリガーなし"
+  },
+  "sidem-315-episode-idol-one-panel-update-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更はログイン表示など画面の文言のみで読者に関わる変更ではない"
+  },
+  "sidem-315pronight-episode-587-archive": {
+   "action": "article",
+   "angle": "「315プロNight!」第587回(42分01秒)のアーカイブがニコニコチャンネルで有料配信",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は未確認。校閲で確認"
+  },
+  "sidem-movie-wgf-stage-greeting-report-2026": {
+   "action": "article",
+   "angle": "11月21日に新宿ピカデリーで開かれた劇場版公開記念舞台挨拶(10時の回)の公式レポートが公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11/24号の舞台挨拶記事との重複は執筆時に確認"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号の物販記事に同じ事実が全て載っている"
+  },
+  "sidem-dramatic-stars-itsunui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29号と同内容"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "article",
+   "angle": "Mフェス2026のアニメイトGratte12店で12月1日から、グラフィックラテとアイシングクッキー全98種を提供",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は未確認。校閲で確認"
+  },
+  "sidem-315mode-vol2-spring-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/24号の受注開始記事と同じ施策。締切12/6まで6日で当日トリガーなし"
+  },
+  "sidem-wgf-aishoka": {
+   "action": "article",
+   "angle": "劇場版SideM FANFES_WGFの彩「愛笑華！」の清澄九郎ver.・華村翔真ver.が公式TikTokで公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-wsi-story-cafe-parade": {
+   "action": "article",
+   "angle": "長野公演連動ストーリー、Café Paradeの「おもてなしの心で」ともふもふえんの「走って、休んで、また走って」が12月10日公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "もふもふえんを統合"
+  },
+  "sidem-wsi-story-mofumofuen": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-wsi-story-cafe-parade",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ連動ストーリー施策"
+  },
+  "sidem-wsi-ticket": {
+   "action": "article",
+   "angle": "Wanna step in幕張公演のアソビストア一般会員先行と長野公演の一般販売(先着)が受付中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切日が素材に無い。執筆で出典を確認"
+  },
+  "sidem-315-episode-one-panel-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号「アイドルたちの1コマ」更新と同じ知らせ"
+  },
+  "sidem-producer-meeting-2027-report": {
+   "action": "article",
+   "angle": "プロミ2027「プロデューサー業務報告書2027」の回答は本日23時59分が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "producer-report-2027を統合"
+  },
+  "sidem-fan-fanfes-wgf-benefit-exchange-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-11th-bluray-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/26号で特典映像の内容を掲載済み"
+  },
+  "sidem-315nyao-asobi-store-order-2026": {
+   "action": "article",
+   "angle": "「315にゃお店屋さん」グッズのASOBI STORE受注は本日30日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "315nya-shop-goods-2026を統合"
+  },
+  "sidem-315nya-shop-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315nyao-asobi-store-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注の最終日"
+  },
+  "sidem-producer-report-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-producer-meeting-2027-report",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ業務報告書の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-315pronight-episode-587-archive",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」第587回(42分01秒)のアーカイブがニコニコチャンネルで有料配信",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "sidem-315pronight-episode-587-archive",
+    "candidate_ids": [
+     "202611291235-explore-11"
+    ]
+   },
+   {
+    "slug": "sidem-movie-wgf-stage-greeting-report-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "11月21日に新宿ピカデリーで開かれた劇場版公開記念舞台挨拶(10時の回)の公式レポートが公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-movie-wgf-stage-greeting-report-2026",
+    "candidate_ids": [
+     "202611291832-explore-11"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-gratte",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026のアニメイトGratte12店で12月1日から、グラフィックラテとアイシングクッキー全98種を提供",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes2026-gratte",
+    "candidate_ids": [
+     "202611300220-explore-12"
+    ]
+   },
+   {
+    "slug": "sidem-wgf-aishoka",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideM FANFES_WGFの彩「愛笑華！」の清澄九郎ver.・華村翔真ver.が公式TikTokで公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-wgf-aishoka",
+    "candidate_ids": [
+     "202611300220-grok-66",
+     "202611300220-grok-67",
+     "202611300220-grok-68"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-story-cafe-parade",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリー、Café Paradeの「おもてなしの心で」ともふもふえんの「走って、休んで、また走って」が12月10日公開",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-wsi-story-cafe-parade",
+    "candidate_ids": [
+     "202611300220-grok-69",
+     "202611300220-grok-70"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-ticket",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Wanna step in幕張公演のアソビストア一般会員先行と長野公演の一般販売(先着)が受付中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-wsi-ticket",
+    "candidate_ids": [
+     "202611300220-grok-71",
+     "202611300220-grok-72"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-2027-report",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "プロミ2027「プロデューサー業務報告書2027」の回答は本日23時59分が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-producer-meeting-2027-report",
+    "candidate_ids": [
+     "202611300220-grok-75",
+     "sched-2026-11-30-sidem-producer-meeting-2027-report-締切",
+     "sched-2026-11-30-sidem-producer-report-2027-締切",
+     "sched-2026-11-30-sidem-producer-report-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-315nyao-asobi-store-order-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315にゃお店屋さん」グッズのASOBI STORE受注は本日30日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-315nyao-asobi-store-order-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-sidem-315nyao-asobi-store-order-2026-締切",
+     "sched-2026-11-30-sidem-315nyao-asobi-store-order-2026-締切-src1",
+     "sched-2026-11-30-sidem-315nya-shop-goods-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-idolish7-special-story-2026",
+    "reason": "既報",
+    "note": "11/28号と同内容。配信は明日12/1で当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-315-episode-idol-one-panel-update-2026-10",
+    "reason": "その他",
+    "note": "変更はログイン表示など画面の文言のみで読者に関わる変更ではない"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "reason": "既報",
+    "note": "11/28号の物販記事に同じ事実が全て載っている"
+   },
+   {
+    "dedup_key": "sidem-dramatic-stars-itsunui-2026",
+    "reason": "既報",
+    "note": "11/29号と同内容"
+   },
+   {
+    "dedup_key": "sidem-315mode-vol2-spring-2026",
+    "reason": "既報",
+    "note": "11/24号の受注開始記事と同じ施策。締切12/6まで6日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-315-episode-one-panel-2026",
+    "reason": "既報",
+    "note": "11/28号「アイドルたちの1コマ」更新と同じ知らせ"
+   },
+   {
+    "dedup_key": "sidem-fan-fanfes-wgf-benefit-exchange-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-11th-bluray-2026",
+    "reason": "既報",
+    "note": "11/26号で特典映像の内容を掲載済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -911,5 +911,47 @@
   "via": "watch",
   "verify": "confirmed",
   "src_candidate_id": "update-af444172d6e0"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-winter-festival-reward-juri-2026-終了",
+  "dedup_key": "shiny-winter-festival-reward-juri-2026",
+  "brand": "shiny",
+  "subject": "シャニマス「ウィンター・フェスティバル」終了",
+  "kind": "終了",
+  "note": "11時59分までの最終日。西城樹里のSRサポート報酬を獲得できる最後の日",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2026-12-08",
+  "title": "シャニマス「ウィンター・フェスティバル」イベント報酬アイドル",
+  "url": "https://x.com/imassc_official/status/2126556695929241630",
+  "source_type": "公式",
+  "facts": [
+   "「ウィンター・フェスティバル」のイベント報酬アイドルはSRサポートアイドル【伝えたいこと、伝わるもの】西城樹里。",
+   "エンゲージメント: 中",
+   "言及アイドル: 西城 樹里"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202611300220-grok-55"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-winter-festival-reward-juri-2026-終了-src1",
+  "dedup_key": "shiny-winter-festival-reward-juri-2026",
+  "brand": "shiny",
+  "subject": "シャニマス「ウィンター・フェスティバル」終了",
+  "kind": "終了",
+  "note": "11時59分までの最終日。西城樹里のSRサポート報酬を獲得できる最後の日",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2026-12-08",
+  "title": "アイドルマスター シャイニーカラーズ公式「フェスイベント『ウィンター・フェスティバル』開催期間のお知らせ」(2026-11-25)",
+  "url": "https://x.com/imassc_official/status/2125469783218872472",
+  "source_type": "公式",
+  "facts": [
+   "フェスイベント「ウィンター・フェスティバル」の開催期間は2026年11月27日から12月8日11時59分まで（予定）。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611300220-grok-55",
+  "companion_of": "sched-2026-12-08-shiny-winter-festival-reward-juri-2026-終了",
+  "src_dedup_key": "shiny-winter-festival-reward-juri-2026"
  }
 ]

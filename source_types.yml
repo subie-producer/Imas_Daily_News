@@ -135,6 +135,8 @@ discovery_only_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - tohakusha.com         # 合議で追加: BNEIのプレスリリースを複写。自社取材や独自発表の形跡なし
+  - acgch.com             # 合議で追加: 公式発表を要約して伝えるニュースサイト。自社取材の形跡なし
   - anihk.com             # 合議で追加: 公式発表の全曲順を言い換えた記事で、署名は編集部のみ。運営は香港の情報サイト
   - media.on-gacha.com    # 合議で追加: 署名は編集部のみ、商品発表を定型構成で紹介する媒体
   - mibasamu.doorblog.jp  # 合議で追加: X投稿を集めて写す話題まとめ。個人と示す材料なし(相手の個人ブログ説は未確認)
@@ -255,6 +257,7 @@ performer_domains:
 # --- ファン: ファン・サークル活動等の**当事者発信** ---
 # 自分の営みを自分で発信しているもの。他所の発表を写しているものは 二次情報 へ。
 fan_domains:
+  - colapoke.paseriinu.com # 合議で追加: 運営者情報に個人運営と明記。公式告知の整理も個人ならファン
   - page.yokohama         # 合議で追加: 運営者情報で個人運営と明記。イベント告知を言い換えて掲載
   - salinabo.doorblog.jp  # 合議で追加: 運営者情報なし。個人ブログとみて、内容によらずファン
   - kitayan.games         # 合議で追加: プロフィールで個人のアナリストが運営と明記。個人に紐づくのでファン
@@ -517,6 +520,7 @@ video_channels:
 
 video_ids:
   当事者:
+    - lv351750611         # 機械で追加: ch.nicovideo.jp/asami-niconicossg「【桃鉄2／ゲスト釘宮理恵、沼倉愛美、長谷川明子】今井麻美のニ」
     - FmY_wkaA_AM         # 機械で追加: @aikatsu-academy「【アイカツ！のどじまん】アイカツ！シリーズの楽曲を中心に、楽」
     - YUWiY_qt3jM         # 機械で追加: @whatsupmcdonalds「今度いつきみに会えるのかな covered by 如月千早」
   ファン:
@@ -675,6 +679,7 @@ x_accounts:
     - asobistore
     - imas_musicradio
   演者:
+    - al_tox              # 合議で追加: 長谷川明子(演者)本人によるSSG特番出演の報告の要約
     - 81pro_official      # 合議で追加: 所属事務所の公式アカウントで所属者の出演告知
     - inoue_honokuma      # 合議で追加: 出演者本人の発信。シンデレラガールズ特別ステージ出演告知
     - official_kep1er     # 合議で追加: Kep1er公式。ヴイアラ楽曲を踊る出演者側の発信
@@ -716,6 +721,8 @@ x_accounts:
     - famitsu
     - GamerNeJp
   二次情報:
+    - vtuberwire          # 合議で追加: VTuber配信を紹介する媒体。自ら取材の形跡は読み取れず
+    - gacha_radar         # 合議で追加: 他所発表の設置店舗情報を伝える媒体。自ら取材の形跡なし
     - animegoods60630     # 合議で追加: 予約情報を伝える情報系名。販売元と示す材料は要約に無い
     - moca_news           # 合議で追加: HUBコラボ開催を伝える情報アカウント。他所発表の媒体的な伝達
     - Anime_Voice         # 合議で追加: アニメ・声優系の情報媒体として、コラボ告知を他所発表から紹介
@@ -725,6 +732,12 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - st_today            # 合議で追加: 15周年PARTY終演後のファン同士の祝福の投稿
+    - rafale_72           # 合議で追加: 個人によるアイマスキャラソートでの推し作成の投稿
+    - mamerne             # 合議で追加: 個人によるシャニマス・ノクチル題材のYouTube反応集の共有
+    - ios_kichi           # 合議で追加: 個人アカウントによるシャニソン聖地(覚園寺)訪問の投稿
+    - Balsamic_0911       # 合議で追加: 個人によるNEVER END IDOLの視聴感想。個人発信はファン
+    - 315R_283C_346M      # 合議で追加: 個人アカウントによるノクチル公演ビジュアル訪問の投稿
     - xxxkmswxxx          # 合議で追加: 個人アカウントによる二次創作イラストの投稿
     - exvsfb0205          # 合議で追加: 個人アカウントによる聖地巡礼の投稿
     - DannyTyler1118      # 合議で追加: 個人アカウントによる氷渡香名江の動画投稿
@@ -1351,6 +1364,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  ch.nicovideo.jp/asami-niconicossg: 当事者       # 合議で追加: ファミ通制作の一般番組。相手の準公式は誤り、アイマス作品の配信元ではない
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FUMlpUNVk0VEZTVjVHRU9OVUhLNVlUOTBaSi4u: 当事者 # 合議で追加: リンク元なし。本文の「当社」「本イベント窓口」が主催側の一次発信。窓口は同社FA
   booth.pm/ja/items/9197830: 公式               # 機械で追加: ショップ va-liv.booth.pm
   booth.pm/ja/items/8568512: 公式               # 機械で追加: ショップ va-liv.booth.pm
@@ -1422,6 +1436,12 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=x6gyI2Cul-o: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/ANXIN_Ds/status/2095889633007861788(ファン)。告知題名にトイボ視聴あり、本文の例がこの公式動画そのもの
+  www.tiktok.com/@sidem_315production/video/7712769447328533781?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126949291637850529(公式)。本文先頭の動画が清澄九郎ver.で、告知のTikTok動画と一致
+  music.youtube.com/playlist?list=PLRARElcQ842s: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2127027388076917167(公式)。DAY2歌唱曲のYouTube Musicプレイリスト。告知と同じもの
+  asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20406(公式)。同じFESの幕張S/A席の申込受付。告知本文に記載のURL
+  asobiticket2.asobistore.jp/receptions/c6c3c94b-a11f-498e-ab1e-476739b295d8: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126873801501888558(公式)。長野公演の一般販売申込ページ。告知の受付URLと同じ
+  asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126881335784480822(公式)。幕張公演の一般会員先行申込ページ。告知が案内するURL
   youtube.com/watch?v=NOnBrwzURpE: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/DannyTyler1118/status/2126721044413333926(ファン)。氷渡香名江ファン動画(カシオペア版)と同じYouTube動画
   youtube.com/watch?v=3jLIWtblQCQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2126602010929803346(公式)。上水流宇宙のPang Pang Pang踊ってみたShortsそのもの
   www.tiktok.com/@sidem_315production/video/7712761890715340053?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126565502956826824(公式)。神速一魂動画告知と同じSideM公式TikTok動画(取得時点の内容)

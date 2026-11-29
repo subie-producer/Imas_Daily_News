@@ -1,0 +1,243 @@
+{
+ "decisions": {
+  "gaku-unbalance-music-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27・11/28の記事で公開・配信・スタッフまで報道済み、新事実なし"
+  },
+  "gaku-kaigou-story-event-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27記事と同内容。終了は12/8で当日トリガー無し"
+  },
+  "kanae-youtube-music-hit-list-cover-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29に記事化済み"
+  },
+  "gaku-update-2026-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "MV公開予定の告知。公開・配信済みで既報"
+  },
+  "amaya-arimura-memory-outfits": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "思い出衣装は11/16の記事で既報、新事実なし"
+  },
+  "kanae-youtube-music-hit-list-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "The Hit Listカバー選出は11/29に記事化済み"
+  },
+  "gaku-4koma-183": {
+   "action": "article",
+   "angle": "学マス4コマ漫画の第183話「曲がらない美学」が公式から公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "単独では素材が少ないため短い記事"
+  },
+  "hatsuboshi-radio-metamorphose-cut-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29の運営情報記事に切り抜き公開が既出"
+  },
+  "gaku-vwire-hoo-49-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人VTuberの配信の紹介"
+  },
+  "gaku-ribalava2-store-update-2026-11-29": {
+   "action": "article",
+   "angle": "「リバラバ！2」の設置店舗が更新され、神奈川県と山口県の2店舗が新規入荷した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "継続稼働194店舗・全取扱196店舗、抽選販売の店舗を含む場合あり"
+  },
+  "gaku-mission-pass-2026-11": {
+   "action": "article",
+   "angle": "11月ミッションパスは12月1日4時59分に終了するため、報酬の受け取りは30日中が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切・終了)を1本に統合。素材13件"
+  },
+  "gaku-kananae-25th-loginbonus-2026": {
+   "action": "article",
+   "angle": "氷渡香名江登場記念＆2.5thログインボーナスは12月1日4時59分に終了、30日中にログインして報酬を受け取れる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。初日ジュエル2,500個、7日目に確定ガシャチケット"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-4koma-183",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス4コマ漫画の第183話「曲がらない美学」が公式から公開された。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-4koma-183",
+    "candidate_ids": [
+     "202611300220-grok-77"
+    ]
+   },
+   {
+    "slug": "gaku-ribalava2-store-update-2026-11-29",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「リバラバ！2」の設置店舗が更新され、神奈川県と山口県の2店舗が新規入荷した。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-ribalava2-store-update-2026-11-29",
+    "candidate_ids": [
+     "202611300220-grok-80"
+    ]
+   },
+   {
+    "slug": "gaku-mission-pass-2026-11",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "11月ミッションパスは12月1日4時59分に終了するため、報酬の受け取りは30日中が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "gaku-mission-pass-2026-11",
+    "candidate_ids": [
+     "sched-2026-11-30-gaku-mission-pass-2026-11-締切",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-締切-src1",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-締切-src2",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-締切-src3",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src1",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src2",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src3",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src4",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src5",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src6",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src7",
+     "sched-2026-11-30-gaku-mission-pass-2026-11-終了-src8"
+    ]
+   },
+   {
+    "slug": "gaku-kananae-25th-loginbonus-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江登場記念＆2.5thログインボーナスは12月1日4時59分に終了、30日中にログインして報酬を受け取れる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-kananae-25th-loginbonus-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-gaku-kananae-25th-loginbonus-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-unbalance-music-video-2026",
+    "reason": "既報",
+    "note": "11/27・11/28の記事で公開・配信・スタッフまで報道済み、新事実なし"
+   },
+   {
+    "dedup_key": "gaku-kaigou-story-event-2026",
+    "reason": "既報",
+    "note": "11/27記事と同内容。終了は12/8で当日トリガー無し"
+   },
+   {
+    "dedup_key": "kanae-youtube-music-hit-list-cover-2026",
+    "reason": "既報",
+    "note": "11/29に記事化済み"
+   },
+   {
+    "dedup_key": "gaku-update-2026-23",
+    "reason": "既報",
+    "note": "MV公開予定の告知。公開・配信済みで既報"
+   },
+   {
+    "dedup_key": "amaya-arimura-memory-outfits",
+    "reason": "既報",
+    "note": "思い出衣装は11/16の記事で既報、新事実なし"
+   },
+   {
+    "dedup_key": "kanae-youtube-music-hit-list-2026",
+    "reason": "既報",
+    "note": "The Hit Listカバー選出は11/29に記事化済み"
+   },
+   {
+    "dedup_key": "hatsuboshi-radio-metamorphose-cut-2026",
+    "reason": "既報",
+    "note": "11/29の運営情報記事に切り抜き公開が既出"
+   },
+   {
+    "dedup_key": "gaku-vwire-hoo-49-2026",
+    "reason": "個人の話題",
+    "note": "個人VTuberの配信の紹介"
+   }
+  ],
+  "cross_brand": []
+ }
+}

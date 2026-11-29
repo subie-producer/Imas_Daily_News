@@ -1,0 +1,152 @@
+{
+ "decisions": {
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号の2次先行記事と同内容。締切は12/13でトリガー無し"
+  },
+  "cg-million-clash-cardfolio-mr-reveal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・135種・発送時期は11/27・11/28号の本文にあり。受注締切12/6はまだ先"
+  },
+  "bandainamco-am-co-jp-32": {
+   "action": "article",
+   "angle": "ツアマス「RHYTHM LIVE FESTIVAL 2027」の予選は12月3日まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "765-961-idol-ultimate-lighttag-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "765-961-xr-live-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演・同じ入金期限(本日23:59)の別素材"
+  },
+  "imas-year-end-survey-2026": {
+   "action": "article",
+   "angle": "年末感謝祭の事前アンケート「世界のPに聞いてみM@STER」は本日23時59分が最終回答日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "765-961-xr-live-2027": {
+   "action": "article",
+   "angle": "765×961 xRライブ、プレミアム会員先行の当選者入金は本日23時59分が期限",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-prime-match-fes-2026": {
+   "action": "article",
+   "angle": "ツアマス プライムマッチフェスの第2マッチングが本日7時に開始、12月6日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-bandainamco-am-co-jp-32",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス「RHYTHM LIVE FESTIVAL 2027」の予選は12月3日まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "bandainamco-am-co-jp-32",
+    "candidate_ids": [
+     "sched-2026-11-30-bandainamco-am-co-jp-32-締切前"
+    ]
+   },
+   {
+    "slug": "joint-imas-year-end-survey-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "年末感謝祭の事前アンケート「世界のPに聞いてみM@STER」は本日23時59分が最終回答日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "imas-year-end-survey-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-imas-year-end-survey-2026-締切",
+     "sched-2026-11-30-imas-year-end-survey-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-765-961-xr-live-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "765×961 xRライブ、プレミアム会員先行の当選者入金は本日23時59分が期限",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "765-961-xr-live-2027",
+    "candidate_ids": [
+     "sched-2026-11-30-765-961-xr-live-2027-締切",
+     "sched-2026-11-30-765-961-xr-live-2027-締切-src1",
+     "sched-2026-11-30-765-961-idol-ultimate-lighttag-2027-締切",
+     "sched-2026-11-30-765-961-idol-ultimate-lighttag-2027-締切-src1",
+     "sched-2026-11-30-765-961-idol-ultimate-lighttag-2027-締切-src2"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス プライムマッチフェスの第2マッチングが本日7時に開始、12月6日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-prime-match-fes-2026",
+    "candidate_ids": [
+     "sched-2026-11-30-tours-prime-match-fes-2026-開始",
+     "sched-2026-11-30-tours-prime-match-fes-2026-開始-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "reason": "既報",
+    "note": "11/28号の2次先行記事と同内容。締切は12/13でトリガー無し"
+   },
+   {
+    "dedup_key": "cg-million-clash-cardfolio-mr-reveal-2026",
+    "reason": "既報",
+    "note": "価格・135種・発送時期は11/27・11/28号の本文にあり。受注締切12/6はまだ先"
+   }
+  ],
+  "cross_brand": []
+ }
+}

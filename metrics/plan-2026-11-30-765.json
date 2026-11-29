@@ -1,0 +1,101 @@
+{
+ "decisions": {
+  "hangetsu-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "はんげつであえたら(12月12日オリックス劇場・3公演)の一般先着販売が12月5日23:59まで、通し券29,400円・各公演9,800円",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。会場CDの記事とは別の施策(チケット)"
+  },
+  "765-niconico-ssg-momotetsu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "11月28日に終了済みの配信。出典も未確認で、当日のトリガーなし"
+  },
+  "765-niconico-ssg-momotetsu-2026-report": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "出演者個人のnote投稿で、終了済み配信の振り返り"
+  },
+  "765-never-end-idol-day1-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿は単体で記事にしない。765面はculture対象外"
+  },
+  "765-never-end-idol-day2-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿は単体で記事にしない。765面はculture対象外"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-hangetsu-revival-2026-general-sale",
+    "brand": "765",
+    "rank": "small",
+    "angle": "はんげつであえたら(12月12日オリックス劇場・3公演)の一般先着販売が12月5日23:59まで、通し券29,400円・各公演9,800円",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "hangetsu-revival-2026-general-sale",
+    "candidate_ids": [
+     "202611300220-grok-17",
+     "202611300220-grok-101",
+     "202611300220-grok-102",
+     "202611290229-grok-183"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "765-niconico-ssg-momotetsu-2026",
+    "reason": "その他",
+    "note": "11月28日に終了済みの配信。出典も未確認で、当日のトリガーなし"
+   },
+   {
+    "dedup_key": "765-niconico-ssg-momotetsu-2026-report",
+    "reason": "個人の話題",
+    "note": "出演者個人のnote投稿で、終了済み配信の振り返り"
+   },
+   {
+    "dedup_key": "765-never-end-idol-day1-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿は単体で記事にしない。765面はculture対象外"
+   },
+   {
+    "dedup_key": "765-never-end-idol-day2-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿は単体で記事にしない。765面はculture対象外"
+   }
+  ],
+  "cross_brand": []
+ }
+}

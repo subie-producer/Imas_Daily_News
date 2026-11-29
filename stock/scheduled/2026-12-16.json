@@ -668,5 +668,71 @@
   "src_candidate_id": "sched-2026-11-29-sidem-shiny-sparkle-showdown-締切-src1",
   "companion_of": "sched-2026-12-16-sidem-shinycolors-sparkle-showdown-2027-ticket-締切",
   "src_dedup_key": "sidem-shiny-sparkle-showdown"
+ },
+ {
+  "id": "sched-2026-12-16-sidem-wsi-ticket-締切前",
+  "dedup_key": "sidem-wsi-ticket",
+  "brand": "sidem",
+  "subject": "Wanna step in 長野公演 一般販売(先着)",
+  "kind": "締切前",
+  "note": "3日後の12月19日が先着販売の受付期限。席が残っていれば申し込める",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2026-12-19",
+  "title": "SideMFANFES_WSI 長野公演チケット受付",
+  "url": "https://x.com/SideM_official/status/2126873801501888558",
+  "source_type": "公式",
+  "facts": [
+   "長野公演の一般販売（先着）申込受付中",
+   "リンク: https://asobiticket2.asobistore.jp/receptions/c6c3c94b-a11f-498e-ab1e-476739b295d8",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202611300220-grok-72"
+ },
+ {
+  "id": "sched-2026-12-16-sidem-wsi-ticket-締切前-src1",
+  "dedup_key": "sidem-wsi-ticket",
+  "brand": "sidem",
+  "subject": "Wanna step in 長野公演 一般販売(先着)",
+  "kind": "締切前",
+  "note": "3日後の12月19日が先着販売の受付期限。席が残っていれば申し込める",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2026-12-19",
+  "title": "SideMFANFES_WSI 幕張公演チケット受付",
+  "url": "https://x.com/SideM_official/status/2126881335784480822",
+  "source_type": "公式",
+  "facts": [
+   "幕張公演のアソビストア一般会員先行申込受付中",
+   "リンク: https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+   "リンク: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202611300220-grok-71",
+  "companion_of": "sched-2026-12-16-sidem-wsi-ticket-締切前",
+  "src_dedup_key": "sidem-wsi-ticket"
+ },
+ {
+  "id": "sched-2026-12-16-sidem-wsi-ticket-締切前-src2",
+  "dedup_key": "sidem-wsi-ticket",
+  "brand": "sidem",
+  "subject": "Wanna step in 長野公演 一般販売(先着)",
+  "kind": "締切前",
+  "note": "3日後の12月19日が先着販売の受付期限。席が残っていれば申し込める",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2026-12-19",
+  "title": "ASOBI TICKET「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【S席・A席】一般販売（先着）（長野公演）」",
+  "url": "https://asobiticket2.asobistore.jp/receptions/c6c3c94b-a11f-498e-ab1e-476739b295d8",
+  "source_type": "公式",
+  "facts": [
+   "ASOBI TICKETの「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【S席・A席】一般販売（先着）（長野公演）」ページでは、一般販売（先着）の受付期間は2026年11月21日13:00から12月19日23:59で、予定枚数終了次第販売終了。S席ストーリーセットは税込15,000円、S席は税込12,800円、A席ストーリーセットは税込12,000円、A席は税込9,800円。SP席の取り扱いはなく、S席ストーリーセット・S席は入場特典付き。1公演につき4枚まで、複数公演申込可。申込にはバンダイナムコIDと本人情報の登録が必要。支払いはクレジットカード、コンビニエンスストア、ペイジーで、コンビニ・ペイジーは12月16日23:59まで選択可能、12月17日0:00以降はクレジットカードのみ。コンビニ・ペイジーの支払期限は申込日の翌日まで。手数料は税込でシステム利用料1枚220円、決済サービス料1枚550円。複数枚購入時は来場前に同行者へのチケット分配が必要。公演はホクト文化ホールで2026年12月26日・27日、両日とも昼公演は開場11:00・開演12:00、夜公演は開場16:00・開演17:00。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202611300220-grok-72",
+  "companion_of": "sched-2026-12-16-sidem-wsi-ticket-締切前",
+  "src_dedup_key": "sidem-wsi-ticket"
  }
 ]

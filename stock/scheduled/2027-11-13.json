@@ -1,0 +1,25 @@
+[
+ {
+  "id": "sched-2027-11-13-cg-next-live-2027-開幕",
+  "dedup_key": "cg-next-live-2027",
+  "brand": "cg",
+  "subject": "シンデレラガールズ NEXT LIVE 2027 東京公演初日",
+  "kind": "開幕",
+  "note": "京王アリーナTOKYO公演の初日。公式の最新情報を確認できる",
+  "reserved_on": "2026-11-30",
+  "occurs_on": "2027-11-13",
+  "title": "シンデレラガールズNEXT LIVE 2027開催決定",
+  "url": "https://x.com/imas_CGofficial/status/2127010503784608178",
+  "source_type": "公式",
+  "facts": [
+   "大阪公演は2027年9月4日・5日に大阪城ホールで開催予定。",
+   "東京公演は2027年11月13日・14日に京王アリーナTOKYOで開催予定。",
+   "詳細は後日発表予定。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-09-04",
+  "src_candidate_id": "202611300220-grok-25"
+ }
+]

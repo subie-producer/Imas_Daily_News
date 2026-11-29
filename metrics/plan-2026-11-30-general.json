@@ -1,0 +1,69 @@
+{
+ "decisions": {
+  "cg-15th-party-fan-congratulations-2026": {
+   "action": "article",
+   "angle": "15周年PARTY終演後の客席での祝福や、聖地巡礼、キャラソート、ファン投稿の動画など、ファンの楽しみ方をまとめて伝える",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。他の3主題をここへ束ねる。"
+  },
+  "cg-fan-toybox-donacchu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-fan-congratulations-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン投稿の細切れ話題としてファン面の1本に統合"
+  },
+  "fan-scout-noctchill-visual-location-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-fan-congratulations-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "聖地巡礼の話題としてファン面の1本に統合"
+  },
+  "fan-imas-character-sort-2026-11-30": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-fan-congratulations-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "界隈の現象としてファン面の1本に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-cg-15th-party-fan-congratulations-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "15周年PARTY終演後の客席での祝福や、聖地巡礼、キャラソート、ファン投稿の動画など、ファンの楽しみ方をまとめて伝える",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "cg-15th-party-fan-congratulations-2026",
+    "candidate_ids": [
+     "202611300220-grok-29",
+     "202611300220-grok-30",
+     "202611300220-grok-56",
+     "202611300220-grok-58"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

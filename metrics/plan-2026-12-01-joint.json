@@ -1,0 +1,139 @@
+{
+ "decisions": {
+  "clash-match-merch-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-27「グッズ事前二次販売を開始」に価格・数量限定・12/6締切が既出。新事実なし、締切も5日先でトリガー外"
+  },
+  "sidem-idolish7-special-story-2026": {
+   "action": "article",
+   "angle": "SideM×アイドリッシュセブンのスペシャルストーリーが本日21時からアイマスchで公開される",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11-28に既報だが本日が公開日のトリガー"
+  },
+  "tours-honda-mio-birthday-2026": {
+   "action": "article",
+   "angle": "ツアマスで本田未央の誕生日コミュが本日7時から25時59分まで公開、バースデーライブは3日25時59分まで称号獲得対象",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "称号条件は11-24〜25の美希記事と同型だが、未央の期間は新情報"
+  },
+  "tours-s2-ex-update-2026": {
+   "action": "article",
+   "angle": "ツアマスS2弾Exのアップデートが決定し、登場アイドルのシルエットが公開、詳細は12月2日21時30分に解禁",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cardfolio-clash-match-mika-kotoha": {
+   "action": "article",
+   "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックのMRに、久川凪と真壁瑞希のコラボビジュアルが加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11-29は美嘉・琴葉。凪・瑞希は新事実。価格・仕様・12/6受注は既報なので書かない"
+  },
+  "clash-match-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-27のグッズ事前二次販売の記事と同じ施策。12/6締切は5日先で新事実もトリガーも無い"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-sidem-idolish7-special-story-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "SideM×アイドリッシュセブンのスペシャルストーリーが本日21時からアイマスchで公開される",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-idolish7-special-story-2026",
+    "candidate_ids": [
+     "202612010220-grok-87",
+     "sched-2026-12-01-sidem-idolish7-special-story-2026-開始",
+     "sched-2026-12-01-sidem-idolish7-special-story-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-honda-mio-birthday-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスで本田未央の誕生日コミュが本日7時から25時59分まで公開、バースデーライブは3日25時59分まで称号獲得対象",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-honda-mio-birthday-2026",
+    "candidate_ids": [
+     "202612010220-grok-120"
+    ]
+   },
+   {
+    "slug": "joint-tours-s2-ex-update-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスS2弾Exのアップデートが決定し、登場アイドルのシルエットが公開、詳細は12月2日21時30分に解禁",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "tours-s2-ex-update-2026",
+    "candidate_ids": [
+     "202612010220-grok-121",
+     "202612010220-grok-157"
+    ]
+   },
+   {
+    "slug": "joint-cardfolio-clash-match-mika-kotoha",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックのMRに、久川凪と真壁瑞希のコラボビジュアルが加わった",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cardfolio-clash-match-mika-kotoha",
+    "candidate_ids": [
+     "202612010220-grok-122",
+     "202612010220-grok-164"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "clash-match-merch-2027",
+    "reason": "既報",
+    "note": "11-27「グッズ事前二次販売を開始」に価格・数量限定・12/6締切が既出。新事実なし、締切も5日先でトリガー外"
+   },
+   {
+    "dedup_key": "clash-match-goods-2027",
+    "reason": "既報",
+    "note": "11-27のグッズ事前二次販売の記事と同じ施策。12/6締切は5日先で新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

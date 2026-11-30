@@ -1,0 +1,74 @@
+{
+ "decisions": {
+  "imas-birthday-2026-12-01": {
+   "action": "article",
+   "angle": "12月1日、アイマスchが本田未央・天峰秀のお祝いムービーをYouTube Shortsで公開し、氷渡香名江を数式で描いたファン動画や「メタモルフォーゼ」MV600万再生の声と並ぶ、界隈の盛り上がりを伝える",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面まとめ。誕生日の祝福と「メタモルフォーゼ」周辺のファン話題を1本に"
+  },
+  "kananae-metamorphose-function-art-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-birthday-2026-12-01",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン創作(数式アート動画)としてファン面の記事に統合"
+  },
+  "trend-metamorphose-6m-views-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-birthday-2026-12-01",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン投稿の再生数報告。単体では出さず、ファン面の記事で未確認と断って扱う"
+  },
+  "fan-tours-tournament-experience-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人ブログの体験記で、内容は2025年の大会。執筆途中でもある"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-birthday-2026-12-01",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "12月1日、アイマスchが本田未央・天峰秀のお祝いムービーをYouTube Shortsで公開し、氷渡香名江を数式で描いたファン動画や「メタモルフォーゼ」MV600万再生の声と並ぶ、界隈の盛り上がりを伝える",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-birthday-2026-12-01",
+    "candidate_ids": [
+     "202612010220-grok-125",
+     "202611300734-explore-14",
+     "202612010220-grok-114"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "fan-tours-tournament-experience-2026",
+    "reason": "個人の話題",
+    "note": "個人ブログの体験記で、内容は2025年の大会。執筆途中でもある"
+   }
+  ],
+  "cross_brand": []
+ }
+}

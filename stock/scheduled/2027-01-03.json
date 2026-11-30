@@ -157,5 +157,42 @@
   "deadline": "2027-01-06",
   "link_from": "https://x.com/imas_official/status/2125514843583381660",
   "src_candidate_id": "202611251834-watch-2"
+ },
+ {
+  "id": "sched-2027-01-03-sidem-oyayubi-props-design-締切",
+  "dedup_key": "sidem-oyayubi-props-design",
+  "brand": "sidem",
+  "subject": "SideM親指プロップス 受注販売締切",
+  "kind": "締切",
+  "note": "23時59分までに受注販売を申し込める最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2027-01-03",
+  "title": "親指プロップス『アイドルマスター SideM』デザイン発売",
+  "url": "https://idolmaster-official.jp/news/01_20430",
+  "source_type": "公式",
+  "facts": [
+   "商品: 親指プロップス『アイドルマスター SideM』デザイン",
+   "価格: 各 ¥900（税込）",
+   "種類: 全6種",
+   "サイズ: 横（約）40～80mm、縦（約）40mm程度 ※商品により異なります。",
+   "素材: アクリル、シリコンリング",
+   "店頭先行販売 発売日: 2026年12月18日（金）",
+   "店頭先行販売 販売場所: アイドルマスター オフィシャルショップ 315!!!SHOP（東京都豊島区東池袋3-1-3サンシャインシティ ワールドインポートマートビル3Fバンダイナムコ Cross Store 東京内）",
+   "店頭先行販売 販売場所: 推し活グッズ専門店 ジェイホビ研究所（https://jeken.club/、東京都豊島区東池袋1丁目31-7 日本意安ビル2F）",
+   "店頭先行販売: ※数に限りがございます。品切れの際は受注販売をご利用ください。",
+   "受注販売 受付期間: 2026年12月21日（月）10時～2027年1月3日（日）23時59分",
+   "受注販売 お届け予定: 2027年2月下旬頃より順次発送予定",
+   "受注販売: 親指プロップス公式通販サイト（https://oyayubiprops.booth.pm/）にて受注受付",
+   "受注販売: ※受注期間終了後、一部一般販売を行う場合がございます。",
+   "親指プロップス公式X: https://x.com/oyayubi_props",
+   "親指プロップス公式サイト: https://www.great-inter.com/goods/oyayubi-props/",
+   "販売: 株式会社グレートインターナショナル",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-18",
+  "deadline": "2027-01-03",
+  "src_candidate_id": "202611301234-watch-0"
  }
 ]

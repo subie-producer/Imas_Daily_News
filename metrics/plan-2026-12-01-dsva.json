@@ -1,0 +1,184 @@
+{
+ "decisions": {
+  "valiv-activity-survey-2026-11": {
+   "action": "article",
+   "angle": "ヴイアライヴ11月度活動アンケートの締切が明日12月2日23時59分に迫っている",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガー。KPF出演・過去のグッズ受注は既報/終了済みのため含めない"
+  },
+  "va-liv-radio-egg-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-radio-egg-start-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "初回配信の同じ出来事。新事実なし"
+  },
+  "valiv-radio-egg-start-2026": {
+   "action": "article",
+   "angle": "ラジオ初回で発表されたメール募集のお題(ヴイアラ理解度チェック・Music Shuffle)を伝える",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更で追加された募集コーナーのお題が新事実。初回配信自体は既報"
+  },
+  "dsva-letora-birthday-online-live-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-26号で券販売12月13日18時までを記事化済み。締切は3日以内でなく、新事実なし"
+  },
+  "manaka-birthday-live-report-2026": {
+   "action": "article",
+   "angle": "PANORAの延期公演レポートで、関裕美のゲスト出演と披露曲が明らかになった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "報道による新しい事実(ゲスト・披露曲)。公演自体は10月28日"
+  },
+  "dsva-neon-dance-short-2026": {
+   "action": "article",
+   "angle": "上水流宇宙と蛇宵ティアが「NEON」を踊るショート動画を公式が公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "YouTube Shortsと TikTokで公開"
+  },
+  "dsva-kpf2026-manaka-stage": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "KPF2026最終日の灯里愛夏ステージは11-29号で記事化済み。終了の感謝投稿のみで新事実なし"
+  },
+  "dsva-letora-birthday-goods-2026": {
+   "action": "article",
+   "angle": "「vα-liv レトラバースデー記念グッズセット2026」が11,000円(税込)で登場、描き下ろしイラストのグッズ詰め合わせ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "セット内容とサイズが詳細に出ている新商品。受注期間は素材に無いため書かない"
+  },
+  "dsva-radio-egg-launch-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-radio-egg-start-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "初回配信の公式告知。新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-activity-survey-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴ11月度活動アンケートの締切が明日12月2日23時59分に迫っている",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "candidate_ids": [
+     "202611301234-explore-19"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-radio-egg-start-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ラジオ初回で発表されたメール募集のお題(ヴイアラ理解度チェック・Music Shuffle)を伝える",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "valiv-radio-egg-start-2026",
+    "candidate_ids": [
+     "202611302333-explore-18",
+     "202611301836-watch-17",
+     "202612010220-grok-154"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-birthday-live-report-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "PANORAの延期公演レポートで、関裕美のゲスト出演と披露曲が明らかになった",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "manaka-birthday-live-report-2026",
+    "candidate_ids": [
+     "202612010220-explore-18"
+    ]
+   },
+   {
+    "slug": "dsva-neon-dance-short-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙と蛇宵ティアが「NEON」を踊るショート動画を公式が公開した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "dsva-neon-dance-short-2026",
+    "candidate_ids": [
+     "202612010220-grok-116",
+     "202612010220-grok-153"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-goods-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「vα-liv レトラバースデー記念グッズセット2026」が11,000円(税込)で登場、描き下ろしイラストのグッズ詰め合わせ",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "dsva-letora-birthday-goods-2026",
+    "candidate_ids": [
+     "202612010220-grok-118",
+     "202612010220-grok-155"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dsva-letora-birthday-online-live-archive-2026",
+    "reason": "既報",
+    "note": "11-26号で券販売12月13日18時までを記事化済み。締切は3日以内でなく、新事実なし"
+   },
+   {
+    "dedup_key": "dsva-kpf2026-manaka-stage",
+    "reason": "既報",
+    "note": "KPF2026最終日の灯里愛夏ステージは11-29号で記事化済み。終了の感謝投稿のみで新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "decisions": {
+  "million-platinum-star-treasure-dance-dance-dance-2026": {
+   "action": "article",
+   "angle": "「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は12月7日20時59分まで、12月4日15時の折り返しから消費コストが最大2倍・4倍になり、ランキング報酬は三浦あずさ・累積報酬は最上静香のSRカード。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開催・新曲映像・限定ショップ・ミリラジ告知を束ねる"
+  },
+  "million-platinum-startreasure-dance-dance-dance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベント"
+  },
+  "million-dance-dance-dance-song-video-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの新曲映像"
+  },
+  "million-dance-dance-event-announcement-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ミリラジでの同イベント告知。二次情報"
+  },
+  "million-event-limited-door-deco-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの期間限定ショップ"
+  },
+  "million-event-limited-shop-sets-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの期間限定ショップ。prior は過去イベントで既報にならない"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "article",
+   "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」が開催、限定SSRは高坂海美・真壁瑞希、SR菊地真、衣装つきSR篠宮可憐が新規追加。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "獲得特典・新規カード3件を束ねる"
+  },
+  "million-dance-dance-dance-gacha-bonuses-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-dance-dance-dance-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同ガシャの獲得特典"
+  },
+  "million-karen-monster-devil-card-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-dance-dance-dance-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同ガシャの新規カード"
+  },
+  "million-mizuki-science-equalizer-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-dance-dance-dance-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同ガシャのカード"
+  },
+  "million-umi-hi-fi-fiction-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-dance-dance-dance-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同ガシャのカード"
+  },
+  "million-xstream-vol2-tickets-sale-2026": {
+   "action": "article",
+   "angle": "「X-STREAM VOL.2」が始まり、プレミアムパスとVOL.2チケット(3枚購入で無償ジュエル450個)の販売、VOL.2パスの追加、共通衣装引換券で交換できる「スウィートドールズ」衣装などが出そろった。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "VOL.2のパス・チケット・報酬を1本に"
+  },
+  "million-xstream-vol2-ticket-benefits-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-xstream-vol2-tickets-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケットの解放内容"
+  },
+  "million-premium-pass-xstream-vol2-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-xstream-vol2-tickets-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プレミアムパス販売開始"
+  },
+  "million-xstream-vol2-pass-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-xstream-vol2-tickets-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "VOL.2パス追加"
+  },
+  "million-premium-pass-dx-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-xstream-vol2-tickets-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プレミアムパスDX/DX+"
+  },
+  "million-sweet-dolls-costume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-xstream-vol2-tickets-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "パス共通衣装引換券で交換する衣装"
+  },
+  "million-december-tanzanite-2026": {
+   "action": "roundup",
+   "angle": "ミリシタ12月の運営情報(タンザナイトのHappy Price、アイグラ特別プレゼント、プレミアムノーツ&ボイス、DXポイント交換所、1日1回無料ガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月分の定常運営まとめ"
+  },
+  "million-idol-grand-prix-december-gift-2026": {
+   "action": "roundup",
+   "angle": "ミリシタ12月の運営情報まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-premium-notes-voices-2026": {
+   "action": "roundup",
+   "angle": "ミリシタ12月の運営情報まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-theater-dx-items-2026": {
+   "action": "roundup",
+   "angle": "ミリシタ12月の運営情報まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-daily-free-platinum-gacha-2026": {
+   "action": "roundup",
+   "angle": "ミリシタ12月の運営情報まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ハーフアニバーサリーの1日1回無料"
+  },
+  "million-scratch-second-2026": {
+   "action": "article",
+   "angle": "ミリオンライブ！スクラッチ第二弾は12月2日17時59分に販売終了、残り2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内"
+  },
+  "million-cyber-planet-popup-shop-mail-order-2026": {
+   "action": "article",
+   "angle": "「Cyber Planet」POP UP SHOP事後通販(MEDICOS ONLINE SHOP)の受注は本日12月1日が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。出典の更新の素材も統合"
+  },
+  "medicos-cyberplanet-popup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-cyber-planet-popup-shop-mail-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新は事後通販の受注期間で同じ締切の主題。変更前後に新しい点なし"
+  },
+  "million-95th-anniversary-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-27の記事と同内容。配信は12月7日で当日トリガーなし"
+  },
+  "million-bot11-black-lips-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-25に発売日の記事あり。新しい事実・トリガーなし"
+  },
+  "million-starmas-collab-illustration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-fan-imagined-juicejuice-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの想像セットリスト"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-platinum-star-treasure-dance-dance-dance-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は12月7日20時59分まで、12月4日15時の折り返しから消費コストが最大2倍・4倍になり、ランキング報酬は三浦あずさ・累積報酬は最上静香のSRカード。",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-2026",
+    "candidate_ids": [
+     "202611301836-watch-6",
+     "202611301836-explore-19",
+     "202611300734-explore-6",
+     "202612010220-grok-57",
+     "202612010220-grok-58",
+     "202612010220-grok-59",
+     "202612010220-grok-60"
+    ]
+   },
+   {
+    "slug": "million-xstream-vol2-tickets-sale-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「X-STREAM VOL.2」が始まり、プレミアムパスとVOL.2チケット(3枚購入で無償ジュエル450個)の販売、VOL.2パスの追加、共通衣装引換券で交換できる「スウィートドールズ」衣装などが出そろった。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "million-xstream-vol2-tickets-sale-2026",
+    "candidate_ids": [
+     "202612010220-grok-49",
+     "202612010220-grok-46",
+     "202612010220-grok-47",
+     "202612010220-grok-48",
+     "202612010220-grok-50",
+     "202612010220-grok-51"
+    ]
+   },
+   {
+    "slug": "million-dance-dance-dance-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」が開催、限定SSRは高坂海美・真壁瑞希、SR菊地真、衣装つきSR篠宮可憐が新規追加。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "candidate_ids": [
+     "202612010220-grok-56",
+     "202612010220-grok-55",
+     "202612010220-grok-65",
+     "202612010220-grok-66",
+     "202612010220-grok-67"
+    ]
+   },
+   {
+    "slug": "million-scratch-second-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリオンライブ！スクラッチ第二弾は12月2日17時59分に販売終了、残り2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "million-scratch-second-2026",
+    "candidate_ids": [
+     "202612010220-grok-64"
+    ]
+   },
+   {
+    "slug": "million-cyber-planet-popup-shop-mail-order-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「Cyber Planet」POP UP SHOP事後通販(MEDICOS ONLINE SHOP)の受注は本日12月1日が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "million-cyber-planet-popup-shop-mail-order-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-million-cyber-planet-popup-shop-mail-order-2026-締切",
+     "sched-2026-12-01-medicos-cyberplanet-popup-2026-締切",
+     "sched-2026-12-01-medicos-cyberplanet-popup-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "million-ops-roundup",
+    "brand": "million",
+    "rank": "roundup",
+    "angle": "ミリシタ12月の運営情報(タンザナイトのHappy Price、アイグラ特別プレゼント、プレミアムノーツ&ボイス、DXポイント交換所、1日1回無料ガシャ)",
+    "lead_score": 0,
+    "dedup_key": "million-december-tanzanite-2026",
+    "candidate_ids": [
+     "202612010220-grok-42",
+     "202612010220-grok-43",
+     "202612010220-grok-44",
+     "202612010220-grok-45",
+     "202612010220-grok-54"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-95th-anniversary-stream-2026",
+    "reason": "既報",
+    "note": "11-27の記事と同内容。配信は12月7日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "million-bot11-black-lips-cd-2026",
+    "reason": "既報",
+    "note": "11-25に発売日の記事あり。新しい事実・トリガーなし"
+   },
+   {
+    "dedup_key": "million-starmas-collab-illustration-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-fan-imagined-juicejuice-setlist-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファンの想像セットリスト"
+   }
+  ],
+  "cross_brand": []
+ }
+}

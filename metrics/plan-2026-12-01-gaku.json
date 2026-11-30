@@ -1,0 +1,535 @@
+{
+ "decisions": {
+  "kanae-youtube-music-hit-list-cover-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-29号で記事化済み、新事実なし"
+  },
+  "seven-eleven-goods-2026": {
+   "action": "article",
+   "angle": "セブンコラボグッズが12月3日に発売され、アクスタ・缶バッジなどの価格が判明した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のみ。出典は校閲で判断"
+  },
+  "gaku-drink-poll-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "二次情報サイトの読者アンケート結果で、公式の発表や催しではない"
+  },
+  "hatsuboshi-broadcast-metamorphose-recording-2026-11-28": {
+   "action": "article",
+   "angle": "初星学園放送部の切り抜き動画で、村田綾香・安倍彩野夏・伊藤舞音が「メタモルフォーゼ」のレコーディング裏話を語った",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 8,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "未確認ソース、公式X発信"
+  },
+  "gaku-kanae-implementation-present-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kanae-implementation-gift",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じプレゼントの終了告知"
+  },
+  "gaku-25th-eve-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/1 10:59終了のジュエル販売"
+  },
+  "gaku-kanae-costume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kanae-costume-shop",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ衣装ショップ販売の終了告知"
+  },
+  "gaku-25th-anniversary-packs-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-anniversary-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/1 10:59終了の2.5thパック販売。アイドル/サポートパック各5,000個を併記"
+  },
+  "gaku-25th-eve-pack-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-anniversary-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ前夜祭パック"
+  },
+  "gaku-november-mission-pass-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-28号・11-30号で記事化済み、終了4:59で当日朝の発行前に終了"
+  },
+  "gaku-25th-login-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-26号・11-30号で記事化済み、4:59終了"
+  },
+  "gaku-google-play-thanksgiving-2026": {
+   "action": "article",
+   "angle": "Google Play大感謝祭が12月7日に開幕し、学マスは「ダイヤモンド・バレー」を舞台に14人と謎解きレッスンに挑戦できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-seibu-chichibu-collab-goods-2026": {
+   "action": "article",
+   "angle": "学マス×西武秩父駅前温泉祭の湯のコラボ商品の通販が11/30に始まり、12月24日23時59分まで予約できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "現地コラボは11/29終了済み、通販は別の行動"
+  },
+  "gaku-4koma-183": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-30号で記事化済み"
+  },
+  "gaku-espresto-figures-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "倉本千奈は11-27号で記事化済み、篠澤広は11月予定の曖昧な記載のみ"
+  },
+  "gaku-gomway-ubu-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-29号「新グッズ、予約は12月13日まで」と同じ施策と判断"
+  },
+  "gaku-round1-darts-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakumas-round1-vol2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ROUND1 vol.2のダーツコラボパック、本日開始"
+  },
+  "gaku-cycle-jersey-restock-2026": {
+   "action": "article",
+   "angle": "サイクルジャージ第1弾・第2弾13種が2027年2月上旬分で再受注され、12月6日24時まで予約できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11月の再受注(1月上旬分)とは別の受注"
+  },
+  "fan-gaku-haregi-cosplay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture"
+  },
+  "jewel-sale-2026": {
+   "action": "article",
+   "angle": "ジュエル12,300個を9,800円で買えるセールが本日10時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日"
+  },
+  "gaku-round1-vol2-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakumas-round1-vol2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じROUND1 vol.2の開催決定・開始"
+  },
+  "gaku-anniversary-pack-2026": {
+   "action": "article",
+   "angle": "2.5thアニバーサリー前夜祭パック(有償ジュエル3,000個)などの販売が本日10時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アイドル/サポートパック各5,000個も同終了"
+  },
+  "kanae-costume-shop": {
+   "action": "article",
+   "angle": "衣装ショップの氷渡香名江の衣装・髪型の販売が本日10時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 22,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日"
+  },
+  "kanae-implementation-gift": {
+   "action": "article",
+   "angle": "氷渡香名江登場記念プレゼント(【学園生活】氷渡香名江とジュエル2,500個)が本日10時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 22,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日"
+  },
+  "gaku-niconico-ssg-271-2026": {
+   "action": "article",
+   "angle": "今井麻美のニコニコSSG第271回が本日20時から、川村玲奈さん・七瀬つむぎさんをゲストに配信される",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "21時からオマケ放送(会員限定)"
+  },
+  "gakumas-round1-vol2": {
+   "action": "article",
+   "angle": "学マス×ROUND1 vol.2が本日10時に全店で開幕し、コラボグッズ・メニュー・ダーツのコラボパック・カラオケルームが利用できる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ダーツパック(75店・平日朝1,740円・前後半で絵柄変更)が新情報"
+  },
+  "gaku-wednesday-jewel-2026-11-25": {
+   "action": "article",
+   "angle": "学マ水曜日のジュエル250個の配布が12月2日4時59分に終了するため、受け取りは今日中に済ませられる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了まで3日以内"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-seven-eleven-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "セブンコラボグッズが12月3日に発売され、アクスタ・缶バッジなどの価格が判明した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "seven-eleven-goods-2026",
+    "candidate_ids": [
+     "202611300734-explore-13"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-broadcast-metamorphose-recording-2026-11-28",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部の切り抜き動画で、村田綾香・安倍彩野夏・伊藤舞音が「メタモルフォーゼ」のレコーディング裏話を語った",
+    "purpose": "新情報",
+    "lead_score": 8,
+    "dedup_key": "hatsuboshi-broadcast-metamorphose-recording-2026-11-28",
+    "candidate_ids": [
+     "202611301836-explore-28"
+    ]
+   },
+   {
+    "slug": "gaku-google-play-thanksgiving-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Google Play大感謝祭が12月7日に開幕し、学マスは「ダイヤモンド・バレー」を舞台に14人と謎解きレッスンに挑戦できる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-google-play-thanksgiving-2026",
+    "candidate_ids": [
+     "202612010220-grok-106"
+    ]
+   },
+   {
+    "slug": "gaku-seibu-chichibu-collab-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス×西武秩父駅前温泉祭の湯のコラボ商品の通販が11/30に始まり、12月24日23時59分まで予約できる",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-seibu-chichibu-collab-goods-2026",
+    "candidate_ids": [
+     "202612010220-grok-107"
+    ]
+   },
+   {
+    "slug": "gaku-cycle-jersey-restock-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "サイクルジャージ第1弾・第2弾13種が2027年2月上旬分で再受注され、12月6日24時まで予約できる",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-cycle-jersey-restock-2026",
+    "candidate_ids": [
+     "202612010220-grok-112"
+    ]
+   },
+   {
+    "slug": "gaku-jewel-sale-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ジュエル12,300個を9,800円で買えるセールが本日10時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "jewel-sale-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-jewel-sale-2026-終了",
+     "sched-2026-12-01-jewel-sale-2026-締切",
+     "202612010220-grok-100"
+    ]
+   },
+   {
+    "slug": "gaku-anniversary-pack-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "2.5thアニバーサリー前夜祭パック(有償ジュエル3,000個)などの販売が本日10時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-anniversary-pack-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-gaku-anniversary-pack-2026-終了",
+     "sched-2026-12-01-gaku-anniversary-pack-2026-終了-src1",
+     "sched-2026-12-01-gaku-anniversary-pack-2026-終了-src2",
+     "sched-2026-12-01-gaku-anniversary-pack-2026-終了-src3",
+     "sched-2026-12-01-gaku-anniversary-pack-2026-締切",
+     "202612010220-grok-102",
+     "202612010220-grok-103"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-costume-shop",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "衣装ショップの氷渡香名江の衣装・髪型の販売が本日10時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 22,
+    "dedup_key": "kanae-costume-shop",
+    "candidate_ids": [
+     "sched-2026-12-01-kanae-costume-shop-終了",
+     "sched-2026-12-01-kanae-costume-shop-終了-src1",
+     "sched-2026-12-01-kanae-costume-shop-終了-src2",
+     "sched-2026-12-01-kanae-costume-shop-終了-src3",
+     "sched-2026-12-01-kanae-costume-shop-終了-src4",
+     "sched-2026-12-01-kanae-costume-shop-終了-src5",
+     "sched-2026-12-01-kanae-costume-shop-終了-src6",
+     "sched-2026-12-01-kanae-costume-shop-終了-src7",
+     "sched-2026-12-01-kanae-costume-shop-終了-src8",
+     "sched-2026-12-01-kanae-costume-shop-終了-src9",
+     "sched-2026-12-01-kanae-costume-shop-終了-src10",
+     "sched-2026-12-01-kanae-costume-shop-終了-src11",
+     "sched-2026-12-01-kanae-costume-shop-終了-src12",
+     "sched-2026-12-01-kanae-costume-shop-終了-src13",
+     "sched-2026-12-01-kanae-costume-shop-終了-src14",
+     "202612010220-grok-101"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-implementation-gift",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江登場記念プレゼント(【学園生活】氷渡香名江とジュエル2,500個)が本日10時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 22,
+    "dedup_key": "kanae-implementation-gift",
+    "candidate_ids": [
+     "sched-2026-12-01-kanae-implementation-gift-締切",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src1",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src2",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src3",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src4",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src5",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src6",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src7",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src8",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src9",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src10",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src11",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src12",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src13",
+     "sched-2026-12-01-kanae-implementation-gift-締切-src14",
+     "202612010220-grok-99"
+    ]
+   },
+   {
+    "slug": "gaku-niconico-ssg-271-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "今井麻美のニコニコSSG第271回が本日20時から、川村玲奈さん・七瀬つむぎさんをゲストに配信される",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-niconico-ssg-271-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-gaku-niconico-ssg-271-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-round1-vol2",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "学マス×ROUND1 vol.2が本日10時に全店で開幕し、コラボグッズ・メニュー・ダーツのコラボパック・カラオケルームが利用できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "gakumas-round1-vol2",
+    "candidate_ids": [
+     "sched-2026-12-01-gakumas-round1-vol2-開幕",
+     "sched-2026-12-01-gakumas-round1-vol2-開幕-src1",
+     "sched-2026-12-01-gakumas-round1-vol2-開幕-src2",
+     "sched-2026-12-01-gakumas-round1-vol2-開幕-src3",
+     "202612010220-grok-111",
+     "sched-2026-12-01-gaku-round1-vol2-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-jewel-2026-11-25",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マ水曜日のジュエル250個の配布が12月2日4時59分に終了するため、受け取りは今日中に済ませられる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-wednesday-jewel-2026-11-25",
+    "candidate_ids": [
+     "sched-2026-12-01-gaku-wednesday-jewel-2026-11-25-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "kanae-youtube-music-hit-list-cover-2026",
+    "reason": "既報",
+    "note": "11-29号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "gaku-drink-poll-2026",
+    "reason": "その他",
+    "note": "二次情報サイトの読者アンケート結果で、公式の発表や催しではない"
+   },
+   {
+    "dedup_key": "gaku-november-mission-pass-2026",
+    "reason": "既報",
+    "note": "11-28号・11-30号で記事化済み、終了4:59で当日朝の発行前に終了"
+   },
+   {
+    "dedup_key": "gaku-25th-login-bonus-2026",
+    "reason": "既報",
+    "note": "11-26号・11-30号で記事化済み、4:59終了"
+   },
+   {
+    "dedup_key": "gaku-4koma-183",
+    "reason": "既報",
+    "note": "11-30号で記事化済み"
+   },
+   {
+    "dedup_key": "gaku-espresto-figures-2026",
+    "reason": "既報",
+    "note": "倉本千奈は11-27号で記事化済み、篠澤広は11月予定の曖昧な記載のみ"
+   },
+   {
+    "dedup_key": "gaku-gomway-ubu-goods-2026",
+    "reason": "既報",
+    "note": "11-29号「新グッズ、予約は12月13日まで」と同じ施策と判断"
+   },
+   {
+    "dedup_key": "fan-gaku-haregi-cosplay-2026",
+    "reason": "面違い",
+    "note": "ファン創作はgeneral面のculture"
+   }
+  ],
+  "cross_brand": []
+ }
+}

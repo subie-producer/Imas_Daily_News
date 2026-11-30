@@ -201,5 +201,53 @@
   "src_candidate_id": "202611261836-watch-6",
   "companion_of": "sched-2026-12-14-gaku-ichibankuji-part7-2026-発売",
   "src_dedup_key": "gakuen-ichiban-kuji-part7-2026"
+ },
+ {
+  "id": "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始",
+  "dedup_key": "sidem-mfes-2026-nakamura-menbei",
+  "brand": "sidem",
+  "subject": "中村麺兵衛 高崎OPA店 Mフェスコラボ開始",
+  "kind": "開始",
+  "note": "高崎OPA店でMフェスコラボフードの販売が始まり、注文できる",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-14",
+  "title": "中村麺兵衛 × Mフェス2026 コラボフード",
+  "url": "https://x.com/bkdanikebukuro/status/2123371454314197417",
+  "source_type": "公式",
+  "facts": [
+   "期間：2026/12/1(火)～12/27(日)",
+   "5種類のコラボフードを販売",
+   "ご注文毎にステッカーをランダムで1枚プレゼント",
+   "前半/後半とアイドル達が分かれているため注意",
+   "税込1,100円毎に特典ブロマイドも1枚プレゼント",
+   "店舗情報は公式HP（nakamura-menbei.com）を確認",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-27",
+  "link_from": "https://idolmaster-official.jp/news/01_20398",
+  "src_candidate_id": "sched-2026-12-01-sidem-mfes-2026-nakamura-menbei-開始"
+ },
+ {
+  "id": "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始-src1",
+  "dedup_key": "sidem-mfes-2026-nakamura-menbei",
+  "brand": "sidem",
+  "subject": "中村麺兵衛 高崎OPA店 Mフェスコラボ開始",
+  "kind": "開始",
+  "note": "高崎OPA店でMフェスコラボフードの販売が始まり、注文できる",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-14",
+  "title": "中村麺兵衛「Mフェス2026 in winter wonderland×中村麺兵衛 コラボ開催」(2026-11-27)",
+  "url": "https://nakamura-menbei.com/archives/2235",
+  "source_type": "当事者",
+  "facts": [
+   "高崎OPA店は2026年12月14日から開催する。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "sched-2026-12-01-sidem-mfes-2026-nakamura-menbei-開始",
+  "companion_of": "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始",
+  "src_dedup_key": "sidem-mfes-2026-nakamura-menbei"
  }
 ]

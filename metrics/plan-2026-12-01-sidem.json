@@ -1,0 +1,574 @@
+{
+ "decisions": {
+  "sidem-oyayubi-props-design": {
+   "action": "article",
+   "angle": "親指プロップスのSideMデザイン全6種(各900円)が12月18日に315!!!SHOPで店頭先行販売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-dramatic-stars-itsunui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-29号の記事と同内容で新事実なし"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェス2026フェアが本日開始、1,100円ごとにブロマイド1枚。対象商品欄は更新され、MONTHLY THEME SONG 14 Beitなどが入れ替わった",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "animate-fairを統合。source_changeは対象商品の入れ替わり"
+  },
+  "sidem-monthly-theme-song-13-jupiter-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-25号で発売記事済み、新事実なし"
+  },
+  "sidem-315pronight-public-recording-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は在庫・表示の差のみ。CD発売は12月2日で今日のトリガーなし"
+  },
+  "amamine-shu-birthday-2026": {
+   "action": "article",
+   "angle": "天峰秀の誕生日にSideM公式が祝福、秀が鋭心先輩の撮影した動画を祖父母に見せると語るメッセージを公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315mode-vol2-spring-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-24号に受注開始の記事あり。締切12月6日は3日以内でない"
+  },
+  "sidem-wsi-story-cafe-parade": {
+   "action": "article",
+   "angle": "長野公演連動ストーリーにC.FIRST「情熱のトラス」とS.E.M「届け！情熱のエール」が加わり、4本そろって12月10日に公開・販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Café Paradeともふもふえんは既報、C.FIRSTとS.E.Mが新事実"
+  },
+  "sidem-fbfes-shinjuku-ranking-2026-11-30": {
+   "action": "article",
+   "angle": "新宿ピカデリーの週末動員ランキングで「劇場版SideM FBFES 応援上映」が1位",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "unconfirmed。出典の確認は校閲に委ねる"
+  },
+  "sidem-mfes-bakudanyaki-2026": {
+   "action": "article",
+   "angle": "ばくだん焼本舗のMフェス2026コラボが本日開始、5店舗で12月27日まで、フード注文ごとにコースター",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-animate-fair-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-animate-winter-wonderland-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じアニメイトフェア"
+  },
+  "sidem-fbfes-fan-viewing-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "sidem-fanfes-wgf-yoiyami-wacha-2026": {
+   "action": "article",
+   "angle": "THE 虎牙道「宵闇のイリュージョン」のわちゃver.とマジver.の動画を、公式がTikTokで公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "majiを統合"
+  },
+  "sidem-fanfes-wgf-yoiyami-maji-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fanfes-wgf-yoiyami-wacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ曲の別ver.動画"
+  },
+  "sidem-wgf-aishoka": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-30号で彩「愛笑華！」の3人別動画を記事化済み"
+  },
+  "sidem-315pronight-episode-587-archive": {
+   "action": "article",
+   "angle": "「315プロNight!」第587回のアーカイブ(42分01秒)が、ニコニコチャンネルで有料配信",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。出典が足りるかは校閲が判断"
+  },
+  "sidem-super-retrose-party-2026": {
+   "action": "article",
+   "angle": "西武園ゆうえんち×SideM「超!!レトローズパーティ」が本日12月1日で会期終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "seibuen-retro-partyを統合"
+  },
+  "sidem-mfes2026-ornament-acrylic-keyholder": {
+   "action": "article",
+   "angle": "Mフェス2026のオーナメント風アクリルキーホルダー(880円)とグリッターキャラバッジが本日発売",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "unconfirmed。出典が足りるかは校閲が判断"
+  },
+  "sidem-seibuen-retro-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-super-retrose-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ西武園コラボの最終日"
+  },
+  "sidem-315shop-nyao-mini-goods-latte-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315nyao-mini-goods-latte-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ缶バッジ発売"
+  },
+  "sidem-315nyao-mini-goods-latte-2026": {
+   "action": "article",
+   "angle": "315にゃお店屋さんmini ver.の缶バッジ全15種が本日315!!!SHOPで発売",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "購入制限は各柄2個まで"
+  },
+  "sidem-mfes-2026-nakamura-menbei": {
+   "action": "article",
+   "angle": "中村麺兵衛のMフェス2026コラボフード5種が本日販売開始、注文ごとにステッカー",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-2026-winter": {
+   "action": "article",
+   "angle": "「Mフェス2026 in Winter Wonderland」が本日開幕、企業・サービスごとの展開が始まり共通ブロマイドは12月25日まで",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "全体の開幕記事。個別の施策は別記事"
+  },
+  "sidem-legenders-linked-story-free-release-2026": {
+   "action": "article",
+   "angle": "Legenders連動ストーリー「ひとつひとつの輝きを重ねて」の無料公開は12月4日10時まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-2026-winter-wonderland-315shop": {
+   "action": "article",
+   "angle": "Mフェス2026×315!!!SHOPが本日10時開幕、限定グッズと抽選くじ、1,100円ごとにブロマイド、12月25日まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "m-fes-...-shopを統合"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのオリジナルラベル缶が本日から全国の専用自販機で発売、1月6日まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開始と発売の予約は同じ話題"
+  },
+  "sidem-m-fes-2026-winter-wonderland-shop": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-2026-winter-wonderland-315shop",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ315!!!SHOPの開幕"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "article",
+   "angle": "アニメイトGratte全国12店で、Mフェス2026のグラフィックラテとアイシングクッキー(全98種)が本日開始、2027年1月13日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "unconfirmed。出典が足りるかは校閲が判断"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-oyayubi-props-design",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "親指プロップスのSideMデザイン全6種(各900円)が12月18日に315!!!SHOPで店頭先行販売される",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-oyayubi-props-design",
+    "candidate_ids": [
+     "202611301234-watch-0"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "アニメイトのMフェス2026フェアが本日開始、1,100円ごとにブロマイド1枚。対象商品欄は更新され、MONTHLY THEME SONG 14 Beitなどが入れ替わった",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-4b6fb1f3c8a7",
+     "sched-2026-12-01-sidem-mfes-animate-winter-wonderland-2026-開始",
+     "202612010220-grok-92"
+    ]
+   },
+   {
+    "slug": "sidem-amamine-shu-birthday-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "天峰秀の誕生日にSideM公式が祝福、秀が鋭心先輩の撮影した動画を祖父母に見せると語るメッセージを公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "amamine-shu-birthday-2026",
+    "candidate_ids": [
+     "202612010220-grok-85"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-story-cafe-parade",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリーにC.FIRST「情熱のトラス」とS.E.M「届け！情熱のエール」が加わり、4本そろって12月10日に公開・販売",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-wsi-story-cafe-parade",
+    "candidate_ids": [
+     "202612010220-grok-88",
+     "202612010220-grok-148",
+     "202612010220-grok-151",
+     "202612010220-grok-152"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-shinjuku-ranking-2026-11-30",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "新宿ピカデリーの週末動員ランキングで「劇場版SideM FBFES 応援上映」が1位",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-shinjuku-ranking-2026-11-30",
+    "candidate_ids": [
+     "202612010220-grok-89"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-bakudanyaki-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "ばくだん焼本舗のMフェス2026コラボが本日開始、5店舗で12月27日まで、フード注文ごとにコースター",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-bakudanyaki-2026",
+    "candidate_ids": [
+     "202612010220-grok-90",
+     "sched-2026-12-01-sidem-mfes-bakudanyaki-2026-開始",
+     "sched-2026-12-01-sidem-mfes-bakudanyaki-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "sidem-fanfes-wgf-yoiyami-wacha-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "THE 虎牙道「宵闇のイリュージョン」のわちゃver.とマジver.の動画を、公式がTikTokで公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-fanfes-wgf-yoiyami-wacha-2026",
+    "candidate_ids": [
+     "202612010220-grok-95",
+     "202612010220-grok-96"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-episode-587-archive",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」第587回のアーカイブ(42分01秒)が、ニコニコチャンネルで有料配信",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "sidem-315pronight-episode-587-archive",
+    "candidate_ids": [
+     "202611291235-explore-11"
+    ]
+   },
+   {
+    "slug": "sidem-super-retrose-party-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "西武園ゆうえんち×SideM「超!!レトローズパーティ」が本日12月1日で会期終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-super-retrose-party-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-super-retrose-party-2026-終了",
+     "sched-2026-12-01-sidem-super-retrose-party-2026-終了-src1",
+     "sched-2026-12-01-sidem-super-retrose-party-2026-終了-src2",
+     "sched-2026-12-01-sidem-seibuen-retro-party-2026-千秋楽",
+     "sched-2026-12-01-sidem-seibuen-retro-party-2026-千秋楽-src1",
+     "sched-2026-12-01-sidem-seibuen-retro-party-2026-終了"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-ornament-acrylic-keyholder",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026のオーナメント風アクリルキーホルダー(880円)とグリッターキャラバッジが本日発売",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes2026-ornament-acrylic-keyholder",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes2026-ornament-acrylic-keyholder-発売",
+     "sched-2026-12-01-sidem-mfes2026-ornament-acrylic-keyholder-発売-src1"
+    ]
+   },
+   {
+    "slug": "sidem-315nyao-mini-goods-latte-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315にゃお店屋さんmini ver.の缶バッジ全15種が本日315!!!SHOPで発売",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-315nyao-mini-goods-latte-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-315nyao-mini-goods-latte-2026-発売",
+     "sched-2026-12-01-sidem-315nyao-mini-goods-latte-2026-発売-src1",
+     "sched-2026-12-01-sidem-315shop-nyao-mini-goods-latte-2026-発売",
+     "sched-2026-12-01-sidem-315shop-nyao-mini-goods-latte-2026-発売-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-nakamura-menbei",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "中村麺兵衛のMフェス2026コラボフード5種が本日販売開始、注文ごとにステッカー",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-2026-nakamura-menbei",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes-2026-nakamura-menbei-開始"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-winter",
+    "brand": "sidem",
+    "rank": "large",
+    "angle": "「Mフェス2026 in Winter Wonderland」が本日開幕、企業・サービスごとの展開が始まり共通ブロマイドは12月25日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "sidem-mfes-2026-winter",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes-2026-winter-開幕",
+     "sched-2026-12-01-sidem-mfes-2026-winter-開幕-src1"
+    ]
+   },
+   {
+    "slug": "sidem-legenders-linked-story-free-release-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Legenders連動ストーリー「ひとつひとつの輝きを重ねて」の無料公開は12月4日10時まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-legenders-linked-story-free-release-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-legenders-linked-story-free-release-2026-締切前",
+     "sched-2026-12-01-sidem-legenders-linked-story-free-release-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-winter-wonderland-315shop",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Mフェス2026×315!!!SHOPが本日10時開幕、限定グッズと抽選くじ、1,100円ごとにブロマイド、12月25日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-mfes-2026-winter-wonderland-315shop",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes-2026-winter-wonderland-315shop-開幕",
+     "sched-2026-12-01-sidem-m-fes-2026-winter-wonderland-shop-開幕"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Mフェスのオリジナルラベル缶が本日から全国の専用自販機で発売、1月6日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes-label-cans-2026-開始",
+     "sched-2026-12-01-sidem-mfes-label-cans-2026-発売"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-gratte",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトGratte全国12店で、Mフェス2026のグラフィックラテとアイシングクッキー(全98種)が本日開始、2027年1月13日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes2026-gratte",
+    "candidate_ids": [
+     "sched-2026-12-01-sidem-mfes2026-gratte-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-dramatic-stars-itsunui-2026",
+    "reason": "既報",
+    "note": "11-29号の記事と同内容で新事実なし"
+   },
+   {
+    "dedup_key": "sidem-monthly-theme-song-13-jupiter-2026",
+    "reason": "既報",
+    "note": "11-25号で発売記事済み、新事実なし"
+   },
+   {
+    "dedup_key": "sidem-315pronight-public-recording-2026",
+    "reason": "既報",
+    "note": "出典の変化は在庫・表示の差のみ。CD発売は12月2日で今日のトリガーなし"
+   },
+   {
+    "dedup_key": "sidem-315mode-vol2-spring-2026",
+    "reason": "既報",
+    "note": "11-24号に受注開始の記事あり。締切12月6日は3日以内でない"
+   },
+   {
+    "dedup_key": "sidem-fbfes-fan-viewing-2026-11",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "sidem-wgf-aishoka",
+    "reason": "既報",
+    "note": "11-30号で彩「愛笑華！」の3人別動画を記事化済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

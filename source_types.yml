@@ -135,6 +135,7 @@ discovery_only_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - twitter-trends.snaplytics.io # 合議で追加: Xの日本トレンドを集計して再掲する媒体。独自取材の形跡なし
   - tohakusha.com         # 合議で追加: BNEIのプレスリリースを複写。自社取材や独自発表の形跡なし
   - acgch.com             # 合議で追加: 公式発表を要約して伝えるニュースサイト。自社取材の形跡なし
   - anihk.com             # 合議で追加: 公式発表の全曲順を言い換えた記事で、署名は編集部のみ。運営は香港の情報サイト
@@ -291,6 +292,8 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - nakamura-menbei.com   # 合議で追加: コラボ先の店舗運営会社が自社サイトでコラボ開催を告知
+  - diamondvalley.withgoogle.com # 合議で追加: Google Play の販売キャンペーン。一般の販売サービスとして販売元側に当
   - minatomirai21.com     # 合議で追加: 運営は地区の社団法人(会員は地権者・施設)。ちびぐるみツリー催しの主催発表を掲載
   - cheering-ad.jeki.co.jp # 合議で追加: 応援広告の掲出を取り次ぐ事務局の自社サイトで、広告まとめを発信
   - cosmoworld.jp         # 合議で追加: 会場の公式サイトで、コスモクロック21の作品コラボ演出を告知
@@ -732,6 +735,14 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - shinpicca           # 合議で追加: 個人アカウントによる劇場版SideMの週末動員ランキングの紹介
+    - sakiikaP            # 合議で追加: 個人アカウントによるツアマス全国大会出場の体験記
+    - sakaosandesuyo      # 合議で追加: 個人アカウントによるJuice=Juice×ミリオンライブの想像セットリスト
+    - khtn2               # 合議で追加: 個人アカウントによる学マス晴れ着衣装のコスプレ投稿
+    - OT_arisuP           # 合議で追加: 個人アカウントによるコトブキヤのアイマス展示への注目
+    - Makoto_Cheer001     # 合議で追加: 個人アカウントによる菊地真の応援広告掲出の報告
+    - False_Lucario       # 合議で追加: 個人による15周年会場付近の手作り装飾などのファン活動
+    - 4b7cb6____          # 合議で追加: 個人アカウントによる劇場版SideMの鑑賞・応援上映の感想
     - st_today            # 合議で追加: 15周年PARTY終演後のファン同士の祝福の投稿
     - rafale_72           # 合議で追加: 個人によるアイマスキャラソートでの推し作成の投稿
     - mamerne             # 合議で追加: 個人によるシャニマス・ノクチル題材のYouTube反応集の共有
@@ -1206,6 +1217,9 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - kurogoma_cyan       # 合議で追加: ミリシタのコラボイラストを制作した側の一次発信(推定)
+    - fice_ltd            # 合議で追加: 学マスサイクルジャージの再受注告知。商品を作る会社の発信と推定
+    - DartsNow_JP         # 合議で追加: 学マス×ROUND1ダーツコラボ商品の販売元の発信
     - otakumode_jp        # 合議で追加: 多作品を扱う販売サービスによる予約締切の告知
     - VVwapo              # 合議で追加: コラボ商品の完売告知は販売側の一次発信
     - namco_nagoyaeki     # 合議で追加: namco名古屋駅前店(ゲームセンター)の催し告知で、販売・会場側の一次発信
@@ -1364,6 +1378,10 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  t.co/z2BGKWp7OJ: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874539879784768/photo/1
+  t.co/uA3oFYzjxf: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126873791900831903/photo/1
+  t.co/ahwv78sQjK: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874036546187367/photo/1
+  t.co/92qx1lGtIu: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874288393433324/photo/1
   ch.nicovideo.jp/asami-niconicossg: 当事者       # 合議で追加: ファミ通制作の一般番組。相手の準公式は誤り、アイマス作品の配信元ではない
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FUMlpUNVk0VEZTVjVHRU9OVUhLNVlUOTBaSi4u: 当事者 # 合議で追加: リンク元なし。本文の「当社」「本イベント窓口」が主催側の一次発信。窓口は同社FA
   booth.pm/ja/items/9197830: 公式               # 機械で追加: ショップ va-liv.booth.pm
@@ -1436,6 +1454,10 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  www.tiktok.com/@sidem_315production/video/7713805731622948117?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127290278851588283(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強わちゃv
+  www.tiktok.com/@sidem_315production/video/7713805198078119189?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127255046890938836(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強マジve
+  www.lantis.jp/imas/release_LACA-25291.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2127311675691085984(公式)。リンク元はCD発売告知で、リンク先は同じ品番LACA-25291の発売情報ページ
+  youtube.com/watch?v=aIqHGpGlFxU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2126647296657912060(公式)。同じ初星学園放送部のレコーディング裏話の切り抜き。告知と同じ企画の動画
   youtube.com/watch?v=x6gyI2Cul-o: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/ANXIN_Ds/status/2095889633007861788(ファン)。告知題名にトイボ視聴あり、本文の例がこの公式動画そのもの
   www.tiktok.com/@sidem_315production/video/7712769447328533781?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126949291637850529(公式)。本文先頭の動画が清澄九郎ver.で、告知のTikTok動画と一致
   music.youtube.com/playlist?list=PLRARElcQ842s: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2127027388076917167(公式)。DAY2歌唱曲のYouTube Musicプレイリスト。告知と同じもの

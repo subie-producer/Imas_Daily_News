@@ -774,5 +774,142 @@
   "event_date": "2026-11-13",
   "deadline": "2026-12-09",
   "src_candidate_id": "202611270225-explore-1"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "みんなでダンス・ダンス・ダンス！ガシャ開催",
+  "url": "https://x.com/imasml_theater/status/2127282477488357723",
+  "source_type": "公式",
+  "facts": [
+   "『みんなでダンス・ダンス・ダンス！ガシャ』を開催",
+   "限定: SSR高坂海美(CV上田麗奈)、SSR真壁瑞希(CV阿部里果)、SR菊地真(CV平田宏美)",
+   "新規追加: 衣装つきSR篠宮可憐(CV近藤唯)",
+   "各カード出現率UP中",
+   "エンゲージメント: 高",
+   "言及アイドル: 高坂海美、真壁瑞希、菊地真、篠宮可憐"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612010220-grok-56"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src1",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "みんなでダンス・ダンス・ダンス！ガシャ獲得特典",
+  "url": "https://x.com/imasml_theater/status/2127282729243095297",
+  "source_type": "公式",
+  "facts": [
+   "毎回引く度に「キラメキのしずく」を獲得",
+   "ピックアップ中のSSRカードを獲得すると該当アイドルのスタイルドロップを100個獲得",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612010220-grok-55",
+  "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "src_dedup_key": "million-dance-dance-dance-gacha-bonuses-2026"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src2",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "ミリシタに可憐のカードを追加、付属アイテムを告知",
+  "url": "https://x.com/imasml_theater/status/2127283484016152772",
+  "source_type": "公式",
+  "facts": [
+   "今回追加される可憐のカードには『モンスター！デビル』が付属する。",
+   "エンゲージメント: 中",
+   "言及アイドル: 篠宮可憐"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612010220-grok-65",
+  "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "src_dedup_key": "million-karen-monster-devil-card-2026"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src3",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "ミリシタに瑞希のカードと新衣装を追加",
+  "url": "https://x.com/imasml_theater/status/2127283232148451766",
+  "source_type": "公式",
+  "facts": [
+   "今回追加される瑞希のカードには新衣装『サイエンス・イコライザー』が付属する。",
+   "エンゲージメント: 中",
+   "言及アイドル: 真壁瑞希、高坂海美"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612010220-grok-66",
+  "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "src_dedup_key": "million-mizuki-science-equalizer-2026"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src4",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "ミリシタに海美のカードと新衣装を追加",
+  "url": "https://x.com/imasml_theater/status/2127282980729377014",
+  "source_type": "公式",
+  "facts": [
+   "今回追加される海美のカードには新衣装『ハイファイ・フィクション』が付属する。",
+   "エンゲージメント: 中",
+   "言及アイドル: 高坂海美、真壁瑞希"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612010220-grok-67",
+  "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "src_dedup_key": "million-umi-hi-fi-fiction-2026"
+ },
+ {
+  "id": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src5",
+  "dedup_key": "million-dance-dance-dance-gacha-2026",
+  "brand": "million",
+  "subject": "みんなでダンス・ダンス・ダンス！ガシャ 終了(14:59)",
+  "kind": "終了",
+  "note": "14時59分まで限定カードのガシャを引ける最終日",
+  "reserved_on": "2026-12-01",
+  "occurs_on": "2026-12-09",
+  "title": "アイドルマスター ポータル「【ミリシタ】期間限定イベント「プラチナスタートレジャー～ダンス・ダンス・ダンス～」を開催中！」(2026-11-30)",
+  "url": "https://idolmaster-official.jp/news/01_20453.html",
+  "source_type": "公式",
+  "facts": [
+   "「みんなでダンス・ダンス・ダンス！ガシャ」の開催期間は開催中～2026年12月9日14時59分。告知では2026年11月30日15時から開催と案内している。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612010220-grok-56",
+  "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+  "src_dedup_key": "million-dance-dance-dance-gacha-2026"
  }
 ]

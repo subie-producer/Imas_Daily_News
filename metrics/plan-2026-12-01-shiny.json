@@ -1,0 +1,412 @@
+{
+ "decisions": {
+  "shanison-jinrai-tekka-3dmv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-30号で『迅雷鉄火』3DMV追加を記事化済み。新事実なし"
+  },
+  "shanison-halo-around-04-hokakust-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-halo-04-pickup-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予告が開催に進んだ同じガシャ"
+  },
+  "shanison-fumage-macabre-adiacopa-rerun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-rerun-pickup-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予告が開催に進んだ同じ復刻ガシャ"
+  },
+  "shiny-song-haruki-traveling-clockwork-girl-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は残り時間・購入ボタンなど表示の差で、読者に関わる変更なし"
+  },
+  "shiny-song-thunderbolt-3dmv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11-30号で記事化済みの3DMV追加"
+  },
+  "shiny-halo-around-04-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-halo-04-pickup-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ円環#04ガシャの予告"
+  },
+  "shiny-fumage-rerun-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-rerun-pickup-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じFumage復刻ガシャの予告"
+  },
+  "shiny-noctchill-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の締切"
+  },
+  "shiny-orchestra-radiant-chord-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-concert-2027-radiant-chord",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じゲーム先行の締切"
+  },
+  "shiny-fumage-login-pass-2026": {
+   "action": "roundup",
+   "angle": "開催中・販売中の施策をまとめた定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-carrier-payment-campaign-2026": {
+   "action": "roundup",
+   "angle": "開催中のキャリア決済キャンペーン(1月12日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-rerun-pickup-gasha-2026": {
+   "action": "article",
+   "angle": "Fumageの浅倉透・幽谷霧子の限定★3復刻ピックアップガシャが開始し、ステップアップガシャとログインでの復刻チケットも用意される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予告・ステップアップを統合"
+  },
+  "shiny-costume-gasha-2023-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中の復刻2023コスチュームガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-season-38-pass-2026": {
+   "action": "roundup",
+   "angle": "販売中のシーズン38シーズンパス(12月28日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-photo-frame-2026": {
+   "action": "roundup",
+   "angle": "Fumageの新フォトフレームとフレームパックの販売",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-jewel-sale-2026": {
+   "action": "roundup",
+   "angle": "Fumage復刻記念の1回限定ジュエルセール(12月31日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-stepup-rerun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-rerun-pickup-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ復刻ガシャのステップアップ"
+  },
+  "shiny-thunderous-exodus-jewel-sale-2026": {
+   "action": "roundup",
+   "angle": "サンダラスエクソダス記念のASOBI STORE限定ジュエルセール第2弾(12月21日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-halo-04-stepup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-halo-04-pickup-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ円環#04のステップアップ"
+  },
+  "shiny-halo-04-pickup-2026": {
+   "action": "article",
+   "angle": "「円環 -Halo around-」#04 放クラ×ストレイライトのピックアップガシャが開始し、4人の限定★3とステップアップ報酬が判明",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は予告のみ。開催開始とラインナップが新事実"
+  },
+  "shiny-kyokunetsukumei-overdrive-2026": {
+   "action": "article",
+   "angle": "放クラ×ストレイライトの新曲イベント「極熱狂鳴 - Overdrive -」が開催され、報酬は園田智代子のSSRサポート",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は近日開催予定のみ。開催開始が新事実"
+  },
+  "shiny-kita-hara-allure-photo-book-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優個人のアイマス外の活動(写真集)"
+  },
+  "shiny-noctchill-asobi-general-2027": {
+   "action": "article",
+   "angle": "ノクチル単独ライブ(ゼビオアリーナ仙台)のアソビストア一般会員先行・ティーン割は本日23時59分が申込締切",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の4主題を統合"
+  },
+  "shiny-noctchill-live-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の締切"
+  },
+  "shiny-orchestra-concert-2027-radiant-chord": {
+   "action": "article",
+   "angle": "シャニマス「Radiant Chord」(3月22日・パシフィコ横浜)のゲーム先行は本日23時59分締切、ゲーム内お知らせから申込",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "noctchill-sendai-live-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-fumage-rerun-pickup-gasha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Fumageの浅倉透・幽谷霧子の限定★3復刻ピックアップガシャが開始し、ステップアップガシャとログインでの復刻チケットも用意される",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-fumage-rerun-pickup-gasha-2026",
+    "candidate_ids": [
+     "202612010220-grok-72",
+     "202611300734-explore-11",
+     "202611301836-explore-27",
+     "202612010220-grok-77"
+    ]
+   },
+   {
+    "slug": "shiny-halo-04-pickup-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「円環 -Halo around-」#04 放クラ×ストレイライトのピックアップガシャが開始し、4人の限定★3とステップアップ報酬が判明",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-halo-04-pickup-2026",
+    "candidate_ids": [
+     "202612010220-grok-80",
+     "202611300734-explore-10",
+     "202611301836-explore-26",
+     "202612010220-grok-79"
+    ]
+   },
+   {
+    "slug": "shiny-kyokunetsukumei-overdrive-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "放クラ×ストレイライトの新曲イベント「極熱狂鳴 - Overdrive -」が開催され、報酬は園田智代子のSSRサポート",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-kyokunetsukumei-overdrive-2026",
+    "candidate_ids": [
+     "202612010220-grok-81"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-asobi-general-2027",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "ノクチル単独ライブ(ゼビオアリーナ仙台)のアソビストア一般会員先行・ティーン割は本日23時59分が申込締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-noctchill-asobi-general-2027",
+    "candidate_ids": [
+     "sched-2026-12-01-shiny-noctchill-asobi-general-2027-締切",
+     "sched-2026-12-01-shiny-noctchill-asobi-general-2027-締切-src1",
+     "sched-2026-12-01-shiny-noctchill-asobi-general-2027-締切-src2",
+     "202612010220-grok-68",
+     "202612010220-grok-144",
+     "202612010220-grok-146",
+     "sched-2026-12-01-shiny-noctchill-ticket-2027-締切",
+     "sched-2026-12-01-shiny-noctchill-live-2027-締切",
+     "sched-2026-12-01-shiny-noctchill-live-2027-締切-src1",
+     "sched-2026-12-01-noctchill-sendai-live-2027-締切"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-concert-2027-radiant-chord",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニマス「Radiant Chord」(3月22日・パシフィコ横浜)のゲーム先行は本日23時59分締切、ゲーム内お知らせから申込",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-orchestra-concert-2027-radiant-chord",
+    "candidate_ids": [
+     "sched-2026-12-01-shiny-orchestra-concert-2027-radiant-chord-締切",
+     "sched-2026-12-01-shiny-orchestra-concert-2027-radiant-chord-締切-src1",
+     "202612010220-grok-69",
+     "202612010220-grok-145"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中・販売中の施策をまとめた定常運営まとめ",
+    "lead_score": 0,
+    "dedup_key": "shiny-fumage-login-pass-2026",
+    "candidate_ids": [
+     "202612010220-grok-70",
+     "202612010220-grok-71",
+     "202612010220-grok-73",
+     "202612010220-grok-74",
+     "202612010220-grok-75",
+     "202612010220-grok-76",
+     "202612010220-grok-78"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shanison-jinrai-tekka-3dmv-2026",
+    "reason": "既報",
+    "note": "11-30号で『迅雷鉄火』3DMV追加を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-song-haruki-traveling-clockwork-girl-2026",
+    "reason": "既報",
+    "note": "出典の変更は残り時間・購入ボタンなど表示の差で、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "shiny-song-thunderbolt-3dmv-2026",
+    "reason": "既報",
+    "note": "11-30号で記事化済みの3DMV追加"
+   },
+   {
+    "dedup_key": "shiny-kita-hara-allure-photo-book-2027",
+    "reason": "個人の話題",
+    "note": "声優個人のアイマス外の活動(写真集)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

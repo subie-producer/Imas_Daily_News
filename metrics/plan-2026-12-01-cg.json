@@ -1,0 +1,458 @@
+{
+ "decisions": {
+  "cg-next-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "総選挙結果・上位5名xR・ソロアルバムは11/30号に掲載済み"
+  },
+  "cinderella-master-artist-cover-request-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30号に掲載済み。締切12/15は3日以内でない"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "Apple of my アイ現地チケットのアソビストア一般会員二次先行が11/30に開始、受付は12月13日23:59まで、当落は12月26日",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "料金・席種・枚数制限・新曲2曲・ノベル連載・後援の追加も含める"
+  },
+  "cg-sousenkyo-2026-chibiguru-pouch": {
+   "action": "article",
+   "angle": "総選挙上位15名のちびぐるみ＆ポーチセットは受注が2027年2月28日23時まで、お届けは2027年7月予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にない受注期限・お届け時期・特典の条件が新事実"
+  },
+  "cg-15th-party-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アーカイブ18時開始・券種は11/30号に掲載済み"
+  },
+  "sweet-soar-anniversary-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更は表示のみ(NEW/INFORMATION更新表示)で読者に関わる変更なし"
+  },
+  "cg-apple-of-my-ai-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更は表示のみ。二次先行は別主題で記事化"
+  },
+  "cinderella-musical-third-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29号に開催日・会場・キャスト掲載済み"
+  },
+  "cinderella-girls-15th-party-trends-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "Xトレンド順位の記録で新事実なし"
+  },
+  "cinderella-15th-watchparty-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5・6の同時視聴会は11/29号に掲載済み。当日トリガーは3日以内でない"
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15周年記念グッズ受注(12/20まで)は11/28号に掲載済み"
+  },
+  "cinderella-portal-new-casual-visual-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "新私服公開は11/29号に掲載済み"
+  },
+  "cinderella-15th-party-concluded-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "公演終了の知らせのみで新事実なし"
+  },
+  "cg-15th-anniversary-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "DAY2は終了済み。セットリスト・配信券は既報"
+  },
+  "cinderella-15th-party-day2-archive-fast-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "正式版アーカイブは11/30号に掲載済み"
+  },
+  "cg-election-chibigumi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-sousenkyo-2026-chibiguru-pouch",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じちびぐるみ商品"
+  },
+  "cinderella-dualism-tune-livestream-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-dualism-tune-season01-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細発表生配信は2027年3月"
+  },
+  "cinderella-dualism-tune-portal-mission": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-dualism-tune-season01-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ポータル新ミッション予告"
+  },
+  "cinderella-dualism-tune-10-units-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-dualism-tune-season01-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "全10ユニット10曲、リーダーは総選挙上位5名ほか"
+  },
+  "cinderella-dualism-tune-season01-2027": {
+   "action": "article",
+   "angle": "新楽曲プロジェクトSeason:01「デュアリズム・チューン」が2027年3月に始動、全10ユニット10曲を制作し、詳細発表生配信も3月に決定",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "リーダーは総選挙2026上位5名ほか、ポータル新ミッションも予告"
+  },
+  "cinderella-15th-party-fan-handmade-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿のみ。ファン面は general 面の担当"
+  },
+  "fan-kotobukiya-akihabara-display-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "cinderella-girls-15th-anniversary-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15周年当日の祝福投稿で終了済み。思い出投稿キャンペーンは別主題"
+  },
+  "cinderella-15th-anniversary-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "先行申込は終了済みで多数の既報あり"
+  },
+  "cg-15th-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "一般先着販売は終了済みで既報"
+  },
+  "cinderella-sega-lucky-kuji-vol1-cute": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "続報予約は不採用: 販売は12/29まで延長済み(11/26号)で12/4は終了日でない"
+  },
+  "cg-15th-anniv-memory-campaign-2026": {
+   "action": "article",
+   "angle": "#祝シンデレラガールズ15周年 思い出投稿キャンペーンの応募締切まであと3日、12月4日23:59までXで応募できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。フォンタブ＆ストラップセット15名"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "Apple of my アイ現地チケットのアソビストア一般会員二次先行が11/30に開始、受付は12月13日23:59まで、当落は12月26日",
+    "purpose": "新情報",
+    "lead_score": 35,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "202611301234-watch-1",
+     "202612010220-grok-130",
+     "202612010220-grok-134",
+     "202612010220-grok-159"
+    ]
+   },
+   {
+    "slug": "cg-sousenkyo-2026-chibiguru-pouch",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "総選挙上位15名のちびぐるみ＆ポーチセットは受注が2027年2月28日23時まで、お届けは2027年7月予定",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-sousenkyo-2026-chibiguru-pouch",
+    "candidate_ids": [
+     "202611301234-watch-5",
+     "202612010220-grok-35"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-dualism-tune-season01-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "新楽曲プロジェクトSeason:01「デュアリズム・チューン」が2027年3月に始動、全10ユニット10曲を制作し、詳細発表生配信も3月に決定",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "cinderella-dualism-tune-season01-2027",
+    "candidate_ids": [
+     "202612010220-grok-40",
+     "202612010220-grok-37",
+     "202612010220-grok-38",
+     "202612010220-grok-39"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniv-memory-campaign-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "#祝シンデレラガールズ15周年 思い出投稿キャンペーンの応募締切まであと3日、12月4日23:59までXで応募できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "cg-15th-anniv-memory-campaign-2026",
+    "candidate_ids": [
+     "sched-2026-12-01-cg-15th-anniv-memory-campaign-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-next-live-2027",
+    "reason": "既報",
+    "note": "総選挙結果・上位5名xR・ソロアルバムは11/30号に掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-master-artist-cover-request-2026",
+    "reason": "既報",
+    "note": "11/30号に掲載済み。締切12/15は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-party-archive-2026",
+    "reason": "既報",
+    "note": "アーカイブ18時開始・券種は11/30号に掲載済み"
+   },
+   {
+    "dedup_key": "sweet-soar-anniversary-2026",
+    "reason": "その他",
+    "note": "出典の変更は表示のみ(NEW/INFORMATION更新表示)で読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-2027",
+    "reason": "その他",
+    "note": "出典の変更は表示のみ。二次先行は別主題で記事化"
+   },
+   {
+    "dedup_key": "cinderella-musical-third-2027",
+    "reason": "既報",
+    "note": "11/29号に開催日・会場・キャスト掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-girls-15th-party-trends-2026",
+    "reason": "その他",
+    "note": "Xトレンド順位の記録で新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-15th-watchparty-2026",
+    "reason": "既報",
+    "note": "12/5・6の同時視聴会は11/29号に掲載済み。当日トリガーは3日以内でない"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "15周年記念グッズ受注(12/20まで)は11/28号に掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-portal-new-casual-visual-2026",
+    "reason": "既報",
+    "note": "新私服公開は11/29号に掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-15th-party-concluded-2026",
+    "reason": "既報",
+    "note": "公演終了の知らせのみで新事実なし"
+   },
+   {
+    "dedup_key": "cg-15th-anniversary-party-2026",
+    "reason": "既報",
+    "note": "DAY2は終了済み。セットリスト・配信券は既報"
+   },
+   {
+    "dedup_key": "cinderella-15th-party-day2-archive-fast-2026",
+    "reason": "既報",
+    "note": "正式版アーカイブは11/30号に掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-15th-party-fan-handmade-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿のみ。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "fan-kotobukiya-akihabara-display-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "cinderella-girls-15th-anniversary-2026",
+    "reason": "既報",
+    "note": "15周年当日の祝福投稿で終了済み。思い出投稿キャンペーンは別主題"
+   },
+   {
+    "dedup_key": "cinderella-15th-anniversary-party-2026",
+    "reason": "既報",
+    "note": "先行申込は終了済みで多数の既報あり"
+   },
+   {
+    "dedup_key": "cg-15th-party-2026",
+    "reason": "既報",
+    "note": "一般先着販売は終了済みで既報"
+   },
+   {
+    "dedup_key": "cinderella-sega-lucky-kuji-vol1-cute",
+    "reason": "既報",
+    "note": "続報予約は不採用: 販売は12/29まで延長済み(11/26号)で12/4は終了日でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

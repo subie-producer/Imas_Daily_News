@@ -89,6 +89,7 @@
   brand: million
   subject: ミリシタ「X-STREAM THEATER」VOL.2以降の更新
   watch: VOL.1パスは9/1開始・数か月に1回の更新予定と告知済み。次回更新時期(判明次第 triggers へ)
+  removed_on: '2026-12-01'
 - dedup_key: million-chibigurumi-spade-of-q-2026
   brand: million
   subject: ミリオン「スペードのQ」ちびぐるみ(BANDAI SPIRITS)
@@ -510,8 +511,15 @@
   subject: シャニソン Fumage(透・霧子)限定★3復刻ピックアップガシャ
   watch: 「近日開催予定」とされた復刻ガシャの開催日・期間(判明次第 triggers へ)
   added_on: '2026-11-30'
+  removed_on: '2026-12-01'
 - dedup_key: shanison-halo-around-04-hokakust-2026
   brand: shiny
   subject: シャニソン「円環 -Halo around-」#04 放クラ×ストレイライト
   watch: 「近日開催予定」とされたガシャの開催日・期間(判明次第 triggers へ)
   added_on: '2026-11-30'
+  removed_on: '2026-12-01'
+- dedup_key: cinderella-dualism-tune-season01-2027
+  brand: cg
+  subject: シンデレラガールズ「デュアリズム・チューン」詳細発表生配信
+  watch: 2027年3月の生配信の正式な日時、ユニット構成・リーダーなど詳細(続報とされた。判明次第 triggers へ)
+  added_on: '2026-12-01'

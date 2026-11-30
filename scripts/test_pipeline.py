@@ -23511,6 +23511,9 @@ def test_x_post_original(tmp: Path):
     sp = [pipelib.link_key(u) for u in ("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20", "https://twitter.com/i/spaces/1VNlMMzYyvmmQO",
                                         "https://x.com/i/spaces/1VNlMMzYyvmmQO/other", "https://x.com/i/spaces/")]
     check(sp == ["x.com/i/spaces/1VNlMMzYyvmmQO"] * 2 + [None, None], f"スペースのリンク先のキー: {sp}")
+    # ID の末尾・大文字小文字だけ違うスペースは別のリンク先(Sol 監査 r6 later)
+    sp2 = {pipelib.link_key(f"https://x.com/i/spaces/{i}") for i in ("1VNlMMzYyvmmQO", "1VNlMMzYyvmmQP", "1vnlmmzyyvmmqo")}
+    check(len(sp2) == 3 and None not in sp2, f"別のスペースを同じキーにした: {sp2}")
     import classify_sources as cs_
     unit = cs_.platform_unit("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20")
     check(unit[0] == "skip" and "告知した投稿" in unit[1], f"スペースの判定の単位: {unit}")

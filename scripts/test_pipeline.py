@@ -23491,13 +23491,19 @@ def test_x_post_original(tmp: Path):
     import classify_sources as cs_
     unit = cs_.platform_unit("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20")
     check(unit[0] == "skip" and "告知した投稿" in unit[1], f"スペースの判定の単位: {unit}")
+    # facts に索引の読めない書き方(読点が続く)でだけある先は、足して索引に載せる。索引の読めない URL(末尾 `!`)は足さない(Sol 監査 r2)
+    space = "https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20"
+    cand = {"url": "https://x.com/valiv_official/status/2126308461411795066", "facts": [f"スペース {space}、配信告知"]}
+    collect.add_post_links(cand, [space, "https://example.com/event!"])
+    check(cand["facts"] == [f"スペース {space}、配信告知", f"リンク: {space}"],
+          f"索引の読めない書き方でだけある先を補わない・読めない URL を足した: {cand['facts']}")
     # 収集が足した「リンク: <URL>」を、種別の判定がリンク元として見つける
     root = tmp / "xlinks"
     (root / "candidates").mkdir(parents=True)
     (root / "stock" / "scheduled").mkdir(parents=True)
     post = "https://x.com/valiv_official/status/2126308461411795066"
     (root / "candidates" / "2026-11-29.json").write_text(json.dumps([
-        {"url": post, "title": "スペースの告知", "facts": ["告知", "リンク: https://x.com/i/spaces/1VNlMMzYyvmmQO?s=20",
+        {"url": post, "title": "スペースの告知", "facts": cand["facts"] + [
                                                       "リンク: https://music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0"]}],
         ensure_ascii=False), encoding="utf-8")
     saved_root = cs_.ROOT

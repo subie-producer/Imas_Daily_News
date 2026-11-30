@@ -51,7 +51,7 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
                      extract_json_array, git, notify, notify_crash, now_jst, prompt_part, render_prompt,
                      X_ANON_POST, x_post_author, x_post_hidden, x_status_time, align_x_published_date, x_post, x_status_id,
                      CLI_BLOCKED, CLI_BLOCKED_EXIT, CLI_STOPPED, CliBlocked, cli_blocked_reason, cli_check, grok_session_reasons,
-                     scratch_dir, link_key, polite_urlopen)
+                     scratch_dir, link_key, polite_urlopen, word_urls)
 from storylink import url_key
 import page_archive
 # モデル・道具のセッションの起動と回収(自前のプロセスグループ。時間切れ・中断では子孫まで止める)
@@ -2596,13 +2596,15 @@ def add_post_links(c: dict, links: list[str]) -> None:
     """投稿の原文(fxtwitter)が張っているリンクのうち、facts にまだ無い先を「リンク: <URL>」として facts に足す。
     Grok の facts のリンクは t.co のままや抜けがあり、出典の種別の判定(classify_sources.link_index)がリンク元を
     見つけられなかった(2026-11-29: 公式の投稿が張った YouTube Music の再生リスト・X のスペースが未確認のまま載った)。
-    同じ先かは link_key で見る(キーにならない URL は足さない)。投稿そのものへのリンクは足さない。"""
+    同じ先かは link_key で見る(キーにならない URL は足さない)。投稿そのものへのリンクは足さない。
+    facts の URL は索引と同じ規則(word_urls)で読む: 索引が読めない書き方で facts にあるだけの先は「既にある」と見ず、足す
+    (Sol 監査 r2 must_fix)。足した行を索引が同じ URL として読めないもの(末尾が `!` など)は足さない(誰も読まない行を増やさない)。"""
     facts = c.setdefault("facts", [])
-    have = {link_key(u) for f in facts for u in re.findall(r"https?://[^\s。、）」』】]+", str(f))}
+    have = {link_key(u) for f in facts for u in word_urls(str(f))}
     have |= {link_key(c.get("url") or "")}
     for u in links:
         k = link_key(u)
-        if k and k not in have:
+        if k and k not in have and word_urls(f"リンク: {u}") == [u]:
             facts.append(f"リンク: {u}")
             have.add(k)
 

@@ -23463,13 +23463,27 @@ def test_x_post_original(tmp: Path):
                                   "facts": [f"お便り: {contact}"], "quote": "募集は金曜午前まで", "_via": "grok"}])
         collect.verify(dup)
         check(not any(f.startswith("リンク:") for f in dup[0]["facts"]), f"facts にある先を二重に足した: {dup[0]['facts']}")
+        # 追跡の印だけ違う別表記も同じ先。裏取りをやり直しても facts は増えない(Sol 監査 later)
+        alt = collect.normalize([{"url": f"https://x.com/gkmas_official/status/{now_id[:-3]}127",
+                                  "facts": [f"お便り: {contact}?utm_source=x"], "quote": "募集は金曜午前まで", "_via": "grok"}])
+        collect.verify(alt)
+        once = list(alt[0]["facts"])
+        collect.verify(alt)
+        collect.verify(good_again := collect.normalize([dict(good)]))
+        check(once == [f"お便り: {contact}?utm_source=x"] and alt[0]["facts"] == once
+              and good_again[0]["facts"].count(f"リンク: {contact}") == 1,
+              f"別表記の同じ先を足した・やり直しで facts が増えた: {alt[0]['facts']} {good_again[0]['facts']}")
     finally:
         collect.x_post, collect.keep_page, collect.x_post_author = saved_c
 
-    # 原文のリンクの抜き出し: 本文と、リンクのカード。文の閉じ括弧・句点は外し、URL の中の対の括弧は残す。引用している投稿の中は入れない
-    links = pipelib.x_post_links({"text": "a https://e.com/x(1)) b https://f.com/y。 https://e.com/x(1)", "twitter_card": {"url": "https://g.com/"},
-                                  "quote": {"text": "https://h.com/"}})
-    check(links == ["https://e.com/x(1)", "https://f.com/y", "https://g.com/"], f"原文のリンクの抜き出し: {links}")
+    # 原文のリンクの抜き出し: 本文と、リンクのカード。和文の句点・閉じ括弧の前で終わる URL と対の括弧の URL は入れ、範囲が曖昧な URL は
+    # 削らずに入れない(張られていない `/event` を作らない。Sol 監査 must_fix)。カードの URL は削らない。引用している投稿の中は入れない
+    links = pipelib.x_post_links({"text": "a https://e.com/x(1) b https://f.com/y。 https://e.com/x(1) https://example.com/event'B "
+                                          "https://example.com/event、B https://example.com/event)",
+                                  "twitter_card": {"url": "https://example.com/event!"}, "quote": {"text": "https://h.com/"}})
+    check(links == ["https://e.com/x(1)", "https://f.com/y", "https://example.com/event'B", "https://example.com/event!"],
+          f"原文のリンクの抜き出し: {links}")
+    check(pipelib.link_key("https://example.com/event") not in [pipelib.link_key(u) for u in links], "張られていない先のキーを作った")
     # X のスペースは ID までが1つのリンク先(`/peek`・クエリの違いは同じ先)。リンク元が無ければ、告知した投稿を出典にするよう言う
     sp = [pipelib.link_key(u) for u in ("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20", "https://twitter.com/i/spaces/1VNlMMzYyvmmQO",
                                         "https://x.com/i/spaces/1VNlMMzYyvmmQO/other", "https://x.com/i/spaces/")]

@@ -31,7 +31,8 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pipelib import (ENV, ROOT, COLLECT_MODEL, EXPLORE_MODEL, ID_CASE_HOSTS, QUERY_DOC_PAGES, SHORTENERS, classify_source,
+from pipelib import word_urls
+from pipelib import (ENV, ROOT,COLLECT_MODEL, EXPLORE_MODEL, ID_CASE_HOSTS, QUERY_DOC_PAGES, SHORTENERS, classify_source,
                      source_type_table, write_source_table, prompt_part, render_prompt, query_doc_key, path_type_norm,
                      edition_date, extract_json_array, html_to_text, notify, render_failure, set_quiet,
                      X_ANON_POST, x_post_author, CLI_BLOCKED_EXIT, CliBlocked, cli_check, link_key, src_rank,
@@ -338,34 +339,7 @@ def is_document(key: str) -> bool:
     return key.split("/")[0] in DOC_HOSTS + ("forms.gle",) + tuple(QUERY_DOC_PAGES)
 
 
-URL_START_OK = "（「『【(:："     # URL の直前に来てよい ASCII 以外の区切り・開き括弧・コロン(空白・文の始まり・和文の文字のほか)
-
-
-def fact_urls(text: str) -> list[str]:
-    """facts の文から切り出した URL。空白で区切った語ごとに見て、URL の範囲が曖昧なものは入れない(削って・途中から切り出して
-    別の URL を作らない。監査指摘 2026-10-21: `/event(1)` から `/event`、`/event'B`・`/event（B）`・`/event、B` から `/event`、
-    `…'https://other…` から後半を作り、張られていない先を公式にした)。
-    入れるのは: 語の中の最初の `http(s)://` の直前が語の始まり・和文の文字・開き括弧・コロンで、そこから語の終わりまでが URL の文字
-    だけのもの、または URL の後ろが和文の閉じ括弧・句読点だけのもの。末尾が句読点とも読める・括弧の対が合わないものは入れない。"""
-    out = []
-    for word in text.split():
-        # 語の中の `://` は1つだけ(別の URL の中から切り出さない。`ftp://…:https://…`・`HTTPS://…:https://…` を入れない)
-        if word.count("://") != 1:
-            continue
-        m = re.search(r"https?://", word)
-        i = m.start() if m else -1
-        # 前置きは全部が和文(かな・漢字・全角)か開き括弧・コロン(`blob:`・`data:…,`・`//…/:` など別の URL に包まれたものを入れない)
-        if i < 0 or not all(ch in URL_START_OK or re.match(r"[぀-ヿ㐀-鿿！-｠]", ch) for ch in word[:i]):
-            continue
-        m = re.match(r"https?://[A-Za-z0-9._~/?#=&%+@!$*,;:()'\[\]-]+", word[i:])
-        if not m:
-            continue        # `https://` だけ・直後が URL の文字でないものは入れない(過去の素材にあっても判定を止めない)
-        u, rest = m.group(0), word[i + len(m.group(0)):]
-        if ((rest and not re.fullmatch(r"[）」』】、。]+", rest)) or u[-1] in ".,;:!?…" or u.count("(") != u.count(")")
-                or u.count("://") != 1):
-            continue
-        out.append(u)
-    return out
+fact_urls = word_urls     # facts の文から切り出した URL(範囲が曖昧なものは入れない。本体は pipelib.word_urls。投稿の原文と同じ規則)
 _LINK_INDEX: list = [None, {}, {}]    # [素材ファイルの同一性, リンク先のキー → リンク元の URL の並び, リンク元の URL → (題名, facts)]
 
 

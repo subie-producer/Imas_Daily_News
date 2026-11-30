@@ -3288,17 +3288,45 @@ def _x_post_read(pid: str, timeout: float, fetch, deadline: float | None) -> dic
             "links": x_post_links(t)}
 
 
+URL_START_OK = "（「『【(:："     # URL の直前に来てよい ASCII 以外の区切り・開き括弧・コロン(空白・文の始まり・和文の文字のほか)
+
+
+def word_urls(text: str) -> list[str]:
+    """文から切り出した URL。空白で区切った語ごとに見て、URL の範囲が曖昧なものは入れない(削って・途中から切り出して
+    別の URL を作らない。監査指摘 2026-10-21: `/event(1)` から `/event`、`/event'B`・`/event（B）`・`/event、B` から `/event`、
+    `…'https://other…` から後半を作り、張られていない先を公式にした)。
+    入れるのは: 語の中の最初の `http(s)://` の直前が語の始まり・和文の文字・開き括弧・コロンで、そこから語の終わりまでが URL の文字
+    だけのもの、または URL の後ろが和文の閉じ括弧・句読点だけのもの。末尾が句読点とも読める・括弧の対が合わないものは入れない。"""
+    out = []
+    for word in text.split():
+        # 語の中の `://` は1つだけ(別の URL の中から切り出さない。`ftp://…:https://…`・`HTTPS://…:https://…` を入れない)
+        if word.count("://") != 1:
+            continue
+        m = re.search(r"https?://", word)
+        i = m.start() if m else -1
+        # 前置きは全部が和文(かな・漢字・全角)か開き括弧・コロン(`blob:`・`data:…,`・`//…/:` など別の URL に包まれたものを入れない)
+        if i < 0 or not all(ch in URL_START_OK or re.match(r"[぀-ヿ㐀-鿿！-｠]", ch) for ch in word[:i]):
+            continue
+        m = re.match(r"https?://[A-Za-z0-9._~/?#=&%+@!$*,;:()'\[\]-]+", word[i:])
+        if not m:
+            continue        # `https://` だけ・直後が URL の文字でないものは入れない(過去の素材にあっても判定を止めない)
+        u, rest = m.group(0), word[i + len(m.group(0)):]
+        if ((rest and not re.fullmatch(r"[）」』】、。]+", rest)) or u[-1] in ".,;:!?…" or u.count("(") != u.count(")")
+                or u.count("://") != 1):
+            continue
+        out.append(u)
+    return out
+
+
 def x_post_links(t: dict) -> list[str]:
     """投稿そのものが張っているリンク(本文の URL と、リンクのカードの URL)。fxtwitter は本文の t.co を展開して返す。
+    本文は word_urls(範囲が曖昧な URL は削らずに入れない)。カードの URL は書かれたまま(削らない)。
     引用している投稿の中のリンクは入れない(張ったのは引用元の投稿者)。重なりは除き、本文の順。"""
     out: list[str] = []
     card = t.get("twitter_card")
-    found = re.findall(r"https?://[^\s<>\"'（）「」『』【】、。]+", str(t.get("text") or ""))
-    found += [card["url"]] if isinstance(card, dict) and isinstance(card.get("url"), str) else []
+    found = word_urls(str(t.get("text") or ""))
+    found += [card["url"].strip()] if isinstance(card, dict) and isinstance(card.get("url"), str) else []
     for u in found:
-        u = u.rstrip(".,;:!?")
-        while u.endswith(")") and u.count(")") > u.count("("):    # 文の閉じ括弧(URL の中の対の括弧は残す)
-            u = u[:-1].rstrip(".,;:!?")
         if u not in out and "://" in u:
             out.append(u)
     return out

@@ -3284,7 +3284,24 @@ def _x_post_read(pid: str, timeout: float, fetch, deadline: float | None) -> dic
         lines += [""] + _x_post_block(q, "引用している投稿")
     a = t.get("author") or {}
     return {"kind": "ok", "id": pid, "url": str(t.get("url") or f"https://x.com/i/status/{pid}"),
-            "author": str(a.get("screen_name") or ""), "text": "\n".join(lines), "why": "", "http": 200}
+            "author": str(a.get("screen_name") or ""), "text": "\n".join(lines), "why": "", "http": 200,
+            "links": x_post_links(t)}
+
+
+def x_post_links(t: dict) -> list[str]:
+    """投稿そのものが張っているリンク(本文の URL と、リンクのカードの URL)。fxtwitter は本文の t.co を展開して返す。
+    引用している投稿の中のリンクは入れない(張ったのは引用元の投稿者)。重なりは除き、本文の順。"""
+    out: list[str] = []
+    card = t.get("twitter_card")
+    found = re.findall(r"https?://[^\s<>\"'（）「」『』【】、。]+", str(t.get("text") or ""))
+    found += [card["url"]] if isinstance(card, dict) and isinstance(card.get("url"), str) else []
+    for u in found:
+        u = u.rstrip(".,;:!?")
+        while u.endswith(")") and u.count(")") > u.count("("):    # 文の閉じ括弧(URL の中の対の括弧は残す)
+            u = u[:-1].rstrip(".,;:!?")
+        if u not in out and "://" in u:
+            out.append(u)
+    return out
 
 
 def render_hosts() -> set[str]:
@@ -3581,6 +3598,11 @@ def _link_key(url) -> str | None:
                seg[3] if seg[:3] == ["i", "web", "status"] and len(seg) >= 4 else "")
         if sid.isdigit():
             return f"x.com/i/status/{sid}"
+        # スペース(`i/spaces/<ID>`、聞く前の `…/peek`)は、ID までが1つのリンク先。持ち主はスペースを告知した投稿(リンク元)で決まる
+        # (2026-11-29: 公式の投稿が張ったスペースがキーにならず、未確認のまま載った)
+        if seg[:2] == ["i", "spaces"] and len(seg) in (3, 4) and seg[3:] in ([], ["peek"]) \
+                and re.fullmatch(r"[A-Za-z0-9]{8,20}", seg[2]):
+            return f"x.com/i/spaces/{seg[2]}"
         # アカウントのページはクエリの無い `x.com/<ハンドル>` だけ(`search?q=…` などの機能のページは対象外。監査指摘 2026-10-21)
         ok = (len(seg) == 1 and not parts and re.fullmatch(r"[A-Za-z0-9_]{1,15}", seg[0])
               and seg[0].lower() not in ("search", "hashtag", "home", "explore", "i", "intent", "share", "settings",

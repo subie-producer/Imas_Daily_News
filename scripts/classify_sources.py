@@ -176,6 +176,9 @@ def platform_unit(url: str) -> tuple[str, str]:
         seg = [s for s in u.path.split("/") if s]
         if seg and seg[0].lower() not in ("i", "search", "hashtag", "home", "explore"):
             return "x", seg[0]
+        if [s.lower() for s in seg[:2]] == ["i", "spaces"]:
+            return "skip", ("X のスペース。持ち主はスペースを告知した投稿(リンク元)で決まる。リンク元が見つからない"
+                            "(出典にするなら、スペースを告知した投稿の URL を出典にする)")
         return "skip", "X のアカウントに紐づかない URL(トレンド・検索など)。出典にするなら個別の投稿の URL が要る"
     pk = path_key(url)
     if pk:

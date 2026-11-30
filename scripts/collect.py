@@ -2592,6 +2592,21 @@ def strip_urls(text: str) -> str:
     return re.sub(r"https?://\S+", " ", text or "")
 
 
+def add_post_links(c: dict, links: list[str]) -> None:
+    """投稿の原文(fxtwitter)が張っているリンクのうち、facts にまだ無い先を「リンク: <URL>」として facts に足す。
+    Grok の facts のリンクは t.co のままや抜けがあり、出典の種別の判定(classify_sources.link_index)がリンク元を
+    見つけられなかった(2026-11-29: 公式の投稿が張った YouTube Music の再生リスト・X のスペースが未確認のまま載った)。
+    同じ先かは link_key で見る(キーにならない URL は足さない)。投稿そのものへのリンクは足さない。"""
+    facts = c.setdefault("facts", [])
+    have = {link_key(u) for f in facts for u in re.findall(r"https?://[^\s。、）」』】]+", str(f))}
+    have |= {link_key(c.get("url") or "")}
+    for u in links:
+        k = link_key(u)
+        if k and k not in have:
+            facts.append(f"リンク: {u}")
+            have.add(k)
+
+
 def x_originals_deadline() -> float:
     """この収集で原文を読んでよい時刻の終わり(持ち時間 X_ORIGINALS_SEC と収集の締切の早いほう)。"""
     if not X_ORIGINALS_END:
@@ -2686,6 +2701,7 @@ def verify(cands: list[dict], stale_days: int = STALE_DAYS) -> dict:
                             c["verify_note"] = f"投稿者は @{r['author']}(URL のアカウントと違う。正しい URL に直した)"
                         c["url"] = r["url"]
                         c["source_type"] = classify_source(r["url"])
+                    add_post_links(c, r.get("links") or [])
                 c["verify"] = "confirmed" if (c["via"] == "grok" and c["source_type"] == "公式") else "unconfirmed"
                 quotes = c.get("quotes") or []
                 if r["kind"] == "ok" and quotes and not any(quote_on_page(strip_urls(q), strip_urls(r["text"])) for q in quotes) \

@@ -23454,8 +23454,47 @@ def test_x_post_original(tmp: Path):
               and anon[0].get("verify") == "confirmed", f"投稿者の無い URL を正しいアカウントで判定しない: {anon[0]}")
         check(collect.x_post_key("https://twitter.com/GKMAS_official/status/123456/photo/1") == collect.x_post_key("https://x.com/gkmas_official/status/123456"),
               "表記の違うだけの同じ投稿を別のアカウントと見た")
+        # 原文が張っているリンクを facts に足す(種別の判定がリンク元を見つけられるように。2026-11-29)。
+        # 既に facts にある先・投稿そのものは足さない。読めなかった投稿には足さない
+        contact = "https://idolmaster-official.jp/gakuen/gakuenradio/contact/"
+        check(good["facts"].count(f"リンク: {contact}") == 1, f"原文のリンクを facts に足さない: {good['facts']}")
+        check(not any("リンク:" in f for f in down["facts"]), f"読めなかった投稿に facts を足した: {down['facts']}")
+        dup = collect.normalize([{"url": f"https://x.com/gkmas_official/status/{now_id[:-3]}126",
+                                  "facts": [f"お便り: {contact}"], "quote": "募集は金曜午前まで", "_via": "grok"}])
+        collect.verify(dup)
+        check(not any(f.startswith("リンク:") for f in dup[0]["facts"]), f"facts にある先を二重に足した: {dup[0]['facts']}")
     finally:
         collect.x_post, collect.keep_page, collect.x_post_author = saved_c
+
+    # 原文のリンクの抜き出し: 本文と、リンクのカード。文の閉じ括弧・句点は外し、URL の中の対の括弧は残す。引用している投稿の中は入れない
+    links = pipelib.x_post_links({"text": "a https://e.com/x(1)) b https://f.com/y。 https://e.com/x(1)", "twitter_card": {"url": "https://g.com/"},
+                                  "quote": {"text": "https://h.com/"}})
+    check(links == ["https://e.com/x(1)", "https://f.com/y", "https://g.com/"], f"原文のリンクの抜き出し: {links}")
+    # X のスペースは ID までが1つのリンク先(`/peek`・クエリの違いは同じ先)。リンク元が無ければ、告知した投稿を出典にするよう言う
+    sp = [pipelib.link_key(u) for u in ("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20", "https://twitter.com/i/spaces/1VNlMMzYyvmmQO",
+                                        "https://x.com/i/spaces/1VNlMMzYyvmmQO/other", "https://x.com/i/spaces/")]
+    check(sp == ["x.com/i/spaces/1VNlMMzYyvmmQO"] * 2 + [None, None], f"スペースのリンク先のキー: {sp}")
+    import classify_sources as cs_
+    unit = cs_.platform_unit("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20")
+    check(unit[0] == "skip" and "告知した投稿" in unit[1], f"スペースの判定の単位: {unit}")
+    # 収集が足した「リンク: <URL>」を、種別の判定がリンク元として見つける
+    root = tmp / "xlinks"
+    (root / "candidates").mkdir(parents=True)
+    (root / "stock" / "scheduled").mkdir(parents=True)
+    post = "https://x.com/valiv_official/status/2126308461411795066"
+    (root / "candidates" / "2026-11-29.json").write_text(json.dumps([
+        {"url": post, "title": "スペースの告知", "facts": ["告知", "リンク: https://x.com/i/spaces/1VNlMMzYyvmmQO?s=20",
+                                                      "リンク: https://music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0"]}],
+        ensure_ascii=False), encoding="utf-8")
+    saved_root = cs_.ROOT
+    try:
+        cs_.ROOT = root
+        got_sp = [u for u, _ in cs_.link_sources("https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20")]
+        got_ym = [u for u, _ in cs_.link_sources("https://music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0")]
+        check(got_sp == [post] and got_ym == [post], f"原文のリンクのリンク元を見つけない: {got_sp} {got_ym}")
+    finally:
+        cs_.ROOT = saved_root
+        cs_._LINK_INDEX[:] = [None, {}, {}]
 
     # 依頼文: X の投稿も fetch_page.py で読み、無い投稿は使わない(執筆・まとめ・校閲)
     prompts = pipelib.ROOT / "prompts"

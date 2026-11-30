@@ -2,7 +2,7 @@
 slug: gaku-kanae-youtube-music-hit-list-cover-2026
 edition: "2026-11-29"
 brand: gaku
-src: 未確認
+src: 公式
 rank: small
 corrected: false
 corrections: []
@@ -22,7 +22,7 @@ sources:
   type: 公式
 - label: YouTube Music「Metamorphose」
   url: https://music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0
-  type: 未確認
+  type: 公式
 event_date: "2026-11-28"
 title_fact_ids:
 - F1

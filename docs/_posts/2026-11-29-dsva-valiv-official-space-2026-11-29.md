@@ -2,7 +2,7 @@
 slug: dsva-valiv-official-space-2026-11-29
 edition: "2026-11-29"
 brand: dsva
-src: 未確認
+src: 公式
 rank: small
 corrected: false
 corrections: []
@@ -21,7 +21,7 @@ sources:
   type: 公式
 - label: "X「Scheduled: vα-liv公式\U0001F4E2ヴイアライヴ’s Space」"
   url: https://x.com/i/spaces/1VNlMMzYyvmmQO/peek?s=20
-  type: 未確認
+  type: 公式
 event_date: "2026-11-29"
 title_fact_ids:
 - F2

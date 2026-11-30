@@ -1454,6 +1454,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  x.com/i/spaces/1VNlMMzYyvmmQO: 公式                    # リンク元から引き継ぎ(編集部で関係を確認 2026-12-01): https://x.com/valiv_official/status/2126308461411795066(公式)。本文に張ったスペースが、告知した公式スペース配信そのもの(公開済みの記事の出典のため手で付け直し)
+  music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0: 公式 # リンク元から引き継ぎ(編集部で関係を確認 2026-12-01): https://x.com/gkmas_official/status/2126518948602519814(公式)。本文で「氷渡香名江 1st Single『メタモルフォーゼ』配信中」として張った配信ページ(公開済みの記事の出典のため手で付け直し)
   www.tiktok.com/@sidem_315production/video/7713805731622948117?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127290278851588283(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強わちゃv
   www.tiktok.com/@sidem_315production/video/7713805198078119189?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127255046890938836(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強マジve
   www.lantis.jp/imas/release_LACA-25291.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2127311675691085984(公式)。リンク元はCD発売告知で、リンク先は同じ品番LACA-25291の発売情報ページ

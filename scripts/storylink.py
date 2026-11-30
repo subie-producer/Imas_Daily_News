@@ -263,13 +263,14 @@ def text_urls(text: str) -> list[str]:
 def fact_text_urls(text: str) -> list[str]:
     """facts の文に書かれた url。text_urls と同じ切り出しで、URL の途中で切れたものは入れない(`/event(1)` を `/event` と読んで
     別の話題の候補とつなげない。Sol 監査 2026-12-01: 収集が投稿の原文のリンクを facts に足す)。
-    - 直後が `(`・`'`・`[`: URL の続きで切れた。入れない
-    - 直後が `)`・`]`: 直前が対になる開き括弧(`(https://…)`・`[x](https://…)`)なら外側の括弧で、入れる。そうでなければ
-      URL の中の括弧で切れたかもしれないので入れない"""
+    - 直後が `(`・`[`: URL の続きで切れた。入れない
+    - 直後が `)`・`]`・`'`: URL の前(空白は飛ばす)が対になる開きの区切り(`(https://…)`・`( https://…)`・`[x](https://…)`・
+      `'https://…'`)なら外側の区切りで、入れる。そうでなければ URL の中で切れたかもしれないので入れない(Sol 監査 r4・r5)"""
+    pair = {")": ("(", "（"), "]": ("[",), "'": ("'",)}
     out = []
     for m in TEXT_URL.finditer(text):
-        nxt, prev = text[m.end():m.end() + 1], text[m.start() - 1:m.start()]
-        if nxt in ("(", "'", "[") or (nxt == ")" and prev not in ("(", "（")) or (nxt == "]" and prev != "["):
+        nxt, prev = text[m.end():m.end() + 1], text[:m.start()].rstrip()[-1:]
+        if nxt in ("(", "[") or (nxt in pair and prev not in pair[nxt]):
             continue
         out.append(m.group(0).rstrip(".,;:!?"))
     return out

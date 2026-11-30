@@ -7022,6 +7022,12 @@ def test_storylink_links_via_post_links(tmp: Path):
     # 外側の括弧で閉じた URL は入れる(既報につながる。Sol 監査 r4: `[公式](…)`・`詳細(…)`・`YouTube(…)` を落とした)
     got_p = sl.fact_text_urls("詳細: [公式](https://a.jp/n/1) 詳細(https://a.jp/n/2) [https://a.jp/n/3] (https://a.jp/x(1)) https://a.jp/y)")
     check(got_p == ["https://a.jp/n/1", "https://a.jp/n/2", "https://a.jp/n/3"], f"外側の括弧の URL・途中で切れた URL の見分け: {got_p}")
+    got_q = sl.fact_text_urls("詳細: 'https://a.jp/n/4' 詳細( https://a.jp/n/5) https://a.jp/n/6'B https://a.jp/n/7[1]")
+    check(got_q == ["https://a.jp/n/4", "https://a.jp/n/5"], f"引用符・空白を挟んだ括弧の外側の区切り(Sol 監査 r5): {got_q}")
+    for i, fact in enumerate(["詳細: 'https://youtube.com/live/RRByxc2z4eM'", "詳細( https://youtube.com/live/RRByxc2z4eM)"]):
+        c6 = {"q": {"id": "q", "dedup_key": f"fresh-{i}", "url": f"https://x.com/imas_ch/status/211000011525160560{i}", "facts": [fact]}}
+        sl.link(c6, d, tmp)
+        check(c6["q"]["dedup_key"] == "imas-radio-2026-10-27", f"外側の区切りで包んだ url で既報につながない: {fact} {c6['q']['dedup_key']}")
     c5 = {"p": {"id": "p", "dedup_key": "fresh-key", "url": "https://x.com/imas_ch/status/2110000115251605599",
                 "facts": ["視聴: [配信](https://youtube.com/live/RRByxc2z4eM)"]}}
     sl.link(c5, d, tmp)

@@ -7019,6 +7019,13 @@ def test_storylink_links_via_post_links(tmp: Path):
     check(cb["facts"] == ["告知", "リンク: https://example.com/event(1)"] and c4["b"]["dedup_key"] == "other-event",
           f"facts の URL を途中で切って別の話題につないだ: {cb['facts']} {c4['b']['dedup_key']}")
     check(sl.fact_text_urls("リンク: https://example.com/event(1) と https://a.jp/b。") == ["https://a.jp/b"], "facts の途中で切れた URL を入れた")
+    # 外側の括弧で閉じた URL は入れる(既報につながる。Sol 監査 r4: `[公式](…)`・`詳細(…)`・`YouTube(…)` を落とした)
+    got_p = sl.fact_text_urls("詳細: [公式](https://a.jp/n/1) 詳細(https://a.jp/n/2) [https://a.jp/n/3] (https://a.jp/x(1)) https://a.jp/y)")
+    check(got_p == ["https://a.jp/n/1", "https://a.jp/n/2", "https://a.jp/n/3"], f"外側の括弧の URL・途中で切れた URL の見分け: {got_p}")
+    c5 = {"p": {"id": "p", "dedup_key": "fresh-key", "url": "https://x.com/imas_ch/status/2110000115251605599",
+                "facts": ["視聴: [配信](https://youtube.com/live/RRByxc2z4eM)"]}}
+    sl.link(c5, d, tmp)
+    check(c5["p"]["dedup_key"] == "imas-radio-2026-10-27", f"facts の括弧で包んだ url で既報につながない: {c5['p']['dedup_key']}")
 
 
 def test_storylink_same_day_fact_urls(tmp: Path):

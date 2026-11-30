@@ -261,11 +261,15 @@ def text_urls(text: str) -> list[str]:
 
 
 def fact_text_urls(text: str) -> list[str]:
-    """facts の文に書かれた url。text_urls と同じ切り出しで、URL の途中(直後が `(`・`)`・`'`・`[`・`]`)で切れたものは入れない
-    (`/event(1)` を `/event` と読んで別の話題の候補とつなげない。Sol 監査 2026-12-01: 収集が投稿の原文のリンクを facts に足す)。"""
+    """facts の文に書かれた url。text_urls と同じ切り出しで、URL の途中で切れたものは入れない(`/event(1)` を `/event` と読んで
+    別の話題の候補とつなげない。Sol 監査 2026-12-01: 収集が投稿の原文のリンクを facts に足す)。
+    - 直後が `(`・`'`・`[`: URL の続きで切れた。入れない
+    - 直後が `)`・`]`: 直前が対になる開き括弧(`(https://…)`・`[x](https://…)`)なら外側の括弧で、入れる。そうでなければ
+      URL の中の括弧で切れたかもしれないので入れない"""
     out = []
     for m in TEXT_URL.finditer(text):
-        if text[m.end():m.end() + 1] in tuple("()'[]"):
+        nxt, prev = text[m.end():m.end() + 1], text[m.start() - 1:m.start()]
+        if nxt in ("(", "'", "[") or (nxt == ")" and prev not in ("(", "（")) or (nxt == "]" and prev != "["):
             continue
         out.append(m.group(0).rstrip(".,;:!?"))
     return out

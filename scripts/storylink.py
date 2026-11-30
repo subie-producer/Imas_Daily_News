@@ -260,10 +260,21 @@ def text_urls(text: str) -> list[str]:
     return [u.rstrip(".,;:!?") for u in TEXT_URL.findall(text)]
 
 
+def fact_text_urls(text: str) -> list[str]:
+    """facts の文に書かれた url。text_urls と同じ切り出しで、URL の途中(直後が `(`・`)`・`'`・`[`・`]`)で切れたものは入れない
+    (`/event(1)` を `/event` と読んで別の話題の候補とつなげない。Sol 監査 2026-12-01: 収集が投稿の原文のリンクを facts に足す)。"""
+    out = []
+    for m in TEXT_URL.finditer(text):
+        if text[m.end():m.end() + 1] in tuple("()'[]"):
+            continue
+        out.append(m.group(0).rstrip(".,;:!?"))
+    return out
+
+
 def cand_url_keys(c: dict) -> list[str]:
     """候補の一次情報のキー: url と、facts に書かれた url(重複・記事を指さないものを除く。url が先)。"""
     return [k for k in dict.fromkeys([url_key(c.get("url")),
-                                      *(url_key(u) for f in c.get("facts") or [] for u in text_urls(str(f)))]) if k]
+                                      *(url_key(u) for f in c.get("facts") or [] for u in fact_text_urls(str(f)))]) if k]
 
 
 def event_key(uk: str) -> str:

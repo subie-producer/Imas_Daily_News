@@ -7009,6 +7009,16 @@ def test_storylink_links_via_post_links(tmp: Path):
     check(c3["n"]["dedup_key"] == "imas-radio-2026-10-27", f"本文の裸の url で既報につながない: {c3['n']['dedup_key']}")
     check(sl.text_urls("視聴URL：https://www.youtube.com/live/RRByxc2z4eMで配信。<https://a.jp/b>、[x](https://c.jp/d).")
           == ["https://www.youtube.com/live/RRByxc2z4eM", "https://a.jp/b", "https://c.jp/d"], "文の url を和文・括弧で切らない")
+    # 収集が原文から facts に足した `/event(1)` を `/event` と読んで、`/event` の別の話題の候補とつながない(Sol 監査 2026-12-01)
+    import collect as _col
+    cb = {"id": "b", "dedup_key": "other-event", "url": "https://x.com/someone/status/2126308461411795099", "facts": ["告知"]}
+    _col.add_post_links(cb, ["https://example.com/event(1)"])
+    c4 = {"a": {"id": "a", "dedup_key": "event-a", "url": "https://example.com/event", "facts": [], "found_at": "2026-12-01T00:00"},
+          "b": {**cb, "found_at": "2026-12-01T00:01"}}
+    sl.link(c4, d, tmp)
+    check(cb["facts"] == ["告知", "リンク: https://example.com/event(1)"] and c4["b"]["dedup_key"] == "other-event",
+          f"facts の URL を途中で切って別の話題につないだ: {cb['facts']} {c4['b']['dedup_key']}")
+    check(sl.fact_text_urls("リンク: https://example.com/event(1) と https://a.jp/b。") == ["https://a.jp/b"], "facts の途中で切れた URL を入れた")
 
 
 def test_storylink_same_day_fact_urls(tmp: Path):

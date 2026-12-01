@@ -234,10 +234,15 @@ def test_countdown_contract():
     (2026-12-01号: 12/2 17:59 に販売終了するスクラッチを「販売終了まであと2日」と書いた。数え方が読み手で割れる)。"""
     _, fb = renderlib.materials_with_ids(MATS)
     for text in ("ミリオンライブ！スクラッチ第二弾、販売終了まであと2日", "受注締切まで、あと３日", "締切まで残り1日",
-                 "公演まであと十日", "あと2日で受付終了", "残り12時間で締め切り", "開幕まであと1週間", "販売終了まで あと 2 日"):
+                 "公演まであと十日", "あと2日で受付終了", "残り12時間で締め切り", "開幕まであと1週間", "販売終了まで あと 2 日",
+                 # Sol 監査 r1: 「まで」も「終わりの語」も無い形
+                 "無料公開はあと3日。", "受注締切まで2日", "残り2日間で販売終了", "締切、残り2日。", "公開はあと2日間"):
         check(renderlib.countdown_phrase(text), f"残り日数の言い方を見落とした: {text}")
     for text in ("12月2日17時59分に販売終了", "ツアーは残り2日間の公演を残す", "あと2日分のログインボーナス",
-                 "3日間開催", "販売は12月2日まで", "残り3枠で受付終了"):
+                 "3日間開催", "販売は12月2日まで", "残り3枠で受付終了", "千秋楽まで、残り2日間の公演を行う",
+                 "残り2日の公演も配信する", "12月2日まで3日間開催", "期間中は12月10日まで1日1回引ける", "あと1日1回ログインする",
+                 "9時から17時30分まで、20日は16時まで", "物販は27日が12時から終演後30分程度まで、28日は12時から",
+                 "11時から17時まで20日(日)は11時から", "18時まで23日は休み"):
         check(not renderlib.countdown_phrase(text), f"残り日数でない言い方を拾った: {text}")
     got = renderlib.check_output(dict(OK, title="スクラッチ第二弾、販売終了まであと2日"), fb, MATS)
     check(any("見出しに残り日数" in p for p in got), f"見出しの残り日数を検算が通した: {got}")
@@ -1787,6 +1792,7 @@ RULE_CASES = {
     "write-linked-official-read-by-fetch-page": "write", "write-unreadable-link-not-cited": "write",
     "review-article-ibgs-closed-call": "review_article", "review-article-ibgs-copied-label": "review_article",
     "review-article-ibgs-open-call-correct-label": "review_article", "review-article-ibgs-related-call-kept": "review_article",
+    "write-deadline-by-date-not-countdown": "write",
 }
 
 

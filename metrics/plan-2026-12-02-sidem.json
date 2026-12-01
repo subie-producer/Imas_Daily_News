@@ -1,0 +1,597 @@
+{
+ "decisions": {
+  "sidem-mfes2026-shakashaka-pouch": {
+   "action": "article",
+   "angle": "Mフェス2026のシャカシャカポーチ全16種(2,860円)とヘアゴム・等身大バスタオルの予約が12月13日23時まで、12日から315!!!SHOPで先行販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "collab-itemsを統合"
+  },
+  "sidem-mfes2026-collab-items": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes2026-shakashaka-pouch",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じバンダイ予約施策"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更後の行はページ内の無関係な表示文言で、読者に関わる変更なし"
+  },
+  "sidem-disaster-set-alarm-2026": {
+   "action": "article",
+   "angle": "ムービックが「315の防災セット」(17,600円)と防犯ブザー全49種(各2,860円)の受注を開始、2027年1月13日まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "disaster-prevention-goodsを統合"
+  },
+  "sidem-shining-moments-legenders-2026": {
+   "action": "article",
+   "angle": "ソロフォトウエディング第2弾「Shining Moments Produced by Legenders」で雨彦・想楽・クリスがイメージモデルに就任、新Diamond Planも登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-passion-challenge-monthly-15-aya": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "source_changeは1行の表示差で読者に関わる変更なし。既報と同内容"
+  },
+  "sidem-disaster-prevention-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-disaster-set-alarm-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品"
+  },
+  "jupiter-trigger-jubilant-story": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "JubilanT連動ストーリー。アイナナ共同企画の合同面記事へ"
+  },
+  "jubilant-refrain-jupiter-cd": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "コラボ曲CDは合同面の記事が併せて扱う"
+  },
+  "jupiter-trigger-jubilant-live-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "同じ公演開催決定"
+  },
+  "sidem-idolish7-special-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号で公開予告済み、新しい事実なし"
+  },
+  "legenders-refrain-atrium-character-videos": {
+   "action": "article",
+   "angle": "Legenders「リフレインアトリウム」の古論クリス・北村想楽・葛之葉雨彦の各ver.動画がTikTokで公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-producer-meeting-ajewelholic-goods-2027": {
+   "action": "article",
+   "angle": "プロミ2027公式グッズ事前販売の受注は12月6日まで、パンフレット5,500円・Tシャツ3,600円など",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切は4日後で3日以内ではない"
+  },
+  "amamine-shu-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号で記事化済み"
+  },
+  "sidem-oyayubi-props-design": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号で記事化済み"
+  },
+  "sidem-jubilant-refrain-cd-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "コラボ曲CD発売決定"
+  },
+  "315mode-vol1-spring-lookbook": {
+   "action": "article",
+   "angle": "「315 MODE vol.1 SPRING」のグッズサンプルとルックブックが公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11/26ルックブック抽選記事とは別の発表か執筆時に確認"
+  },
+  "sidem-315pronight-episode-587-archive": {
+   "action": "article",
+   "angle": "ラジオ「315プロNight!」第587回のアーカイブ(42分01秒、有料)がニコニコチャンネルで視聴可能",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried 2回目"
+  },
+  "sidem-m-fes-2026-theme-cd": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCD発売"
+  },
+  "sidem-m-fes-seasons-greetings-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCD発売"
+  },
+  "sidem-topic-60": {
+   "action": "article",
+   "angle": "プロデューサーカード第3弾(FRAME・神速一魂・F-LAGS・Legenders)が本日発売、0時から収録曲の視聴開始",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日がトリガー。wave3を統合"
+  },
+  "sidem-producer-card-wave3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-topic-60",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品の発売日"
+  },
+  "sidem-m-fes-winter-wonderland-theme-cd-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCD発売"
+  },
+  "sidem-m-fes-winter-wonderland-theme-song-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCD発売"
+  },
+  "sidem-mfes-winter-2026-theme-song": {
+   "action": "article",
+   "angle": "Mフェス2026テーマソングCD「Season's Greetings Party！」が本日発売。2,750円、初回は特製ブロマイド封入、店舗別特典あり、12日の公録も伝える",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日がトリガー。店舗特典を新情報として確認のこと。この面の最大の話題"
+  },
+  "sidem-315-night-public-recording-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "CD発売記念の公録、同じ施策"
+  },
+  "sidem-gotoken-christmas-party-set-2026": {
+   "action": "article",
+   "angle": "五島軒コラボのクリスマスパーティセット(16,200円)の予約は12月5日23時59分まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-joypolis-screening-2026-12-05": {
+   "action": "article",
+   "angle": "ジョイポリス貸切上映会参加券の一般販売は12月5日18時まで、ローソンチケットで3,500円、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-winter-wonderland-theme-cd-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-winter-2026-theme-song",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCD発売"
+  },
+  "sidem-cold-fight-live-signed-shikishi-2026": {
+   "action": "article",
+   "angle": "生配信出演キャストのサイン色紙プレゼントの応募は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-2026-11-25-livestream-announcements": {
+   "action": "article",
+   "angle": "11月25日の生配信アーカイブの視聴は本日12月2日までの予定",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "article",
+   "angle": "SideM×クッピーラムネの店頭受取予約(eeo Store)は本日12月2日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-mfes2026-shakashaka-pouch",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026のシャカシャカポーチ全16種(2,860円)とヘアゴム・等身大バスタオルの予約が12月13日23時まで、12日から315!!!SHOPで先行販売",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes2026-shakashaka-pouch",
+    "candidate_ids": [
+     "202612010734-explore-20",
+     "202612011235-explore-17"
+    ]
+   },
+   {
+    "slug": "sidem-disaster-set-alarm-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "ムービックが「315の防災セット」(17,600円)と防犯ブザー全49種(各2,860円)の受注を開始、2027年1月13日まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-disaster-set-alarm-2026",
+    "candidate_ids": [
+     "202612012335-explore-18",
+     "202612020222-explore-6"
+    ]
+   },
+   {
+    "slug": "sidem-shining-moments-legenders-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "ソロフォトウエディング第2弾「Shining Moments Produced by Legenders」で雨彦・想楽・クリスがイメージモデルに就任、新Diamond Planも登場",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-shining-moments-legenders-2026",
+    "candidate_ids": [
+     "202612012335-explore-19"
+    ]
+   },
+   {
+    "slug": "sidem-legenders-refrain-atrium-character-videos",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Legenders「リフレインアトリウム」の古論クリス・北村想楽・葛之葉雨彦の各ver.動画がTikTokで公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "legenders-refrain-atrium-character-videos",
+    "candidate_ids": [
+     "202612020222-grok-60",
+     "202612020222-grok-129",
+     "202612020222-grok-130"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "プロミ2027公式グッズ事前販売の受注は12月6日まで、パンフレット5,500円・Tシャツ3,600円など",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "candidate_ids": [
+     "202612020222-grok-61",
+     "202612020222-grok-128"
+    ]
+   },
+   {
+    "slug": "sidem-315mode-vol1-spring-lookbook",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315 MODE vol.1 SPRING」のグッズサンプルとルックブックが公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "315mode-vol1-spring-lookbook",
+    "candidate_ids": [
+     "202612020222-grok-127",
+     "202612020222-grok-131"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-episode-587-archive",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "ラジオ「315プロNight!」第587回のアーカイブ(42分01秒、有料)がニコニコチャンネルで視聴可能",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "sidem-315pronight-episode-587-archive",
+    "candidate_ids": [
+     "202611291235-explore-11"
+    ]
+   },
+   {
+    "slug": "sidem-topic-60",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "プロデューサーカード第3弾(FRAME・神速一魂・F-LAGS・Legenders)が本日発売、0時から収録曲の視聴開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-topic-60",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-topic-60-発売",
+     "sched-2026-12-02-sidem-topic-60-発売-src1",
+     "sched-2026-12-02-sidem-producer-card-wave3-2026-発売"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-winter-2026-theme-song",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Mフェス2026テーマソングCD「Season's Greetings Party！」が本日発売。2,750円、初回は特製ブロマイド封入、店舗別特典あり、12日の公録も伝える",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-mfes-winter-2026-theme-song",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-mfes-winter-2026-theme-song-発売",
+     "sched-2026-12-02-sidem-mfes-winter-2026-theme-song-発売-src1",
+     "sched-2026-12-02-sidem-m-fes-2026-theme-cd-発売",
+     "sched-2026-12-02-sidem-m-fes-2026-theme-cd-発売-src1",
+     "sched-2026-12-02-sidem-m-fes-seasons-greetings-party-2026-発売",
+     "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-cd-2026-発売",
+     "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売",
+     "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売-src1",
+     "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売-src2",
+     "sched-2026-12-02-sidem-315-night-public-recording-2026-発売",
+     "sched-2026-12-02-sidem-315-night-public-recording-2026-発売-src1",
+     "sched-2026-12-02-sidem-mfes-winter-wonderland-theme-cd-2026-発売"
+    ]
+   },
+   {
+    "slug": "sidem-gotoken-christmas-party-set-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "五島軒コラボのクリスマスパーティセット(16,200円)の予約は12月5日23時59分まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-gotoken-christmas-party-set-2026",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-gotoken-christmas-party-set-2026-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-joypolis-screening-2026-12-05",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "ジョイポリス貸切上映会参加券の一般販売は12月5日18時まで、ローソンチケットで3,500円、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-joypolis-screening-2026-12-05",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-joypolis-screening-2026-12-05-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-cold-fight-live-signed-shikishi-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "生配信出演キャストのサイン色紙プレゼントの応募は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-cold-fight-live-signed-shikishi-2026",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-cold-fight-live-signed-shikishi-2026-締切"
+    ]
+   },
+   {
+    "slug": "sidem-2026-11-25-livestream-announcements",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "11月25日の生配信アーカイブの視聴は本日12月2日までの予定",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-2026-11-25-livestream-announcements",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-2026-11-25-livestream-announcements-終了",
+     "sched-2026-12-02-sidem-2026-11-25-livestream-announcements-終了-src1"
+    ]
+   },
+   {
+    "slug": "sidem-kuppyramune-collab-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM×クッピーラムネの店頭受取予約(eeo Store)は本日12月2日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "candidate_ids": [
+     "sched-2026-12-02-sidem-kuppyramune-collab-2027-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "reason": "その他",
+    "note": "変更後の行はページ内の無関係な表示文言で、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-passion-challenge-monthly-15-aya",
+    "reason": "その他",
+    "note": "source_changeは1行の表示差で読者に関わる変更なし。既報と同内容"
+   },
+   {
+    "dedup_key": "sidem-idolish7-special-story-2026",
+    "reason": "既報",
+    "note": "12月1日号で公開予告済み、新しい事実なし"
+   },
+   {
+    "dedup_key": "amamine-shu-birthday-2026",
+    "reason": "既報",
+    "note": "12月1日号で記事化済み"
+   },
+   {
+    "dedup_key": "sidem-oyayubi-props-design",
+    "reason": "既報",
+    "note": "12月1日号で記事化済み"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "jupiter-trigger-jubilant-story",
+    "note": "JubilanT連動ストーリー。アイナナ共同企画の合同面記事へ"
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "jubilant-refrain-jupiter-cd",
+    "note": "コラボ曲CDは合同面の記事が併せて扱う"
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "jupiter-trigger-jubilant-live-2027",
+    "note": "同じ公演開催決定"
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "sidem-jubilant-refrain-cd-2027",
+    "note": "コラボ曲CD発売決定"
+   }
+  ]
+ }
+}

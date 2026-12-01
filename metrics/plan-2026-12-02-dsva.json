@@ -1,0 +1,303 @@
+{
+ "decisions": {
+  "valiv-radio-egg-start-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "初回配信・隔週月曜・出演者は11/30号ほかの既報と同内容。新事実なし"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE＆MEETINGのアソビストア一般会員2次先行が12月1日に開始、受付は15日23:59まで、当落は12月25日",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "入金締切の記事(合同面)とは別の施策(2次先行の申込)"
+  },
+  "valiv-manaka-birthday-live-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "10月28日開催の終了済み公演のレポート。新事実・当日トリガーなし"
+  },
+  "letora-silent-hill-townfall-stream-2026-12-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月1日20時の配信は発行日時点で終了済み"
+  },
+  "valiv-14th-online-one-on-one-survey-2026": {
+   "action": "article",
+   "angle": "第14回オンライン1on1の当選・入金済みの人へ、URL発行に必要なアンケートを送付完了。未回答だとURLが発行されない",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-katsumata-shiso-korin-sai-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "関係者のアイマス外イベント出演"
+  },
+  "valiv-3rd-live-fastest-presale-payment-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-comic-episode-36",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ入金締切(12/2 23:59)"
+  },
+  "manaka-drinking-unlocked-clip-2026-12-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "切り抜き動画と個人SNS投稿"
+  },
+  "letora-happy-birthday-to-me-dance-short-2026-12-01": {
+   "action": "article",
+   "angle": "レトラの「ハッピーバースデイトゥー俺 / MELOGAPPA」を3人で踊ってみたショート動画が公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-letora-23rd-birthday-art-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿"
+  },
+  "dsva-letora-birthday-goods-2026": {
+   "action": "article",
+   "angle": "レトラバースデーONLINE LIVEのアーカイブチケット販売中と、「Breaker」ショートダイジェスト公開、ゲスト・スペシャルゲスト",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注は12/1号で既報なので扱わない"
+  },
+  "valiv-comic-episode-36": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-valiv-3rdlive-meeting-2027",
+   "reason": "",
+   "note": "3rdLIVE&MEETING当選分の入金は本日23:59。合同面が記事化済み"
+  },
+  "valiv-activity-survey-2026-11": {
+   "action": "article",
+   "angle": "ヴイアライヴ11月度活動アンケートは本日23:59が回答締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日の締切"
+  },
+  "kamizuru-ace-combat-zero-playthrough-2026": {
+   "action": "article",
+   "angle": "上水流宇宙『ACE COMBAT ZERO』配信の続きが今夜20時から",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日開始"
+  },
+  "valiv-kpf2026-tomori-appearance": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-activity-survey-2026-11",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約は11月度アンケート締切で同じ施策。KPF出演は終了済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE＆MEETINGのアソビストア一般会員2次先行が12月1日に開始、受付は15日23:59まで、当落は12月25日",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "202612011235-watch-0",
+     "202612020222-grok-136"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-14th-online-one-on-one-survey-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "第14回オンライン1on1の当選・入金済みの人へ、URL発行に必要なアンケートを送付完了。未回答だとURLが発行されない",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "valiv-14th-online-one-on-one-survey-2026",
+    "candidate_ids": [
+     "202612020222-grok-69"
+    ]
+   },
+   {
+    "slug": "dsva-letora-happy-birthday-to-me-dance-short-2026-12-01",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラの「ハッピーバースデイトゥー俺 / MELOGAPPA」を3人で踊ってみたショート動画が公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "letora-happy-birthday-to-me-dance-short-2026-12-01",
+    "candidate_ids": [
+     "202612020222-grok-74",
+     "202612020222-grok-137"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-goods-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラバースデーONLINE LIVEのアーカイブチケット販売中と、「Breaker」ショートダイジェスト公開、ゲスト・スペシャルゲスト",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "dsva-letora-birthday-goods-2026",
+    "candidate_ids": [
+     "202612020222-grok-78",
+     "202612020222-grok-135"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-activity-survey-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴ11月度活動アンケートは本日23:59が回答締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "candidate_ids": [
+     "sched-2026-12-02-valiv-activity-survey-2026-11-締切",
+     "sched-2026-12-02-valiv-kpf2026-tomori-appearance-締切",
+     "sched-2026-12-02-valiv-kpf2026-tomori-appearance-締切-src1"
+    ]
+   },
+   {
+    "slug": "dsva-kamizuru-ace-combat-zero-playthrough-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙『ACE COMBAT ZERO』配信の続きが今夜20時から",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "kamizuru-ace-combat-zero-playthrough-2026",
+    "candidate_ids": [
+     "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始",
+     "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src1",
+     "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src2",
+     "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src3"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-3rd-live-fastest-presale-payment-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "3rdLIVE＆MEETING最速先行の入金締切案内",
+    "lead_score": 0,
+    "dedup_key": "valiv-3rd-live-fastest-presale-payment-2026",
+    "candidate_ids": [
+     "202612020222-grok-71"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-radio-egg-start-2026",
+    "reason": "既報",
+    "note": "初回配信・隔週月曜・出演者は11/30号ほかの既報と同内容。新事実なし"
+   },
+   {
+    "dedup_key": "valiv-manaka-birthday-live-report-2026",
+    "reason": "その他",
+    "note": "10月28日開催の終了済み公演のレポート。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "letora-silent-hill-townfall-stream-2026-12-01",
+    "reason": "その他",
+    "note": "12月1日20時の配信は発行日時点で終了済み"
+   },
+   {
+    "dedup_key": "valiv-katsumata-shiso-korin-sai-2026",
+    "reason": "個人の話題",
+    "note": "関係者のアイマス外イベント出演"
+   },
+   {
+    "dedup_key": "manaka-drinking-unlocked-clip-2026-12-01",
+    "reason": "個人の話題",
+    "note": "切り抜き動画と個人SNS投稿"
+   },
+   {
+    "dedup_key": "fan-letora-23rd-birthday-art-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人の投稿"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-valiv-3rdlive-meeting-2027",
+    "dedup_key": "valiv-comic-episode-36",
+    "note": "3rdLIVE&MEETING当選分の入金は本日23:59。合同面が記事化済み"
+   }
+  ]
+ }
+}

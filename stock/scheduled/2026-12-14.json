@@ -249,5 +249,81 @@
   "src_candidate_id": "sched-2026-12-01-sidem-mfes-2026-nakamura-menbei-開始",
   "companion_of": "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始",
   "src_dedup_key": "sidem-mfes-2026-nakamura-menbei"
+ },
+ {
+  "id": "sched-2026-12-14-gaku-mao-birthday-message-2027-締切",
+  "dedup_key": "gaku-mao-birthday-message-2027",
+  "brand": "gaku",
+  "subject": "有村麻央 誕生日メッセージ募集 締切",
+  "kind": "締切",
+  "note": "本日が募集の締切(予定)。フォームからメッセージと質問を送れる最終日",
+  "reserved_on": "2026-12-02",
+  "occurs_on": "2026-12-14",
+  "title": "有村麻央の誕生日メッセージ募集",
+  "url": "https://x.com/gkmas_official/status/2127689409785160099",
+  "source_type": "公式",
+  "facts": [
+   "フォームは有村麻央への誕生日お祝いメッセージを募集している。",
+   "フォームは「麻央寮長への質問」を募集している。",
+   "メッセージ募集は12/14(月)までを予定している。",
+   "リンク: https://forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURFFQNVNLUFo4M1M5QjAwSUVVRUJLSVpYNC4u&route=shorturl",
+   "エンゲージメント: 中",
+   "言及アイドル: 有村麻央"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-18",
+  "deadline": "2026-12-14",
+  "src_candidate_id": "202612020222-grok-63"
+ },
+ {
+  "id": "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切",
+  "dedup_key": "starlit-season-ps4-sale-2026-12",
+  "brand": "joint",
+  "subject": "PS4デジタルデラックス70%オフ 最終日",
+  "kind": "締切",
+  "note": "23:59までセール価格4,125円で購入できる最終日",
+  "reserved_on": "2026-12-02",
+  "occurs_on": "2026-12-14",
+  "title": "スターリットシーズン PS4デジタルデラックスエディション70%オフ",
+  "url": "https://store.playstation.com/ja-jp/product/JP0700-CUSA18927_00-IMASSGAMDELX0001",
+  "source_type": "公式",
+  "facts": [
+   "PS4版『アイドルマスター スターリットシーズン デジタルデラックスエディション』が70%オフ。",
+   "セール価格は4,125円、通常価格は13,750円。",
+   "2026/12/14 02:59 PM UTCまで。",
+   "セット内容はゲーム本編、スペシャルコミュ「シークレットメッセージ編」、楽曲DLC「M@STERPIECE」、衣装DLC「スターピースメモリーズ」、衣装DLC「ピュアホワイトミズギ」。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-14",
+  "link_from": "https://x.com/imas_official/status/2127689177575927948",
+  "src_candidate_id": "202612020222-grok-79"
+ },
+ {
+  "id": "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切-src1",
+  "dedup_key": "starlit-season-ps4-sale-2026-12",
+  "brand": "joint",
+  "subject": "PS4デジタルデラックス70%オフ 最終日",
+  "kind": "締切",
+  "note": "23:59までセール価格4,125円で購入できる最終日",
+  "reserved_on": "2026-12-02",
+  "occurs_on": "2026-12-14",
+  "title": "スターリットシーズン PS4デジタルデラックスエディション70%オフ",
+  "url": "https://x.com/imas_official/status/2127689177575927948",
+  "source_type": "公式",
+  "facts": [
+   "星の海に刻む、至高のステップ！",
+   "『ダンス・ダンス・ダンス』を含む",
+   "『STORY02 ルミナス・アズール編セット』も配信中！",
+   "【スタマス】PS4 本編70%オフセール実施中",
+   "#スタマス"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612020222-grok-142",
+  "companion_of": "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切",
+  "src_dedup_key": "starlit-season-ps4-sale-2026-12"
  }
 ]

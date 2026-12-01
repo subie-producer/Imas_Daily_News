@@ -1,0 +1,160 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-02T02:25:55+09:00",
+   "edition": "2026-12-02",
+   "started_at": "2026-12-02T02:00:21+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 356,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 1,
+    "explore:cinderella": 3,
+    "explore:million": 2,
+    "explore:shiny": 0,
+    "explore:sidem": 1,
+    "explore:gakuen": 1,
+    "explore:dsva": 4,
+    "explore:joint-other": 0,
+    "explore:trend": 0,
+    "explore_failed:trend": 1,
+    "grok:765as": 2,
+    "grok:cinderella": 40,
+    "grok:million": 19,
+    "grok:shiny": 14,
+    "grok:sidem": 22,
+    "grok:gakuen": 9,
+    "grok:dsva": 18,
+    "grok:joint-other": 11,
+    "grok:trend": 12,
+    "grok_searches:765": 6,
+    "grok_searches:shiny": 7,
+    "grok_searches:sidem": 6,
+    "grok_searches:cg": 7,
+    "grok_searches:joint": 6,
+    "grok_searches:million": 6,
+    "grok_searches:gaku": 8,
+    "grok_searches:general": 8,
+    "grok_searches:dsva": 7
+   },
+   "normalized": 159,
+   "added": 139,
+   "verify": {
+    "confirmed": 121,
+    "unconfirmed": 34,
+    "failed": 4
+   },
+   "duration_s": 1534
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-02T02:30:01+09:00",
+   "edition": "2026-12-02",
+   "started_at": "2026-12-02T02:00:21+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1147,
+   "elapsed_s": 249
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-02T03:47:05+09:00",
+   "edition": "2026-12-02",
+   "rounds": 4,
+   "approved": true,
+   "lint_green": true,
+   "planned": 51,
+   "written": 46,
+   "roundups": 0,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 137,
+    "covered": 137,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [],
+   "stages_min": {
+    "選定": 1.906982139746348,
+    "執筆": 13.991798706849416,
+    "出典の判定": 3.6002407312393188,
+    "組版": 1.0133930563926696,
+    "校閲": 0.7512685139973958,
+    "校閲1波": 0.7512685139973958
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "gaku-seven-eleven-goods-2026",
+    "cg-cinderella-election-2026-chibigurumi",
+    "joint-deramas-cg-million-2026",
+    "sidem-315pronight-episode-587-archive",
+    "dsva-valiv-3rd-live-fastest-presale-payment-2026"
+   ],
+   "duration_s": 2804
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "articles": [
+  {
+   "slug": "joint-jubilant-visiblive-fes-2027",
+   "brand": "joint",
+   "rank": "lead",
+   "angle": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\"が2027年5月8・9日にぴあアリーナMMで4公演開催決定。コラボ曲CDの発売も併せて伝える",
+   "purpose": "新情報",
+   "lead_score": 70,
+   "dedup_key": "joint-jubilant-visiblive-fes-2027",
+   "candidate_ids": [
+    "202612012335-watch-0",
+    "202612020222-grok-145",
+    "202612012335-watch-7",
+    "202612020222-grok-55",
+    "202612020222-grok-124",
+    "202612020222-grok-56",
+    "202612020222-grok-125",
+    "202612020222-grok-57",
+    "202612020222-grok-105"
+   ]
+  },
+  {
+   "slug": "joint-starlit-season-ps4-sale-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "PS4版スターリットシーズン デジタルデラックスエディションが70%オフの4,125円、12月14日まで",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "starlit-season-ps4-sale-2026",
+   "candidate_ids": [
+    "202612020222-grok-79",
+    "202612020222-grok-142"
+   ]
+  },
+  {
+   "slug": "joint-clash-match-premium-pack-mr-reveal-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックに佐城雪美・箱崎星梨花のコラボMRが公開",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "clash-match-premium-pack-mr-reveal-2026",
+   "candidate_ids": [
+    "202612020222-grok-80"
+   ]
+  },
+  {
+   "slug": "joint-tours-honda-mio-birthday-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "本田未央をセンターにしたバースデーライブの称号対象は12月3日25:59まで、終了が迫る",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "tours-honda-mio-birthday-2026",
+   "candidate_ids": [
+    "202612020222-grok-82"
+   ]
+  },
+  {
+   "slug": "joint-tours-s2-ex-update-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマスS2弾Exの詳細と登場アイドルが今夜21:30に解禁",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "tours-s2-ex-update-2026",
+   "candidate_ids": [
+    "202612020222-grok-83",
+    "sched-2026-12-02-tours-s2-ex-update-2026-その他"
+   ]
+  },
+  {
+   "slug": "joint-deramas-cg-million-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "名鉄観光サービスが「でらます×シンデレラガールズ＆ミリオンライブ！」の開催決定を告知",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "deramas-cg-million-2026",
+   "candidate_ids": [
+    "202612020222-grok-104"
+   ]
+  },
+  {
+   "slug": "joint-tours-producers-station-nakano-event-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマス公式店舗イベントが今夜Producers Station中野で開催。19:30開始、18:30から列形成、定員35名",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "tours-producers-station-nakano-event-2026",
+   "candidate_ids": [
+    "202612020222-grok-143",
+    "sched-2026-12-02-tours-producers-station-nakano-event-2026-開始"
+   ]
+  },
+  {
+   "slug": "joint-xr-live-revival-2026-general-sale",
+   "brand": "joint",
+   "rank": "large",
+   "angle": "xR LIVE REVIVAL現地チケット一般販売(先着)の受付は12月5日23:59まであと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "xr-live-revival-2026-general-sale",
+   "candidate_ids": [
+    "sched-2026-12-02-xr-live-revival-2026-general-sale-締切前",
+    "sched-2026-12-02-xr-live-revival-2026-general-sale-締切前-src1",
+    "sched-2026-12-02-xr-live-revival-ticket-sales-2026-締切前",
+    "sched-2026-12-02-xr-live-revival-ticket-sales-2026-締切前-src1",
+    "202612020222-grok-158",
+    "sched-2026-12-02-765-hangetsu-revival-ticket-2026-締切前",
+    "sched-2026-12-02-765-hangetsu-revival-ticket-2026-締切前-src1"
+   ]
+  },
+  {
+   "slug": "joint-tours-momoko-halloween-community-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "周防桃子の誕生日コミュが今朝7:00から再実施、動画は12:00にYouTube公開",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "tours-momoko-halloween-community-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-tours-momoko-halloween-community-2026-開始",
+    "sched-2026-12-02-tours-momoko-halloween-community-2026-開始-src1"
+   ]
+  },
+  {
+   "slug": "joint-valiv-3rdlive-meeting-2027",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "vα-liv 3rdLIVE＆MEETING先行当選分の入金は本日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "valiv-3rdlive-meeting-2027",
+   "candidate_ids": [
+    "sched-2026-12-02-valiv-3rdlive-meeting-2027-締切",
+    "sched-2026-12-02-valiv-comic-episode-36-締切",
+    "sched-2026-12-02-valiv-comic-episode-36-締切-src1"
+   ]
+  },
+  {
+   "slug": "sidem-mfes2026-shakashaka-pouch",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "Mフェス2026のシャカシャカポーチ全16種(2,860円)とヘアゴム・等身大バスタオルの予約が12月13日23時まで、12日から315!!!SHOPで先行販売",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-mfes2026-shakashaka-pouch",
+   "candidate_ids": [
+    "202612010734-explore-20",
+    "202612011235-explore-17"
+   ]
+  },
+  {
+   "slug": "sidem-disaster-set-alarm-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "ムービックが「315の防災セット」(17,600円)と防犯ブザー全49種(各2,860円)の受注を開始、2027年1月13日まで",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "sidem-disaster-set-alarm-2026",
+   "candidate_ids": [
+    "202612012335-explore-18",
+    "202612020222-explore-6"
+   ]
+  },
+  {
+   "slug": "sidem-shining-moments-legenders-2026",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "ソロフォトウエディング第2弾「Shining Moments Produced by Legenders」で雨彦・想楽・クリスがイメージモデルに就任、新Diamond Planも登場",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "sidem-shining-moments-legenders-2026",
+   "candidate_ids": [
+    "202612012335-explore-19"
+   ]
+  },
+  {
+   "slug": "sidem-legenders-refrain-atrium-character-videos",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "Legenders「リフレインアトリウム」の古論クリス・北村想楽・葛之葉雨彦の各ver.動画がTikTokで公開",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "legenders-refrain-atrium-character-videos",
+   "candidate_ids": [
+    "202612020222-grok-60",
+    "202612020222-grok-129",
+    "202612020222-grok-130"
+   ]
+  },
+  {
+   "slug": "sidem-producer-meeting-ajewelholic-goods-2027",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "プロミ2027公式グッズ事前販売の受注は12月6日まで、パンフレット5,500円・Tシャツ3,600円など",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "sidem-producer-meeting-ajewelholic-goods-2027",
+   "candidate_ids": [
+    "202612020222-grok-61",
+    "202612020222-grok-128"
+   ]
+  },
+  {
+   "slug": "sidem-315mode-vol1-spring-lookbook",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "「315 MODE vol.1 SPRING」のグッズサンプルとルックブックが公開",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "315mode-vol1-spring-lookbook",
+   "candidate_ids": [
+    "202612020222-grok-127",
+    "202612020222-grok-131"
+   ]
+  },
+  {
+   "slug": "sidem-315pronight-episode-587-archive",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "ラジオ「315プロNight!」第587回のアーカイブ(42分01秒、有料)がニコニコチャンネルで視聴可能",
+   "purpose": "新情報",
+   "lead_score": 5,
+   "dedup_key": "sidem-315pronight-episode-587-archive",
+   "candidate_ids": [
+    "202611291235-explore-11"
+   ]
+  },
+  {
+   "slug": "sidem-topic-60",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "プロデューサーカード第3弾(FRAME・神速一魂・F-LAGS・Legenders)が本日発売、0時から収録曲の視聴開始",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-topic-60",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-topic-60-発売",
+    "sched-2026-12-02-sidem-topic-60-発売-src1",
+    "sched-2026-12-02-sidem-producer-card-wave3-2026-発売"
+   ]
+  },
+  {
+   "slug": "sidem-mfes-winter-2026-theme-song",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "Mフェス2026テーマソングCD「Season's Greetings Party！」が本日発売。2,750円、初回は特製ブロマイド封入、店舗別特典あり、12日の公録も伝える",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "sidem-mfes-winter-2026-theme-song",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-mfes-winter-2026-theme-song-発売",
+    "sched-2026-12-02-sidem-mfes-winter-2026-theme-song-発売-src1",
+    "sched-2026-12-02-sidem-m-fes-2026-theme-cd-発売",
+    "sched-2026-12-02-sidem-m-fes-2026-theme-cd-発売-src1",
+    "sched-2026-12-02-sidem-m-fes-seasons-greetings-party-2026-発売",
+    "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-cd-2026-発売",
+    "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売",
+    "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売-src1",
+    "sched-2026-12-02-sidem-m-fes-winter-wonderland-theme-song-2026-発売-src2",
+    "sched-2026-12-02-sidem-315-night-public-recording-2026-発売",
+    "sched-2026-12-02-sidem-315-night-public-recording-2026-発売-src1",
+    "sched-2026-12-02-sidem-mfes-winter-wonderland-theme-cd-2026-発売"
+   ]
+  },
+  {
+   "slug": "sidem-gotoken-christmas-party-set-2026",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "五島軒コラボのクリスマスパーティセット(16,200円)の予約は12月5日23時59分まで、あと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "sidem-gotoken-christmas-party-set-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-gotoken-christmas-party-set-2026-締切前"
+   ]
+  },
+  {
+   "slug": "sidem-joypolis-screening-2026-12-05",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "ジョイポリス貸切上映会参加券の一般販売は12月5日18時まで、ローソンチケットで3,500円、あと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "sidem-joypolis-screening-2026-12-05",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-joypolis-screening-2026-12-05-締切前"
+   ]
+  },
+  {
+   "slug": "sidem-cold-fight-live-signed-shikishi-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "生配信出演キャストのサイン色紙プレゼントの応募は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "sidem-cold-fight-live-signed-shikishi-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-cold-fight-live-signed-shikishi-2026-締切"
+   ]
+  },
+  {
+   "slug": "sidem-2026-11-25-livestream-announcements",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "11月25日の生配信アーカイブの視聴は本日12月2日までの予定",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "sidem-2026-11-25-livestream-announcements",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-2026-11-25-livestream-announcements-終了",
+    "sched-2026-12-02-sidem-2026-11-25-livestream-announcements-終了-src1"
+   ]
+  },
+  {
+   "slug": "sidem-kuppyramune-collab-2027",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "SideM×クッピーラムネの店頭受取予約(eeo Store)は本日12月2日が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "sidem-kuppyramune-collab-2027",
+   "candidate_ids": [
+    "sched-2026-12-02-sidem-kuppyramune-collab-2027-締切"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-election-2026-chibigurumi",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "総選挙上位15名のちびぐるみ＆ポーチセットの受注期間は2027年2月28日23時まで、お届けは2027年7月予定",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "cinderella-election-2026-chibigurumi",
+   "candidate_ids": [
+    "202612010734-explore-4",
+    "202612011835-explore-4",
+    "202612020222-grok-154",
+    "202612010220-grok-35"
+   ]
+  },
+  {
+   "slug": "cg-pure-botanical-goods-2026",
+   "brand": "cg",
+   "rank": "large",
+   "angle": "新規描き下ろし『ピュア・ボタニカル』グッズが12月11日からオフィシャルショップ5店舗で発売、期間限定の購入特典も配布",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "cg-pure-botanical-goods-2026",
+   "candidate_ids": [
+    "202612011235-watch-3",
+    "202612012335-explore-8",
+    "202612020222-grok-147"
+   ]
+  },
+  {
+   "slug": "cg-subscription-songs-2027",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "「お願い！シンデレラ」「シンデレラガール総選挙」楽曲が2027年1月にサブスク追加配信、詳細は後日",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "cg-subscription-songs-2027",
+   "candidate_ids": [
+    "202612011235-watch-4",
+    "202612020222-grok-148"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-election-2026-mayu",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "総選挙2026の上位7名の得票数が判明、1位佐久間まゆ5,962,997票、2位神谷奈緒と205,464票差",
+   "purpose": "新情報",
+   "lead_score": 55,
+   "dedup_key": "cinderella-election-2026-mayu",
+   "candidate_ids": [
+    "202612011235-explore-20",
+    "202612010734-explore-0",
+    "202612011835-explore-2",
+    "202612020222-grok-157"
+   ]
+  },
+  {
+   "slug": "cg-new-casual-visual-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "新私服ビジュアルの全身姿が12月1日から第1弾・第2弾に分けて公式ポータルで公開",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "cg-new-casual-visual-2026",
+   "candidate_ids": [
+    "202612020222-grok-13",
+    "202612020222-grok-108"
+   ]
+  },
+  {
+   "slug": "cg-yuzu-kitatami-birthday-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "12月2日は喜多見柚の誕生日、お祝いムービーがYouTube Shortsで公開",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "cg-yuzu-kitatami-birthday-2026",
+   "candidate_ids": [
+    "202612020222-grok-106"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-athome-xr-live-apple-of-my-ai",
+   "brand": "cg",
+   "rank": "medium",
+   "angle": "「Apple of my アイ」現地チケット当選者の入金は本日12月2日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "cinderella-athome-xr-live-apple-of-my-ai",
+   "candidate_ids": [
+    "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切",
+    "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切-src1",
+    "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切-src2"
+   ]
+  },
+  {
+   "slug": "gaku-mao-birthday-message-2027",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "有村麻央の誕生日お祝いメッセージと「麻央寮長への質問」の募集が12月14日までの予定で始まった",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "gaku-mao-birthday-message-2027",
+   "candidate_ids": [
+    "202612020222-grok-63"
+   ]
+  },
+  {
+   "slug": "gaku-veil-mv-two-million-views-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "『VEIL』のMusic Videoが200万再生を突破したと公式が発表した",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "gaku-veil-mv-two-million-views-2026",
+   "candidate_ids": [
+    "202612020222-grok-64"
+   ]
+  },
+  {
+   "slug": "gaku-costume-shop-big-ribbon-hairstyle-2026-12",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "12月1日から衣装ショップに髪型「大きめリボン」が追加され、倉本千奈・篠澤広・花海佑芽が対象",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "gaku-costume-shop-big-ribbon-hairstyle-2026-12",
+   "candidate_ids": [
+    "202612020222-grok-65"
+   ]
+  },
+  {
+   "slug": "gaku-mission-pass-2026-12",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "12月ミッションパスが開始、プレミアム報酬で無償ジュエル最大5,000個、2027年1月1日4:59まで",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "gaku-mission-pass-2026-12",
+   "candidate_ids": [
+    "202612020222-grok-66"
+   ]
+  },
+  {
+   "slug": "gaku-seven-eleven-goods-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "セブンイレブンのコラボグッズが12月3日発売、アクリルスタンド1,760円などの価格とセブン受け取り送料無料を伝える",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "seven-eleven-goods-2026",
+   "candidate_ids": [
+    "202611300734-explore-13"
+   ]
+  },
+  {
+   "slug": "gaku-2nd-single-3rd-single-asobi-store-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "雨夜燕 3rd Single「クライアイ」が本日12月2日発売、ASOBI STOREで予約した人は受け取れる",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "2nd-single-3rd-single-asobi-store-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-2nd-single-3rd-single-asobi-store-2026-発売",
+    "sched-2026-12-02-2nd-single-3rd-single-asobi-store-2026-発売-src1"
+   ]
+  },
+  {
+   "slug": "gaku-radio-guests-2026-12-02",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "初星学園放送部の12月2日放送回は川村玲奈さん(篠澤広役)と薄井友里さん(姫崎莉波役)がゲストで、本日放送",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "gaku-radio-guests-2026-12-02",
+   "candidate_ids": [
+    "sched-2026-12-02-gaku-radio-guests-2026-12-02-その他",
+    "sched-2026-12-02-gaku-radio-2026-12-02-その他"
+   ]
+  },
+  {
+   "slug": "shiny-overlay-of-hopes-single-2026",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "「OVERLAY OF HOPES / 泡沫に染まる」が12月23日発売、価格2,970円とINDEX・ジャケット・店舗特典デザインが解禁",
+   "purpose": "新情報",
+   "lead_score": 50,
+   "dedup_key": "shiny-overlay-of-hopes-single-2026",
+   "candidate_ids": [
+    "202612012335-watch-6"
+   ]
+  },
+  {
+   "slug": "shiny-radio-december-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「まったり」はばたきラジオ12月度はMCが幸村恵理・前川涼子、ゲスト結名美月。おたよりは12月2日頃まで募集、12/1放送分はアーカイブ公開",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "shiny-radio-december-2026",
+   "candidate_ids": [
+    "202612020222-grok-44",
+    "202612020222-grok-43",
+    "202612020222-grok-45",
+    "202612020222-grok-122"
+   ]
+  },
+  {
+   "slug": "shiny-juri-birthday-gasha-song-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シャニソン樹里誕生日記念ガシャと誕生日記念パック・特訓パックは本日12月2日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "juri-birthday-gasha-song-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src1",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src2",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src3",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src4",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src5",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src6",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src7",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-終了",
+    "sched-2026-12-02-juri-birthday-gasha-song-2026-終了-src1",
+    "202612020222-grok-50",
+    "202612020222-grok-51"
+   ]
+  },
+  {
+   "slug": "dsva-va-liv-3rd-live-meeting-2026",
+   "brand": "dsva",
+   "rank": "large",
+   "angle": "vα-liv 3rdLIVE＆MEETINGのアソビストア一般会員2次先行が12月1日に開始、受付は15日23:59まで、当落は12月25日",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "va-liv-3rd-live-meeting-2026",
+   "candidate_ids": [
+    "202612011235-watch-0",
+    "202612020222-grok-136"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-14th-online-one-on-one-survey-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "第14回オンライン1on1の当選・入金済みの人へ、URL発行に必要なアンケートを送付完了。未回答だとURLが発行されない",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "valiv-14th-online-one-on-one-survey-2026",
+   "candidate_ids": [
+    "202612020222-grok-69"
+   ]
+  },
+  {
+   "slug": "dsva-letora-happy-birthday-to-me-dance-short-2026-12-01",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラの「ハッピーバースデイトゥー俺 / MELOGAPPA」を3人で踊ってみたショート動画が公開",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "letora-happy-birthday-to-me-dance-short-2026-12-01",
+   "candidate_ids": [
+    "202612020222-grok-74",
+    "202612020222-grok-137"
+   ]
+  },
+  {
+   "slug": "dsva-letora-birthday-goods-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラバースデーONLINE LIVEのアーカイブチケット販売中と、「Breaker」ショートダイジェスト公開、ゲスト・スペシャルゲスト",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "dsva-letora-birthday-goods-2026",
+   "candidate_ids": [
+    "202612020222-grok-78",
+    "202612020222-grok-135"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-activity-survey-2026-11",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "ヴイアライヴ11月度活動アンケートは本日23:59が回答締切",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "valiv-activity-survey-2026-11",
+   "candidate_ids": [
+    "sched-2026-12-02-valiv-activity-survey-2026-11-締切",
+    "sched-2026-12-02-valiv-kpf2026-tomori-appearance-締切",
+    "sched-2026-12-02-valiv-kpf2026-tomori-appearance-締切-src1"
+   ]
+  },
+  {
+   "slug": "dsva-kamizuru-ace-combat-zero-playthrough-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "上水流宇宙『ACE COMBAT ZERO』配信の続きが今夜20時から",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "kamizuru-ace-combat-zero-playthrough-2026",
+   "candidate_ids": [
+    "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始",
+    "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src1",
+    "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src2",
+    "sched-2026-12-02-kamizuru-ace-combat-zero-playthrough-2026-開始-src3"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-3rd-live-fastest-presale-payment-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "3rdLIVE＆MEETING最速先行の入金締切案内",
+   "lead_score": 0,
+   "dedup_key": "valiv-3rd-live-fastest-presale-payment-2026",
+   "candidate_ids": [
+    "202612020222-grok-71"
+   ]
+  },
+  {
+   "slug": "million-kurumi-tapi-nui-vol4-5",
+   "brand": "million",
+   "rank": "small",
+   "angle": "「くるみたぴぬい Vol.4/Vol.5」の発売が決まり、12月1日から各店・通販で予約開始、ソフマップ系通販はステッカー特典付き",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "million-kurumi-tapi-nui-vol4-5",
+   "candidate_ids": [
+    "202612011235-watch-2",
+    "202612020222-grok-146"
+   ]
+  },
+  {
+   "slug": "million-scratch-second-2026",
+   "brand": "million",
+   "rank": "large",
+   "angle": "ミリオンライブ！スクラッチ第二弾は本日12月2日17時59分に販売終了、買い逃しのないよう最終日を知らせる",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "million-scratch-second-2026",
+   "candidate_ids": [
+    "202612020222-grok-42",
+    "sched-2026-12-02-million-scratch-second-2026-終了",
+    "sched-2026-12-02-million-scratch-second-2026-締切"
+   ]
+  },
+  {
+   "slug": "general-imas-song-quiz-fan-site-2026",
+   "brand": "general",
+   "rank": "culture",
+   "angle": "ファンが作った非公式の「アイマス楽曲当てクイズ」試作版が公開され、12月1日・2日に歌唱メンバーなどの修正が続く、ファン創作の盛り上がり",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "imas-song-quiz-fan-site-2026",
+   "candidate_ids": [
+    "202612020222-grok-21",
+    "202612020222-grok-23",
+    "202612020222-grok-67"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "demirimi-clash-goods-preorder-2026",
+   "reason": "既報",
+   "note": "受注は11/15終了済み。変更後の行は名前の列挙のみで、締切・品目・特典の変更と読み取れない"
+  },
+  {
+   "dedup_key": "imas-birthday-2026-12-01",
+   "reason": "既報",
+   "note": "12/1に誕生日ムービーとして記事化済み"
+  },
+  {
+   "dedup_key": "cardfolio-clash-match-mika-kotoha",
+   "reason": "既報",
+   "note": "11/29に美嘉・琴葉MRを記事化済み"
+  },
+  {
+   "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+   "reason": "その他",
+   "note": "変更後の行はページ内の無関係な表示文言で、読者に関わる変更なし"
+  },
+  {
+   "dedup_key": "sidem-passion-challenge-monthly-15-aya",
+   "reason": "その他",
+   "note": "source_changeは1行の表示差で読者に関わる変更なし。既報と同内容"
+  },
+  {
+   "dedup_key": "sidem-idolish7-special-story-2026",
+   "reason": "既報",
+   "note": "12月1日号で公開予告済み、新しい事実なし"
+  },
+  {
+   "dedup_key": "amamine-shu-birthday-2026",
+   "reason": "既報",
+   "note": "12月1日号で記事化済み"
+  },
+  {
+   "dedup_key": "sidem-oyayubi-props-design",
+   "reason": "既報",
+   "note": "12月1日号で記事化済み"
+  },
+  {
+   "dedup_key": "cg-next-live-2027",
+   "reason": "既報",
+   "note": "11/30 NEXTLIVE 2027、12/1 新曲企画10ユニット10曲で既報"
+  },
+  {
+   "dedup_key": "cg-apple-of-my-ai-2027-presale",
+   "reason": "既報",
+   "note": "12/1に二次先行12月13日締切を記事化済み。当日の入金期限は別主題で扱う"
+  },
+  {
+   "dedup_key": "cg-musical-new-work-3-2027",
+   "reason": "既報",
+   "note": "11/29にキャスト9人発表で既報"
+  },
+  {
+   "dedup_key": "cinderella-15th-party-archive-2026",
+   "reason": "既報",
+   "note": "11/30にアーカイブ開始を記事化済み。視聴チケット終了は12/7で3日以内でない"
+  },
+  {
+   "dedup_key": "cg-15th-anniversary-party-2026",
+   "reason": "その他",
+   "note": "公演写真の投稿のみで新しい事実が乏しい"
+  },
+  {
+   "dedup_key": "cg-yuzu-birthday-fan-celebration-2026",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿。cg面にculture枠は無い"
+  },
+  {
+   "dedup_key": "cg-15th-party-day1-member-setlog-video-2026",
+   "reason": "個人の話題",
+   "note": "声優個人チャンネルの動画"
+  },
+  {
+   "dedup_key": "cg-hajime-shrine-visit-fan-2026-12",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "cinderella-song-quiz-plays-2026",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作クイズの遊んだ報告"
+  },
+  {
+   "dedup_key": "cinderella-master-artist-cover-request-2026",
+   "reason": "既報",
+   "note": "11/30にカバー曲募集を記事化済み"
+  },
+  {
+   "dedup_key": "cg-15th-anniversary-party-bakusute-talk-2026",
+   "reason": "既報",
+   "note": "11/29の番組で終了済み"
+  },
+  {
+   "dedup_key": "cg-new-producers-after-15th-party-2026",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  {
+   "dedup_key": "cg-million-clash-match-goods-2027",
+   "reason": "既報",
+   "note": "11/27に事前二次販売開始を記事化済み。締切12/6は3日以内でない"
+  },
+  {
+   "dedup_key": "gaku-round1-vol-2-2026",
+   "reason": "既報",
+   "note": "12/1号の学マス×ROUND1 vol.2記事に期間・メニュー・パック・コラボルーム・モニター演出まで全て掲載済み"
+  },
+  {
+   "dedup_key": "gaku-cycle-jersey-restock-2026",
+   "reason": "既報",
+   "note": "出典の変更は他作品のサイクルウェア告知の追加で、学マスの再受注(12/6締切)は12/1号に既報"
+  },
+  {
+   "dedup_key": "gaku-4koma-183",
+   "reason": "既報",
+   "note": "11/30号で第183話を記事化済み"
+  },
+  {
+   "dedup_key": "gaku-curtainsoul-goods-2026",
+   "reason": "既報",
+   "note": "10/16号の51種販売開始の商品一覧の再掲で、追加・変更は読み取れない"
+  },
+  {
+   "dedup_key": "gacha-garakuta-road-ameya-2026-live",
+   "reason": "既報",
+   "note": "出典の変化はアカウントの数値(投稿数・フォロワー数)のみで、読者に関わる変更なし。ガシャは終了済み"
+  },
+  {
+   "dedup_key": "gaku-niconico-ssg-271-2026",
+   "reason": "既報",
+   "note": "12/1号で配信日(12/1)の記事を出済み。新しい事実なし"
+  },
+  {
+   "dedup_key": "gaku-hanami-ume-living-plush-third-order-2026",
+   "reason": "個人の話題",
+   "note": "個人の投稿のみが出典で、公式の受注情報として確認できない"
+  },
+  {
+   "dedup_key": "gakumas-round1-vol2-2026",
+   "reason": "既報",
+   "note": "12/1号で開幕記事を出済み。新しい事実なし"
+  },
+  {
+   "dedup_key": "gakumas-saki-cosplay-2026-12",
+   "reason": "面違い",
+   "note": "個人のコスプレ投稿。ファン面(culture)はgeneral面の扱い"
+  },
+  {
+   "dedup_key": "shanison-fumage-revival-2026",
+   "reason": "既報",
+   "note": "12/1号にFumage復刻ガシャ開始の記事あり。新事実なし(ファン系出典)"
+  },
+  {
+   "dedup_key": "noctchill-questionnaire-2027",
+   "reason": "既報",
+   "note": "11/27号に締切12/6含め全内容が既報。締切まで4日で当日トリガーなし"
+  },
+  {
+   "dedup_key": "shiny-fumage-rerun-pickup-gasha-2026",
+   "reason": "既報",
+   "note": "12/1号に同内容の記事あり。新事実・トリガーなし"
+  },
+  {
+   "dedup_key": "song-for-prism-ring-costume-gacha-2026",
+   "reason": "既報",
+   "note": "12/1号「円環」#04開始の記事に既出。新事実なし"
+  },
+  {
+   "dedup_key": "shiny-costume-gacha-rerun-2019-2022",
+   "reason": "既報",
+   "note": "11/28号に同ガシャの記事あり。新事実なし"
+  },
+  {
+   "dedup_key": "shiny-carrier-payment-campaign-2026",
+   "reason": "既報",
+   "note": "12/1号まとめに既出。終了は1/12で当日トリガーなし"
+  },
+  {
+   "dedup_key": "shiny-fumage-login-pass-2026",
+   "reason": "既報",
+   "note": "12/1号まとめに既出。販売期限12/31で当日トリガーなし"
+  },
+  {
+   "dedup_key": "song-for-prism-overdrive-event-2026",
+   "reason": "既報",
+   "note": "11/30・12/1号に新曲イベントの記事あり。新事実なし"
+  },
+  {
+   "dedup_key": "valiv-radio-egg-start-2026",
+   "reason": "既報",
+   "note": "初回配信・隔週月曜・出演者は11/30号ほかの既報と同内容。新事実なし"
+  },
+  {
+   "dedup_key": "valiv-manaka-birthday-live-report-2026",
+   "reason": "その他",
+   "note": "10月28日開催の終了済み公演のレポート。新事実・当日トリガーなし"
+  },
+  {
+   "dedup_key": "letora-silent-hill-townfall-stream-2026-12-01",
+   "reason": "その他",
+   "note": "12月1日20時の配信は発行日時点で終了済み"
+  },
+  {
+   "dedup_key": "valiv-katsumata-shiso-korin-sai-2026",
+   "reason": "個人の話題",
+   "note": "関係者のアイマス外イベント出演"
+  },
+  {
+   "dedup_key": "manaka-drinking-unlocked-clip-2026-12-01",
+   "reason": "個人の話題",
+   "note": "切り抜き動画と個人SNS投稿"
+  },
+  {
+   "dedup_key": "fan-letora-23rd-birthday-art-2026",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿"
+  },
+  {
+   "dedup_key": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "reason": "既報",
+   "note": "12/1の記事に内容が出ており、新事実もトリガーも無い(終了は12/7)"
+  },
+  {
+   "dedup_key": "million-battle-of-theater-11-black-lips",
+   "reason": "既報",
+   "note": "11/25発売で既報、PYLON PORTの掲載のみ"
+  },
+  {
+   "dedup_key": "million-minnade-dance-dance-dance-gacha-2026",
+   "reason": "既報",
+   "note": "12/1のガシャ記事と同内容"
+  },
+  {
+   "dedup_key": "million-half-anniversary-daily-free-gacha-2026",
+   "reason": "既報",
+   "note": "1日1回無料ガシャは12/1の記事に記載済み"
+  },
+  {
+   "dedup_key": "million-dance-dance-dance-gacha-2026",
+   "reason": "既報",
+   "note": "12/1のガシャ記事に全内容あり"
+  },
+  {
+   "dedup_key": "million-december-tanzanite-2026",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  {
+   "dedup_key": "million-idol-grand-prix-december-gift-2026",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  {
+   "dedup_key": "million-premium-notes-voices-2026",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  {
+   "dedup_key": "million-theater-dx-items-2026",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  {
+   "dedup_key": "million-xstream-vol2-tickets-sale-2026",
+   "reason": "既報",
+   "note": "12/1のX-STREAM VOL.2販売開始記事に記載済み"
+  },
+  {
+   "dedup_key": "million-bot11-black-lips-cd-2026",
+   "reason": "既報",
+   "note": "11/25に記事化済み、新事実なし"
+  },
+  {
+   "dedup_key": "million-platinum-start-treasure-dance-dance-dance-2026",
+   "reason": "既報",
+   "note": "不採用の主題 million-platinum-star-treasure-dance-dance-dance-2026 へ統合: 12/1の記事に内容が出ており、新事実もトリガーも無い(終了は12/7)"
+  },
+  {
+   "dedup_key": "765-never-end-idol-bluray-release-2026",
+   "reason": "既報",
+   "note": "11/25号で発売日の記事済み。特装版の内容も新事実なし、出典も未確認"
+  },
+  {
+   "dedup_key": "fan-765as-jinrai-tekka-mv-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿(ファン制作のMV)で単体記事にしない"
+  }
+ ],
+ "editorial_slug": "joint-jubilant-visiblive-fes-2027",
+ "editorial_brand": "joint"
+}

@@ -1,0 +1,320 @@
+{
+ "decisions": {
+  "demirimi-clash-goods-preorder-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は11/15終了済み。変更後の行は名前の列挙のみで、締切・品目・特典の変更と読み取れない"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "article",
+   "angle": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\"が2027年5月8・9日にぴあアリーナMMで4公演開催決定。コラボ曲CDの発売も併せて伝える",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Jubilant Refrain CDを統合"
+  },
+  "joint-jubilant-refrain-cd": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "joint-jubilant-visiblive-fes-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演のコラボ曲CD(2027年2月24日発売、店舗特典)"
+  },
+  "starlit-season-ps4-sale-2026": {
+   "action": "article",
+   "angle": "PS4版スターリットシーズン デジタルデラックスエディションが70%オフの4,125円、12月14日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11月のセールとは別の期間(12/14まで)"
+  },
+  "clash-match-premium-pack-mr-reveal-2026": {
+   "action": "article",
+   "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックに佐城雪美・箱崎星梨花のコラボMRが公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は美嘉・琴葉、凪・瑞希。今回は別のペア"
+  },
+  "tours-honda-mio-birthday-2026": {
+   "action": "article",
+   "angle": "本田未央をセンターにしたバースデーライブの称号対象は12月3日25:59まで、終了が迫る",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了3日以内のトリガー"
+  },
+  "tours-s2-ex-update-2026": {
+   "action": "article",
+   "angle": "ツアマスS2弾Exの詳細と登場アイドルが今夜21:30に解禁",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日21:30の解禁"
+  },
+  "deramas-cg-million-2026": {
+   "action": "article",
+   "angle": "名鉄観光サービスが「でらます×シンデレラガールズ＆ミリオンライブ！」の開催決定を告知",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材が薄い。詳細は出典で確認"
+  },
+  "imas-birthday-2026-12-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1に誕生日ムービーとして記事化済み"
+  },
+  "tours-producers-station-nakano-event-2026": {
+   "action": "article",
+   "angle": "ツアマス公式店舗イベントが今夜Producers Station中野で開催。19:30開始、18:30から列形成、定員35名",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日開催"
+  },
+  "cardfolio-clash-match-mika-kotoha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29に美嘉・琴葉MRを記事化済み"
+  },
+  "xr-live-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "xR LIVE REVIVAL現地チケット一般販売(先着)の受付は12月5日23:59まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。ticket-sales-2026を統合"
+  },
+  "xr-live-revival-ticket-sales-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026-general-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般販売の締切前予約"
+  },
+  "tours-momoko-halloween-community-2026": {
+   "action": "article",
+   "angle": "周防桃子の誕生日コミュが今朝7:00から再実施、動画は12:00にYouTube公開",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。ハロウィンコミュ再実施(12/3〜)も併記"
+  },
+  "valiv-3rdlive-meeting-2027": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE＆MEETING先行当選分の入金は本日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。入金の最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\"が2027年5月8・9日にぴあアリーナMMで4公演開催決定。コラボ曲CDの発売も併せて伝える",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "candidate_ids": [
+     "202612012335-watch-0",
+     "202612020222-grok-145",
+     "202612012335-watch-7"
+    ]
+   },
+   {
+    "slug": "joint-starlit-season-ps4-sale-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "PS4版スターリットシーズン デジタルデラックスエディションが70%オフの4,125円、12月14日まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "starlit-season-ps4-sale-2026",
+    "candidate_ids": [
+     "202612020222-grok-79",
+     "202612020222-grok-142"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-premium-pack-mr-reveal-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックに佐城雪美・箱崎星梨花のコラボMRが公開",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "clash-match-premium-pack-mr-reveal-2026",
+    "candidate_ids": [
+     "202612020222-grok-80"
+    ]
+   },
+   {
+    "slug": "joint-tours-honda-mio-birthday-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "本田未央をセンターにしたバースデーライブの称号対象は12月3日25:59まで、終了が迫る",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "tours-honda-mio-birthday-2026",
+    "candidate_ids": [
+     "202612020222-grok-82"
+    ]
+   },
+   {
+    "slug": "joint-tours-s2-ex-update-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスS2弾Exの詳細と登場アイドルが今夜21:30に解禁",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "tours-s2-ex-update-2026",
+    "candidate_ids": [
+     "202612020222-grok-83",
+     "sched-2026-12-02-tours-s2-ex-update-2026-その他"
+    ]
+   },
+   {
+    "slug": "joint-deramas-cg-million-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光サービスが「でらます×シンデレラガールズ＆ミリオンライブ！」の開催決定を告知",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deramas-cg-million-2026",
+    "candidate_ids": [
+     "202612020222-grok-104"
+    ]
+   },
+   {
+    "slug": "joint-tours-producers-station-nakano-event-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス公式店舗イベントが今夜Producers Station中野で開催。19:30開始、18:30から列形成、定員35名",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "tours-producers-station-nakano-event-2026",
+    "candidate_ids": [
+     "202612020222-grok-143",
+     "sched-2026-12-02-tours-producers-station-nakano-event-2026-開始"
+    ]
+   },
+   {
+    "slug": "joint-xr-live-revival-2026-general-sale",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "xR LIVE REVIVAL現地チケット一般販売(先着)の受付は12月5日23:59まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "xr-live-revival-2026-general-sale",
+    "candidate_ids": [
+     "sched-2026-12-02-xr-live-revival-2026-general-sale-締切前",
+     "sched-2026-12-02-xr-live-revival-2026-general-sale-締切前-src1",
+     "sched-2026-12-02-xr-live-revival-ticket-sales-2026-締切前",
+     "sched-2026-12-02-xr-live-revival-ticket-sales-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-momoko-halloween-community-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "周防桃子の誕生日コミュが今朝7:00から再実施、動画は12:00にYouTube公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-momoko-halloween-community-2026",
+    "candidate_ids": [
+     "sched-2026-12-02-tours-momoko-halloween-community-2026-開始",
+     "sched-2026-12-02-tours-momoko-halloween-community-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "joint-valiv-3rdlive-meeting-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "vα-liv 3rdLIVE＆MEETING先行当選分の入金は本日23:59が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "valiv-3rdlive-meeting-2027",
+    "candidate_ids": [
+     "sched-2026-12-02-valiv-3rdlive-meeting-2027-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "demirimi-clash-goods-preorder-2026",
+    "reason": "既報",
+    "note": "受注は11/15終了済み。変更後の行は名前の列挙のみで、締切・品目・特典の変更と読み取れない"
+   },
+   {
+    "dedup_key": "imas-birthday-2026-12-01",
+    "reason": "既報",
+    "note": "12/1に誕生日ムービーとして記事化済み"
+   },
+   {
+    "dedup_key": "cardfolio-clash-match-mika-kotoha",
+    "reason": "既報",
+    "note": "11/29に美嘉・琴葉MRを記事化済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

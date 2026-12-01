@@ -1,0 +1,414 @@
+{
+ "decisions": {
+  "cg-election-results-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-election-2026-mayu",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "結果・上位50位は既報。得票数の素材へ統合"
+  },
+  "cg-next-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30 NEXTLIVE 2027、12/1 新曲企画10ユニット10曲で既報"
+  },
+  "cinderella-election-2026-chibigurumi": {
+   "action": "article",
+   "angle": "総選挙上位15名のちびぐるみ＆ポーチセットの受注期間は2027年2月28日23時まで、お届けは2027年7月予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の受注開始に、期間・お届け時期・ポーチセットの新事実"
+  },
+  "cg-pure-botanical-goods-2026": {
+   "action": "article",
+   "angle": "新規描き下ろし『ピュア・ボタニカル』グッズが12月11日からオフィシャルショップ5店舗で発売、期間限定の購入特典も配布",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-subscription-songs-2027": {
+   "action": "article",
+   "angle": "「お願い！シンデレラ」「シンデレラガール総選挙」楽曲が2027年1月にサブスク追加配信、詳細は後日",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1に二次先行12月13日締切を記事化済み。当日の入金期限は別主題で扱う"
+  },
+  "cinderella-election-2026-mayu": {
+   "action": "article",
+   "angle": "総選挙2026の上位7名の得票数が判明、1位佐久間まゆ5,962,997票、2位神谷奈緒と205,464票差",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文に得票数は無い。統合した結果主題の素材を含む"
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29にキャスト9人発表で既報"
+  },
+  "cinderella-15th-party-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30にアーカイブ開始を記事化済み。視聴チケット終了は12/7で3日以内でない"
+  },
+  "cg-new-casual-visual-2026": {
+   "action": "article",
+   "angle": "新私服ビジュアルの全身姿が12月1日から第1弾・第2弾に分けて公式ポータルで公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11/29の新私服公開に対し全身姿の公開は新事実"
+  },
+  "cg-15th-anniversary-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "公演写真の投稿のみで新しい事実が乏しい"
+  },
+  "cg-yuzu-birthday-fan-celebration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿。cg面にculture枠は無い"
+  },
+  "cg-15th-party-day1-member-setlog-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優個人チャンネルの動画"
+  },
+  "cg-hajime-shrine-visit-fan-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "cinderella-song-quiz-plays-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作クイズの遊んだ報告"
+  },
+  "cinderella-master-artist-cover-request-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30にカバー曲募集を記事化済み"
+  },
+  "cg-15th-anniversary-party-bakusute-talk-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/29の番組で終了済み"
+  },
+  "cg-new-producers-after-15th-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  "cg-yuzu-kitatami-birthday-2026": {
+   "action": "article",
+   "angle": "12月2日は喜多見柚の誕生日、お祝いムービーがYouTube Shortsで公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同種の誕生日Shortsは11/25に記事化の前例あり"
+  },
+  "cg-million-clash-match-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27に事前二次販売開始を記事化済み。締切12/6は3日以内でない"
+  },
+  "cg-election-chibigumi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-election-2026-chibigurumi",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-athome-xr-live-apple-of-my-ai": {
+   "action": "article",
+   "angle": "「Apple of my アイ」現地チケット当選者の入金は本日12月2日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。入金期間は12/26-12/31の二次先行ではなく一次当選分の期限"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-cinderella-election-2026-chibigurumi",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "総選挙上位15名のちびぐるみ＆ポーチセットの受注期間は2027年2月28日23時まで、お届けは2027年7月予定",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cinderella-election-2026-chibigurumi",
+    "candidate_ids": [
+     "202612010734-explore-4",
+     "202612011835-explore-4",
+     "202612020222-grok-154",
+     "202612010220-grok-35"
+    ]
+   },
+   {
+    "slug": "cg-pure-botanical-goods-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "新規描き下ろし『ピュア・ボタニカル』グッズが12月11日からオフィシャルショップ5店舗で発売、期間限定の購入特典も配布",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cg-pure-botanical-goods-2026",
+    "candidate_ids": [
+     "202612011235-watch-3",
+     "202612012335-explore-8",
+     "202612020222-grok-147"
+    ]
+   },
+   {
+    "slug": "cg-subscription-songs-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「お願い！シンデレラ」「シンデレラガール総選挙」楽曲が2027年1月にサブスク追加配信、詳細は後日",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-subscription-songs-2027",
+    "candidate_ids": [
+     "202612011235-watch-4",
+     "202612020222-grok-148"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-election-2026-mayu",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "総選挙2026の上位7名の得票数が判明、1位佐久間まゆ5,962,997票、2位神谷奈緒と205,464票差",
+    "purpose": "新情報",
+    "lead_score": 55,
+    "dedup_key": "cinderella-election-2026-mayu",
+    "candidate_ids": [
+     "202612011235-explore-20",
+     "202612010734-explore-0",
+     "202612011835-explore-2",
+     "202612020222-grok-157"
+    ]
+   },
+   {
+    "slug": "cg-new-casual-visual-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新私服ビジュアルの全身姿が12月1日から第1弾・第2弾に分けて公式ポータルで公開",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-new-casual-visual-2026",
+    "candidate_ids": [
+     "202612020222-grok-13",
+     "202612020222-grok-108"
+    ]
+   },
+   {
+    "slug": "cg-yuzu-kitatami-birthday-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "12月2日は喜多見柚の誕生日、お祝いムービーがYouTube Shortsで公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-yuzu-kitatami-birthday-2026",
+    "candidate_ids": [
+     "202612020222-grok-106"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-athome-xr-live-apple-of-my-ai",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」現地チケット当選者の入金は本日12月2日23:59が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-athome-xr-live-apple-of-my-ai",
+    "candidate_ids": [
+     "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切",
+     "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切-src1",
+     "sched-2026-12-02-cinderella-athome-xr-live-apple-of-my-ai-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-next-live-2027",
+    "reason": "既報",
+    "note": "11/30 NEXTLIVE 2027、12/1 新曲企画10ユニット10曲で既報"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "reason": "既報",
+    "note": "12/1に二次先行12月13日締切を記事化済み。当日の入金期限は別主題で扱う"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "11/29にキャスト9人発表で既報"
+   },
+   {
+    "dedup_key": "cinderella-15th-party-archive-2026",
+    "reason": "既報",
+    "note": "11/30にアーカイブ開始を記事化済み。視聴チケット終了は12/7で3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-anniversary-party-2026",
+    "reason": "その他",
+    "note": "公演写真の投稿のみで新しい事実が乏しい"
+   },
+   {
+    "dedup_key": "cg-yuzu-birthday-fan-celebration-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン投稿。cg面にculture枠は無い"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-member-setlog-video-2026",
+    "reason": "個人の話題",
+    "note": "声優個人チャンネルの動画"
+   },
+   {
+    "dedup_key": "cg-hajime-shrine-visit-fan-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cinderella-song-quiz-plays-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作クイズの遊んだ報告"
+   },
+   {
+    "dedup_key": "cinderella-master-artist-cover-request-2026",
+    "reason": "既報",
+    "note": "11/30にカバー曲募集を記事化済み"
+   },
+   {
+    "dedup_key": "cg-15th-anniversary-party-bakusute-talk-2026",
+    "reason": "既報",
+    "note": "11/29の番組で終了済み"
+   },
+   {
+    "dedup_key": "cg-new-producers-after-15th-party-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿"
+   },
+   {
+    "dedup_key": "cg-million-clash-match-goods-2027",
+    "reason": "既報",
+    "note": "11/27に事前二次販売開始を記事化済み。締切12/6は3日以内でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "decisions": {
+  "imas-song-quiz-fan-site-2026": {
+   "action": "article",
+   "angle": "ファンが作った非公式の「アイマス楽曲当てクイズ」試作版が公開され、12月1日・2日に歌唱メンバーなどの修正が続く、ファン創作の盛り上がり",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン制作物(非公式)。クイズ結果の投稿と横浜マリンタワー鑑賞の投稿もここに束ねる"
+  },
+  "cg-yokohama-marine-tower-lightup-fan-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-song-quiz-fan-site-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人投稿は単体にせず、ファン面の1本へ。横浜マリンタワーのコラボライトアップを見に行った感想"
+  },
+  "imas-song-quiz-fan-posts-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-song-quiz-fan-site-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じクイズサイトで遊んだ結果の投稿。同一話題として統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-song-quiz-fan-site-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "ファンが作った非公式の「アイマス楽曲当てクイズ」試作版が公開され、12月1日・2日に歌唱メンバーなどの修正が続く、ファン創作の盛り上がり",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "candidate_ids": [
+     "202612020222-grok-21",
+     "202612020222-grok-23",
+     "202612020222-grok-67"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

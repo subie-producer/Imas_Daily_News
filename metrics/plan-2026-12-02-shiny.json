@@ -1,0 +1,266 @@
+{
+ "decisions": {
+  "shanison-fumage-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号にFumage復刻ガシャ開始の記事あり。新事実なし(ファン系出典)"
+  },
+  "shiny-overlay-of-hopes-single-2026": {
+   "action": "article",
+   "angle": "「OVERLAY OF HOPES / 泡沫に染まる」が12月23日発売、価格2,970円とINDEX・ジャケット・店舗特典デザインが解禁",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材1件だが新発表のためsmall"
+  },
+  "shiny-radio-archive-2026-12-01": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-radio-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ番組の案内。12/1放送分アーカイブとして統合"
+  },
+  "shiny-radio-december-2026": {
+   "action": "article",
+   "angle": "「まったり」はばたきラジオ12月度はMCが幸村恵理・前川涼子、ゲスト結名美月。おたよりは12月2日頃まで募集、12/1放送分はアーカイブ公開",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "radio-archive・radio-2026-12-01を統合"
+  },
+  "shiny-radio-2026-12-01": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-radio-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/1放送(アイキュー回)は同じ番組の話題として統合"
+  },
+  "noctchill-questionnaire-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27号に締切12/6含め全内容が既報。締切まで4日で当日トリガーなし"
+  },
+  "shiny-fumage-rerun-pickup-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号に同内容の記事あり。新事実・トリガーなし"
+  },
+  "song-for-prism-ring-costume-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号「円環」#04開始の記事に既出。新事実なし"
+  },
+  "shiny-costume-gacha-rerun-2019-2022": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号に同ガシャの記事あり。新事実なし"
+  },
+  "song-for-prism-juri-birthday-packs-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "juri-birthday-gasha-song-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策。パック販売も同日23:59終了として統合"
+  },
+  "song-for-prism-juri-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "juri-birthday-gasha-song-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャの別出典。統合"
+  },
+  "shiny-carrier-payment-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号まとめに既出。終了は1/12で当日トリガーなし"
+  },
+  "shiny-fumage-login-pass-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号まとめに既出。販売期限12/31で当日トリガーなし"
+  },
+  "song-for-prism-overdrive-event-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30・12/1号に新曲イベントの記事あり。新事実なし"
+  },
+  "juri-birthday-gasha-song-2026": {
+   "action": "article",
+   "angle": "シャニソン樹里誕生日記念ガシャと誕生日記念パック・特訓パックは本日12月2日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切・終了)を1本に。packs・gachaを統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-overlay-of-hopes-single-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「OVERLAY OF HOPES / 泡沫に染まる」が12月23日発売、価格2,970円とINDEX・ジャケット・店舗特典デザインが解禁",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "shiny-overlay-of-hopes-single-2026",
+    "candidate_ids": [
+     "202612012335-watch-6"
+    ]
+   },
+   {
+    "slug": "shiny-radio-december-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「まったり」はばたきラジオ12月度はMCが幸村恵理・前川涼子、ゲスト結名美月。おたよりは12月2日頃まで募集、12/1放送分はアーカイブ公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-radio-december-2026",
+    "candidate_ids": [
+     "202612020222-grok-44",
+     "202612020222-grok-43",
+     "202612020222-grok-45",
+     "202612020222-grok-122"
+    ]
+   },
+   {
+    "slug": "shiny-juri-birthday-gasha-song-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン樹里誕生日記念ガシャと誕生日記念パック・特訓パックは本日12月2日23:59が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "juri-birthday-gasha-song-2026",
+    "candidate_ids": [
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src1",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src2",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src3",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src4",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src5",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src6",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-締切-src7",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-終了",
+     "sched-2026-12-02-juri-birthday-gasha-song-2026-終了-src1",
+     "202612020222-grok-50",
+     "202612020222-grok-51"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shanison-fumage-revival-2026",
+    "reason": "既報",
+    "note": "12/1号にFumage復刻ガシャ開始の記事あり。新事実なし(ファン系出典)"
+   },
+   {
+    "dedup_key": "noctchill-questionnaire-2027",
+    "reason": "既報",
+    "note": "11/27号に締切12/6含め全内容が既報。締切まで4日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "shiny-fumage-rerun-pickup-gasha-2026",
+    "reason": "既報",
+    "note": "12/1号に同内容の記事あり。新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "song-for-prism-ring-costume-gacha-2026",
+    "reason": "既報",
+    "note": "12/1号「円環」#04開始の記事に既出。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-costume-gacha-rerun-2019-2022",
+    "reason": "既報",
+    "note": "11/28号に同ガシャの記事あり。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-carrier-payment-campaign-2026",
+    "reason": "既報",
+    "note": "12/1号まとめに既出。終了は1/12で当日トリガーなし"
+   },
+   {
+    "dedup_key": "shiny-fumage-login-pass-2026",
+    "reason": "既報",
+    "note": "12/1号まとめに既出。販売期限12/31で当日トリガーなし"
+   },
+   {
+    "dedup_key": "song-for-prism-overdrive-event-2026",
+    "reason": "既報",
+    "note": "11/30・12/1号に新曲イベントの記事あり。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

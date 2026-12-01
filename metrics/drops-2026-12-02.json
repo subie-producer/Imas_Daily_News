@@ -1,0 +1,52 @@
+{
+ "gaku-seven-eleven-goods-2026": {
+  "title": "セブンイレブンのコラボグッズが12月3日発売、アクリルスタンド1,760円などの価格とセブン受け取り送料無料を伝える",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE セブンネットの公式検索ページで商品の掲載と一部価格は確認できましたが、記事の軸となる2026年12月3日の発売日とセブン-イレブン受け取り送料無料を公式・準公式・報道の出典で確認できませんでした。素材の二次情報だけでは記事にできません。",
+  "candidate_ids": [
+   "202611300734-explore-13"
+  ]
+ },
+ "cg-cinderella-election-2026-chibigurumi": {
+  "title": "シンデレラ総選挙ちびぐるみ、受注は2月28日まで",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 12月2日6時時点で新たに発表・発生した事実や変更を確認できず、既報の受注中の状態だけでは記事として成立しません。",
+  "candidate_ids": [
+   "202612010734-explore-4",
+   "202612011835-explore-4",
+   "202612020222-grok-154",
+   "202612010220-grok-35"
+  ]
+ },
+ "joint-deramas-cg-million-2026": {
+  "title": "でらます×シンデレラガールズ＆ミリオンライブ開催決定",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE R5を満たす出典を確認できませんでした。名鉄観光の公式ページ https://www.mwt.co.jp/kokunai/chubu/special/cinderellagirls/ と https://www.mwt.co.jp/kokunai/chubu/special/mill",
+  "candidate_ids": [
+   "202612020222-grok-104"
+  ]
+ },
+ "sidem-315pronight-episode-587-archive": {
+  "title": "SideM「315プロNight!」第587回アーカイブ配信",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式・準公式のページまたは公式告知を報じた報道で、第587回アーカイブの配信実施を確認できる出典を追加できませんでした。ニコニコ動画の視聴ページは読み直しましたが、出典の種別は「未確認」でした。検索で公式YouTubeの第587回関連動画を見つけましたが、本文を取得して確認できていま",
+  "candidate_ids": [
+   "202611291235-explore-11"
+  ]
+ },
+ "dsva-valiv-3rd-live-fastest-presale-payment-2026": {
+  "title": "ヴイアライヴ最速先行、入金は12月2日23時59分まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 同じ入金締切を伝える記事として「joint-valiv-3rdlive-meeting-2027」を残す指定のため、この記事は取り下げます。",
+  "candidate_ids": [
+   "202612020222-grok-71"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "dsva-va-liv-3rd-live-meeting-2026",
+    "joint-valiv-3rdlive-meeting-2027"
+   ]
+  }
+ }
+}

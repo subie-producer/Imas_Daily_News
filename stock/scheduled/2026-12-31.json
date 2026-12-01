@@ -814,5 +814,28 @@
   "event_date": "2026-12-18",
   "deadline": "2027-01-03",
   "src_candidate_id": "202611301234-watch-0"
+ },
+ {
+  "id": "sched-2026-12-31-gaku-mission-pass-2026-12-終了",
+  "dedup_key": "gaku-mission-pass-2026-12",
+  "brand": "gaku",
+  "subject": "学マス2026年12月ミッションパス終了",
+  "kind": "終了",
+  "note": "1月1日4:59に終了予定。本日がミッション消化とプレミアム報酬獲得の最終日",
+  "reserved_on": "2026-12-02",
+  "occurs_on": "2027-01-01",
+  "title": "2026年12月ミッションパス",
+  "url": "https://x.com/gkmas_official/status/2127598700264603784",
+  "source_type": "公式",
+  "facts": [
+   "プレミアム報酬で獲得できる無償ジュエルは最大5,000ジュエル。",
+   "開催期間：2027/1/1 (金) 4:59まで (予定)",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-01",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612020222-grok-66"
  }
 ]

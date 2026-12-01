@@ -135,6 +135,8 @@ discovery_only_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - imas-news.taila48d05.ts.net # 合議で追加: 公式発表の要約・紹介が中身。運営者不明は個人の根拠にならない
+  - flamelitt.com         # 合議で追加: 公式X投稿と公式順位を引用して言い換え。自取材の形跡なし
   - twitter-trends.snaplytics.io # 合議で追加: Xの日本トレンドを集計して再掲する媒体。独自取材の形跡なし
   - tohakusha.com         # 合議で追加: BNEIのプレスリリースを複写。自社取材や独自発表の形跡なし
   - acgch.com             # 合議で追加: 公式発表を要約して伝えるニュースサイト。自社取材の形跡なし
@@ -292,6 +294,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - pia-arena-mm.jp       # 合議で追加: 会場の一次発信。ぴあ株式会社運営の会場サイト(会場・主催者側)
   - nakamura-menbei.com   # 合議で追加: コラボ先の店舗運営会社が自社サイトでコラボ開催を告知
   - diamondvalley.withgoogle.com # 合議で追加: Google Play の販売キャンペーン。一般の販売サービスとして販売元側に当
   - minatomirai21.com     # 合議で追加: 運営は地区の社団法人(会員は地権者・施設)。ちびぐるみツリー催しの主催発表を掲載
@@ -667,6 +670,7 @@ x_accounts:
     - TomoriManaka
     - UtagawaLetora
   準公式:
+    - iD7_Lantis          # 合議で追加: Lantis名義のレーベルが自ら発売告知。相手の根拠は名義と合わない
     - onsenradio          # 合議で追加: 公式配信プラットフォーム。アイマス音源配信を出している本体
     - dengeki_maoh        # 合議で追加: 『ぷちます！』連載誌。連載サイト・連載誌は準公式
     # ㈱バンダイナムコアミューズメントの店舗・ショップ。グループ会社なので
@@ -735,6 +739,19 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - tequi_toko          # 合議で追加: 個人アカウントの楽曲当てクイズ投稿。個人の発信はファン
+    - smr3a               # 合議で追加: 個人が喜多見柚の誕生日を祝福する投稿
+    - rootrootsp          # 合議で追加: 個人が15周年公演DAY1のメンバーのセットログ動画を投稿
+    - miria_chie0513      # 合議で追加: 個人による横浜マリンタワーのコラボライトアップの鑑賞報告
+    - gI11UASTXo36654     # 合議で追加: ファンによる学マス含む楽曲当てクイズの結果投稿
+    - divine_mutton       # 合議で追加: 個人が765PRO ALLSTARSの『迅雷鉄火』MVを投稿
+    - Starnagenage        # 合議で追加: 個人によるデレマス・合同設定の楽曲当てクイズ正解報告
+    - NgonSphere          # 合議で追加: 個人と見られ、ミリオンライブ！スクラッチの販売終了を伝える発信
+    - Marui_Tamachan      # 合議で追加: ファンによるレトラ23歳誕生日のイラスト投稿と明記
+    - KYolpa              # 合議で追加: 個人アカウントによる花海佑芽グッズの三次受注情報の共有
+    - KYOKUSENP           # 合議で追加: 個人の楽曲当てクイズ正解報告。ファン制作サイトも個人に紐づく
+    - Eqr69VRDogyk9bW     # 合議で追加: 個人が地元の神社で藤原肇を詣でた体験を投稿
+    - 10Knzk_N            # 合議で追加: 個人アカウントによるデレステ新規プロデューサーの広がり報告
     - shinpicca           # 合議で追加: 個人アカウントによる劇場版SideMの週末動員ランキングの紹介
     - sakiikaP            # 合議で追加: 個人アカウントによるツアマス全国大会出場の体験記
     - sakaosandesuyo      # 合議で追加: 個人アカウントによるJuice=Juice×ミリオンライブの想像セットリスト
@@ -1217,6 +1234,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - BANDAIFN            # 合議で追加: Mフェス2026コラボ商品の予約受付を行う販売側の一次発信
     - kurogoma_cyan       # 合議で追加: ミリシタのコラボイラストを制作した側の一次発信(推定)
     - fice_ltd            # 合議で追加: 学マスサイクルジャージの再受注告知。商品を作る会社の発信と推定
     - DartsNow_JP         # 合議で追加: 学マス×ROUND1ダーツコラボ商品の販売元の発信
@@ -1378,6 +1396,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  forms.cloud.microsoft/r/s2LKm1G6RX: 公式      # 合議で追加: 学マス公式X(@gkmas_official)12/1投稿が同じ募集としてこのフ
   t.co/z2BGKWp7OJ: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874539879784768/photo/1
   t.co/uA3oFYzjxf: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126873791900831903/photo/1
   t.co/ahwv78sQjK: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874036546187367/photo/1
@@ -1454,6 +1473,16 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=YkjrqFlO9fk: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2127779772620996773(公式)。告知の喜多見柚誕生日ムービーのYouTube本体
+  youtube.com/watch?v=AbxzlgJTM-I: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2127674065309794381(公式)。告知の200万再生対象のVEIL MV本体。URLも一致
+  www.tiktok.com/@sidem_315production/video/7714179613580119302?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127674062440927721(公式)。告知に載るLegenders動画のTikTok。SideM公式の投稿
+  www.tiktok.com/@sidem_315production/video/7714178893359418644?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127674062440927721(公式)。告知に載るLegenders動画のTikTok。SideM公式の投稿
+  www.tiktok.com/@sidem_315production/video/7714177312941427989?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127674062440927721(公式)。告知に載るLegenders動画のTikTok。古論クリスver.と一致
+  famiellie.github.io/imas-song-quiz/: ファン     # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KYOKUSENP/status/2127811519165628871(ファン)。告知が紹介するファン制作のクイズ本体
+  asobiticket2.asobistore.jp/receptions/501865fa-b199-4123-a07d-14fc54d34025: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20474(公式)。受付URLが告知と一致。3rdLIVEの2次先行受付ページ
+  www.lantis.jp/sidem/releaseinfo/release_LACM-24856.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127742974419484681(公式)。リンク先は告知の『Jubilant Refrain』Jupiter盤のリリース情
+  shop.asobistore.jp/feature/sidempm2027: 公式  # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/live_event/sidem_pm2027/goods/(公式)。リンク先は告知の『プロミ2027』公式グッズ事前販売ページ
+  p-bandai.jp/item/item-1000259392/: 公式       # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20454(公式)。告知内の商品項目の詳細リンク先。『別告知』ではなく同記事の一項目
   x.com/i/spaces/1VNlMMzYyvmmQO: 公式                    # リンク元から引き継ぎ(編集部で関係を確認 2026-12-01): https://x.com/valiv_official/status/2126308461411795066(公式)。本文に張ったスペースが、告知した公式スペース配信そのもの(公開済みの記事の出典のため手で付け直し)
   music.youtube.com/playlist?list=OLAK5uy_lrb61hyiE_FOK01DgOiniE2nd288BlgD0: 公式 # リンク元から引き継ぎ(編集部で関係を確認 2026-12-01): https://x.com/gkmas_official/status/2126518948602519814(公式)。本文で「氷渡香名江 1st Single『メタモルフォーゼ』配信中」として張った配信ページ(公開済みの記事の出典のため手で付け直し)
   www.tiktok.com/@sidem_315production/video/7713805731622948117?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127290278851588283(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強わちゃv

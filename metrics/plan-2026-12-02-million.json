@@ -1,0 +1,252 @@
+{
+ "decisions": {
+  "million-platinum-star-treasure-dance-dance-dance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1の記事に内容が出ており、新事実もトリガーも無い(終了は12/7)"
+  },
+  "million-battle-of-theater-11-black-lips": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25発売で既報、PYLON PORTの掲載のみ"
+  },
+  "million-kurumi-tapi-nui-vol4-5": {
+   "action": "article",
+   "angle": "「くるみたぴぬい Vol.4/Vol.5」の発売が決まり、12月1日から各店・通販で予約開始、ソフマップ系通販はステッカー特典付き",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-minnade-dance-dance-dance-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1のガシャ記事と同内容"
+  },
+  "million-half-anniversary-daily-free-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1日1回無料ガシャは12/1の記事に記載済み"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1のガシャ記事に全内容あり"
+  },
+  "million-december-tanzanite-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  "million-idol-grand-prix-december-gift-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  "million-premium-notes-voices-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  "million-theater-dx-items-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1の運営情報まとめに記載済み"
+  },
+  "million-xstream-vol2-tickets-sale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1のX-STREAM VOL.2販売開始記事に記載済み"
+  },
+  "million-bot11-black-lips-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25に記事化済み、新事実なし"
+  },
+  "million-scratch-second-2026": {
+   "action": "article",
+   "angle": "ミリオンライブ！スクラッチ第二弾は本日12月2日17時59分に販売終了、買い逃しのないよう最終日を知らせる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・締切)を1本にまとめる"
+  },
+  "million-platinum-start-treasure-dance-dance-dance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの告知投稿(綴り違い)、親主題は既報で不採用"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-kurumi-tapi-nui-vol4-5",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「くるみたぴぬい Vol.4/Vol.5」の発売が決まり、12月1日から各店・通販で予約開始、ソフマップ系通販はステッカー特典付き",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "million-kurumi-tapi-nui-vol4-5",
+    "candidate_ids": [
+     "202612011235-watch-2",
+     "202612020222-grok-146"
+    ]
+   },
+   {
+    "slug": "million-scratch-second-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリオンライブ！スクラッチ第二弾は本日12月2日17時59分に販売終了、買い逃しのないよう最終日を知らせる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-scratch-second-2026",
+    "candidate_ids": [
+     "202612020222-grok-42",
+     "sched-2026-12-02-million-scratch-second-2026-終了",
+     "sched-2026-12-02-million-scratch-second-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-2026",
+    "reason": "既報",
+    "note": "12/1の記事に内容が出ており、新事実もトリガーも無い(終了は12/7)"
+   },
+   {
+    "dedup_key": "million-battle-of-theater-11-black-lips",
+    "reason": "既報",
+    "note": "11/25発売で既報、PYLON PORTの掲載のみ"
+   },
+   {
+    "dedup_key": "million-minnade-dance-dance-dance-gacha-2026",
+    "reason": "既報",
+    "note": "12/1のガシャ記事と同内容"
+   },
+   {
+    "dedup_key": "million-half-anniversary-daily-free-gacha-2026",
+    "reason": "既報",
+    "note": "1日1回無料ガシャは12/1の記事に記載済み"
+   },
+   {
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "reason": "既報",
+    "note": "12/1のガシャ記事に全内容あり"
+   },
+   {
+    "dedup_key": "million-december-tanzanite-2026",
+    "reason": "既報",
+    "note": "12/1の運営情報まとめに記載済み"
+   },
+   {
+    "dedup_key": "million-idol-grand-prix-december-gift-2026",
+    "reason": "既報",
+    "note": "12/1の運営情報まとめに記載済み"
+   },
+   {
+    "dedup_key": "million-premium-notes-voices-2026",
+    "reason": "既報",
+    "note": "12/1の運営情報まとめに記載済み"
+   },
+   {
+    "dedup_key": "million-theater-dx-items-2026",
+    "reason": "既報",
+    "note": "12/1の運営情報まとめに記載済み"
+   },
+   {
+    "dedup_key": "million-xstream-vol2-tickets-sale-2026",
+    "reason": "既報",
+    "note": "12/1のX-STREAM VOL.2販売開始記事に記載済み"
+   },
+   {
+    "dedup_key": "million-bot11-black-lips-cd-2026",
+    "reason": "既報",
+    "note": "11/25に記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "million-platinum-start-treasure-dance-dance-dance-2026",
+    "reason": "既報",
+    "note": "不採用の主題 million-platinum-star-treasure-dance-dance-dance-2026 へ統合: 12/1の記事に内容が出ており、新事実もトリガーも無い(終了は12/7)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

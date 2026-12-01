@@ -269,6 +269,16 @@ def test_countdown_contract():
         rep = Rep()
         lint.check_countdown(rep, "-", edition, text, "title")
         check([k for k, _ in rep.got] == want, f"lint の残り日数の検査({edition} {text}): {rep.got}")
+    # 組版のあとの lint の赤は、この号の記事の書き直しの指摘として渡る(書き直しの答えは同じ検算で残り日数を差し戻される)。Sol 監査 later
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
+        lint.check_countdown(lint.Report(), lint.ROOT / "docs" / "_posts" / "2026-12-02-x.md", "2026-12-02", "販売終了まであと2日", "title")
+    got = compose.lint_post_errors(buf.getvalue(), "2026-12-02")
+    issues = got.get("docs/_posts/2026-12-02-x.md") or [{}]
+    check("残り日数" in str(issues[0].get("issue")) and "日付で書く" in str(issues[0].get("issue")),
+          f"lint の残り日数の赤が書き直しの指摘にならない: {got} / {buf.getvalue()}")
 
 
 def test_reuse_rewrites_cut_lede(tmp: Path):

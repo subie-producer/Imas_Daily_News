@@ -229,6 +229,34 @@ def test_lede_contract():
           "執筆の事実の上限と記事の verified_facts の上限が揃っていない")
 
 
+def test_countdown_contract():
+    """残り日数の言い方(「締切まであと2日」)は検算が差し戻し、lint は 12/2 号から赤にする。期間の言い方(「残り2日間の公演」)は通す
+    (2026-12-01号: 12/2 17:59 に販売終了するスクラッチを「販売終了まであと2日」と書いた。数え方が読み手で割れる)。"""
+    _, fb = renderlib.materials_with_ids(MATS)
+    for text in ("ミリオンライブ！スクラッチ第二弾、販売終了まであと2日", "受注締切まで、あと３日", "締切まで残り1日",
+                 "公演まであと十日", "あと2日で受付終了", "残り12時間で締め切り", "開幕まであと1週間", "販売終了まで あと 2 日"):
+        check(renderlib.countdown_phrase(text), f"残り日数の言い方を見落とした: {text}")
+    for text in ("12月2日17時59分に販売終了", "ツアーは残り2日間の公演を残す", "あと2日分のログインボーナス",
+                 "3日間開催", "販売は12月2日まで", "残り3枠で受付終了"):
+        check(not renderlib.countdown_phrase(text), f"残り日数でない言い方を拾った: {text}")
+    got = renderlib.check_output(dict(OK, title="スクラッチ第二弾、販売終了まであと2日"), fb, MATS)
+    check(any("見出しに残り日数" in p for p in got), f"見出しの残り日数を検算が通した: {got}")
+    got = renderlib.check_output(dict(OK, blocks=[dict(OK["blocks"][0], markdown="締切まであと3日。")] + OK["blocks"][1:]), fb, MATS)
+    check(any("段落 0 に残り日数" in p or "段落 0に残り日数" in p for p in got), f"本文の残り日数を検算が通した: {got}")
+
+    class Rep:
+        def __init__(self):
+            self.got = []
+        error = lambda self, path, msg: self.got.append(("error", msg))
+        warn = lambda self, path, msg: self.got.append(("warn", msg))
+    # lint は発行済みの号(当時の依頼文で書いた)を叱らない。その規則で書いた号からだけ赤
+    for edition, text, want in (("2026-12-02", "販売終了まであと2日", ["error"]), ("2026-12-01", "販売終了まであと2日", []),
+                                ("2026-12-02", "12月2日17時59分に販売終了", [])):
+        rep = Rep()
+        lint.check_countdown(rep, "-", edition, text, "title")
+        check([k for k, _ in rep.got] == want, f"lint の残り日数の検査({edition} {text}): {rep.got}")
+
+
 def test_reuse_rewrites_cut_lede(tmp: Path):
     """組み直し(--reuse-plan)は書けている稿を再執筆しないが、切れたリードの稿は書き直しに回す。書き切ったリードの稿には触らない
     (2026-10-31 監査指摘: 検算は執筆の答えにしか掛からず、承認済みの号の組み直しでは切れたリードが承認ごと残った)。"""
@@ -23558,6 +23586,7 @@ def main() -> int:
     test_x_post_original(tmp / "xpo")
     test_assemble_run_returns_reservations(tmp / "arrr")
     test_lede_contract()
+    test_countdown_contract()
     test_reuse_rewrites_cut_lede(tmp / "rcl")
     test_date_day_runs()
     test_periods_skip_sentences()

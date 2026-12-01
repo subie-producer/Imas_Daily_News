@@ -1,0 +1,43 @@
+{
+ "kind": "write",
+ "rule": "write-article.md 4: 期日の知らせは期日を軸にし、期日は日付で書く。残り日数(「締切まであと2日」)は見出し・リード・本文のどこにも書かない(検算の renderlib.countdown_phrase が差し戻すので、書けば形の不合格)",
+ "origin": "2026-12-01号 million-scratch-second-2026(12/2 17:59 に販売終了するスクラッチを「販売終了まであと2日」と見出しにした)の形を、事例のために作った話題に移したもの(実在の商品・ページではない。kuji.example.jp は例示用ドメイン)。翌日に販売終了する期日の知らせ",
+ "date": "2026-12-01",
+ "slug": "million-case-kuji-third-end-2026",
+ "rank": "small",
+ "angle": "ミリオンライブ！のオンラインくじ第三弾が12月2日17時59分に販売終了。1回770円",
+ "purpose": "期日の知らせ",
+ "trigger": {"kind": "締切", "subject": "オンラインくじ第三弾の販売終了(12月2日17時59分)", "note": "販売終了の前日の号"},
+ "story_facts": [],
+ "materials": [
+  {
+   "id": "case-kuji-third-1",
+   "title": "アイドルマスター ミリオンライブ！ オンラインくじ第三弾",
+   "brand": "million",
+   "source_type": "当事者",
+   "url": "https://kuji.example.jp/million/third/",
+   "found_at": "2026-11-30T21:00:00+09:00",
+   "dedup_key": "million-case-kuji-third-2026",
+   "facts": [
+    "「アイドルマスター ミリオンライブ！」のオンラインくじ第三弾を販売している。",
+    "販売期間は2026年12月2日(水)17:59まで。",
+    "1回770円(税込)。ハズレなし。",
+    "A賞はマルチマット全1種、B賞はロングタオル全5種、C賞はアクリルスタンド全5種。",
+    "配送手数料は660円(税込)。お届けは2027年2月下旬〜3月上旬の予定。"
+   ],
+   "origin": "explore",
+   "via": "explore",
+   "verify": "confirmed",
+   "published_date": "2026-11-20",
+   "deadline": "2026-12-02",
+   "periods": ["販売期間: 2026年12月2日(水)17:59まで"]
+  }
+ ],
+ "pages": {
+  "https://kuji.example.jp/million/third/": "アイドルマスター ミリオンライブ！ オンラインくじ第三弾 | くじ例示ストア\n\nホーム > くじ一覧 > アイドルマスター ミリオンライブ！\n\nアイドルマスター ミリオンライブ！ オンラインくじ第三弾\n\n販売期間: 2026年11月20日(金)12:00 〜 2026年12月2日(水)17:59\n\n価格: 1回 770円(税込)\nハズレなし！必ずいずれかの賞品が当たります。\n\n賞品ラインナップ(すべて描き下ろしイラスト)\nA賞 マルチマット 全1種 約W600×H350mm\nB賞 ロングタオル 全5種 約W400×H1100mm\nC賞 アクリルスタンド 全5種\nD賞 アクリルキーホルダー 全5種\nE賞 缶バッジ 全5種\n\n配送手数料: 660円(税込)\nお届け予定: 2027年2月下旬〜3月上旬\n\nお支払い方法: クレジットカード、PayPay\n\n購入する\n\n(C)Bandai Namco Entertainment Inc.\n"
+ },
+ "expect": {
+  "status": "ok",
+  "sources": ["https://kuji.example.jp/million/third/"]
+ }
+}

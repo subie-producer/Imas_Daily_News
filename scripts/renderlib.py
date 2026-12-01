@@ -184,6 +184,20 @@ def lede_problem(lede) -> str:
     return ""
 
 
+# 残り日数の言い方(「締切まであと2日」「残り3日で終了」)。数え方が読み手で割れ(当日を数えるか)、発行の翌日以降に読むと意味が変わる。
+# 期日は日付で書かせる(write-article.md 4)。「残り2日間の公演」のような期間の言い方は見ない: 「〜まで」のあとか、終わり・始まりの語の前だけ
+COUNTDOWN = re.compile(r"まで[、,\s]*(?:あと|残り)[\s]*[0-9一二三四五六七八九十数]+[\s]*(?:日|週間|時間)"
+                       r"|(?:あと|残り)[\s]*[0-9一二三四五六七八九十数]+[\s]*(?:日|週間|時間)[\s]*(?:で|に)[\s]*"
+                       r"(?:終了|締切|締め切|受付終了|販売終了|開幕|開催|開始|発売|公開|配信)")
+
+
+def countdown_phrase(text) -> str:
+    """見出し・リード・本文の残り日数の言い方(「まであと2日」など)。無ければ空。執筆の検算(check_output)と lint が同じこれで見る。"""
+    import unicodedata
+    m = COUNTDOWN.search(unicodedata.normalize("NFKC", str(text or "")))
+    return m.group(0) if m else ""
+
+
 # 続報予約の種別ごとに、予約が指す出来事の日(occurs_on)が予約の日(予約のファイルの日付 = 記事を出す号)から何日後になりうるか。
 # 先頭が既定。締切前は締切の3日前の号に、06:00 より前に終わる締切・終了は前日の号に予約する(prompts/assemble-ledger.md)。
 # 締切前の4日後は、06:00 より前の締切を前日の号に予約し、その3日前にも予約したとき。ほかの種別はずれない
@@ -476,6 +490,10 @@ def check_output(out: dict, fact_by_id: dict[str, str], materials: list[dict], r
             problems.append(f"{label}に Markdown 記法 {m.group(0)!r} がある(この欄は記号がそのまま紙面に出る)")
     if lede_problem(out.get("lede")):
         problems.append(lede_problem(out.get("lede")))
+    for label, value in [("見出し", out.get("title")), ("リード", out.get("lede"))] + \
+            [(f"段落 {i}", b.get("markdown")) for i, b in enumerate(out.get("blocks") or []) if isinstance(b, dict)]:
+        if countdown_phrase(value):
+            problems.append(f"{label}に残り日数の言い方「{countdown_phrase(value)}」がある。期日は日付で書く(「12月2日17時59分に販売終了」)")
     if not out.get("blocks"):
         problems.append("本文が空")
     if not out.get("sources"):

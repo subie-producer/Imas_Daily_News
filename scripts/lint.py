@@ -65,6 +65,8 @@ BODY_RANGE = {
 # 「字数を先に決めるのをやめ、書き上がりから枠を当てる」に切り替えた最初の号。
 # これより前は字数を先に決めて書かせていたので、上の範囲では測れない
 BODY_RANGE_FROM = "2026-08-28"
+# 残り日数の言い方(renderlib.countdown_phrase)を赤にする最初の号。それより前の号は当時の依頼文で書かれている
+COUNTDOWN_FROM = "2026-12-02"
 RANK_BELOW = {"lead": "large", "large": "medium", "medium": "small", "small": "small",
               "roundup": "roundup", "culture": "culture"}  # roundup/culture は規程2の減格対象外
 # 記事本数の下限(編集規程11)。lead 欠落はエラー、下限割れは警告(publish が Discord 通知)
@@ -411,7 +413,7 @@ def src_rank(t):
 # 見出し・リード・ダイジェストの行は、テンプレートが**そのまま文字として**出す欄。
 # ここに Markdown 記法が混ざると、読者には `**強調**` がそのまま見える。
 # 本文(Markdown)では正しく太字になるので、混同しやすい。
-from renderlib import lede_problem, markdown_in_plain, strip_notice  # noqa: E402  検算(執筆の答えの検め)と同じ基準を1つの定義で持つ
+from renderlib import countdown_phrase, lede_problem, markdown_in_plain, strip_notice  # noqa: E402  検算(執筆の答えの検め)と同じ基準を1つの定義で持つ
 
 
 def check_plain_text(rep, path, label, value):
@@ -499,6 +501,14 @@ def check_before_issue(rep, path, text, edition_date, where):
             rep.warn(path, f"[所見] 発行前の時刻({where}): 「{marks[0]}」は発行 {ISSUE_HOUR}:00 より前なのに"
                            f"「{'/'.join(hit)}」と、これからのこととして書いている可能性。"
                            f"当たっていれば過去として書くか、前日の号で扱う(規程12)")
+
+
+def check_countdown(rep, path, edition: str, text, where):
+    """残り日数の言い方(renderlib.countdown_phrase。執筆の検算と同じ基準)。その規則で書かれた号(COUNTDOWN_FROM 以降)だけを見る
+    (枠の検査と同じく、発行済みの号を当時無かった基準で叱らない)。"""
+    if str(edition) >= COUNTDOWN_FROM and countdown_phrase(text):
+        rep.error(path, f"{where}に残り日数の言い方「{countdown_phrase(text)}」がある。期日は日付で書く"
+                        f"(「12月2日17時59分に販売終了」。write-article.md 4)")
 
 
 def check_tense(rep, path, text, edition_date, where):
@@ -665,6 +675,7 @@ def main() -> int:
         for where, text in (("title", fm["title"]), ("lede", fm["lede"]), ("本文", body)):
             check_tense(rep, path, text, edate, where)
             check_before_issue(rep, path, text, edate, where)
+            check_countdown(rep, path, fm["edition"], text, where)
         # 本文は Markdown として解釈されるが、見出しとリードは文字のまま出る
         check_plain_text(rep, path, "title", fm["title"])
         check_plain_text(rep, path, "lede", fm["lede"])

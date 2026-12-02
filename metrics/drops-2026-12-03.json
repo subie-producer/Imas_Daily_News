@@ -1,0 +1,70 @@
+{
+ "gaku-wednesday-gacha-ticket-2026-12-02": {
+  "title": "今週の「学マ水曜日ガシャチケット」1枚を配布中で、ログインすると「アンバランス ガシャ」を1回引ける。",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 公式X投稿は2026年12月2日12時時点で「学マ水曜日ガシャチケット」1枚を配布中と案内していますが、紙面が届く12月3日6時にも受け取れるかは確認できません。読者がその時点でできることとして確かめられる新情報がありません。",
+  "candidate_ids": [
+   "202612030232-grok-52"
+  ]
+ },
+ "shiny-sunshower-mikoto-video-2026": {
+  "title": "P-SSR「SUNSHOWER」緋田美琴のガシャ演出と思い出演出の動画が公開された。",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 動画の公開日は2026年11月29日で、紙面が届く2026年12月3日までに新たに起きる出来事も確認できませんでした。",
+  "candidate_ids": [
+   "202612022335-explore-10"
+  ]
+ },
+ "cg-election-2026-chibigurumi": {
+  "title": "デレマス総選挙2026、ちびぐるみ受注は2月28日まで",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 受注期間は11月29〜30日に告知済みです。12月3日時点で新しく確認できる在庫切れ表示は、表示が変わった時点が不明で記事の中核にできません。",
+  "candidate_ids": [
+   "202612022335-explore-5",
+   "202612011835-explore-4",
+   "202612020222-grok-154",
+   "202612010220-grok-35"
+  ]
+ },
+ "gaku-seven-eleven-goods-2026": {
+  "title": "学マス×セブン、限定グッズが12月3日発売",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE https://zutapoke.com/27492/ は fetch_page.py で読みましたが、出典の種別は二次情報でした。https://7net.omni7.jp/search?q=gkmas も読みましたが、当事者の検索結果ページで、発売日や送料無料の案内を裏付ける公式",
+  "candidate_ids": [
+   "202611300734-explore-13"
+  ]
+ },
+ "gaku-tsubame-2nd-single-2026": {
+  "title": "学マス・雨夜 燕の新シングル2作発売",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 2作の発売は前日の記事ですでに報じられており、今回の素材にも発売後の反響や追加告知などの新情報がありません。",
+  "candidate_ids": [
+   "202612030232-grok-47",
+   "202612021834-explore-13"
+  ]
+ },
+ "joint-deramas-cg-million-2026": {
+  "title": "でらます×デレミリ開催決定",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE R5 を満たす、今回の開催決定を裏づけるアイマス側の公式・準公式告知または報道を確認できませんでした。検索で見つけた名鉄観光の特設ページ（https://www.mwt.co.jp/kokunai/chubu/special/cinderellagirls/）は fetch_page",
+  "candidate_ids": [
+   "202612020222-grok-104"
+  ]
+ },
+ "shiny-shirushi-hitotsu-rinze-video-2026": {
+  "title": "シャニマス、凛世「しるしひとつ」演出動画",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 指摘I1・I2のとおり、記事の中核である「【しるしひとつ】杜野 凛世」の演出動画は11月29日公開として既報で、12月3日時点の新しい発表・公開や新事実がありません。この記事は当号の新しい話題として成立しません。",
+  "candidate_ids": [
+   "202612022335-explore-11"
+  ]
+ },
+ "sidem-fantastic-discotheque-snippet-2026": {
+  "title": "劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who～",
+  "stage": "校閲ブロック",
+  "why": "R16 見出しが作品名の途中で切れている。「～Who～」は機械的に壊れたテキストで、前回の指摘(「Who_」)が直っていない。出典の X 投稿・ページは「Who goes first」を含まないが、同じ作品名は公式の表記として「F＠NTASTIC",
+  "candidate_ids": [
+   "202612030232-grok-34"
+  ]
+ }
+}

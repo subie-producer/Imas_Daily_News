@@ -1,0 +1,494 @@
+{
+ "decisions": {
+  "sidem-315-episode-idol-one-panel-update-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化はログイン案内など表示のみで、読者に関わる変更なし"
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "売り切れ表示・掲載順の変化のみ。価格や品目は既報と同じで、店頭受取予約も12/2終了"
+  },
+  "sidem-idolish7-special-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1公開は既報。JubilanTの日程・会場は12/2の合同面記事で既出"
+  },
+  "sidem-fbfes-wgf-3rd-week-run-2026": {
+   "action": "article",
+   "angle": "劇場版SideMが12月4日〜10日の3週目続映を全16劇場で決定し、週替わり映像は2週目の内容を引き続き上映する。2週目映像と入場者プレゼント第2弾は本日が最終日。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "2週目映像の最終日と入場者プレゼント第2弾の最終日を同じ記事に統合"
+  },
+  "sidem-2dmv-goods-vol4-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12/13まで。期間・商品は既報と同じで、当日のトリガーもない"
+  },
+  "sidem-m-fes-2026-seasons-greetings-party-cd": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2に「本日発売」で記事化済み"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は表示回数と販売マップの店舗追加のみ。12/1に発売の記事を出稿済み"
+  },
+  "sidem-simeji-mfes-keyboard-2026": {
+   "action": "article",
+   "angle": "SideMとSimejiの初コラボで、12月1日から2027年1月15日まで、Xでシェアした人全員にMフェス2026限定のスイッチきせかえがもらえる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "対象商品欄の掲載入れ替えのみ。フェア条件は既報と同じ"
+  },
+  "sidem-fantastic-battle-fes-movie-weekly-footage-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wgf-3rd-week-run-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "2週目映像の最終日は3週目続映の記事に統合"
+  },
+  "sidem-jubilant-refrain-bonuses-2026": {
+   "action": "article",
+   "angle": "Jupiter×TRIGGERのコラボ曲「Jubilant Refrain」(2027年2月24日発売)の購入者特典が発表され、各店舗のオリジナル特典が判明した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "315mode-vol1-spring-lookbook": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-mode-vol2-spring-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「315 MODE」グッズ受注の締切の知らせ"
+  },
+  "sidem-idolish7-collab-screening-2026-12": {
+   "action": "article",
+   "angle": "SideMとアイナナの12月10日一夜限りコラボ上映会で、新宿ピカデリーの追加販売が本日12月3日21時から先着で始まる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fantastic-discotheque-snippet-2026": {
+   "action": "article",
+   "angle": "劇場版SideMで披露されたF-LAGSの「FANTASTIC DISCOTHEQUE」サビver.が、公式TikTokで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-winter-wonderland-song-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "「Season's Greetings Party！」の発売は12/2に記事化済み"
+  },
+  "sidem-pylonport-2dmv-frame-hxj-2026": {
+   "action": "article",
+   "angle": "SideMの2DMV制作コメントとグッズサンプルがFRAMEとHigh×Jokerを中心に公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ第4弾の受注自体は既報なので、制作コメントを主に書く"
+  },
+  "fan-jrkyushu-sakuranbatai-sidem-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人投稿の動画リンクのみで、公式の発表を確認できない"
+  },
+  "jupiter-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "jupiter-spotify-playlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-producer-meeting-ajewelholic-goods-2027": {
+   "action": "article",
+   "angle": "SideMプロミ2027の公式グッズ事前販売は、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fanfes-wgf-signage-2026": {
+   "action": "article",
+   "angle": "劇場版SideMの特別サイネージ装飾は本日12月3日が最終日で、新宿ピカデリー屋外となんばパークスシネマのロビーで見られる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-movie-goods-2026": {
+   "action": "article",
+   "angle": "劇場版SideM公開記念グッズは、ASOBI STOREの受注が12月6日23時59分までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315-mode-vol2-spring-goods-2026": {
+   "action": "article",
+   "angle": "「315 MODE」vol.2 SPRINGのグッズとルックブックは、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "315mode-vol1-spring-lookbook を統合"
+  },
+  "sidem-fantastic-battle-fes-film-gift-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wgf-3rd-week-run-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "入場者プレゼント第2弾の配布最終日は3週目続映の記事に統合"
+  },
+  "sidem-wsi-ticket": {
+   "action": "article",
+   "angle": "「Wanna step in」幕張公演のアソビストア一般会員先行は、抽選の受付が12月6日23時59分までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "劇場版SideMが12月4日〜10日の3週目続映を全16劇場で決定し、週替わり映像は2週目の内容を引き続き上映する。2週目映像と入場者プレゼント第2弾は本日が最終日。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "candidate_ids": [
+     "202612021834-watch-0",
+     "202612030232-grok-88",
+     "202612030232-grok-110",
+     "update-a2227d3c2a1a",
+     "sched-2026-12-03-sidem-fantastic-battle-fes-movie-weekly-footage-2026-終了",
+     "sched-2026-12-03-sidem-fantastic-battle-fes-movie-weekly-footage-2026-終了-src1",
+     "sched-2026-12-03-sidem-fantastic-battle-fes-film-gift-2026-終了",
+     "sched-2026-12-03-sidem-fantastic-battle-fes-film-gift-2026-終了-src1"
+    ]
+   },
+   {
+    "slug": "sidem-simeji-mfes-keyboard-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMとSimejiの初コラボで、12月1日から2027年1月15日まで、Xでシェアした人全員にMフェス2026限定のスイッチきせかえがもらえる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-simeji-mfes-keyboard-2026",
+    "candidate_ids": [
+     "202612022335-explore-12"
+    ]
+   },
+   {
+    "slug": "sidem-jubilant-refrain-bonuses-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Jupiter×TRIGGERのコラボ曲「Jubilant Refrain」(2027年2月24日発売)の購入者特典が発表され、各店舗のオリジナル特典が判明した。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-jubilant-refrain-bonuses-2026",
+    "candidate_ids": [
+     "202612030232-explore-5"
+    ]
+   },
+   {
+    "slug": "sidem-idolish7-collab-screening-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMとアイナナの12月10日一夜限りコラボ上映会で、新宿ピカデリーの追加販売が本日12月3日21時から先着で始まる。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-idolish7-collab-screening-2026-12",
+    "candidate_ids": [
+     "202612030232-grok-32",
+     "202612030232-grok-109"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-discotheque-snippet-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideMで披露されたF-LAGSの「FANTASTIC DISCOTHEQUE」サビver.が、公式TikTokで公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-fantastic-discotheque-snippet-2026",
+    "candidate_ids": [
+     "202612030232-grok-34"
+    ]
+   },
+   {
+    "slug": "sidem-pylonport-2dmv-frame-hxj-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMの2DMV制作コメントとグッズサンプルがFRAMEとHigh×Jokerを中心に公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-pylonport-2dmv-frame-hxj-2026",
+    "candidate_ids": [
+     "202612030232-grok-42",
+     "202612030232-grok-107"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMプロミ2027の公式グッズ事前販売は、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "candidate_ids": [
+     "202612030232-grok-117",
+     "sched-2026-12-03-sidem-producer-meeting-ajewelholic-goods-2027-締切前",
+     "sched-2026-12-03-sidem-producer-meeting-ajewelholic-goods-2027-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-fanfes-wgf-signage-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideMの特別サイネージ装飾は本日12月3日が最終日で、新宿ピカデリー屋外となんばパークスシネマのロビーで見られる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-fanfes-wgf-signage-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-sidem-fanfes-wgf-signage-2026-終了"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-movie-goods-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideM公開記念グッズは、ASOBI STOREの受注が12月6日23時59分までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-movie-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-sidem-fbfes-movie-goods-2026-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-315-mode-vol2-spring-goods-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315 MODE」vol.2 SPRINGのグッズとルックブックは、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-315-mode-vol2-spring-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-sidem-315-mode-vol2-spring-goods-2026-締切前",
+     "sched-2026-12-03-sidem-315-mode-vol2-spring-goods-2026-締切前-src1",
+     "202612030232-grok-30",
+     "202612030232-grok-105",
+     "202612030232-grok-108",
+     "202612030232-grok-116",
+     "sched-2026-12-03-315mode-vol1-spring-lookbook-締切前",
+     "sched-2026-12-03-315mode-vol1-spring-lookbook-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-ticket",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「Wanna step in」幕張公演のアソビストア一般会員先行は、抽選の受付が12月6日23時59分までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-wsi-ticket",
+    "candidate_ids": [
+     "sched-2026-12-03-sidem-wsi-ticket-締切前",
+     "sched-2026-12-03-sidem-wsi-ticket-締切前-src1",
+     "sched-2026-12-03-sidem-wsi-ticket-締切前-src2",
+     "sched-2026-12-03-sidem-wsi-ticket-締切前-src3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-315-episode-idol-one-panel-update-2026-10",
+    "reason": "既報",
+    "note": "出典の変化はログイン案内など表示のみで、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "reason": "既報",
+    "note": "売り切れ表示・掲載順の変化のみ。価格や品目は既報と同じで、店頭受取予約も12/2終了"
+   },
+   {
+    "dedup_key": "sidem-idolish7-special-story-2026",
+    "reason": "既報",
+    "note": "12/1公開は既報。JubilanTの日程・会場は12/2の合同面記事で既出"
+   },
+   {
+    "dedup_key": "sidem-2dmv-goods-vol4-2026",
+    "reason": "既報",
+    "note": "受注は12/13まで。期間・商品は既報と同じで、当日のトリガーもない"
+   },
+   {
+    "dedup_key": "sidem-m-fes-2026-seasons-greetings-party-cd",
+    "reason": "既報",
+    "note": "12/2に「本日発売」で記事化済み"
+   },
+   {
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "reason": "既報",
+    "note": "出典の変化は表示回数と販売マップの店舗追加のみ。12/1に発売の記事を出稿済み"
+   },
+   {
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "reason": "既報",
+    "note": "対象商品欄の掲載入れ替えのみ。フェア条件は既報と同じ"
+   },
+   {
+    "dedup_key": "sidem-mfes-winter-wonderland-song-2026",
+    "reason": "既報",
+    "note": "「Season's Greetings Party！」の発売は12/2に記事化済み"
+   },
+   {
+    "dedup_key": "fan-jrkyushu-sakuranbatai-sidem-video-2026",
+    "reason": "出典不足",
+    "note": "個人投稿の動画リンクのみで、公式の発表を確認できない"
+   },
+   {
+    "dedup_key": "jupiter-trend-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "jupiter-spotify-playlist-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

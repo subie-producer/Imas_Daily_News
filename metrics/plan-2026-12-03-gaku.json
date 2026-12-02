@@ -1,0 +1,363 @@
+{
+ "decisions": {
+  "gaku-december-2026-mission-pass": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に「12月ミッションパス、1月1日4:59まで」あり。新事実なし"
+  },
+  "gaku-big-ribbon-hairstyle-shop-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に「衣装ショップに大きめリボン追加」あり"
+  },
+  "imas-niconico-ssg-gakuen-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-01号に第271回の配信告知あり。配信は終了済み"
+  },
+  "amayatsubame-second-third-singles-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tsubame-2nd-single-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2nd/3rd Single発売の出来事"
+  },
+  "gakuen-kanae-debut-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更はログイン欄などページ表示の差で、読者に関わる変更ではない"
+  },
+  "gaku-hatsuboshi-radio-2026-12-02": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-radio-archive-2026-12-02",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12月2日放送回。放送は終了し、アーカイブ公開へ"
+  },
+  "gaku-cycle-jersey-restock-2026": {
+   "action": "article",
+   "angle": "サイクルジャージ第1弾・第2弾全13種の再受注は12月6日(日)24時の締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。出典の変更は価格表示などで新事実なし"
+  },
+  "gaku-radio-archive-2026-12-02": {
+   "action": "article",
+   "angle": "初星学園放送部の12月2日放送回(村田綾香さん・川村玲奈さん・薄井友里さん出演)のアーカイブがYouTubeで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "hatsuboshi-radio を統合"
+  },
+  "gaku-radio-guests-2026-12-09": {
+   "action": "article",
+   "angle": "12月9日放送回のゲストは七瀬つむぎさんと天音ゆかりさんで、おたよりは金曜午前まで募集。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "おたより締切は12月4日(金)午前で3日以内"
+  },
+  "gaku-riron-buso-mv-2m-2026": {
+   "action": "article",
+   "angle": "『理論武装して』のMusic Videoが200万再生を突破した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tsubame-2nd-single-2026": {
+   "action": "article",
+   "angle": "雨夜 燕の2nd Single「三分半の創世」と3rd Single「クライアイ」が12月2日に発売された。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "amayatsubame-second-third-singles を統合。2nd のタイトルは既報に無い"
+  },
+  "gaku-store-antique-doll-2026-12": {
+   "action": "article",
+   "angle": "ハツボシストアの12月のテーマは「アンティークドール」で、全14名のビジュアルは近日公開。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-patty3-reservation-extension-2026": {
+   "action": "article",
+   "angle": "「一緒に暮らすぬい」「いつぬいおきがえシリーズ」「Museum Card」の予約期間が12月17日13時まで延長された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-metamorphose-mv-6m-2026": {
+   "action": "article",
+   "angle": "『メタモルフォーゼ』のMusic Videoが600万再生を突破した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は400万・500万。600万は新事実"
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-02": {
+   "action": "article",
+   "angle": "今週の「学マ水曜日ガシャチケット」1枚を配布中で、ログインすると「アンバランス ガシャ」を1回引ける。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup は3件未満のため small の通常記事"
+  },
+  "gaku-mao-birthday-message-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に同内容あり。締切12/14は3日以内でもない"
+  },
+  "gaku-veil-mv-two-million-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に「VEIL」MV200万再生突破あり"
+  },
+  "seven-eleven-goods-2026": {
+   "action": "article",
+   "angle": "セブンイレブンのコラボグッズが12月3日に発売され、アクリルスタンド1,760円などが並び、店舗受け取りは送料無料。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日発売がトリガー。出典は二次情報のため執筆・校閲で確認"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-cycle-jersey-restock-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "サイクルジャージ第1弾・第2弾全13種の再受注は12月6日(日)24時の締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-cycle-jersey-restock-2026",
+    "candidate_ids": [
+     "update-82f05fc54de5",
+     "sched-2026-12-03-gaku-cycle-jersey-restock-2026-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-radio-archive-2026-12-02",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部の12月2日放送回(村田綾香さん・川村玲奈さん・薄井友里さん出演)のアーカイブがYouTubeで公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-radio-archive-2026-12-02",
+    "candidate_ids": [
+     "202612030232-grok-44",
+     "202612030232-grok-118",
+     "202612022335-explore-14"
+    ]
+   },
+   {
+    "slug": "gaku-radio-guests-2026-12-09",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "12月9日放送回のゲストは七瀬つむぎさんと天音ゆかりさんで、おたよりは金曜午前まで募集。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-radio-guests-2026-12-09",
+    "candidate_ids": [
+     "202612030232-grok-45"
+    ]
+   },
+   {
+    "slug": "gaku-riron-buso-mv-2m-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "『理論武装して』のMusic Videoが200万再生を突破した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-riron-buso-mv-2m-2026",
+    "candidate_ids": [
+     "202612030232-grok-46"
+    ]
+   },
+   {
+    "slug": "gaku-tsubame-2nd-single-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "雨夜 燕の2nd Single「三分半の創世」と3rd Single「クライアイ」が12月2日に発売された。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-tsubame-2nd-single-2026",
+    "candidate_ids": [
+     "202612030232-grok-47",
+     "202612021834-explore-13"
+    ]
+   },
+   {
+    "slug": "gaku-store-antique-doll-2026-12",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアの12月のテーマは「アンティークドール」で、全14名のビジュアルは近日公開。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-store-antique-doll-2026-12",
+    "candidate_ids": [
+     "202612030232-grok-49"
+    ]
+   },
+   {
+    "slug": "gaku-patty3-reservation-extension-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「一緒に暮らすぬい」「いつぬいおきがえシリーズ」「Museum Card」の予約期間が12月17日13時まで延長された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-patty3-reservation-extension-2026",
+    "candidate_ids": [
+     "202612030232-grok-50"
+    ]
+   },
+   {
+    "slug": "gaku-metamorphose-mv-6m-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "『メタモルフォーゼ』のMusic Videoが600万再生を突破した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-metamorphose-mv-6m-2026",
+    "candidate_ids": [
+     "202612030232-grok-51"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-gacha-ticket-2026-12-02",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "今週の「学マ水曜日ガシャチケット」1枚を配布中で、ログインすると「アンバランス ガシャ」を1回引ける。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-02",
+    "candidate_ids": [
+     "202612030232-grok-52"
+    ]
+   },
+   {
+    "slug": "gaku-seven-eleven-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "セブンイレブンのコラボグッズが12月3日に発売され、アクリルスタンド1,760円などが並び、店舗受け取りは送料無料。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "seven-eleven-goods-2026",
+    "candidate_ids": [
+     "202611300734-explore-13"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-december-2026-mission-pass",
+    "reason": "既報",
+    "note": "12-02号に「12月ミッションパス、1月1日4:59まで」あり。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-big-ribbon-hairstyle-shop-2026",
+    "reason": "既報",
+    "note": "12-02号に「衣装ショップに大きめリボン追加」あり"
+   },
+   {
+    "dedup_key": "imas-niconico-ssg-gakuen-2026-12",
+    "reason": "既報",
+    "note": "12-01号に第271回の配信告知あり。配信は終了済み"
+   },
+   {
+    "dedup_key": "gakuen-kanae-debut-2026",
+    "reason": "その他",
+    "note": "出典の変更はログイン欄などページ表示の差で、読者に関わる変更ではない"
+   },
+   {
+    "dedup_key": "gaku-mao-birthday-message-2027",
+    "reason": "既報",
+    "note": "12-02号に同内容あり。締切12/14は3日以内でもない"
+   },
+   {
+    "dedup_key": "gaku-veil-mv-two-million-views-2026",
+    "reason": "既報",
+    "note": "12-02号に「VEIL」MV200万再生突破あり"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "decisions": {
+  "765as-fan-character-sort-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿によるキャラソート結果で、公式の発表ではない。単体では記事にしない。"
+  },
+  "765as-never-end-idol-recap-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人のX投稿のみで未確認。配信の主催・日時も不明で、新しい発表や当日のトリガーが確認できない。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "765as-fan-character-sort-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿によるキャラソート結果で、公式の発表ではない。単体では記事にしない。"
+   },
+   {
+    "dedup_key": "765as-never-end-idol-recap-stream-2026",
+    "reason": "出典不足",
+    "note": "個人のX投稿のみで未確認。配信の主催・日時も不明で、新しい発表や当日のトリガーが確認できない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

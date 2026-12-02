@@ -1,0 +1,141 @@
+{
+ "decisions": {
+  "million-platinum-star-treasure-dance-dance-dance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号で折り返し・報酬・玲音配布を掲載済み。新事実も当日トリガーも無い"
+  },
+  "million-kurumi-tapi-nui-vol4-5": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月2日号で予約開始・取扱先・ステッカー特典を掲載済み"
+  },
+  "million-umi-special-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報のみ・未確認で、12月1日公開済みの動画"
+  },
+  "akane-birthday-gacha-2026": {
+   "action": "article",
+   "angle": "野々原茜の誕生日を迎え、茜だけが登場するBirthdayガシャとBirthdayセット2026が登場し、劇場も茜仕様に飾られた。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャ・セット・劇場演出・お祝いムービーを1記事に統合"
+  },
+  "akane-birthday-set-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "akane-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策"
+  },
+  "akane-birthday-theater-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "akane-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策(劇場の演出)"
+  },
+  "arc-flags-popup-corner-ticket-2026": {
+   "action": "article",
+   "angle": "コトブキヤ日本橋のARC-FLAGS POP UP CORNERは、12月4日の利用に混雑防止のため当日ランダム整理券をLINEの「mogily」で配布する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "整理券の詳細は画像内で本文未確認。確認できる範囲で書く"
+  },
+  "akane-birthday-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "akane-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策(アイマスchのお祝いムービー)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-akane-birthday-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "野々原茜の誕生日を迎え、茜だけが登場するBirthdayガシャとBirthdayセット2026が登場し、劇場も茜仕様に飾られた。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "akane-birthday-gacha-2026",
+    "candidate_ids": [
+     "202612030232-grok-22",
+     "202612030232-grok-23",
+     "202612030232-grok-24",
+     "202612030232-grok-66"
+    ]
+   },
+   {
+    "slug": "million-arc-flags-popup-corner-ticket-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "コトブキヤ日本橋のARC-FLAGS POP UP CORNERは、12月4日の利用に混雑防止のため当日ランダム整理券をLINEの「mogily」で配布する。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "arc-flags-popup-corner-ticket-2026",
+    "candidate_ids": [
+     "202612030232-grok-26"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-2026",
+    "reason": "既報",
+    "note": "12月1日号で折り返し・報酬・玲音配布を掲載済み。新事実も当日トリガーも無い"
+   },
+   {
+    "dedup_key": "million-kurumi-tapi-nui-vol4-5",
+    "reason": "既報",
+    "note": "12月2日号で予約開始・取扱先・ステッカー特典を掲載済み"
+   },
+   {
+    "dedup_key": "million-umi-special-video-2026",
+    "reason": "出典不足",
+    "note": "二次情報のみ・未確認で、12月1日公開済みの動画"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "decisions": {
+  "cg-pure-botanical-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事に価格・店舗・日程が既出。発売は12/11でトリガー外"
+  },
+  "cg-subscription-songs-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号に同内容の記事あり、新事実なし"
+  },
+  "cinderella-election-mayu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30〜12/2号で戴冠式2027・ソロアルバム・新曲企画・得票数を記事化済み。prior無しだが同施策"
+  },
+  "cg-election-2026-chibigurumi": {
+   "action": "article",
+   "angle": "総選挙2026上位15名のちびぐるみ＆ポーチセットは受注が2027年2月28日23時までで、お届けは2027年7月予定。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(受注開始)に無い受注期限・お届け時期・商品名が新事実"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号に券種・価格・日程・締切12/13まで既出。トリガー無し"
+  },
+  "cg-15th-party-comment-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30号にアーカイブ開始・券種・期間既出。終了12/7は4日先でトリガー外"
+  },
+  "cg-15th-party-day1-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アーカイブ期間は11/30号で既出。終了12/7は3日以内でない"
+  },
+  "cg-15th-returning-players-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "個人のSNS投稿。ファン面(general)の素材で、cg面では単体記事にしない"
+  },
+  "cg-15th-fan-flowers-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿で声優個人への贈り物の話。ファン面の素材"
+  },
+  "cg-yuzu-kitatami-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号に同内容の記事あり"
+  },
+  "cg-new-casual-visual-2026": {
+   "action": "article",
+   "angle": "新私服ビジュアルの全身姿が第3弾・第4弾まで公式ポータルで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は第1・第2弾。第3・第4弾が新事実。第4弾を統合"
+  },
+  "cg-new-casual-visual-wave4-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-new-casual-visual-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ施策の第4弾"
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15周年開催記念グッズの受注は11/28号に既出。締切12/20は3日以内でない"
+  },
+  "xr-live-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "xR LIVE REVIVAL「Pop’n ToyBox!! もういっかい！」の現地一般先着受付は12月5日23時59分まで、あと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。12/13公演、現地通常9,800円"
+  },
+  "cg-starlight-stage-songs-2026-12": {
+   "action": "article",
+   "angle": "デレステに楽曲5曲が追加され、すべて「ムービー」モードに対応する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常運営だが3件未満のため通常記事"
+  },
+  "cg-election-chibigumi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-election-2026-chibigurumi",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じちびぐるみ商品"
+  },
+  "cinderella-girls-yokohama-marine-tower-2026": {
+   "action": "article",
+   "angle": "横浜マリンタワーのライトアップが本日12月3日から21時10分開始になり、夜間MV放映は18時10分から。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)と出典の更新。期間は12/20まで"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-election-2026-chibigurumi",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "総選挙2026上位15名のちびぐるみ＆ポーチセットは受注が2027年2月28日23時までで、お届けは2027年7月予定。",
+    "purpose": "新情報",
+    "lead_score": 40,
+    "dedup_key": "cg-election-2026-chibigurumi",
+    "candidate_ids": [
+     "202612022335-explore-5",
+     "202612011835-explore-4",
+     "202612020222-grok-154",
+     "202612010220-grok-35"
+    ]
+   },
+   {
+    "slug": "cg-new-casual-visual-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新私服ビジュアルの全身姿が第3弾・第4弾まで公式ポータルで公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-new-casual-visual-2026",
+    "candidate_ids": [
+     "202612030232-grok-13",
+     "202612030232-grok-99",
+     "202612030232-grok-100",
+     "202612030232-grok-14"
+    ]
+   },
+   {
+    "slug": "cg-xr-live-revival-2026-general-sale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "xR LIVE REVIVAL「Pop’n ToyBox!! もういっかい！」の現地一般先着受付は12月5日23時59分まで、あと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "xr-live-revival-2026-general-sale",
+    "candidate_ids": [
+     "202612030232-grok-17",
+     "202612030232-grok-96"
+    ]
+   },
+   {
+    "slug": "cg-starlight-stage-songs-2026-12",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレステに楽曲5曲が追加され、すべて「ムービー」モードに対応する。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-starlight-stage-songs-2026-12",
+    "candidate_ids": [
+     "202612030232-grok-19"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-girls-yokohama-marine-tower-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "横浜マリンタワーのライトアップが本日12月3日から21時10分開始になり、夜間MV放映は18時10分から。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cinderella-girls-yokohama-marine-tower-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-cinderella-girls-yokohama-marine-tower-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-pure-botanical-goods-2026",
+    "reason": "既報",
+    "note": "12/2号の記事に価格・店舗・日程が既出。発売は12/11でトリガー外"
+   },
+   {
+    "dedup_key": "cg-subscription-songs-2027",
+    "reason": "既報",
+    "note": "12/2号に同内容の記事あり、新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-election-mayu-2026",
+    "reason": "既報",
+    "note": "11/30〜12/2号で戴冠式2027・ソロアルバム・新曲企画・得票数を記事化済み。prior無しだが同施策"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "reason": "既報",
+    "note": "12/1号に券種・価格・日程・締切12/13まで既出。トリガー無し"
+   },
+   {
+    "dedup_key": "cg-15th-party-comment-archive-2026",
+    "reason": "既報",
+    "note": "11/30号にアーカイブ開始・券種・期間既出。終了12/7は4日先でトリガー外"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "15周年開催記念グッズの受注は11/28号に既出。締切12/20は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-archive-2026",
+    "reason": "既報",
+    "note": "アーカイブ期間は11/30号で既出。終了12/7は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-returning-players-2026",
+    "reason": "面違い",
+    "note": "個人のSNS投稿。ファン面(general)の素材で、cg面では単体記事にしない"
+   },
+   {
+    "dedup_key": "cg-15th-fan-flowers-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿で声優個人への贈り物の話。ファン面の素材"
+   },
+   {
+    "dedup_key": "cg-yuzu-kitatami-birthday-2026",
+    "reason": "既報",
+    "note": "12/2号に同内容の記事あり"
+   }
+  ],
+  "cross_brand": []
+ }
+}

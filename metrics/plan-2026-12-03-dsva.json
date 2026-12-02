@@ -1,0 +1,232 @@
+{
+ "decisions": {
+  "dsva-radio-start-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "初回配信は11/30・12/1号で既報。新事実は自己紹介の雑談のみ"
+  },
+  "dsva-3rd-live-asobistore-general-2nd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の「3rdLIVE先行、12月15日締切」と同内容で、締切は12/15でトリガー外"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は2次先行の追記で、12/2号の本文に受付期間・当落・入金まで既載。新事実なし"
+  },
+  "valiv-radio-egg-start-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30・12/1号で配信開始・隔週月曜13時・メール募集まで既報"
+  },
+  "valiv-cosmo-morning-stream-2026-12-02": {
+   "action": "roundup",
+   "angle": "上水流宇宙の配信・動画の動き(朝活配信、LINEスタンプ第2弾の告知、ACE COMBAT ZERO配信、ショートダンス動画、灯里愛夏のメンバー限定配信告知)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "配信出演の定常運営まとめに束ねる"
+  },
+  "valiv-activity-survey-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "中身は3rdLIVE一般2次先行(12/15締切)で12/2号に既報"
+  },
+  "cosmo-ace-combat-zero-stream-2026-12-02": {
+   "action": "roundup",
+   "angle": "上水流宇宙の配信・動画の動き(12/2夜のACE COMBAT ZERO配信)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/2号で「今夜20時」と既報。配信は終了済みで単独記事にしない"
+  },
+  "valiv-november-2026-project-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号までに既報で、回答期間は12/2に終了済み"
+  },
+  "cosmo-under-arrest-dance-short-2026-12-02": {
+   "action": "roundup",
+   "angle": "上水流宇宙の配信・動画の動き(蛇宵ティアらと共演のショートダンス動画)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "動画公開の定常まとめ"
+  },
+  "cosmo-ace-combat-zero-stream-report-2026-12-02": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cosmo-ace-combat-zero-stream-2026-12-02",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信の本人の感想投稿(個人SNS投稿は単体で記事にしない)"
+  },
+  "manaka-members-only-stream-2026-12-06": {
+   "action": "roundup",
+   "angle": "灯里愛夏の12月6日18時メンバー限定配信の告知(配信出演の動き)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材は告知1件のみ。まとめに束ねる"
+  },
+  "valiv-manaka-birthday-live-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "公演は10/28に終了済みで、新発表も当日のトリガーも無い"
+  },
+  "letora-birthday-goods-2026": {
+   "action": "article",
+   "angle": "レトラのバースデー記念グッズセット2026(税込1万1000円)の受注は12月6日23時59分までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。同じ商品の letora-birthday-goods-set-2026 を統合"
+  },
+  "letora-birthday-goods-set-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズセットの受注締切の続報予約"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-letora-birthday-goods-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラのバースデー記念グッズセット2026(税込1万1000円)の受注は12月6日23時59分までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "letora-birthday-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-letora-birthday-goods-2026-締切前",
+     "sched-2026-12-03-letora-birthday-goods-set-2026-締切前"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "上水流宇宙の配信・動画の動き(朝活配信、LINEスタンプ第2弾の告知、ACE COMBAT ZERO配信、ショートダンス動画、灯里愛夏のメンバー限定配信告知)",
+    "lead_score": 0,
+    "dedup_key": "valiv-cosmo-morning-stream-2026-12-02",
+    "candidate_ids": [
+     "202612022335-explore-23",
+     "202612030232-grok-55",
+     "202612030232-grok-119",
+     "202612030232-grok-121",
+     "202612030232-grok-122",
+     "202612030232-grok-57",
+     "202612030232-grok-123",
+     "202612030232-grok-59",
+     "202612030232-grok-58"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dsva-radio-start-2026",
+    "reason": "既報",
+    "note": "初回配信は11/30・12/1号で既報。新事実は自己紹介の雑談のみ"
+   },
+   {
+    "dedup_key": "dsva-3rd-live-asobistore-general-2nd-2026",
+    "reason": "既報",
+    "note": "12/2号の「3rdLIVE先行、12月15日締切」と同内容で、締切は12/15でトリガー外"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "出典の変更は2次先行の追記で、12/2号の本文に受付期間・当落・入金まで既載。新事実なし"
+   },
+   {
+    "dedup_key": "valiv-radio-egg-start-2026",
+    "reason": "既報",
+    "note": "11/30・12/1号で配信開始・隔週月曜13時・メール募集まで既報"
+   },
+   {
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "reason": "既報",
+    "note": "中身は3rdLIVE一般2次先行(12/15締切)で12/2号に既報"
+   },
+   {
+    "dedup_key": "valiv-november-2026-project-survey",
+    "reason": "既報",
+    "note": "12/2号までに既報で、回答期間は12/2に終了済み"
+   },
+   {
+    "dedup_key": "valiv-manaka-birthday-live-report-2026",
+    "reason": "その他",
+    "note": "公演は10/28に終了済みで、新発表も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

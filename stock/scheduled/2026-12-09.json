@@ -911,5 +911,59 @@
   "src_candidate_id": "202612010220-grok-56",
   "companion_of": "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
   "src_dedup_key": "million-dance-dance-dance-gacha-2026"
+ },
+ {
+  "id": "sched-2026-12-09-gaku-radio-guests-2026-12-09-開始",
+  "dedup_key": "gaku-radio-guests-2026-12-09",
+  "brand": "gaku",
+  "subject": "初星学園放送部 12月9日放送回",
+  "kind": "開始",
+  "note": "七瀬つむぎさん・天音ゆかりさん出演回を視聴できる",
+  "reserved_on": "2026-12-03",
+  "occurs_on": "2026-12-09",
+  "title": "初星学園放送部 12月9日放送回のゲスト募集",
+  "url": "https://x.com/gkmas_official/status/2128109426892583310",
+  "source_type": "公式",
+  "facts": [
+   "12月9日放送回のゲストは七瀬つむぎさん（有村麻央役）。",
+   "12月9日放送回のゲストは天音ゆかりさん（雨夜燕役）。",
+   "投稿フォームは https://idolmaster-official.jp/gakuen/gakuenradio/contact/ 。",
+   "おたより募集は金曜午前まで。",
+   "フォームの投稿先コーナーは「ふつおた」「すすめ！プロデューサーへの道！」「ひとことクイズ！初星アンサー！」。",
+   "リンク: https://idolmaster-official.jp/gakuen/gakuenradio/contact/",
+   "エンゲージメント: 中",
+   "言及アイドル: 有村麻央、雨夜燕"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-09",
+  "src_candidate_id": "202612030232-grok-45"
+ },
+ {
+  "id": "sched-2026-12-09-gaku-radio-guests-2026-12-09-その他",
+  "dedup_key": "gaku-radio-guests-2026-12-09",
+  "brand": "gaku",
+  "subject": "初星学園放送部 12月9日放送回",
+  "kind": "その他",
+  "note": "七瀬つむぎさん・天音ゆかりさんがゲスト出演する放送回を聴ける",
+  "reserved_on": "2026-12-03",
+  "occurs_on": "2026-12-09",
+  "title": "初星学園放送部 12月9日放送回のゲスト募集",
+  "url": "https://x.com/gkmas_official/status/2128109426892583310",
+  "source_type": "公式",
+  "facts": [
+   "12月9日放送回のゲストは七瀬つむぎさん（有村麻央役）。",
+   "12月9日放送回のゲストは天音ゆかりさん（雨夜燕役）。",
+   "投稿フォームは https://idolmaster-official.jp/gakuen/gakuenradio/contact/ 。",
+   "おたより募集は金曜午前まで。",
+   "フォームの投稿先コーナーは「ふつおた」「すすめ！プロデューサーへの道！」「ひとことクイズ！初星アンサー！」。",
+   "リンク: https://idolmaster-official.jp/gakuen/gakuenradio/contact/",
+   "エンゲージメント: 中",
+   "言及アイドル: 有村麻央、雨夜燕"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-09",
+  "src_candidate_id": "202612030232-grok-45"
  }
 ]

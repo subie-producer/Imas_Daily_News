@@ -135,6 +135,7 @@ discovery_only_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - times.abema.tv        # 合議で追加: 公式発表を言い換えて掲載。取材の形跡なし。ABEMAのニュース媒体
   - imas-news.taila48d05.ts.net # 合議で追加: 公式発表の要約・紹介が中身。運営者不明は個人の根拠にならない
   - flamelitt.com         # 合議で追加: 公式X投稿と公式順位を引用して言い換え。自取材の形跡なし
   - twitter-trends.snaplytics.io # 合議で追加: Xの日本トレンドを集計して再掲する媒体。独自取材の形跡なし
@@ -294,6 +295,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - 7net.omni7.jp         # 合議で追加: 多作品を扱う一般通販。学マス限定グッズの販売元として掲載
   - pia-arena-mm.jp       # 合議で追加: 会場の一次発信。ぴあ株式会社運営の会場サイト(会場・主催者側)
   - nakamura-menbei.com   # 合議で追加: コラボ先の店舗運営会社が自社サイトでコラボ開催を告知
   - diamondvalley.withgoogle.com # 合議で追加: Google Play の販売キャンペーン。一般の販売サービスとして販売元側に当
@@ -539,6 +541,9 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - rohWFxIsxq0         # 機械で追加: @KamizuruCosmo「【朝活】初見さん大歓迎！高評価数でお昼ご飯の値段が決まる朝の」
+    - hDQaE9Y1LX4         # 機械で追加: @imas-official「【シャニマス】『しるしひとつ』杜野 凛世【アイドルマスター】」
+    - 0t4sk-jcLPA         # 機械で追加: @imas-official「【シャニマス】『SUNSHOWER』緋田 美琴【アイドルマス」
     - C8YCfZSSm7o         # 機械で追加: @imas-official「【学マス】初星学園放送部 #115【アイドルマスター】」
     - VjFfUY_P2Ug         # 機械で追加: @imas-official「【ミリシタ】『キミが真ん中にいた』アイドルグランプリ PV【」
     - DDn5Eq5Ntec         # 機械で追加: @hatsuboshi_gakuen「初星学園 「メタモルフォーゼ」Official Music 」
@@ -739,6 +744,13 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - youiti___0408       # 合議で追加: 個人アカウントによるコラボ動画の紹介
+    - tomo__anime         # 合議で追加: 個人アカウントによる声優への楽屋花の報告
+    - mtmyon              # 合議で追加: 個人が作成した推しランキングツールの紹介
+    - matatabu            # 合議で追加: 個人アカウントによる振り返り配信の紹介
+    - huuminn77           # 合議で追加: 個人アカウントのトレンド入りに関するファン投稿
+    - YozumiGin           # 合議で追加: 個人アカウントによるSpotifyプレイリスト紹介
+    - TNoeal              # 合議で追加: 個人アカウントの復帰・新規参加の感想投稿
     - tequi_toko          # 合議で追加: 個人アカウントの楽曲当てクイズ投稿。個人の発信はファン
     - smr3a               # 合議で追加: 個人が喜多見柚の誕生日を祝福する投稿
     - rootrootsp          # 合議で追加: 個人が15周年公演DAY1のメンバーのセットログ動画を投稿
@@ -1396,6 +1408,8 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  forms.cloud.microsoft/r/xFpFyxG8q1: 公式      # 合議で追加: ブランド公式X(@shinyc_official)が同じノクチル企画の回答先とし
+  tiktok.com/@sidem_315production: 公式         # 合議で追加: プロフの【公式】表記と公式サイトのリンク。SideM劇場版の告知投稿
   forms.cloud.microsoft/r/s2LKm1G6RX: 公式      # 合議で追加: 学マス公式X(@gkmas_official)12/1投稿が同じ募集としてこのフ
   t.co/z2BGKWp7OJ: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126874539879784768/photo/1
   t.co/uA3oFYzjxf: 公式                         # 機械で追加: 展開先 https://twitter.com/imassc_prism/status/2126873791900831903/photo/1
@@ -1473,6 +1487,13 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=C_-bRNS5k_4: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128111187745505445(公式)。リンク先は放送部#116の動画。元投稿もその放送アーカイブ告知
+  youtube.com/watch?v=0ZWUdwVQOJA: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128066649563742545(公式)。リンク先は「理論武装して」MV。元投稿もそのMVの再生数告知
+  lnk.to/tPGfDX: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2096195143074512984(公式)。リンク先は2nd Singleの商品ページ。元投稿も2nd・3rd予約告知
+  lnk.to/sEbdTu: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2096195143074512984(公式)。リンク先は3rd Singleの商品ページ。元の告知も同Singleの予約受付
+  sidem-idolish7-fvfes-jt.bn-ent.net/: 公式     # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127742468951302573(公式)。リンク先は告知と同じ公演の公式サイトで、公演概要・チケット情報が一致する
+  youtube.com/watch?v=Lsxz-py35sE: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imassc_prism/status/2127243726409879761(公式)。リンク元と同じ『迅雷鉄火』3DMVの動画ページで、告知内容と一致
+  youtube.com/watch?v=qFvvAQTZGeM: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126262024409907495(公式)。告知のSideM×IDOLiSH7特別ストーリーの動画ページと一致
   youtube.com/watch?v=YkjrqFlO9fk: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2127779772620996773(公式)。告知の喜多見柚誕生日ムービーのYouTube本体
   youtube.com/watch?v=AbxzlgJTM-I: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2127674065309794381(公式)。告知の200万再生対象のVEIL MV本体。URLも一致
   www.tiktok.com/@sidem_315production/video/7714179613580119302?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127674062440927721(公式)。告知に載るLegenders動画のTikTok。SideM公式の投稿

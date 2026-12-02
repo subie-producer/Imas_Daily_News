@@ -656,5 +656,34 @@
   "src_candidate_id": "202612020222-grok-56",
   "companion_of": "sched-2027-02-24-joint-jubilant-visiblive-fes-2027-発売",
   "src_dedup_key": "jubilant-refrain-jupiter-cd"
+ },
+ {
+  "id": "sched-2027-02-24-sidem-jubilant-refrain-bonuses-2026-発売",
+  "dedup_key": "sidem-jubilant-refrain-bonuses-2026",
+  "brand": "sidem",
+  "subject": "Jubilant Refrain 発売",
+  "kind": "発売",
+  "note": "CDが発売され、店舗特典付きで購入できる",
+  "reserved_on": "2026-12-03",
+  "occurs_on": "2027-02-24",
+  "title": "「Jubilant Refrain」購入者特典発表",
+  "url": "https://lantis.jp/sidem/extra/",
+  "source_type": "準公式",
+  "facts": [
+   "2027年2月24日(水)発売の『Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" COLLABORATION SONG 「Jubilant Refrain」』の購入者特典が発表された。",
+   "対象商品はJupiter盤とTRIGGER盤の2形態。アーティストはJupiter & TRIGGER。",
+   "品番はJupiter盤 LACM-24856、TRIGGER盤 LACM-24857。いずれもCDのみ。",
+   "各形態の価格は2,750円（10%税込）／2,500円（税抜）。",
+   "2形態共通の店舗オリジナル特典は、A-on STORE（ナナイロストア）の2L判ブロマイド、アニメイトのL判ブロマイド＆ロングフォト（50×150mm）、ゲーマーズのL判ブロマイド、タワーレコード（一部店舗を除く）のスマホサイズカード、楽天ブックスのアクリルキーホルダー（50mm×50mm）。",
+   "店舗オリジナル特典は購入商品のジャケット撮り下ろしビジュアルを使用した絵柄。",
+   "Jupiter盤とTRIGGER盤を同時購入した人への店舗共通特典はA4クリアファイル1種で、両ジャケットの撮り下ろしビジュアルを使用したデザインを予定。",
+   "店舗共通特典の対象店舗は、A-on STORE（ナナイロストア）、全国アニメイト（アニメイト通販含む）、赤い熊さん、Amazon.co.jp、あみあみ、HMV・HMV&BOOKS online、ゲーマーズ全店（オンラインショップ含む）、Joshinディスクピア（Joshin webショップ含む）、ステラワース、セブンネットショッピング、タワーレコード（一部店舗を除く）、TSUTAYA RECORDS（一部店舗除く）、ネオ・ウィング、メロンブックス、ヨドバシカメラ、楽天ブックス。",
+   "一部実施のない店舗や特典対象外商品があり、特典はなくなり次第終了。特典の有無は各店舗への確認が案内されている。",
+   "エンゲージメント: 中",
+   "言及アイドル: 天ヶ瀬冬馬、御手洗翔太、伊集院北斗"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "src_candidate_id": "202612030232-explore-5"
  }
 ]

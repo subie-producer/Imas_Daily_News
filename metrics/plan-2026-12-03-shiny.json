@@ -1,0 +1,218 @@
+{
+ "decisions": {
+  "shiny-overlay-of-hopes-single-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事に収録曲・店舗特典まで全て掲載済みで新事実なし"
+  },
+  "shiny-mattari-habataki-radio-december-mc-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は再生数・表示のみ。12月度MC・ゲストは12/2号で既報"
+  },
+  "shiny-orchestra-concert-2027-goods-final": {
+   "action": "article",
+   "angle": "「Radiant Chord」公式グッズ事前販売ファイナルが12月2日に始まり、12月13日まで受注できる。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "過去のグッズ受注(11/15終了)とは別の新規販売。orchestra-concert-2027の出典更新を統合"
+  },
+  "shiny-jinrai-tekka-3dmv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30号で3DMV追加を記事化済み"
+  },
+  "shiny-sunshower-mikoto-video-2026": {
+   "action": "article",
+   "angle": "P-SSR「SUNSHOWER」緋田美琴のガシャ演出と思い出演出の動画が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。2件のみで roundup 要件に満たないため small"
+  },
+  "shiny-shirushi-hitotsu-rinze-video-2026": {
+   "action": "article",
+   "angle": "P-SSR「しるしひとつ」杜野凛世のガシャ演出と思い出演出の動画が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。2件のみで roundup 要件に満たないため small"
+  },
+  "shiny-orchestra-concert-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-concert-2027-goods-final",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典更新の内容はグッズ事前販売ファイナル(12/2〜12/13)で同じ出来事"
+  },
+  "shiny-radio-december-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "MC・ゲスト・おたより締切とも12/2号で既報。おたより締切は2日で終了済み"
+  },
+  "noctchill-goods-presale-2027": {
+   "action": "article",
+   "angle": "ノクチル公式グッズのASOBI STORE受注は12月6日までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切3日前)。shiny-noctchill-goods-2027 の素材を統合"
+  },
+  "noctchill-questionnaire-2027": {
+   "action": "article",
+   "angle": "ノクチルなんでもランキングのアンケート回答は12月6日23:59まで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切3日前)。グッズ受注とは読者の行動が別なので別記事"
+  },
+  "shiny-noctchill-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "noctchill-goods-presale-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じノクチルグッズ受注(12/6締切)。続報予約も同一施策"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-orchestra-concert-2027-goods-final",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Radiant Chord」公式グッズ事前販売ファイナルが12月2日に始まり、12月13日まで受注できる。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shiny-orchestra-concert-2027-goods-final",
+    "candidate_ids": [
+     "202612022335-watch-0",
+     "202612030232-grok-86",
+     "update-c8d2e6dcc310"
+    ]
+   },
+   {
+    "slug": "shiny-sunshower-mikoto-video-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "P-SSR「SUNSHOWER」緋田美琴のガシャ演出と思い出演出の動画が公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-sunshower-mikoto-video-2026",
+    "candidate_ids": [
+     "202612022335-explore-10"
+    ]
+   },
+   {
+    "slug": "shiny-shirushi-hitotsu-rinze-video-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "P-SSR「しるしひとつ」杜野凛世のガシャ演出と思い出演出の動画が公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-shirushi-hitotsu-rinze-video-2026",
+    "candidate_ids": [
+     "202612022335-explore-11"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-presale-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "ノクチル公式グッズのASOBI STORE受注は12月6日までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "noctchill-goods-presale-2027",
+    "candidate_ids": [
+     "sched-2026-12-03-noctchill-goods-presale-2027-締切前",
+     "sched-2026-12-03-noctchill-goods-presale-2027-締切前-src1",
+     "sched-2026-12-03-shiny-noctchill-goods-2027-締切前",
+     "sched-2026-12-03-shiny-noctchill-goods-2027-締切前-src1",
+     "sched-2026-12-03-shiny-noctchill-goods-2027-締切前-src2"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-questionnaire-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチルなんでもランキングのアンケート回答は12月6日23:59まで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "noctchill-questionnaire-2027",
+    "candidate_ids": [
+     "sched-2026-12-03-noctchill-questionnaire-2027-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-overlay-of-hopes-single-2026",
+    "reason": "既報",
+    "note": "12/2号の記事に収録曲・店舗特典まで全て掲載済みで新事実なし"
+   },
+   {
+    "dedup_key": "shiny-mattari-habataki-radio-december-mc-2026",
+    "reason": "既報",
+    "note": "出典の変化は再生数・表示のみ。12月度MC・ゲストは12/2号で既報"
+   },
+   {
+    "dedup_key": "shiny-jinrai-tekka-3dmv-2026",
+    "reason": "既報",
+    "note": "11/30号で3DMV追加を記事化済み"
+   },
+   {
+    "dedup_key": "shiny-radio-december-2026",
+    "reason": "既報",
+    "note": "MC・ゲスト・おたより締切とも12/2号で既報。おたより締切は2日で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

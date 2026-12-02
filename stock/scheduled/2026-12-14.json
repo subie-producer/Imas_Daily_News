@@ -325,5 +325,27 @@
   "src_candidate_id": "202612020222-grok-142",
   "companion_of": "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切",
   "src_dedup_key": "starlit-season-ps4-sale-2026-12"
+ },
+ {
+  "id": "sched-2026-12-14-gaku-patty3-reservation-extension-2026-締切前",
+  "dedup_key": "gaku-patty3-reservation-extension-2026",
+  "brand": "gaku",
+  "subject": "学マス3商品の予約期間延長",
+  "kind": "締切前",
+  "note": "12月17日13時の予約締切まで3日、対象3商品を予約できる",
+  "reserved_on": "2026-12-03",
+  "occurs_on": "2026-12-17",
+  "title": "いつぬいおきがえシリーズなどの予約期間延長",
+  "url": "https://x.com/gkmas_official/status/2127990354637127792",
+  "source_type": "公式",
+  "facts": [
+   "「一緒に暮らすぬい」「いつぬいおきがえシリーズ」「Museum Card」の学園アイドルマスター商品の予約期間が延長された。",
+   "予約期間は12月17日(木)13:00まで。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-17",
+  "src_candidate_id": "202612030232-grok-50"
  }
 ]

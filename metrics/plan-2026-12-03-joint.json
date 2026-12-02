@@ -1,0 +1,354 @@
+{
+ "decisions": {
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事に日程・出演・料金・先行・CDまで全て既出。新事実・当日トリガー無し"
+  },
+  "sidem-idolish7-jubilant-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "JubilanT公演の既報と同内容(12/2号)"
+  },
+  "sidem-idolish7-jubilant-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "JubilanT公演の既報と同内容。先行12/30までも12/2号に既出"
+  },
+  "starlit-season-ps4-sale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は評価数やバンドル表示のみ。セール12/14までは12/2号に既出で、締切3日以内でもない"
+  },
+  "cg-million-clash-cardfolio-mr-reveal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更はサイトのナビ・関連記事欄で、読者に関わる変更ではない"
+  },
+  "cg-million-clash-match-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-official-goods-presale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ事前二次販売。受注12/6までの記事に統合"
+  },
+  "tours-fuyuko-s2ex-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-christmas-fes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "黛冬優子がS2弾Exで登場。クリスマスFESの冬優子先行登場と合わせて1本に"
+  },
+  "tours-christmas-fes-2026": {
+   "action": "article",
+   "angle": "ツアマスのクリスマスFES 2026キャンペーンが12月4日に始まり、対象店舗でオリジナルグッズが入手でき、12月登場の黛冬優子(S2弾Ex)がカードで先行登場する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細は翌日案内予定。冬優子S2弾Ex実装決定を統合"
+  },
+  "tours-momoko-birthday-community-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "動画公開(12/2〜12/8)は12/2号に既出。新事実・トリガー無し"
+  },
+  "clash-match-premium-pack-mr-reveal-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "商品仕様は既報。プレミアムパックの記事に統合"
+  },
+  "cardfolio-nanami-tsumugi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "浅利七海・白石紬のMRは新情報。プレミアムパックの受注締切の記事で伝える"
+  },
+  "deramas-cg-million-2026": {
+   "action": "article",
+   "angle": "名鉄観光サービスが「でらます×アイドルマスター シンデレラガールズ＆ミリオンライブ！」の開催決定を告知した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材は告知の1文のみ。短い記事にする"
+  },
+  "bandainamco-am-co-jp-32": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約の「12/3締切」は古い。予選・エントリーは12/10 25:59に延長済み(11/30号)で、今日のトリガーは無い"
+  },
+  "tours-rhythm-live-festival-qualifier-maintenance-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "素材は11月のメンテ・期間変更の可能性の話。予選は12/10まで延長済みで、12/3の終了は起きない"
+  },
+  "deremilli-official-goods-presale-2026": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!の公式グッズ事前二次販売は、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cg-million-clash-match-goodsを統合(素材13件)。のぼり受付12/20は別の手続き"
+  },
+  "tours-momoko-halloween-community-2026": {
+   "action": "article",
+   "angle": "ツアマスのハロウィンコミュが12月3日7:00から再実施され、改めて閲覧できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本日開始の続報予約。終了は12/8と12/9の記載が割れているので校閲で確認。桃子の誕生日コミュ・動画は既報で扱わない"
+  },
+  "imas-cardfolio-clash-match-premium-pack-2026": {
+   "action": "article",
+   "angle": "カードフォリオ CLASH M@TCH!! プレミアムパックの受注は12月6日までで、あと3日。新しく浅利七海・白石紬のMRも公開された。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "clash-match-premium-pack-mr-reveal、cardfolio-nanami-tsumugi、cardfolio-clash-match-mika-kotohaを統合。美嘉・琴葉MRなど既出の絵柄は新事実に数えない"
+  },
+  "cardfolio-clash-match-mika-kotoha": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じプレミアムパックの受注締切。美嘉・琴葉MRは11/29号に既出"
+  },
+  "tours-honda-mio-birthday-2026": {
+   "action": "article",
+   "angle": "本田未央のバースデーライブ称号は、本日12月3日25:59までに本田未央センターでライブをすれば獲得できる最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切・終了の2件の予約は同じ主題。1本にする"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-christmas-fes-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのクリスマスFES 2026キャンペーンが12月4日に始まり、対象店舗でオリジナルグッズが入手でき、12月登場の黛冬優子(S2弾Ex)がカードで先行登場する。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-christmas-fes-2026",
+    "candidate_ids": [
+     "202612030232-grok-61",
+     "202612030232-grok-60"
+    ]
+   },
+   {
+    "slug": "joint-deramas-cg-million-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光サービスが「でらます×アイドルマスター シンデレラガールズ＆ミリオンライブ！」の開催決定を告知した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "deramas-cg-million-2026",
+    "candidate_ids": [
+     "202612020222-grok-104"
+    ]
+   },
+   {
+    "slug": "joint-deremilli-official-goods-presale-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "CLASH M@TCH!!の公式グッズ事前二次販売は、ASOBI STOREの受注が12月6日までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "deremilli-official-goods-presale-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-deremilli-official-goods-presale-2026-締切前",
+     "sched-2026-12-03-deremilli-official-goods-presale-2026-締切前-src1",
+     "sched-2026-12-03-deremilli-official-goods-presale-2026-締切前-src2",
+     "sched-2026-12-03-deremilli-official-goods-presale-2026-締切前-src3",
+     "202612030232-grok-16",
+     "202612030232-grok-87",
+     "202612030232-grok-89",
+     "202612030232-grok-90",
+     "202612030232-grok-92",
+     "202612030232-grok-94",
+     "202612030232-grok-97",
+     "202612030232-grok-98",
+     "202612030232-grok-103"
+    ]
+   },
+   {
+    "slug": "joint-tours-momoko-halloween-community-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのハロウィンコミュが12月3日7:00から再実施され、改めて閲覧できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "tours-momoko-halloween-community-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-tours-momoko-halloween-community-2026-開始",
+     "sched-2026-12-03-tours-momoko-halloween-community-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "joint-imas-cardfolio-clash-match-premium-pack-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "カードフォリオ CLASH M@TCH!! プレミアムパックの受注は12月6日までで、あと3日。新しく浅利七海・白石紬のMRも公開された。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "imas-cardfolio-clash-match-premium-pack-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-imas-cardfolio-clash-match-premium-pack-2026-締切前",
+     "sched-2026-12-03-imas-cardfolio-clash-match-premium-pack-2026-締切前-src1",
+     "sched-2026-12-03-imas-cardfolio-clash-match-premium-pack-2026-締切前-src2",
+     "202612030232-grok-63",
+     "202612030232-grok-76",
+     "202612030232-grok-71",
+     "sched-2026-12-03-cardfolio-clash-match-mika-kotoha-締切前",
+     "sched-2026-12-03-cardfolio-clash-match-mika-kotoha-締切前-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-honda-mio-birthday-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "本田未央のバースデーライブ称号は、本日12月3日25:59までに本田未央センターでライブをすれば獲得できる最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 35,
+    "dedup_key": "tours-honda-mio-birthday-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-tours-honda-mio-birthday-2026-締切",
+     "sched-2026-12-03-tours-honda-mio-birthday-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "12/2号の記事に日程・出演・料金・先行・CDまで全て既出。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "starlit-season-ps4-sale-2026",
+    "reason": "既報",
+    "note": "出典の変更は評価数やバンドル表示のみ。セール12/14までは12/2号に既出で、締切3日以内でもない"
+   },
+   {
+    "dedup_key": "cg-million-clash-cardfolio-mr-reveal-2026",
+    "reason": "既報",
+    "note": "出典の変更はサイトのナビ・関連記事欄で、読者に関わる変更ではない"
+   },
+   {
+    "dedup_key": "sidem-idolish7-jubilant-2027",
+    "reason": "既報",
+    "note": "JubilanT公演の既報と同内容(12/2号)"
+   },
+   {
+    "dedup_key": "sidem-idolish7-jubilant-live-2027",
+    "reason": "既報",
+    "note": "JubilanT公演の既報と同内容。先行12/30までも12/2号に既出"
+   },
+   {
+    "dedup_key": "tours-momoko-birthday-community-video-2026",
+    "reason": "既報",
+    "note": "動画公開(12/2〜12/8)は12/2号に既出。新事実・トリガー無し"
+   },
+   {
+    "dedup_key": "bandainamco-am-co-jp-32",
+    "reason": "既報",
+    "note": "予約の「12/3締切」は古い。予選・エントリーは12/10 25:59に延長済み(11/30号)で、今日のトリガーは無い"
+   },
+   {
+    "dedup_key": "tours-rhythm-live-festival-qualifier-maintenance-2027",
+    "reason": "既報",
+    "note": "素材は11月のメンテ・期間変更の可能性の話。予選は12/10まで延長済みで、12/3の終了は起きない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "decisions": {
+  "tours-s2ex-fuyuko-addition": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-tours-christmas-fes-2026",
+   "reason": "",
+   "note": "黛冬優子のS2弾Ex実装と12月4日開始のクリスマスFESは合同面の記事に含まれる"
+  },
+  "radio-lineup-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月2日夜の放送出演者告知で、放送済み。出典も準公式で未確認"
+  },
+  "imas-birthday-2026-12-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号「アイマス、誕生日ムービーとファン動画」と同内容で、新事実も当日のトリガーも無い"
+  },
+  "xr-live-revival-resale-2026": {
+   "action": "article",
+   "angle": "xR LIVE REVIVAL現地チケットの公式リセール受付は12月6日9:59までで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。抽選方式・手数料・支払い方法の変更(12月4日0:00以降はカード払いのみ)など手続きを伝え直す"
+  },
+  "chibigurumi-tree-guinness-2026": {
+   "action": "article",
+   "angle": "ギネス認定のちびぐるみツリーは、クイーンズスクエア横浜での展示が本日12月3日19時までの最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。今日19時まで見に行ける"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-xr-live-revival-resale-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "xR LIVE REVIVAL現地チケットの公式リセール受付は12月6日9:59までで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "xr-live-revival-resale-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-xr-live-revival-resale-2026-締切前"
+    ]
+   },
+   {
+    "slug": "general-chibigurumi-tree-guinness-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "ギネス認定のちびぐるみツリーは、クイーンズスクエア横浜での展示が本日12月3日19時までの最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "chibigurumi-tree-guinness-2026",
+    "candidate_ids": [
+     "sched-2026-12-03-chibigurumi-tree-guinness-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "radio-lineup-2026-12-02",
+    "reason": "その他",
+    "note": "12月2日夜の放送出演者告知で、放送済み。出典も準公式で未確認"
+   },
+   {
+    "dedup_key": "imas-birthday-2026-12-01",
+    "reason": "既報",
+    "note": "12月1日号「アイマス、誕生日ムービーとファン動画」と同内容で、新事実も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-tours-christmas-fes-2026",
+    "dedup_key": "tours-s2ex-fuyuko-addition",
+    "note": "黛冬優子のS2弾Ex実装と12月4日開始のクリスマスFESは合同面の記事に含まれる"
+   }
+  ]
+ }
+}

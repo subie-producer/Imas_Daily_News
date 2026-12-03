@@ -1,0 +1,467 @@
+{
+ "decisions": {
+  "tours-christmas-fes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ツアマスの施策で冬優子は先行ゲスト出演のみ。前日号で既報"
+  },
+  "noctchill-questionnaire-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で回答を受け付けない状態を既報"
+  },
+  "shiny-orchestra-concert-2027-goods-final": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号に同内容。締切13日で3日以内でもない"
+  },
+  "shiny-still-blue-2026-banpresto-truck": {
+   "action": "article",
+   "angle": "Still blue会場のBANPRESTO TRUCKでちびぐるみ全28種のクレーンゲームが遊べ、プレイ整理券の事前抽選が本日LivePocketで始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-vol4-sigma-desire-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第4弾の受注12/20まで"
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "article",
+   "angle": "Still blue会場物販のグッズ整理券受付が本日12/4 13時に開始(12/9 23:59まで)。19日発売の会場CD、CD/Blu-ray購入特典のホログラムカードもあわせて伝える",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-2026-cd-bd-hologram-card": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-2026-solo-collection-cd": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-overlay-of-hopes-single-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号に収録曲・特典まで既報"
+  },
+  "shiny-season-pass-38-2026": {
+   "action": "roundup",
+   "angle": "開催中の運営情報(シーズンパス、円環ピックアップ、Fumageログボ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-halo-houkura-straightlight-pickup-2026": {
+   "action": "roundup",
+   "angle": "開催中の運営情報(シーズンパス、円環ピックアップ、Fumageログボ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fuyuko-birthday-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fuyuko-birthday-game-campaign-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fuyuko-birthday-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fuyuko-birthday-game-campaign-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fuyuko-whisper-step-up-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fuyuko-birthday-game-campaign-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-fuyuko-birthday-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-fuyuko-birthday-products-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-login-tickets-2026": {
+   "action": "roundup",
+   "angle": "開催中の運営情報(シーズンパス、円環ピックアップ、Fumageログボ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-fuyuko-photo-pack-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-fuyuko-birthday-content-2026": {
+   "action": "article",
+   "angle": "シャニソンで冬優子の誕生日を記念し、誕生日ストーリー、無償ジュエル250個、限定★3ガシャ(12/10まで)、記念パック・フォトパックが登場",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-monad-preview-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-seven-song-previews-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-lonely-date-preview-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-seven-song-previews-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-desire-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズ(受注12/20まで)と全7ユニット完走記念のポストカードブックなどが登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-venue-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カードフォリオvol.3の会場販売も含める"
+  },
+  "shiny-still-blue-solo-collection-cd-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fuyuko-birthday-game-campaign-2026": {
+   "action": "article",
+   "angle": "本日12/4は黛冬優子の誕生日。シャニマスで誕生日ミニコミュ、スタンプガシャ、フェザージュエル300個、記念セール、限定復刻ステップアップガシャが始まる",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-seven-song-previews-2026": {
+   "action": "article",
+   "angle": "PJ: REFRAC7IONS全7ユニットの新曲試聴動画が本日0時から順次公開、Fumage「Monad」とザ・ふたりトラベラー「ロンリー・デイト水性白書」が先行",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "general-fuyuko-birthday-fan-greetings-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿はgeneral面のculture扱い。個人SNS投稿は単体記事にしない"
+  },
+  "shiny-sunshower-mikoto-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "動画公開は11/29で新事実・トリガー無し"
+  },
+  "shiny-shirushi-hitotsu-rinze-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "動画公開は11/29で新事実・トリガー無し"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-still-blue-2026-banpresto-truck",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Still blue会場のBANPRESTO TRUCKでちびぐるみ全28種のクレーンゲームが遊べ、プレイ整理券の事前抽選が本日LivePocketで始まる",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-still-blue-2026-banpresto-truck",
+    "candidate_ids": [
+     "202612031835-watch-2",
+     "202612040225-grok-124"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-venue-goods",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue会場物販のグッズ整理券受付が本日12/4 13時に開始(12/9 23:59まで)。19日発売の会場CD、CD/Blu-ray購入特典のホログラムカードもあわせて伝える",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "candidate_ids": [
+     "202612031835-watch-6",
+     "202612040225-grok-125",
+     "202612031835-watch-8",
+     "202612031835-watch-9",
+     "202612040225-grok-39",
+     "202612040225-grok-41"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソンで冬優子の誕生日を記念し、誕生日ストーリー、無償ジュエル250個、限定★3ガシャ(12/10まで)、記念パック・フォトパックが登場",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+    "candidate_ids": [
+     "202612040225-grok-35",
+     "202612040225-grok-31",
+     "202612040225-grok-32",
+     "202612040225-grok-34"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-desire-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズ(受注12/20まで)と全7ユニット完走記念のポストカードブックなどが登場",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-style-collection-desire-2026",
+    "candidate_ids": [
+     "202612040225-grok-38",
+     "202612040225-grok-101",
+     "202612031835-watch-4",
+     "202612040225-grok-102"
+    ]
+   },
+   {
+    "slug": "shiny-fuyuko-birthday-game-campaign-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "本日12/4は黛冬優子の誕生日。シャニマスで誕生日ミニコミュ、スタンプガシャ、フェザージュエル300個、記念セール、限定復刻ステップアップガシャが始まる",
+    "purpose": "新情報",
+    "lead_score": 75,
+    "dedup_key": "shiny-fuyuko-birthday-game-campaign-2026",
+    "candidate_ids": [
+     "202612040225-grok-42",
+     "202612040225-grok-28",
+     "202612040225-grok-29",
+     "202612040225-grok-30"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-seven-song-previews-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "PJ: REFRAC7IONS全7ユニットの新曲試聴動画が本日0時から順次公開、Fumage「Monad」とザ・ふたりトラベラー「ロンリー・デイト水性白書」が先行",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-refrac7ions-seven-song-previews-2026",
+    "candidate_ids": [
+     "202612040225-grok-43",
+     "202612040225-grok-36",
+     "202612040225-grok-37"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中の運営情報(シーズンパス、円環ピックアップ、Fumageログボ)",
+    "lead_score": 0,
+    "dedup_key": "shiny-season-pass-38-2026",
+    "candidate_ids": [
+     "202612040225-grok-26",
+     "202612040225-grok-27",
+     "202612040225-grok-33"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-christmas-fes-2026",
+    "reason": "面違い",
+    "note": "ツアマスの施策で冬優子は先行ゲスト出演のみ。前日号で既報"
+   },
+   {
+    "dedup_key": "noctchill-questionnaire-2027",
+    "reason": "既報",
+    "note": "12/3号で回答を受け付けない状態を既報"
+   },
+   {
+    "dedup_key": "shiny-orchestra-concert-2027-goods-final",
+    "reason": "既報",
+    "note": "12/3号に同内容。締切13日で3日以内でもない"
+   },
+   {
+    "dedup_key": "shiny-overlay-of-hopes-single-2026",
+    "reason": "既報",
+    "note": "12/2号に収録曲・特典まで既報"
+   },
+   {
+    "dedup_key": "general-fuyuko-birthday-fan-greetings-2026",
+    "reason": "面違い",
+    "note": "ファン投稿はgeneral面のculture扱い。個人SNS投稿は単体記事にしない"
+   },
+   {
+    "dedup_key": "shiny-sunshower-mikoto-video-2026",
+    "reason": "既報",
+    "note": "動画公開は11/29で新事実・トリガー無し"
+   },
+   {
+    "dedup_key": "shiny-shirushi-hitotsu-rinze-video-2026",
+    "reason": "既報",
+    "note": "動画公開は11/29で新事実・トリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -781,5 +781,32 @@
   "event_date": "2026-12-18",
   "deadline": "2027-01-03",
   "src_candidate_id": "202611301234-watch-0"
+ },
+ {
+  "id": "sched-2026-12-18-misuzu-birthday-messages-2027-締切前",
+  "dedup_key": "misuzu-birthday-messages-2027",
+  "brand": "gaku",
+  "subject": "秦谷美鈴 誕生日メッセージ募集の締切前",
+  "kind": "締切前",
+  "note": "締切3日前。お祝いメッセージと懺悔をフォームから送れる",
+  "reserved_on": "2026-12-04",
+  "occurs_on": "2026-12-21",
+  "title": "秦谷美鈴の誕生日メッセージ募集",
+  "url": "https://x.com/gkmas_official/status/2128414688862245339",
+  "source_type": "公式",
+  "facts": [
+   "秦谷美鈴の誕生日お祝いメッセージを募集している。",
+   "秦谷美鈴に懺悔したいことも募集している。",
+   "誕生日は2月6日。",
+   "メッセージ募集は12/21(月)までを予定している。",
+   "リンク: https://forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURE5RWVMzSFpYS00yVjgxR0lWSjNGOVlKUS4u&route=shorturl",
+   "エンゲージメント: 中",
+   "言及アイドル: 秦谷美鈴"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-02-06",
+  "deadline": "2026-12-21",
+  "src_candidate_id": "202612040225-grok-53"
  }
 ]

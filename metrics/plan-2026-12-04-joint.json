@@ -1,0 +1,223 @@
+{
+ "decisions": {
+  "deremilli-official-goods-presale-2026": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!公式グッズ事前二次販売(カードフォリオのプレミアムパック含む)の受注は12月6日まで、締切まで残り2日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カードフォリオ関連4主題を統合。新事実は無く、締切3日以内のトリガーで記事化"
+  },
+  "clash-match-cardfolio-premium-pack-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-official-goods-presale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注・同じ締切(12/6)。読者の行動が同じためグッズ事前二次販売の記事に統合"
+  },
+  "clash-match-cardfolio-premium-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-official-goods-presale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "商品情報は既報どおり。同じ受注(12/6締切)として統合"
+  },
+  "cg-million-cardfolio-clash-match-orders-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-official-goods-presale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プレミアムパック受注12/6までの告知。同じ受注として統合"
+  },
+  "imas-cardfolio-clash-match-premium-pack-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-official-goods-presale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "浅利七海・白石紬のMRは12/3号で既報。同じ受注として統合"
+  },
+  "tours-fuyuko-s2-ex-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "S2弾Exの12月更新と冬優子の登場は12/1・12/2・12/3号で既報。新事実なし"
+  },
+  "yoshichizu-radio-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "demirimi-clash-radio-yoshichizu-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2回よしちづラジオの12/4 20:00プレミア公開"
+  },
+  "deremiri-radio-announcements-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "demirimi-clash-radio-yoshichizu-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2回よしちづラジオ。続報予約も同じ内容"
+  },
+  "demirimi-clash-radio-yoshichizu-2026": {
+   "action": "article",
+   "angle": "デレミリ合同ライブ記念の第2回「よしちづラジオ」(依田芳乃・二階堂千鶴)が今夜20時からプレミア公開",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。当日20:00のプレミア公開。おたより紹介あり"
+  },
+  "tours-preliminaries-ranking-update-2026-11-27": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027予選ランキングが今日更新予定、最終予選ランキングは12月11日12時ごろ公開",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。次回更新日が当日。公式ランキングページで確認"
+  },
+  "pstation-nakano-tours-meetup-2026-12": {
+   "action": "article",
+   "angle": "namco中野店が第4回Pステ中野ツアマス交流会を12月26日に開催、プレイ・トレード・名刺交換など",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "店舗公式の開催告知(ファン主催ではない)。12/2号の中野イベントとは別の回"
+  },
+  "deramas-cg-million-2026": {
+   "action": "article",
+   "angle": "名鉄観光サービス公式が「でらます×シンデレラガールズ＆ミリオンライブ！」の開催決定を告知",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried 2回目。事実は少ないが基準を満たす。出典の足り具合は執筆・校閲が判断"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-deremilli-official-goods-presale-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "CLASH M@TCH!!公式グッズ事前二次販売(カードフォリオのプレミアムパック含む)の受注は12月6日まで、締切まで残り2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "deremilli-official-goods-presale-2026",
+    "candidate_ids": [
+     "202612040225-grok-11",
+     "202612040225-grok-84",
+     "202612040225-grok-86",
+     "202612040225-grok-87",
+     "202612040225-grok-90",
+     "202612040225-grok-97",
+     "202612040225-grok-98",
+     "202612040225-grok-99",
+     "202612040225-grok-100",
+     "202612031835-explore-12",
+     "202612040225-grok-19",
+     "202612040225-grok-96",
+     "202612040225-grok-76",
+     "202612040225-grok-78"
+    ]
+   },
+   {
+    "slug": "joint-pstation-nakano-tours-meetup-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "namco中野店が第4回Pステ中野ツアマス交流会を12月26日に開催、プレイ・トレード・名刺交換など",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "pstation-nakano-tours-meetup-2026-12",
+    "candidate_ids": [
+     "202612040225-grok-65"
+    ]
+   },
+   {
+    "slug": "joint-deramas-cg-million-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光サービス公式が「でらます×シンデレラガールズ＆ミリオンライブ！」の開催決定を告知",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "deramas-cg-million-2026",
+    "candidate_ids": [
+     "202612020222-grok-104"
+    ]
+   },
+   {
+    "slug": "joint-demirimi-clash-radio-yoshichizu-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "デレミリ合同ライブ記念の第2回「よしちづラジオ」(依田芳乃・二階堂千鶴)が今夜20時からプレミア公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "demirimi-clash-radio-yoshichizu-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-demirimi-clash-radio-yoshichizu-2026-開始",
+     "202612040225-grok-64",
+     "sched-2026-12-04-deremiri-radio-announcements-2026-開始"
+    ]
+   },
+   {
+    "slug": "joint-tours-preliminaries-ranking-update-2026-11-27",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "RHYTHM LIVE FESTIVAL 2027予選ランキングが今日更新予定、最終予選ランキングは12月11日12時ごろ公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tours-preliminaries-ranking-update-2026-11-27",
+    "candidate_ids": [
+     "sched-2026-12-04-tours-preliminaries-ranking-update-2026-11-27-結果"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-fuyuko-s2-ex-2026",
+    "reason": "既報",
+    "note": "S2弾Exの12月更新と冬優子の登場は12/1・12/2・12/3号で既報。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

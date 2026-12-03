@@ -1,0 +1,363 @@
+{
+ "decisions": {
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に日程・出演・チケット・CDまで掲載済み。新事実・当日トリガーなし"
+  },
+  "sidem-jubilant-refrain-cd-bonuses-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-03号「Jubilant Refrain店舗特典発表」で掲載済み"
+  },
+  "sidem-idolish7-jubilant-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "JubilanT開催決定は12-02号で既報。未確認の二次報道"
+  },
+  "sidem-fantastic-battle-fes-movie-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wgf-3rd-week-run-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はログイン画面等の表示のみの変化。劇場版の3週目記事へ統合"
+  },
+  "sidem-315-episode-idol-one-panel-update-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変化はカレンダー表示のみで読者に関わる変更なし"
+  },
+  "sidem-2dmv-pylonport-ds-altessimo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更点は無関係なニュース一覧の差し替えのみ"
+  },
+  "sidem-idolish7-collab-screening-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更はログイン表示等のみ。上映会は12-03号で既報、当日トリガーなし"
+  },
+  "sidem-fantastic-battle-fes-movie-weekly-footage-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wgf-3rd-week-run-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3週目の期間・映像情報を3週目続映の記事へ統合"
+  },
+  "sidem-315-mode-vol2-spring-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更前の価格表のみで変更点が読み取れない。受注12月6日までは12-03号で既報"
+  },
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "article",
+   "angle": "3月生まれ5人(冬馬・英雄・みのり・直央・春名)の「315 Celebration Bouquet」バースデー記念グッズの受注が12月3日18時に始まり、13日23時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "過去は2月分。今回は3月分の新発表。feb主題を統合"
+  },
+  "sidem-simeji-mfes-keyboard-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-03号「Simeji Xシェアで限定きせかえ」で掲載済み"
+  },
+  "sidem-simeji-winter-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "Simeji初コラボの同一施策。12-03号で既報、新事実なし"
+  },
+  "sidem-mfes-winter-wonderland-theme-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更は通販サイトの在庫表示のみ。発売は12-02号で既報"
+  },
+  "sidem-315night-2026-11-27-preview": {
+   "action": "article",
+   "angle": "「315プロNight!」11月27日放送回のタイムシフト視聴は本日12月4日23時59分まで(予約なしはニコニコプレミアムが必要)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "今日が視聴期限。出典は未確認なので校閲で確認"
+  },
+  "sidem-2dmv-merch-wave4-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-03号で第4弾の12月13日まで受注を掲載済み"
+  },
+  "sidem-fbfes-wgf-3rd-week-run-2026": {
+   "action": "article",
+   "angle": "劇場版SideMの3週目上映が本日12月4日から10日まで始まり、週替わり映像・入場者特典第2弾・ムビチケデジタルカードの絵柄が変わる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始。劇場数は出典間で食い違い(16劇場/10劇場列挙)、執筆で要確認"
+  },
+  "sidem-birthday-celebration-bouquet-2026-feb": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-celebration-bouquet-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3月生まれ記念グッズ受注開始の知らせ"
+  },
+  "sidem-pylonport-2dmv-frame-hxj-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "2DMVグッズ第4弾は12-03号で既報。PYLONPORT記事は個別の読者行動なし"
+  },
+  "sidem-fantastic-discotheque-snippet-2026": {
+   "action": "article",
+   "angle": "F-LAGS「FANTASTIC DISCOTHEQUE」のサビ版が劇場版SideM関連映像としてTikTokで公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。同じ基準で採用"
+  },
+  "sidem-legenders-linked-story-free-release-2026": {
+   "action": "article",
+   "angle": "幕張公演連動のLegenders「ひとつひとつの輝きを重ねて」無料公開は本日12月4日10時まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・締切)を1記事に"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-315-celebration-bouquet-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "3月生まれ5人(冬馬・英雄・みのり・直央・春名)の「315 Celebration Bouquet」バースデー記念グッズの受注が12月3日18時に始まり、13日23時59分まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "candidate_ids": [
+     "202612031835-watch-1",
+     "202612040225-grok-123",
+     "202612040225-grok-104"
+    ]
+   },
+   {
+    "slug": "sidem-315night-2026-11-27-preview",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」11月27日放送回のタイムシフト視聴は本日12月4日23時59分まで(予約なしはニコニコプレミアムが必要)",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-315night-2026-11-27-preview",
+    "candidate_ids": [
+     "202612040225-grok-48"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "劇場版SideMの3週目上映が本日12月4日から10日まで始まり、週替わり映像・入場者特典第2弾・ムビチケデジタルカードの絵柄が変わる",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "candidate_ids": [
+     "202612040225-grok-52",
+     "202612040225-grok-109",
+     "202612040225-grok-126",
+     "sched-2026-12-04-sidem-fbfes-wgf-3rd-week-run-2026-開始",
+     "sched-2026-12-04-sidem-fbfes-wgf-3rd-week-run-2026-開始-src1",
+     "update-4097823df3df",
+     "update-e871c38d1215",
+     "update-b9dffadb21fa"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-discotheque-snippet-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "F-LAGS「FANTASTIC DISCOTHEQUE」のサビ版が劇場版SideM関連映像としてTikTokで公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-fantastic-discotheque-snippet-2026",
+    "candidate_ids": [
+     "202612030232-grok-34"
+    ]
+   },
+   {
+    "slug": "sidem-legenders-linked-story-free-release-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "幕張公演連動のLegenders「ひとつひとつの輝きを重ねて」無料公開は本日12月4日10時まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-legenders-linked-story-free-release-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-sidem-legenders-linked-story-free-release-2026-終了",
+     "sched-2026-12-04-sidem-legenders-linked-story-free-release-2026-終了-src1",
+     "sched-2026-12-04-sidem-legenders-linked-story-free-release-2026-締切",
+     "sched-2026-12-04-sidem-legenders-linked-story-free-release-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "12-02号に日程・出演・チケット・CDまで掲載済み。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-jubilant-refrain-cd-bonuses-2027",
+    "reason": "既報",
+    "note": "12-03号「Jubilant Refrain店舗特典発表」で掲載済み"
+   },
+   {
+    "dedup_key": "sidem-idolish7-jubilant-2027",
+    "reason": "既報",
+    "note": "JubilanT開催決定は12-02号で既報。未確認の二次報道"
+   },
+   {
+    "dedup_key": "sidem-315-episode-idol-one-panel-update-2026-10",
+    "reason": "その他",
+    "note": "出典の変化はカレンダー表示のみで読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-2dmv-pylonport-ds-altessimo-2026",
+    "reason": "その他",
+    "note": "変更点は無関係なニュース一覧の差し替えのみ"
+   },
+   {
+    "dedup_key": "sidem-idolish7-collab-screening-2026-12",
+    "reason": "その他",
+    "note": "変更はログイン表示等のみ。上映会は12-03号で既報、当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-315-mode-vol2-spring-goods-2026",
+    "reason": "既報",
+    "note": "変更前の価格表のみで変更点が読み取れない。受注12月6日までは12-03号で既報"
+   },
+   {
+    "dedup_key": "sidem-simeji-mfes-keyboard-2026",
+    "reason": "既報",
+    "note": "12-03号「Simeji Xシェアで限定きせかえ」で掲載済み"
+   },
+   {
+    "dedup_key": "sidem-simeji-winter-collab-2026",
+    "reason": "重複",
+    "note": "Simeji初コラボの同一施策。12-03号で既報、新事実なし"
+   },
+   {
+    "dedup_key": "sidem-mfes-winter-wonderland-theme-cd-2026",
+    "reason": "既報",
+    "note": "変更は通販サイトの在庫表示のみ。発売は12-02号で既報"
+   },
+   {
+    "dedup_key": "sidem-2dmv-merch-wave4-2026",
+    "reason": "既報",
+    "note": "12-03号で第4弾の12月13日まで受注を掲載済み"
+   },
+   {
+    "dedup_key": "sidem-pylonport-2dmv-frame-hxj-2026",
+    "reason": "既報",
+    "note": "2DMVグッズ第4弾は12-03号で既報。PYLONPORT記事は個別の読者行動なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

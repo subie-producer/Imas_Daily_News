@@ -1,0 +1,90 @@
+{
+ "decisions": {
+  "valiv-3rd-live-general-presale-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事と同内容(12/15締切・おすわりぬいぐるみ)。新事実・当日のトリガー無し"
+  },
+  "valiv-3rd-live-meeting-general-presale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受付期間・当落・入金・枚数制限など12/2号の本文に全て既出。締切12/15は3日以内でない"
+  },
+  "dsva-3rd-live-meeting-general-member-second-presale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事と同じ施策。新事実無し"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "prior(12/2号)の本文に受付・当落・入金・本人確認・飲酒禁止まで既出"
+  },
+  "valiv-crack-collab-clear-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人SNS投稿の感想のみで、日程・条件など読者に関わる新事実が無い"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "valiv-3rd-live-general-presale-2-2026",
+    "reason": "既報",
+    "note": "12/2号の記事と同内容(12/15締切・おすわりぬいぐるみ)。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-meeting-general-presale-2026",
+    "reason": "既報",
+    "note": "受付期間・当落・入金・枚数制限など12/2号の本文に全て既出。締切12/15は3日以内でない"
+   },
+   {
+    "dedup_key": "dsva-3rd-live-meeting-general-member-second-presale-2026",
+    "reason": "既報",
+    "note": "12/2号の記事と同じ施策。新事実無し"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "prior(12/2号)の本文に受付・当落・入金・本人確認・飲酒禁止まで既出"
+   },
+   {
+    "dedup_key": "valiv-crack-collab-clear-2026",
+    "reason": "個人の話題",
+    "note": "個人SNS投稿の感想のみで、日程・条件など読者に関わる新事実が無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

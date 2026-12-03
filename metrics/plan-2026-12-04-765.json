@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "imas-sp-synchronous-live-2026-12-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件のみ(未確認・反応も低)。公式の発表ではなく、単体では記事にしない"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "imas-sp-synchronous-live-2026-12-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿1件のみ(未確認・反応も低)。公式の発表ではなく、単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

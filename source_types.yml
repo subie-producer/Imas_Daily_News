@@ -135,6 +135,8 @@ discovery_only_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - collabo-db.com        # 合議で追加: 他社のニュースリリースを引用して伝えるコラボ情報DB
+  - gameshipmedia.com     # 合議で追加: 公式発表の内容を言い換えた速報。独自取材の形跡なし
   - times.abema.tv        # 合議で追加: 公式発表を言い換えて掲載。取材の形跡なし。ABEMAのニュース媒体
   - imas-news.taila48d05.ts.net # 合議で追加: 公式発表の要約・紹介が中身。運営者不明は個人の根拠にならない
   - flamelitt.com         # 合議で追加: 公式X投稿と公式順位を引用して言い換え。自取材の形跡なし
@@ -295,6 +297,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - glimspanky.com        # 合議で追加: 「クライアイ」制作者本人の公式。相手の出演情報は作品の演者の根拠にならず
   - 7net.omni7.jp         # 合議で追加: 多作品を扱う一般通販。学マス限定グッズの販売元として掲載
   - pia-arena-mm.jp       # 合議で追加: 会場の一次発信。ぴあ株式会社運営の会場サイト(会場・主催者側)
   - nakamura-menbei.com   # 合議で追加: コラボ先の店舗運営会社が自社サイトでコラボ開催を告知
@@ -744,6 +747,11 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - w_xxq_1192          # 合議で追加: 個人アカウントによる野々原茜の誕生日祝いのファン投稿
+    - santa_youtube5      # 合議で追加: 個人名義で同期ライブ動画を発信していると見える
+    - iz_mameP            # 合議で追加: 個人名義の楽曲動画発信と見える。制作関与の情報はない
+    - Takizawa_0430       # 合議で追加: 個人名義の発信。リハ・ステージ紹介も個人発信なのでファン。相手の不明は個人性を見
+    - Dongure_            # 合議で追加: 個人アカウントによる黛冬優子の誕生日祝いのファン投稿
     - youiti___0408       # 合議で追加: 個人アカウントによるコラボ動画の紹介
     - tomo__anime         # 合議で追加: 個人アカウントによる声優への楽屋花の報告
     - mtmyon              # 合議で追加: 個人が作成した推しランキングツールの紹介
@@ -1487,6 +1495,10 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=A-A3XXqokLw: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2128416589641138177(公式)。デレミリ合同ライブ記念のよしちづラジオ動画で、告知と同じ番組
+  inouehonoka.bitfan.id/contents/468385: 演者   # リンク元から引き継ぎ(合議で関係を確認): https://x.com/inoue_honokuma/status/2122630859622949291(演者)。八景島のシンデレラガールズ特別ステージの出演告知で、告知と同じ催し
+  forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURE5RWVMzSFpYS00yVjgxR0lWSjNGOVlKUS4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128414688862245339(公式)。秦谷美鈴の誕生日メッセージ募集フォームで、告知と同じ募集
+  bsp-prize.jp/campaign/349/: 公式              # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20491(公式)。同じ会場の BANPRESTO TRUCK 企画の詳細ページで、告知と一致
   youtube.com/watch?v=C_-bRNS5k_4: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128111187745505445(公式)。リンク先は放送部#116の動画。元投稿もその放送アーカイブ告知
   youtube.com/watch?v=0ZWUdwVQOJA: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128066649563742545(公式)。リンク先は「理論武装して」MV。元投稿もそのMVの再生数告知
   lnk.to/tPGfDX: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2096195143074512984(公式)。リンク先は2nd Singleの商品ページ。元投稿も2nd・3rd予約告知

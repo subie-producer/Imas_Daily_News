@@ -1,0 +1,356 @@
+{
+ "decisions": {
+  "amaya-tsubame-3rd-single-radio-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/2に終わったラジオ出演の告知。3rdシングル発売は既報"
+  },
+  "gaku-radio-archive-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で第116回アーカイブ公開を報道済み"
+  },
+  "tsubame-2nd-3rd-singles-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2発売で、新しい事実なし"
+  },
+  "metamorphose-mv-6m-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で600万再生を報道済み"
+  },
+  "hatsuboshi-radio-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2の放送は終了、12/3号で報道済み"
+  },
+  "gakumas-wednesday-ticket-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2(水)の週次配布で、新しい事実なし"
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "article",
+   "angle": "秦谷美鈴の誕生日(2月6日)に向けたお祝いメッセージと「懺悔」の募集が始まり、締切は12月21日の予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-radio-guests-2026-12-09": {
+   "action": "article",
+   "angle": "初星学園放送部12月9日回(ゲスト七瀬つむぎ・天音ゆかり)のおたより受付は今日12月4日午前まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-riron-buso-mv-2m-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で報道済み"
+  },
+  "amayo-tsubame-single-2-sansanhan-no-sousei-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carriedの理由どおり、新しい事実・当日のトリガーなし"
+  },
+  "amayo-tsubame-single-3-kurai-ai-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "2作の発売は報道済み、新しい事実なし"
+  },
+  "ume-begrazia-figure-2026": {
+   "action": "article",
+   "angle": "花海佑芽 Begrazia Ver. 1/7スケールフィギュアがCOCOストアで12月3日に予約開始、受注は2027年3月4日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-store-antique-doll-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で報道済み"
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2の週次配布で、金曜の今日は読者の行動につながらない"
+  },
+  "amayatsubame-second-third-singles-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "発売・放送・MV再生数はいずれも報道済み"
+  },
+  "gakumas-live-tour-hyo-final-tsukuriyo-goods": {
+   "action": "article",
+   "angle": "標ファイナル協賛商品(応援法被・クリアポスター・タペストリー)の一般受注は12月7日まで、あと3日。早期終了する店もある",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-gearbeat-concerto-program-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concertoのポップアップ商品のASOBI STORE受注生産は12月7日23時59分まで、あと3日(カードセットも対象)。紹介番組は12月22日配信",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カードセットを統合した同じ施策・同じ締切の記事"
+  },
+  "gaku-gearbeat-concerto-card-set": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-program-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じASOBI STORE受注生産・12/7締切のため1記事に統合"
+  },
+  "gaku-shinosawa-hiro-birthday-message-2026": {
+   "action": "article",
+   "angle": "篠澤広の誕生日(12月21日)お祝いメッセージと「ひとこと」の募集は12月7日まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-misuzu-birthday-messages-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴の誕生日(2月6日)に向けたお祝いメッセージと「懺悔」の募集が始まり、締切は12月21日の予定",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "candidate_ids": [
+     "202612040225-grok-53"
+    ]
+   },
+   {
+    "slug": "gaku-radio-guests-2026-12-09",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部12月9日回(ゲスト七瀬つむぎ・天音ゆかり)のおたより受付は今日12月4日午前まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-radio-guests-2026-12-09",
+    "candidate_ids": [
+     "202612040225-grok-55"
+    ]
+   },
+   {
+    "slug": "gaku-ume-begrazia-figure-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "花海佑芽 Begrazia Ver. 1/7スケールフィギュアがCOCOストアで12月3日に予約開始、受注は2027年3月4日まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "ume-begrazia-figure-2026",
+    "candidate_ids": [
+     "202612040225-grok-59"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "標ファイナル協賛商品(応援法被・クリアポスター・タペストリー)の一般受注は12月7日まで、あと3日。早期終了する店もある",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gakumas-live-tour-hyo-final-tsukuriyo-goods",
+    "candidate_ids": [
+     "sched-2026-12-04-gakumas-live-tour-hyo-final-tsukuriyo-goods-締切前",
+     "sched-2026-12-04-gakumas-live-tour-hyo-final-tsukuriyo-goods-締切前-src1"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-program-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "Gearbeat Concertoのポップアップ商品のASOBI STORE受注生産は12月7日23時59分まで、あと3日(カードセットも対象)。紹介番組は12月22日配信",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-gearbeat-concerto-program-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-gaku-gearbeat-concerto-program-2026-締切前",
+     "sched-2026-12-04-gaku-gearbeat-concerto-program-2026-締切前-src1",
+     "sched-2026-12-04-gaku-gearbeat-concerto-card-set-締切前",
+     "sched-2026-12-04-gaku-gearbeat-concerto-card-set-締切前-src1"
+    ]
+   },
+   {
+    "slug": "gaku-shinosawa-hiro-birthday-message-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "篠澤広の誕生日(12月21日)お祝いメッセージと「ひとこと」の募集は12月7日まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-shinosawa-hiro-birthday-message-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-gaku-shinosawa-hiro-birthday-message-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "amaya-tsubame-3rd-single-radio-2026",
+    "reason": "その他",
+    "note": "12/2に終わったラジオ出演の告知。3rdシングル発売は既報"
+   },
+   {
+    "dedup_key": "gaku-radio-archive-2026-12-02",
+    "reason": "既報",
+    "note": "12/3号で第116回アーカイブ公開を報道済み"
+   },
+   {
+    "dedup_key": "tsubame-2nd-3rd-singles-2026",
+    "reason": "既報",
+    "note": "12/2発売で、新しい事実なし"
+   },
+   {
+    "dedup_key": "metamorphose-mv-6m-2026",
+    "reason": "既報",
+    "note": "12/3号で600万再生を報道済み"
+   },
+   {
+    "dedup_key": "hatsuboshi-radio-2026-12-02",
+    "reason": "既報",
+    "note": "12/2の放送は終了、12/3号で報道済み"
+   },
+   {
+    "dedup_key": "gakumas-wednesday-ticket-2026-12-02",
+    "reason": "既報",
+    "note": "12/2(水)の週次配布で、新しい事実なし"
+   },
+   {
+    "dedup_key": "gaku-riron-buso-mv-2m-2026",
+    "reason": "既報",
+    "note": "12/3号で報道済み"
+   },
+   {
+    "dedup_key": "amayo-tsubame-single-2-sansanhan-no-sousei-2026",
+    "reason": "既報",
+    "note": "carriedの理由どおり、新しい事実・当日のトリガーなし"
+   },
+   {
+    "dedup_key": "amayo-tsubame-single-3-kurai-ai-2026",
+    "reason": "既報",
+    "note": "2作の発売は報道済み、新しい事実なし"
+   },
+   {
+    "dedup_key": "gaku-store-antique-doll-2026-12",
+    "reason": "既報",
+    "note": "12/3号で報道済み"
+   },
+   {
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-02",
+    "reason": "既報",
+    "note": "12/2の週次配布で、金曜の今日は読者の行動につながらない"
+   },
+   {
+    "dedup_key": "amayatsubame-second-third-singles-2026",
+    "reason": "既報",
+    "note": "発売・放送・MV再生数はいずれも報道済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "decisions": {
+  "cg-pure-botanical-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号で全商品・店舗・特典を記事化済み。発売は12/11でトリガー無し"
+  },
+  "cg-subscription-songs-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号で同内容を記事化済み、新事実なし"
+  },
+  "cinderella-election-2026-mayu": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号で上位得票数まで記事化済み、新事実なし"
+  },
+  "cg-15th-anniversary-party-2026-venue-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は物販一覧の表示更新で、受注期間12/20は既報。読者に関わる変更なし"
+  },
+  "cg-15th-anniversary-party-band-rehearsal-video-2026": {
+   "action": "article",
+   "angle": "アイドルマスターチャンネルでシンデレラバンドのリハーサル＆ステージ紹介動画が公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-ml-cardfolio-premium-pack": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-deremilli-official-goods-presale-2026",
+   "reason": "",
+   "note": "CLASH M@TCH!!公式グッズ事前二次販売に含まれる共同名義商品"
+  },
+  "cg-new-casual-visual-2026": {
+   "action": "article",
+   "angle": "新私服ビジュアルの全身姿、第5弾・第6弾が12月3日に公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第3・4弾は12/3号で既報。5・6弾が新事実"
+  },
+  "cg-daily-anata-ni-hoshiimono-mayu-2026": {
+   "action": "article",
+   "angle": "「シンデレラガールズの日常」で佐久間まゆのシンデレラガール記念「アナタに欲しいもの」が公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15周年記念グッズ受注は11/28号で記事化済み、締切12/20は3日以内でない"
+  },
+  "cg-15th-anniv-memory-campaign-2026": {
+   "action": "article",
+   "angle": "15周年思い出投稿キャンペーンの応募は本日23:59まで、15名にフォンタブ＆ストラップセット",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-party-comment-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30号でアーカイブ開始を記事化済み、新事実なし"
+  },
+  "cg-15th-party-band-rehearsal-video": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-band-rehearsal-video-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じリハーサル動画"
+  },
+  "cg-new-private-clothes-visual-wave-6-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-new-casual-visual-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第6弾は同記事に統合"
+  },
+  "xr-live-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!! もういっかい！」現地チケットの一般先着は12月5日23:59まで、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内"
+  },
+  "hangetsu-revival-2026-general-sale": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026-general-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般先着販売の告知"
+  },
+  "cg-election-2026-chibigurumi": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/30号で受注(〜2027/2/28)を記事化済み。新事実もトリガーも無い"
+  },
+  "cinderella-sega-lucky-kuji-vol1-cute": {
+   "action": "article",
+   "angle": "セガ ラッキーくじ シンデレラ Vol.1キュートは本日23:59が販売最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約: 終了"
+  },
+  "cg-15th-anniversary-party-2026": {
+   "action": "article",
+   "angle": "シンデレラ15周年PARTYの配信チケット販売は12月7日18時まで、あと3日(DAY1・DAY2の配信チケット価格)",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約: 締切前"
+  },
+  "cg-atfes-special-stage-2027": {
+   "action": "article",
+   "angle": "八景島シーパラダイスのシンデレラガールズ スペシャルステージ、チケット先着販売が今日18時開始",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約: 発売"
+  },
+  "cg-15th-party-day1-setlist-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-anniversary-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "セットリストは既報、同じ配信チケット期限の主題"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-15th-anniversary-party-band-rehearsal-video-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アイドルマスターチャンネルでシンデレラバンドのリハーサル＆ステージ紹介動画が公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-15th-anniversary-party-band-rehearsal-video-2026",
+    "candidate_ids": [
+     "202612032333-watch-0",
+     "202612040225-grok-121",
+     "202612040225-grok-16"
+    ]
+   },
+   {
+    "slug": "cg-new-casual-visual-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新私服ビジュアルの全身姿、第5弾・第6弾が12月3日に公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-new-casual-visual-2026",
+    "candidate_ids": [
+     "202612040225-grok-9",
+     "202612040225-grok-89",
+     "202612040225-grok-80"
+    ]
+   },
+   {
+    "slug": "cg-daily-anata-ni-hoshiimono-mayu-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「シンデレラガールズの日常」で佐久間まゆのシンデレラガール記念「アナタに欲しいもの」が公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "cg-daily-anata-ni-hoshiimono-mayu-2026",
+    "candidate_ids": [
+     "202612040225-grok-10"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniv-memory-campaign-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年思い出投稿キャンペーンの応募は本日23:59まで、15名にフォンタブ＆ストラップセット",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-15th-anniv-memory-campaign-2026",
+    "candidate_ids": [
+     "202612040225-grok-13",
+     "sched-2026-12-04-cg-15th-anniv-memory-campaign-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-xr-live-revival-2026-general-sale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Pop'n ToyBox!! もういっかい！」現地チケットの一般先着は12月5日23:59まで、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "xr-live-revival-2026-general-sale",
+    "candidate_ids": [
+     "202612040225-grok-81",
+     "202612040225-grok-88",
+     "202612040225-grok-92",
+     "202612040225-grok-93"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-sega-lucky-kuji-vol1-cute",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "セガ ラッキーくじ シンデレラ Vol.1キュートは本日23:59が販売最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-sega-lucky-kuji-vol1-cute",
+    "candidate_ids": [
+     "sched-2026-12-04-cinderella-sega-lucky-kuji-vol1-cute-終了",
+     "sched-2026-12-04-cinderella-sega-lucky-kuji-vol1-cute-終了-src1"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-party-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "シンデレラ15周年PARTYの配信チケット販売は12月7日18時まで、あと3日(DAY1・DAY2の配信チケット価格)",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-15th-anniversary-party-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-cg-15th-anniversary-party-2026-締切前",
+     "sched-2026-12-04-cg-15th-anniversary-party-2026-締切前-src1",
+     "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前",
+     "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src1",
+     "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src2",
+     "sched-2026-12-04-cg-15th-party-day1-setlist-2026-締切前-src3"
+    ]
+   },
+   {
+    "slug": "cg-atfes-special-stage-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "八景島シーパラダイスのシンデレラガールズ スペシャルステージ、チケット先着販売が今日18時開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-atfes-special-stage-2027",
+    "candidate_ids": [
+     "sched-2026-12-04-cg-atfes-special-stage-2027-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-pure-botanical-goods-2026",
+    "reason": "既報",
+    "note": "12/2号で全商品・店舗・特典を記事化済み。発売は12/11でトリガー無し"
+   },
+   {
+    "dedup_key": "cg-subscription-songs-2027",
+    "reason": "既報",
+    "note": "12/2号で同内容を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-election-2026-mayu",
+    "reason": "既報",
+    "note": "12/2号で上位得票数まで記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "cg-15th-anniversary-party-2026-venue-goods",
+    "reason": "既報",
+    "note": "出典の変更は物販一覧の表示更新で、受注期間12/20は既報。読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "15周年記念グッズ受注は11/28号で記事化済み、締切12/20は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-party-comment-archive-2026",
+    "reason": "既報",
+    "note": "11/30号でアーカイブ開始を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "cg-election-2026-chibigurumi",
+    "reason": "既報",
+    "note": "11/30号で受注(〜2027/2/28)を記事化済み。新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-deremilli-official-goods-presale-2026",
+    "dedup_key": "cg-ml-cardfolio-premium-pack",
+    "note": "CLASH M@TCH!!公式グッズ事前二次販売に含まれる共同名義商品"
+   }
+  ]
+ }
+}

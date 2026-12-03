@@ -1,0 +1,204 @@
+{
+ "decisions": {
+  "million-arc-flags-pop-up-2026": {
+   "action": "article",
+   "angle": "ARC-FLAGSポップアップがコトブキヤ日本橋1Fで本日開幕(12月20日まで)、初日は当日ランダム整理券(mogily)で入場",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開幕当日のトリガー。続報予約の開幕と整理券配布も統合"
+  },
+  "million-akane-birthday-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で記事化済み。新事実・当日トリガーなし"
+  },
+  "million-akane-birthday-set-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で記事化済み。利用期間は12/3で終了"
+  },
+  "million-november-jewel-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7配信の情報は11/27号と同内容。当日トリガーなし"
+  },
+  "akane-birthday-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号の記事と同内容"
+  },
+  "fan-million-wave-makers-video-2026-12-04": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "未確認の個人投稿。ファン面はgeneral面のみ"
+  },
+  "fan-akane-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。単体では記事にしない"
+  },
+  "kotobukiya-arcflags-popup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催しの開幕"
+  },
+  "million-arc-flags-pop-up-corner-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催しの開幕"
+  },
+  "million-arc-flags-pop-up-2026-11": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催しの開幕・開始"
+  },
+  "mlsh-platinum-treasure-dance-2026": {
+   "action": "article",
+   "angle": "「ダンス・ダンス・ダンス」イベントは本日15時から折り返し(消費倍率ボーナス)、終了は12月7日20時59分まで残り3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "折り返し当日かつ終了3日前。玲音カード配布も期限は12/7"
+  },
+  "arc-flags-popup-corner-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催しの初日の入場方法。新事実なしのため開幕記事に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-arc-flags-pop-up-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ARC-FLAGSポップアップがコトブキヤ日本橋1Fで本日開幕(12月20日まで)、初日は当日ランダム整理券(mogily)で入場",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-arc-flags-pop-up-2026",
+    "candidate_ids": [
+     "202612031835-watch-0",
+     "202612040225-grok-122",
+     "sched-2026-12-04-kotobukiya-arcflags-popup-2026-開幕",
+     "sched-2026-12-04-million-arc-flags-pop-up-corner-2026-開幕",
+     "sched-2026-12-04-million-arc-flags-pop-up-2026-11-開幕",
+     "sched-2026-12-04-million-arc-flags-pop-up-2026-11-開始",
+     "sched-2026-12-04-arc-flags-popup-corner-ticket-2026-開始"
+    ]
+   },
+   {
+    "slug": "million-mlsh-platinum-treasure-dance-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「ダンス・ダンス・ダンス」イベントは本日15時から折り返し(消費倍率ボーナス)、終了は12月7日20時59分まで残り3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "mlsh-platinum-treasure-dance-2026",
+    "candidate_ids": [
+     "sched-2026-12-04-mlsh-platinum-treasure-dance-2026-締切前",
+     "sched-2026-12-04-mlsh-platinum-treasure-dance-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-akane-birthday-gasha-2026",
+    "reason": "既報",
+    "note": "12/3号で記事化済み。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "million-akane-birthday-set-2026",
+    "reason": "既報",
+    "note": "12/3号で記事化済み。利用期間は12/3で終了"
+   },
+   {
+    "dedup_key": "million-november-jewel-bonus-2026",
+    "reason": "既報",
+    "note": "12/7配信の情報は11/27号と同内容。当日トリガーなし"
+   },
+   {
+    "dedup_key": "akane-birthday-gacha-2026",
+    "reason": "既報",
+    "note": "12/3号の記事と同内容"
+   },
+   {
+    "dedup_key": "fan-million-wave-makers-video-2026-12-04",
+    "reason": "同人・ファン主催",
+    "note": "未確認の個人投稿。ファン面はgeneral面のみ"
+   },
+   {
+    "dedup_key": "fan-akane-birthday-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

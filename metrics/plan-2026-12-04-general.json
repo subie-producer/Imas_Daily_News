@@ -1,0 +1,33 @@
+{
+ "decisions": {
+  "akane-birthday-fan-celebration-2026": {
+   "action": "article",
+   "angle": "野々原茜の誕生日にあわせ、ファンがゲーム内ホワイトボードの『AIKANE?』モチーフやお祝いの様子を紹介した、界隈の記念日の盛り上がり",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の記念日系の話題。他に束ねる主題は無く、個人の投稿だけに寄らず誕生日の盛り上がりとして書く。verify が unconfirmed のため出典は校閲で確認。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-akane-birthday-fan-celebration-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "野々原茜の誕生日にあわせ、ファンがゲーム内ホワイトボードの『AIKANE?』モチーフやお祝いの様子を紹介した、界隈の記念日の盛り上がり",
+    "purpose": "新情報",
+    "lead_score": 0,
+    "dedup_key": "akane-birthday-fan-celebration-2026",
+    "candidate_ids": [
+     "202612040225-grok-23"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

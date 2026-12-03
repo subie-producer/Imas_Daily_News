@@ -62,5 +62,43 @@
   "src_candidate_id": "202610302337-explore-29",
   "companion_of": "sched-2027-03-04-cg-asuka-fujiwara-world-heritage-collab-2026-終了",
   "src_dedup_key": "cg-asuka-fujiwara-collab-2026"
+ },
+ {
+  "id": "sched-2027-03-04-ume-begrazia-figure-2026-締切",
+  "dedup_key": "ume-begrazia-figure-2026",
+  "brand": "gaku",
+  "subject": "花海佑芽 Begrazia Ver.フィギュア受注の締切",
+  "kind": "締切",
+  "note": "COCOストアで予約できる最終日",
+  "reserved_on": "2026-12-04",
+  "occurs_on": "2027-03-04",
+  "title": "花海佑芽 Begrazia Ver. 1/7スケールフィギュア予約開始",
+  "url": "https://hobby.dengeki.com/news/3252781/",
+  "source_type": "報道",
+  "facts": [
+   "COCOストアで2026年12月3日から予約開始。",
+   "受注期間: 2026年12月3日（木）～2027年3月4日（木）。",
+   "第1弾 花海佑芽の1/7スケールフィギュア。",
+   "商品名: 学園アイドルマスター 花海佑芽 Begrazia Ver. 1/7スケールフィギュア。",
+   "PVC製塗装済み完成品。",
+   "全高: 約236mm（台座含む）。",
+   "原型・彩色: Design COCO。",
+   "販売元: デザインココ。",
+   "COCOストア連動特典: ディスプレイマット（W360mm×D260mm）。",
+   "価格: 27,500円（税込）。",
+   "2028年1月発売予定。",
+   "COCOストアで花海佑芽、秦谷美鈴、十王星南の1/7スケールフィギュア3種すべてを購入するとディスプレイマットが付属する。",
+   "特典は受注期間が異なる各商品を個別に購入した場合も対象。",
+   "購入のタイミング（日付）が異なっていても特典対象。",
+   "第2弾 秦谷美鈴は2027年1月受注開始予定。",
+   "第3弾 十王星南は2027年2月受注開始予定。",
+   "エンゲージメント: 高",
+   "言及アイドル: 花海佑芽、秦谷美鈴、十王星南"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-03-04",
+  "link_from": "https://x.com/kuroneko0920/status/2128536404804460928",
+  "src_candidate_id": "202612040225-grok-59"
  }
 ]

@@ -1,0 +1,201 @@
+{
+ "decisions": {
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の記事に日程・出演・チケットが既出。新事実も当日のトリガーも無い(先行締切は12/30)"
+  },
+  "cg-toybox-novel-xr-revival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026-general-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "現地一般先着(12月5日締切)の同じ施策"
+  },
+  "clash-match-goods-secondary-2026": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!のグッズ事前二次販売の受注は明日12月6日まで。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "deremilli-official-goods-presale-2026の素材(10件)も統合。受注締切まで1日"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/28号に受付期間・当落・入金が既出。締切12/13は3日以内でなく、新事実も無い"
+  },
+  "tours-festival-2027-preliminary-ranking-2026": {
+   "action": "article",
+   "angle": "ツアマスFESTIVAL2027の予選ランキングが更新され、最終ランキングは12月11日12時ごろ公開予定。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予選は12月10日まで。最終公開後にマイページで最終参加意思確認"
+  },
+  "deremilli-official-goods-presale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "clash-match-goods-secondary-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ事前二次販売の受注(12月6日締切)"
+  },
+  "tours-christmas-fes-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で同キャンペーンを記事化済み。新事実無し"
+  },
+  "xr-live-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "xR LIVE REVIVALの現地チケット一般先着販売は本日12月5日23時59分で締切。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cg-toybox-novel-xr-revival-2026とxr-live-revival-ticket-sales-2026を統合。続報予約の締切。公演は12/12・13、オリックス劇場"
+  },
+  "xr-live-revival-ticket-sales-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026-general-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般先着販売の締切"
+  },
+  "tours-momoko-halloween-community-2026": {
+   "action": "article",
+   "angle": "周防桃子の誕生日コミュ動画の公式YouTube公開は12月8日19時で終了する(あと3日)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切前。ハロウィンコミュ再実施は12月9日25時59分(公式X)/8日25時59分の表記差に注意"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-clash-match-goods-secondary-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "CLASH M@TCH!!のグッズ事前二次販売の受注は明日12月6日まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "clash-match-goods-secondary-2026",
+    "candidate_ids": [
+     "202612050226-grok-84",
+     "202612050226-grok-102",
+     "202612050226-grok-106",
+     "202612050226-grok-107",
+     "202612050226-grok-110",
+     "202612050226-grok-113",
+     "202612050226-grok-114",
+     "202612050226-grok-115",
+     "202612050226-grok-118",
+     "202612050226-grok-119",
+     "202612050226-grok-143"
+    ]
+   },
+   {
+    "slug": "joint-tours-festival-2027-preliminary-ranking-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスFESTIVAL2027の予選ランキングが更新され、最終ランキングは12月11日12時ごろ公開予定。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-festival-2027-preliminary-ranking-2026",
+    "candidate_ids": [
+     "202612050226-grok-91"
+    ]
+   },
+   {
+    "slug": "joint-xr-live-revival-2026-general-sale",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "xR LIVE REVIVALの現地チケット一般先着販売は本日12月5日23時59分で締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "xr-live-revival-2026-general-sale",
+    "candidate_ids": [
+     "sched-2026-12-05-xr-live-revival-2026-general-sale-締切",
+     "sched-2026-12-05-xr-live-revival-2026-general-sale-締切-src1",
+     "202612042336-watch-0",
+     "202612050226-grok-93",
+     "202612050226-grok-98",
+     "sched-2026-12-05-xr-live-revival-ticket-sales-2026-締切",
+     "sched-2026-12-05-xr-live-revival-ticket-sales-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-momoko-halloween-community-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "周防桃子の誕生日コミュ動画の公式YouTube公開は12月8日19時で終了する(あと3日)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "tours-momoko-halloween-community-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-tours-momoko-halloween-community-2026-締切前",
+     "sched-2026-12-05-tours-momoko-halloween-community-2026-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "12/2号の記事に日程・出演・チケットが既出。新事実も当日のトリガーも無い(先行締切は12/30)"
+   },
+   {
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "reason": "既報",
+    "note": "11/28号に受付期間・当落・入金が既出。締切12/13は3日以内でなく、新事実も無い"
+   },
+   {
+    "dedup_key": "tours-christmas-fes-campaign-2026",
+    "reason": "既報",
+    "note": "12/3号で同キャンペーンを記事化済み。新事実無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

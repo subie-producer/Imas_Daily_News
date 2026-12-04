@@ -1036,5 +1036,26 @@
   "src_candidate_id": "sched-2026-12-02-tours-momoko-halloween-community-2026-開始-src1",
   "companion_of": "sched-2026-12-08-tours-momoko-halloween-community-2026-終了",
   "src_dedup_key": "tours-allnet-maintenance-remedy-2026"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-refrac7ions-song-kanzen-joushou-days-開始",
+  "dedup_key": "shiny-refrac7ions-song-kanzen-joushou-days",
+  "brand": "shiny",
+  "subject": "PJ：REFRAC7IONS 次の新曲試聴動画公開(0時)",
+  "kind": "開始",
+  "note": "公式Xで次の新曲試聴動画を見に行ける",
+  "reserved_on": "2026-12-05",
+  "occurs_on": "2026-12-08",
+  "title": "Sonic Heart (and Signal)新曲「完全上昇DAYS」試聴動画",
+  "url": "https://x.com/imassc_official/status/2128866940009755120",
+  "source_type": "公式",
+  "facts": [
+   "PJ：REFRAC7IONSのSonic Heart (and Signal)の新曲「完全上昇DAYS」の試聴動画を公開。",
+   "次の試聴動画は12/8の0時に公開予定。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612050226-grok-46"
  }
 ]

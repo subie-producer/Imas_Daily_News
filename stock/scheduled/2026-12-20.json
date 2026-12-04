@@ -1413,5 +1413,60 @@
   "src_candidate_id": "202612031835-watch-4",
   "companion_of": "sched-2026-12-20-shiny-style-collection-desire-2026-締切",
   "src_dedup_key": "shiny-style-collection-vol4-sigma-desire-2026"
+ },
+ {
+  "id": "sched-2026-12-20-million-arc-flags-pop-up-osaka-2026-終了",
+  "dedup_key": "million-arc-flags-pop-up-osaka-2026",
+  "brand": "million",
+  "subject": "ARC-FLAGS POP UP CORNER 日本橋 最終日",
+  "kind": "終了",
+  "note": "コトブキヤ日本橋1Fで開催最終日。グッズ購入や展示を見に行ける",
+  "reserved_on": "2026-12-05",
+  "occurs_on": "2026-12-20",
+  "title": "「ARC-FLAGS POP UP CORNER」大阪会場",
+  "url": "https://idolmaster-official.jp/news/01_20479",
+  "source_type": "公式",
+  "facts": [
+   "開催場所・期間: コトブキヤ日本橋1Fで12月4日（金）〜12月20日（日）に開催。",
+   "所恵美、舞浜歩、真壁瑞希の「サジタリアス」3人が旗を掲げて玉座に座る描き下ろしイラストを使用したグッズを販売する。",
+   "北上麗花、ジュリア、高山紗代子の「アクアリウス」がミニキャラとして登場する。",
+   "等身大パネルを展示する。",
+   "購入特典: 開催期間中、対象商品を税込2,000円購入ごとにランダムでポストカードを1枚プレゼントする。",
+   "購入特典: レシートの合算は不可。",
+   "購入特典: 特典はなくなり次第終了する。",
+   "購入特典: ポストカードの絵柄は選べない。",
+   "購入特典: 通販は対象外。",
+   "エンゲージメント: 中",
+   "言及アイドル: 所恵美、舞浜歩、真壁瑞希、北上麗花、ジュリア、高山紗代子"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "event_date": "2026-12-04",
+  "deadline": "2026-12-20",
+  "src_candidate_id": "202612041838-explore-18"
+ },
+ {
+  "id": "sched-2026-12-20-million-arc-flags-pop-up-osaka-2026-終了-src1",
+  "dedup_key": "million-arc-flags-pop-up-osaka-2026",
+  "brand": "million",
+  "subject": "ARC-FLAGS POP UP CORNER 日本橋 最終日",
+  "kind": "終了",
+  "note": "コトブキヤ日本橋1Fで開催最終日。グッズ購入や展示を見に行ける",
+  "reserved_on": "2026-12-05",
+  "occurs_on": "2026-12-20",
+  "title": "コトブキヤ日本橋『ARC-FLAGS POP UP CORNER』12月5日の入場案内",
+  "url": "https://x.com/kotobukiya_npb/status/2128758242990018609",
+  "source_type": "当事者",
+  "facts": [
+   "2026年12月5日は開店時からフリー入場を予定。",
+   "混雑時は規制入場または整理券入場に切り替える場合がある。",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-05",
+  "src_candidate_id": "202612050226-grok-33",
+  "companion_of": "sched-2026-12-20-million-arc-flags-pop-up-osaka-2026-終了",
+  "src_dedup_key": "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05"
  }
 ]

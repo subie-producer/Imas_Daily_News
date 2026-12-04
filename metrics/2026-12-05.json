@@ -1,0 +1,161 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-05T02:29:42+09:00",
+   "edition": "2026-12-05",
+   "started_at": "2026-12-05T02:00:21+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 357,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 1,
+      "deferred": 0
+     }
+    },
+    "new": 1,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 1,
+    "explore:cinderella": 3,
+    "explore:million": 0,
+    "explore:shiny": 3,
+    "explore:sidem": 1,
+    "explore:gakuen": 2,
+    "explore:dsva": 1,
+    "explore:joint-other": 1,
+    "explore:trend": 0,
+    "grok_week_searches": 469,
+    "grok:765as": 9,
+    "grok:cinderella": 33,
+    "grok:million": 11,
+    "grok:shiny": 30,
+    "grok:sidem": 19,
+    "grok:gakuen": 9,
+    "grok:dsva": 11,
+    "grok:joint-other": 13,
+    "grok:trend": 5,
+    "grok_searches:shiny": 8,
+    "grok_searches:dsva": 5,
+    "grok_searches:sidem": 6,
+    "grok_searches:gaku": 8,
+    "grok_searches:765": 8,
+    "grok_searches:cg": 8,
+    "grok_searches:general": 13,
+    "grok_searches:million": 7,
+    "grok_searches:joint": 9
+   },
+   "normalized": 155,
+   "added": 131,
+   "verify": {
+    "confirmed": 122,
+    "unconfirmed": 24,
+    "failed": 9
+   },
+   "duration_s": 1761
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-05T02:31:20+09:00",
+   "edition": "2026-12-05",
+   "started_at": "2026-12-05T02:00:21+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 919,
+   "elapsed_s": 100
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-05T03:40:04+09:00",
+   "edition": "2026-12-05",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 47,
+   "written": 42,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 113,
+    "covered": 113,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "cg-toybox-revival-ticket-2026",
+    "sidem-wsi-ticket"
+   ],
+   "stages_min": {
+    "選定": 1.81223304271698,
+    "執筆": 10.95724546511968,
+    "出典の判定": 0.5861050844192505,
+    "組版": 0.9846937417984009,
+    "校閲": 0.9261929750442505,
+    "校閲1波": 0.9261929750442505
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "million-millionradio-700th-broadcast-gift-2026",
+    "dsva-letora-birthday-online-live-2026-report",
+    "sidem-fbfes-wgf-3rd-week-run-2026"
+   ],
+   "duration_s": 2383
+  }
+ ]
+}

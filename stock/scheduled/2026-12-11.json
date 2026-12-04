@@ -699,5 +699,30 @@
   "src_candidate_id": "202612020222-grok-142",
   "companion_of": "sched-2026-12-11-starlit-season-ps4-sale-2026-12-締切前",
   "src_dedup_key": "starlit-season-ps4-sale-2026-12"
+ },
+ {
+  "id": "sched-2026-12-11-tours-festival-2027-preliminary-ranking-2026-結果",
+  "dedup_key": "tours-festival-2027-preliminary-ranking-2026",
+  "brand": "joint",
+  "subject": "ツアマスFESTIVAL2027 最終予選ランキング公開",
+  "kind": "結果",
+  "note": "12時ごろ最終予選ランキングを見られる",
+  "reserved_on": "2026-12-05",
+  "occurs_on": "2026-12-11",
+  "title": "ツアマスFESTIVAL2027 予選ランキング更新",
+  "url": "https://x.com/TOURS_imas/status/2128685726162452547",
+  "source_type": "公式",
+  "facts": [
+   "予選ランキングを更新したと告知された。",
+   "予選は12月10日まで。",
+   "最終予選ランキングは12月11日12:00頃に公開予定と告知された。",
+   "公開後、予選通過者および観覧権獲得対象者へマイページで最終参加意思確認を連絡すると告知された。",
+   "リンク: https://bandainamco-am.co.jp/am/vg/idolmaster-tours/ranking/preliminaries/",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-10",
+  "src_candidate_id": "202612050226-grok-91"
  }
 ]

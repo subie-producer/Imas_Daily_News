@@ -480,6 +480,7 @@
   subject: TUfave Mフェスユニットイヤーカフ
   watch: 「12月上旬より」とされた正式な発売日・価格(判明次第 triggers へ)
   added_on: '2026-11-21'
+  removed_on: '2026-12-05'
 - dedup_key: shiny-30ms-luka-kit-2027
   brand: shiny
   subject: 30MS 斑鳩ルカ プラモデル
@@ -496,6 +497,7 @@
   subject: はんげつであえたら会場オリジナルCD第2弾
   watch: 発売日・購入方法などの詳細(「詳細は後日お知らせ」とされた。判明次第 triggers へ)
   added_on: '2026-11-25'
+  removed_on: '2026-12-05'
 - dedup_key: sidem-cardfolio-voice-edition-2027
   brand: sidem
   subject: カードフォリオ VOICE EDITION SideMver.
@@ -533,3 +535,4 @@
   subject: ハツボシストア12月テーマ「アンティークドール」全14名のビジュアル・詳細
   watch: 「近日公開予定」とされた全14名のビジュアルと詳細の公開(判明次第 triggers へ)
   added_on: '2026-12-03'
+  removed_on: '2026-12-05'

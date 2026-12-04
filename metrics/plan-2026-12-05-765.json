@@ -1,0 +1,91 @@
+{
+ "decisions": {
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "実体ははんげつであえたら会場限定CD(SACX-1164・3,000円・12/12会場販売)で、会場物販と同じ行動。prior(デレステBD BOX)は別件"
+  },
+  "imas-radio-2026-12-08-broadcast": {
+   "action": "article",
+   "angle": "12月8日20時のIM＠S RADIOのゲストが、佐久間まゆ役の牧野由依さんに決まった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にゲスト名なし。出典更新で判明した新事実"
+  },
+  "xr-live-revival-goods-2026": {
+   "action": "article",
+   "angle": "xR LIVE REVIVALの会場物販は12月12日・13日にオリックス劇場で実施。はんげつであえたら会場限定CDなどの価格と購入条件を伝える。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "物販日時・CD・購入条件は既報に無い。チケット締切記事とは行動が別。会場限定CD(旧deresute主題)を統合"
+  },
+  "765-hangetsu-revival-ticket-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026-general-sale",
+   "reason": "",
+   "note": "本日23:59締切の一般先着は、xR LIVE REVIVAL共同記事が同じ販売の締切として記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-imas-radio-2026-12-08-broadcast",
+    "brand": "765",
+    "rank": "small",
+    "angle": "12月8日20時のIM＠S RADIOのゲストが、佐久間まゆ役の牧野由依さんに決まった。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "imas-radio-2026-12-08-broadcast",
+    "candidate_ids": [
+     "update-35b3fac33b24"
+    ]
+   },
+   {
+    "slug": "765-xr-live-revival-goods-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "xR LIVE REVIVALの会場物販は12月12日・13日にオリックス劇場で実施。はんげつであえたら会場限定CDなどの価格と購入条件を伝える。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "xr-live-revival-goods-2026",
+    "candidate_ids": [
+     "202612050226-explore-0",
+     "202612050226-grok-92",
+     "202612041838-watch-6",
+     "202612050226-grok-94",
+     "202612050226-grok-95",
+     "202612050226-grok-147",
+     "202612050226-grok-148",
+     "202612050226-grok-150"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-2026-general-sale",
+    "dedup_key": "765-hangetsu-revival-ticket-2026",
+    "note": "本日23:59締切の一般先着は、xR LIVE REVIVAL共同記事が同じ販売の締切として記事化済み"
+   }
+  ]
+ }
+}

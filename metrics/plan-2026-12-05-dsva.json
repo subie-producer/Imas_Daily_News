@@ -1,0 +1,135 @@
+{
+ "decisions": {
+  "valiv-3rdlive-tokyo-band-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月3日の配信告知で終了済み。12-03号の配信・動画情報で既出。バンド発表の前報とも無関係"
+  },
+  "letora-birthday-online-live-2026-report": {
+   "action": "article",
+   "angle": "11月11日のレトラ誕生日ONLINE LIVEのレポートで、ジュリアのゲスト出演、披露曲、冒頭の無料配信が伝えられた。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-letora-awa-interview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "AWA企画のインタビューでアイマス外の活動。出典も未確認"
+  },
+  "valiv-letora-growing-for-a-dream-short-2026-12-03": {
+   "action": "roundup",
+   "angle": "公式ショート動画の公開(踊ってみた3本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-02号に価格・日程・締切まで全て既出。締切12月15日は3日以内でなく新事実も無い"
+  },
+  "valiv-manaka-letora-anone-soredene-short-2026-12-04": {
+   "action": "roundup",
+   "angle": "公式ショート動画の公開(踊ってみた3本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-parapara-short-2026-12-04": {
+   "action": "roundup",
+   "angle": "公式ショート動画の公開(踊ってみた3本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-letora-birthday-online-live-2026-report",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "11月11日のレトラ誕生日ONLINE LIVEのレポートで、ジュリアのゲスト出演、披露曲、冒頭の無料配信が伝えられた。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "letora-birthday-online-live-2026-report",
+    "candidate_ids": [
+     "202612041838-explore-23"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "公式ショート動画の公開(踊ってみた3本)",
+    "lead_score": 0,
+    "dedup_key": "valiv-letora-growing-for-a-dream-short-2026-12-03",
+    "candidate_ids": [
+     "202612050226-grok-80",
+     "202612050226-grok-136",
+     "202612050226-grok-141",
+     "202612050226-grok-142",
+     "202612050226-grok-82",
+     "202612050226-grok-137",
+     "202612050226-grok-138",
+     "202612050226-grok-139",
+     "202612050226-grok-83",
+     "202612050226-grok-140"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-3rdlive-tokyo-band-2026",
+    "reason": "既報",
+    "note": "12月3日の配信告知で終了済み。12-03号の配信・動画情報で既出。バンド発表の前報とも無関係"
+   },
+   {
+    "dedup_key": "valiv-letora-awa-interview-2026",
+    "reason": "個人の話題",
+    "note": "AWA企画のインタビューでアイマス外の活動。出典も未確認"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "12-02号に価格・日程・締切まで全て既出。締切12月15日は3日以内でなく新事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

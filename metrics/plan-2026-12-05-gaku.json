@@ -1,0 +1,263 @@
+{
+ "decisions": {
+  "gaku-ume-begrazia-figure-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月4日号に「花海佑芽フィギュア、予約は3月4日まで」あり。新事実・当日トリガーなし"
+  },
+  "kanae-single-release-event": {
+   "action": "article",
+   "angle": "氷渡香名江1stシングル「メタモルフォーゼ」の店舗別特典に、Amazonのメガジャケ、amiamiの2L判ブロマイド、ゲーマーズの缶バッジが加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報はアソビストアとアニメイト特典のみ。追加店舗分が新事実"
+  },
+  "gakumas-tsubame-2nd-3rd-single-interview": {
+   "action": "article",
+   "angle": "リスアニ！が雨夜 燕役・天音ゆかりに2nd・3rdシングル同時リリースを記念してインタビューした。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式X告知の主題を統合。インタビュー掲載自体が未報の新事実"
+  },
+  "hatsuboshi-antique-doll-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hatsuboshi-store-antique-doll-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ発表。十王星南配信の件は別主題で扱う"
+  },
+  "gaku-radio-archive-2026-12-02": {
+   "action": "article",
+   "angle": "初星学園放送部の切り抜き動画「お互い見習いたいところは？」がYouTubeで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月3日号のアーカイブ記事とは別の新規動画"
+  },
+  "gaku-kaihou-1st-single-unbalance-special-edition": {
+   "action": "article",
+   "angle": "乖轟1st Single「アンバランス」特装盤が2027年4月7日に発売予定で、特製ショルダーバッグが付き6,500円。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。面でいちばんの新発表"
+  },
+  "hatsuboshi-store-antique-doll-goods-2026": {
+   "action": "article",
+   "angle": "ハツボシストアで12月18日から「アンティークドール」テーマのオリジナルグッズが登場し、ラインナップが公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月3日号はテーマ紹介のみ。商品ラインナップと販売日は新事実"
+  },
+  "joo-sena-birthday-stream-2026": {
+   "action": "article",
+   "angle": "十王星南の誕生日記念配信が十王星南チャンネルで12月7日0:00に公開される。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。公開は2日後"
+  },
+  "gaku-shinosawa-hiro-birthday-message-2026": {
+   "action": "article",
+   "angle": "篠澤広への誕生日メッセージと「ひとこと」の募集は12月7日までで、締切まであと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内に迫る当日トリガー"
+  },
+  "amayo-tsubame-single-2-sansanhan-no-sousei-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakumas-tsubame-2nd-3rd-single-interview",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じインタビューの公式X告知"
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月4日号に同内容の記事あり。締切12月21日で当日トリガーなし"
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月2日の週次配布の告知で、新事実も当日トリガーもない"
+  },
+  "amayatsubame-second-third-singles-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "発売は12月2日で、すでに報じられている。新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-kanae-single-release-event",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1stシングル「メタモルフォーゼ」の店舗別特典に、Amazonのメガジャケ、amiamiの2L判ブロマイド、ゲーマーズの缶バッジが加わった。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "kanae-single-release-event",
+    "candidate_ids": [
+     "update-d445919c1791"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-tsubame-2nd-3rd-single-interview",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "リスアニ！が雨夜 燕役・天音ゆかりに2nd・3rdシングル同時リリースを記念してインタビューした。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gakumas-tsubame-2nd-3rd-single-interview",
+    "candidate_ids": [
+     "202612042336-watch-6",
+     "202612050226-grok-133",
+     "202612040225-grok-112"
+    ]
+   },
+   {
+    "slug": "gaku-radio-archive-2026-12-02",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部の切り抜き動画「お互い見習いたいところは？」がYouTubeで公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-radio-archive-2026-12-02",
+    "candidate_ids": [
+     "202612050226-grok-73"
+    ]
+   },
+   {
+    "slug": "gaku-kaihou-1st-single-unbalance-special-edition",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "乖轟1st Single「アンバランス」特装盤が2027年4月7日に発売予定で、特製ショルダーバッグが付き6,500円。",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "gaku-kaihou-1st-single-unbalance-special-edition",
+    "candidate_ids": [
+     "202612050226-grok-74",
+     "202612050226-grok-132"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-store-antique-doll-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアで12月18日から「アンティークドール」テーマのオリジナルグッズが登場し、ラインナップが公開された。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "hatsuboshi-store-antique-doll-goods-2026",
+    "candidate_ids": [
+     "202612050226-grok-76",
+     "202612042336-explore-24"
+    ]
+   },
+   {
+    "slug": "gaku-joo-sena-birthday-stream-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "十王星南の誕生日記念配信が十王星南チャンネルで12月7日0:00に公開される。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "joo-sena-birthday-stream-2026",
+    "candidate_ids": [
+     "202612050226-grok-77"
+    ]
+   },
+   {
+    "slug": "gaku-shinosawa-hiro-birthday-message-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "篠澤広への誕生日メッセージと「ひとこと」の募集は12月7日までで、締切まであと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-shinosawa-hiro-birthday-message-2026",
+    "candidate_ids": [
+     "202612050226-grok-78",
+     "202612050226-grok-134"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-ume-begrazia-figure-2026",
+    "reason": "既報",
+    "note": "12月4日号に「花海佑芽フィギュア、予約は3月4日まで」あり。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "reason": "既報",
+    "note": "12月4日号に同内容の記事あり。締切12月21日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-02",
+    "reason": "既報",
+    "note": "12月2日の週次配布の告知で、新事実も当日トリガーもない"
+   },
+   {
+    "dedup_key": "amayatsubame-second-third-singles-2026",
+    "reason": "既報",
+    "note": "発売は12月2日で、すでに報じられている。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

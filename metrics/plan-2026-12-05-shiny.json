@@ -1,0 +1,513 @@
+{
+ "decisions": {
+  "tours-christmas-fes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号の記事に期間・特典・冬優子先行登場が既出。新事実なし"
+  },
+  "shiny-style-collection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更はΣ Desire・ポストカードブックの掲載で、12/4号に既出。読者に関わる新事実なし"
+  },
+  "shiny-orchestra-concert-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注期限12月13日は12/3号に既出。締切も3日以内ではない"
+  },
+  "shiny-fuyuko-birthday-ssr-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "【原点回帰行】冬優子のSSRは12/4号の誕生日施策記事に既出。二次情報で新事実なし"
+  },
+  "shiny-refrac7ions-still-blue-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演のチケット・配信販売の情報。公式リセール開始の記事に統合"
+  },
+  "shiny-jinrai-tekka-3dmv-x-present-2026": {
+   "action": "article",
+   "angle": "シャニソン『迅雷鉄火』3DMV実装記念のXプレゼントが12月13日23:59まで、3層アクリルパネルが30名に当たる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/4開始の新しい施策。応募条件を明記"
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ソロコレクションCDの価格・収録曲・会場物販は12/4号に既出。整理券締切は12/9で3日以内でない"
+  },
+  "mayuzumi-fuyuko-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "ファンの祝福投稿のまとめ(未確認)。culture は general 面のみで、この面では扱わない"
+  },
+  "noctchill-questionnaire-2027": {
+   "action": "article",
+   "angle": "ノクチルのパンフレット掲載アンケート「なんでもランキング」の回答は、あす12月6日23:59に締め切られる(フォームは回答を受け付けている)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/3号は回答不可と報じたが、12/4 23:39時点の版は回答募集中。締切まで3日以内"
+  },
+  "shiny-style-collection-desire-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Σ Desireグッズと完走記念ポストカードブック、12月20日までの受注は12/4号に既出"
+  },
+  "shiny-noctchill-multicolor-light-2026": {
+   "action": "article",
+   "angle": "ノクチル公式マルチカラーライトの事前受注は、あす12月6日まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ノクチル公式ライブグッズの受注締切と同日だが、商品として別。締切まで3日以内"
+  },
+  "shiny-song-for-prism-fuyuko-birthday-content-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "誕生日ガシャ(12/10まで)・フォトパックは12/4号に既出"
+  },
+  "shiny-mattari-hbtk-ikyu-clip-2026": {
+   "action": "article",
+   "angle": "「まったりHBTK」の今週分として、アイキュー回の切り抜きがYouTubeで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常運営は3件に満たず roundup にならないので small の通常記事"
+  },
+  "shiny-fuyuko-birthday-game-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "スタンプガシャ・フェザージュエルセール・ステップアップ復刻まで12/4号に既出"
+  },
+  "shiny-buzzword-award-2026": {
+   "action": "article",
+   "angle": "シャニマス流行語大賞2026のノミネート10語が決まり、投票は12月13日23:59まで受け付けている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "募集は終了し、ノミネート発表と投票の段階に進んだ"
+  },
+  "shiny-parakore-step-up-2026-12": {
+   "action": "article",
+   "angle": "シャニマスで72時間限定の「パラコレセレチケ付きステップアップガシャ」が始まった(STEP4最後の1枚はパラコレアイドル確定)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/5開始の新施策。定常まとめは3件に満たない"
+  },
+  "shiny-refrac7ions-song-kanzen-joushou-days": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-lonely-date-preview-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ7ユニット新曲試聴の連続公開。12/5 0時の公開分として統合"
+  },
+  "shiny-fuyuko-sweetie-pack-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "素材の中身を確認できていない(要確認)。facts の全文を見ていないため、再判定が必要なら差し戻し"
+  },
+  "shiny-refrac7ions-seven-song-previews-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-lonely-date-preview-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ7ユニット新曲試聴の連続公開。12/4分は既報、12/5 0時の公開分の記事に統合"
+  },
+  "shiny-season-pass-38-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号の運営情報3件に既出。新事実・トリガーなし"
+  },
+  "shiny-halo-houkura-straightlight-pickup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号の運営情報3件に既出。新事実・トリガーなし"
+  },
+  "shiny-sunshower-mikoto-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "演出動画は11月29日公開で、今号で新事実・トリガーなし(carried 3回目)"
+  },
+  "shiny-shirushi-hitotsu-rinze-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "演出動画は11月29日公開で、今号で新事実・トリガーなし(carried 3回目)"
+  },
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "「Still blue」の公式リセールが本日12月5日15時に受付開始、12月13日9:59まで(12/19・20公演で受付URLが別)。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。一般先着は12/12 23:59まで、配信チケット販売中の情報も添える"
+  },
+  "shiny-story-ketsujitsu-2026": {
+   "action": "article",
+   "angle": "シナリオイベント「結実、の先に」の復刻は12月8日11:59まで、残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "shiny-winter-festival-2026": {
+   "action": "article",
+   "angle": "フェスイベント「ウィンター・フェスティバル」は12月8日11:59まで、残り3日。12/4から強化中のユニットはノクチル・シーズ・コメティック。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "shiny-refrac7ions-lonely-date-preview-2026": {
+   "action": "article",
+   "angle": "PJ:REFRAC7IONSの新曲試聴動画が12月5日0時に公開された(Sonic Heart (and Signal)「完全上昇DAYS」)。次は12月8日0時の予定。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。12/4分(Fumage・ふたりトラベラー)は既報。次回公開予定は12/8 0時"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン『迅雷鉄火』3DMV実装記念のXプレゼントが12月13日23:59まで、3層アクリルパネルが30名に当たる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "candidate_ids": [
+     "202612041838-watch-3",
+     "202612050226-grok-121",
+     "202612050226-grok-152"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-questionnaire-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチルのパンフレット掲載アンケート「なんでもランキング」の回答は、あす12月6日23:59に締め切られる(フォームは回答を受け付けている)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "noctchill-questionnaire-2027",
+    "candidate_ids": [
+     "update-949a0417859b",
+     "update-3fde1c196701"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-multicolor-light-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチル公式マルチカラーライトの事前受注は、あす12月6日まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-noctchill-multicolor-light-2026",
+    "candidate_ids": [
+     "202612050226-grok-36"
+    ]
+   },
+   {
+    "slug": "shiny-mattari-hbtk-ikyu-clip-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「まったりHBTK」の今週分として、アイキュー回の切り抜きがYouTubeで公開された。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-mattari-hbtk-ikyu-clip-2026",
+    "candidate_ids": [
+     "202612050226-grok-39"
+    ]
+   },
+   {
+    "slug": "shiny-buzzword-award-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス流行語大賞2026のノミネート10語が決まり、投票は12月13日23:59まで受け付けている。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-buzzword-award-2026",
+    "candidate_ids": [
+     "202612050226-grok-44"
+    ]
+   },
+   {
+    "slug": "shiny-parakore-step-up-2026-12",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスで72時間限定の「パラコレセレチケ付きステップアップガシャ」が始まった(STEP4最後の1枚はパラコレアイドル確定)。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-parakore-step-up-2026-12",
+    "candidate_ids": [
+     "202612050226-grok-45"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tickets",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」の公式リセールが本日12月5日15時に受付開始、12月13日9:59まで(12/19・20公演で受付URLが別)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "sched-2026-12-05-shiny-still-blue-tickets-発売",
+     "sched-2026-12-05-shiny-still-blue-tickets-発売-src1",
+     "202612041838-watch-0",
+     "202612050226-grok-122",
+     "202612050226-grok-151"
+    ]
+   },
+   {
+    "slug": "shiny-story-ketsujitsu-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シナリオイベント「結実、の先に」の復刻は12月8日11:59まで、残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-story-ketsujitsu-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-shiny-story-ketsujitsu-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-winter-festival-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "フェスイベント「ウィンター・フェスティバル」は12月8日11:59まで、残り3日。12/4から強化中のユニットはノクチル・シーズ・コメティック。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-winter-festival-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-shiny-winter-festival-2026-締切前",
+     "sched-2026-12-05-shiny-winter-festival-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-lonely-date-preview-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "PJ:REFRAC7IONSの新曲試聴動画が12月5日0時に公開された(Sonic Heart (and Signal)「完全上昇DAYS」)。次は12月8日0時の予定。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-refrac7ions-lonely-date-preview-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-shiny-refrac7ions-lonely-date-preview-2026-開始",
+     "sched-2026-12-05-shiny-refrac7ions-lonely-date-preview-2026-開始-src1",
+     "sched-2026-12-05-shiny-refrac7ions-lonely-date-preview-2026-開始-src2",
+     "202612050226-grok-46",
+     "202612050226-grok-57",
+     "202612050226-grok-51",
+     "202612050226-grok-53",
+     "202612050226-grok-55"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-christmas-fes-2026",
+    "reason": "既報",
+    "note": "12/3号の記事に期間・特典・冬優子先行登場が既出。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-style-collection-2026",
+    "reason": "既報",
+    "note": "出典の変更はΣ Desire・ポストカードブックの掲載で、12/4号に既出。読者に関わる新事実なし"
+   },
+   {
+    "dedup_key": "shiny-orchestra-concert-2027",
+    "reason": "既報",
+    "note": "受注期限12月13日は12/3号に既出。締切も3日以内ではない"
+   },
+   {
+    "dedup_key": "shiny-fuyuko-birthday-ssr-2026",
+    "reason": "既報",
+    "note": "【原点回帰行】冬優子のSSRは12/4号の誕生日施策記事に既出。二次情報で新事実なし"
+   },
+   {
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "reason": "既報",
+    "note": "ソロコレクションCDの価格・収録曲・会場物販は12/4号に既出。整理券締切は12/9で3日以内でない"
+   },
+   {
+    "dedup_key": "mayuzumi-fuyuko-birthday-2026",
+    "reason": "その他",
+    "note": "ファンの祝福投稿のまとめ(未確認)。culture は general 面のみで、この面では扱わない"
+   },
+   {
+    "dedup_key": "shiny-style-collection-desire-2026",
+    "reason": "既報",
+    "note": "Σ Desireグッズと完走記念ポストカードブック、12月20日までの受注は12/4号に既出"
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-fuyuko-birthday-content-2026",
+    "reason": "既報",
+    "note": "誕生日ガシャ(12/10まで)・フォトパックは12/4号に既出"
+   },
+   {
+    "dedup_key": "shiny-fuyuko-birthday-game-campaign-2026",
+    "reason": "既報",
+    "note": "スタンプガシャ・フェザージュエルセール・ステップアップ復刻まで12/4号に既出"
+   },
+   {
+    "dedup_key": "shiny-fuyuko-sweetie-pack-rerun-2026",
+    "reason": "その他",
+    "note": "素材の中身を確認できていない(要確認)。facts の全文を見ていないため、再判定が必要なら差し戻し"
+   },
+   {
+    "dedup_key": "shiny-season-pass-38-2026",
+    "reason": "既報",
+    "note": "12/4号の運営情報3件に既出。新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "shiny-halo-houkura-straightlight-pickup-2026",
+    "reason": "既報",
+    "note": "12/4号の運営情報3件に既出。新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "shiny-sunshower-mikoto-video-2026",
+    "reason": "既報",
+    "note": "演出動画は11月29日公開で、今号で新事実・トリガーなし(carried 3回目)"
+   },
+   {
+    "dedup_key": "shiny-shirushi-hitotsu-rinze-video-2026",
+    "reason": "既報",
+    "note": "演出動画は11月29日公開で、今号で新事実・トリガーなし(carried 3回目)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

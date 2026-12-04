@@ -1,0 +1,52 @@
+{
+ "million-millionradio-700th-broadcast-gift-2026": {
+  "title": "MillionRADIO放送700回記念で、12月10日23:59までに劇場へ入場するとミリオンジュエル390個がもらえる。",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE ミリシタのゲーム内告知を転載した二次情報は確認できましたが、このプレゼントの内容を確認できる公式・準公式の出典または報道には届きませんでした。",
+  "candidate_ids": [
+   "202612041234-explore-7"
+  ]
+ },
+ "dsva-letora-birthday-online-live-2026-report": {
+  "title": "ヴイアライヴ・レトラ、ジュリアと「スタートリップ」",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 記事の中核は2026年11月11日に配信済みのライブ報告で、2026年12月5日時点の新しい出来事・発表ではありません。",
+  "candidate_ids": [
+   "202612041838-explore-23"
+  ]
+ },
+ "sidem-fbfes-wgf-3rd-week-run-2026": {
+  "title": "SideM劇場版、3週目以降のカード絵柄を追加公開",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 記事の中核となる絵柄の追加公開は2026年12月2日の告知で、対象期間の開始は12月4日です。素材に2026年12月5日の新たな発表や出来事はなく、既報の内容だけでは本号の記事として成立しません。",
+  "candidate_ids": [
+   "202612040732-explore-3",
+   "202612050226-grok-154"
+  ]
+ },
+ "cg-toybox-revival-ticket-2026": {
+  "title": "「Pop’n ToyBox!! もういっかい！」現地先着は12月5日まで",
+  "stage": "校閲ブロック",
+  "why": "P1 P1 同じ知らせの重複。「xR LIVE REVIVAL」現地チケット一般先着（ASOBI TICKET）の12月5日23時59分締切を、cg-toybox-revival-ticket-2026 は「Pop’n ToyBox!! もういっ",
+  "candidate_ids": [
+   "sched-2026-12-05-cg-toybox-revival-ticket-2026-締切",
+   "sched-2026-12-05-cg-toybox-revival-ticket-2026-締切-src1",
+   "sched-2026-12-05-cg-popn-toybox-mou-ikkai-general-sale-2026-締切",
+   "sched-2026-12-05-cg-popn-toybox-mou-ikkai-general-sale-2026-締切-src1"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "joint-xr-live-revival-2026-general-sale"
+   ]
+  }
+ },
+ "sidem-wsi-ticket": {
+  "title": "SideM「Wanna step in」幕張先行は12月6日締切",
+  "stage": "校閲ブロック",
+  "why": "R2 R2: verified_facts N3 は『アリーナ前方ブロック確約・入場特典付きなのはSP席』と断定しているが、SP席ページ(url: 3c6ccf24…)では『※アリーナ前方ブロック確約・入場特典付き』の注記が『SP席ストーリーセッ",
+  "candidate_ids": [
+   "202612050226-grok-62"
+  ]
+ }
+}

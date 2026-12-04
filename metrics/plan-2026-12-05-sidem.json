@@ -1,0 +1,489 @@
+{
+ "decisions": {
+  "sidem-fbfes-wgf-3rd-week-run-2026": {
+   "action": "article",
+   "angle": "劇場版SideM3週目のムビチケデジタルカード、3週目以降の絵柄が追加公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更の追加絵柄が既報本文に無い新事実"
+  },
+  "sidem-315pro-night-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "在庫表示の変化のみ。受注は11月に終了済み"
+  },
+  "sidem-gotoken-christmas-party-set-2026": {
+   "action": "article",
+   "angle": "五島軒クリスマスパーティセットの予約は本日23時59分が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-birthday-celebration-bouquet-2026-feb": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "2月生まれ分は11月15日に受注終了済み。出典変化は無関係な告知"
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "在庫・表示の変化のみで読者に関わる変更なし"
+  },
+  "sidem-315-mode-vol2-spring-goods-2026": {
+   "action": "article",
+   "angle": "「315 MODE」春グッズ(vol.1・vol.2)の受注は12月6日まで、あと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "vol.1のサンプル紹介を統合"
+  },
+  "sidem-remember-shot-fair-5th-2027": {
+   "action": "article",
+   "angle": "アニメイトの「リメンバーショットフェア」最終の第5弾が2027年2月27日から開催、11名の描き下ろし。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月4日号で掲載済み。締切は12月13日で3日以内でない"
+  },
+  "sidem-fantastic-battle-fes-movie-weekly-footage-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化はログイン画面の表示のみ。3週目は既報"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "Mフェスのアニメイト対象商品が更新され、Legenders・S.E.Mのアクリルブロックなどが加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "変更前後の品目の差を確認して書く"
+  },
+  "sidem-315-episode-one-scene-2026-12": {
+   "action": "article",
+   "angle": "315 PASSION CONTENTSの「アイドルたちの1コマ」が更新された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup成立の3件に満たず単独"
+  },
+  "sidem-315-night-outside-recording-2026": {
+   "action": "article",
+   "angle": "Mフェステーマソング記念の「315プロNight!出張版」公開録音のお便り・イラスト募集は12月9日まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "準公式・未確認のため出典は校閲で確認"
+  },
+  "sidem-315-night-2026-12-04": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月4日の放送は終了済み"
+  },
+  "sidem-wsi-ticket": {
+   "action": "article",
+   "angle": "WSI幕張公演のアソビストア一般会員先行は12月6日23時59分まで、あと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケットは既報。新事実もトリガーも無い"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "長野公演連動ストーリーでAltessimo「誰がために歌はある」とJupiter「Growing Gravity」の一部が紹介された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-2026-highlighter-collection": {
+   "action": "article",
+   "angle": "Mフェス2026のハイライターコレクションが予約開始、衣装4種イメージの4色。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-idolish7-collab-screening-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月3日号の追加販売で掲載済み。上映は12月10日で3日以内でない"
+  },
+  "sidem-mfes-2026-unit-ear-cuff": {
+   "action": "article",
+   "angle": "SideM×TUfaveのMフェス2026ユニットイヤーカフ全16種が予約受付中、締切は2027年1月4日。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "報道のみ。出典は校閲で確認"
+  },
+  "fan-sidem-mfes-coffee-tags-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。sidem面にcultureは無い"
+  },
+  "fan-sidem-akinator-style-video-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン動画"
+  },
+  "sidem-315mode-vol-1-spring-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-mode-vol2-spring-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「315 MODE」受注"
+  },
+  "sidem-producer-meeting-ajewelholic-goods-2027": {
+   "action": "article",
+   "angle": "SideMプロミ2027の公式グッズ事前販売は12月6日まで、あと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アクリルスタンドフォトプロップスのサンプルも新情報として加える"
+  },
+  "sidem-joypolis-screening-2026-12-05": {
+   "action": "article",
+   "angle": "東京ジョイポリスのSideM貸切上映会は本日開催。参加券の一般販売は18時まで、上映は19時45分開演。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開幕・終了・締切を1記事に統合。時刻は出典で校閲"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideM3週目のムビチケデジタルカード、3週目以降の絵柄が追加公開された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "candidate_ids": [
+     "202612040732-explore-3",
+     "202612050226-grok-154"
+    ]
+   },
+   {
+    "slug": "sidem-gotoken-christmas-party-set-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "五島軒クリスマスパーティセットの予約は本日23時59分が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-gotoken-christmas-party-set-2026",
+    "candidate_ids": [
+     "update-762b2bf97fdf",
+     "sched-2026-12-05-sidem-gotoken-christmas-party-set-2026-締切"
+    ]
+   },
+   {
+    "slug": "sidem-315-mode-vol2-spring-goods-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315 MODE」春グッズ(vol.1・vol.2)の受注は12月6日まで、あと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-315-mode-vol2-spring-goods-2026",
+    "candidate_ids": [
+     "update-14a37106199e",
+     "202612050226-grok-72"
+    ]
+   },
+   {
+    "slug": "sidem-remember-shot-fair-5th-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトの「リメンバーショットフェア」最終の第5弾が2027年2月27日から開催、11名の描き下ろし。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-remember-shot-fair-5th-2027",
+    "candidate_ids": [
+     "202612041838-watch-4"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのアニメイト対象商品が更新され、Legenders・S.E.Mのアクリルブロックなどが加わった。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-c420359901f1"
+    ]
+   },
+   {
+    "slug": "sidem-315-episode-one-scene-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315 PASSION CONTENTSの「アイドルたちの1コマ」が更新された。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "sidem-315-episode-one-scene-2026-12",
+    "candidate_ids": [
+     "202612050226-grok-58"
+    ]
+   },
+   {
+    "slug": "sidem-315-night-outside-recording-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェステーマソング記念の「315プロNight!出張版」公開録音のお便り・イラスト募集は12月9日まで。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-315-night-outside-recording-2026",
+    "candidate_ids": [
+     "202612050226-grok-59"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-ticket",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "WSI幕張公演のアソビストア一般会員先行は12月6日23時59分まで、あと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "sidem-wsi-ticket",
+    "candidate_ids": [
+     "202612050226-grok-62"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリーでAltessimo「誰がために歌はある」とJupiter「Growing Gravity」の一部が紹介された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612050226-grok-64",
+     "202612050226-grok-129"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-highlighter-collection",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026のハイライターコレクションが予約開始、衣装4種イメージの4色。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-2026-highlighter-collection",
+    "candidate_ids": [
+     "202612050226-grok-65"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-unit-ear-cuff",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM×TUfaveのMフェス2026ユニットイヤーカフ全16種が予約受付中、締切は2027年1月4日。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-2026-unit-ear-cuff",
+    "candidate_ids": [
+     "202612050226-grok-68"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMプロミ2027の公式グッズ事前販売は12月6日まで、あと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "candidate_ids": [
+     "202612050226-grok-126",
+     "202612050226-grok-127",
+     "202612050226-grok-128"
+    ]
+   },
+   {
+    "slug": "sidem-joypolis-screening-2026-12-05",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "東京ジョイポリスのSideM貸切上映会は本日開催。参加券の一般販売は18時まで、上映は19時45分開演。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-joypolis-screening-2026-12-05",
+    "candidate_ids": [
+     "sched-2026-12-05-sidem-joypolis-screening-2026-12-05-開幕",
+     "sched-2026-12-05-sidem-joypolis-screening-2026-12-05-終了",
+     "sched-2026-12-05-sidem-joypolis-screening-2026-12-05-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-315pro-night-goods-2026",
+    "reason": "既報",
+    "note": "在庫表示の変化のみ。受注は11月に終了済み"
+   },
+   {
+    "dedup_key": "sidem-birthday-celebration-bouquet-2026-feb",
+    "reason": "過年度",
+    "note": "2月生まれ分は11月15日に受注終了済み。出典変化は無関係な告知"
+   },
+   {
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "reason": "既報",
+    "note": "在庫・表示の変化のみで読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "reason": "既報",
+    "note": "12月4日号で掲載済み。締切は12月13日で3日以内でない"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-movie-weekly-footage-2026",
+    "reason": "既報",
+    "note": "出典の変化はログイン画面の表示のみ。3週目は既報"
+   },
+   {
+    "dedup_key": "sidem-315-night-2026-12-04",
+    "reason": "既報",
+    "note": "12月4日の放送は終了済み"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "reason": "既報",
+    "note": "配信チケットは既報。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "sidem-idolish7-collab-screening-2026-12",
+    "reason": "既報",
+    "note": "12月3日号の追加販売で掲載済み。上映は12月10日で3日以内でない"
+   },
+   {
+    "dedup_key": "fan-sidem-mfes-coffee-tags-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。sidem面にcultureは無い"
+   },
+   {
+    "dedup_key": "fan-sidem-akinator-style-video-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファン動画"
+   }
+  ],
+  "cross_brand": []
+ }
+}

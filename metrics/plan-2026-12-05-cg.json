@@ -1,0 +1,313 @@
+{
+ "decisions": {
+  "cg-motomachidoria-momopeaberry-2026": {
+   "action": "article",
+   "angle": "元町ドリアコラボのLEDライトアップアート「的場梨沙」に印刷不備があり、良品交換は12月24日到着分まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。商品不備のお詫びと交換対応の追記で読者に関わる変更"
+  },
+  "cinderella-15th-anniversary-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-watchalong-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同時視聴上映会・配信券(12/7締切)は同じ視聴の話題。続報予約の記事に統合"
+  },
+  "cinderella-marine-symphony-2027": {
+   "action": "article",
+   "angle": "横浜・八景島シーパラダイスで2027年1月9日から「Cinderella Marine Symphony♪」開催。スペシャルステージ(1/16・2/14、9,900円)とワンデーパスが12月4日18時に発売開始。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "スペシャルステージ主題を統合。新規発表で面のいちばん大きなニュース"
+  },
+  "cinderella-marine-symphony-special-stage-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-marine-symphony-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ施策"
+  },
+  "cg-15th-anniversary-party-band-rehearsal-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-04号でバンド動画公開を記事化済み。新事実もトリガーも無い"
+  },
+  "cg-15th-party-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-watchalong-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アーカイブ視聴期限(12/7)は既報。同時視聴の記事に統合"
+  },
+  "cg-15th-party-watchalong-2026": {
+   "action": "article",
+   "angle": "15周年PARTY DAY1同時視聴上映会が本日17時開始。DAY2は6日17時、配信券は7日18時まで、アーカイブは7日23時59分まで、アーカイブは修正版に差し替え済み。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。配信券・アーカイブ期限・音声修正版差し替えを統合"
+  },
+  "cg-new-casual-visual-2026": {
+   "action": "article",
+   "angle": "新私服ビジュアルの全身姿、第7・8弾が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "前号は第5・6弾まで。第7・8弾が新しい事実"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-01号で二次先行12月13日締切を記事化済み。新事実なし、締切は3日以内でない"
+  },
+  "cg-15th-anniv-memory-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "応募は12月4日23:59で終了済み"
+  },
+  "cg-ml-clash-match-cardfolio-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-clash-match-goods-secondary-2026",
+   "reason": "",
+   "note": "デレミリ合同のCLASH M@TCH!!。合同面へ"
+  },
+  "cg-15th-party-archive-audio-fix-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-watchalong-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アーカイブ映像の修正版差し替えは視聴の記事に統合"
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実体は15周年記念グッズ受注(12月20日まで)。11-28号で記事化済み、締切も3日以内でない"
+  },
+  "cg-daily-anata-ni-hoshiimono-mayu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-04号で記事化済み"
+  },
+  "cg-favorite-faces-nine-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "ファン投稿の好き顔タグのみ。cg面ではファン面を作らず、素材も1件で低エンゲージメント"
+  },
+  "cg-toybox-revival-ticket-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!! もういっかい！の12月13日夕方公演の現地チケット一般先着受付は本日23:59まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。一般先着販売の主題を統合"
+  },
+  "cg-popn-toybox-mou-ikkai-general-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-toybox-revival-ticket-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演・同じ先着販売の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-motomachidoria-momopeaberry-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "元町ドリアコラボのLEDライトアップアート「的場梨沙」に印刷不備があり、良品交換は12月24日到着分まで。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-motomachidoria-momopeaberry-2026",
+    "candidate_ids": [
+     "update-876a5471b3da"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-marine-symphony-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "横浜・八景島シーパラダイスで2027年1月9日から「Cinderella Marine Symphony♪」開催。スペシャルステージ(1/16・2/14、9,900円)とワンデーパスが12月4日18時に発売開始。",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "cinderella-marine-symphony-2027",
+    "candidate_ids": [
+     "202612041234-watch-1",
+     "202612042336-explore-11",
+     "202612041234-explore-6"
+    ]
+   },
+   {
+    "slug": "cg-15th-party-watchalong-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年PARTY DAY1同時視聴上映会が本日17時開始。DAY2は6日17時、配信券は7日18時まで、アーカイブは7日23時59分まで、アーカイブは修正版に差し替え済み。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-15th-party-watchalong-2026",
+    "candidate_ids": [
+     "202612050226-grok-15",
+     "sched-2026-12-05-cg-15th-party-watchalong-2026-開始",
+     "202612041234-watch-0",
+     "202612042336-explore-12",
+     "202612050226-grok-14",
+     "202612050226-grok-96",
+     "202612050226-grok-100",
+     "202612050226-grok-101",
+     "202612050226-grok-103",
+     "202612050226-grok-109",
+     "202612050226-grok-112",
+     "202612050226-grok-153",
+     "202612050226-grok-22"
+    ]
+   },
+   {
+    "slug": "cg-new-casual-visual-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新私服ビジュアルの全身姿、第7・8弾が公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-new-casual-visual-2026",
+    "candidate_ids": [
+     "202612050226-grok-16",
+     "202612050226-grok-104",
+     "202612050226-grok-108"
+    ]
+   },
+   {
+    "slug": "cg-toybox-revival-ticket-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!! もういっかい！の12月13日夕方公演の現地チケット一般先着受付は本日23:59まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-toybox-revival-ticket-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-cg-toybox-revival-ticket-2026-締切",
+     "sched-2026-12-05-cg-toybox-revival-ticket-2026-締切-src1",
+     "sched-2026-12-05-cg-popn-toybox-mou-ikkai-general-sale-2026-締切",
+     "sched-2026-12-05-cg-popn-toybox-mou-ikkai-general-sale-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-15th-anniversary-party-band-rehearsal-video-2026",
+    "reason": "既報",
+    "note": "12-04号でバンド動画公開を記事化済み。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "reason": "既報",
+    "note": "12-01号で二次先行12月13日締切を記事化済み。新事実なし、締切は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-15th-anniv-memory-campaign-2026",
+    "reason": "既報",
+    "note": "応募は12月4日23:59で終了済み"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "実体は15周年記念グッズ受注(12月20日まで)。11-28号で記事化済み、締切も3日以内でない"
+   },
+   {
+    "dedup_key": "cg-daily-anata-ni-hoshiimono-mayu-2026",
+    "reason": "既報",
+    "note": "12-04号で記事化済み"
+   },
+   {
+    "dedup_key": "cg-favorite-faces-nine-2026",
+    "reason": "その他",
+    "note": "ファン投稿の好き顔タグのみ。cg面ではファン面を作らず、素材も1件で低エンゲージメント"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-clash-match-goods-secondary-2026",
+    "dedup_key": "cg-ml-clash-match-cardfolio-2026",
+    "note": "デレミリ合同のCLASH M@TCH!!。合同面へ"
+   }
+  ]
+ }
+}

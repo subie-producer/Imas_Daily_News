@@ -808,5 +808,29 @@
   "event_date": "2027-02-06",
   "deadline": "2026-12-21",
   "src_candidate_id": "202612040225-grok-53"
+ },
+ {
+  "id": "sched-2026-12-18-hatsuboshi-store-antique-doll-goods-2026-発売",
+  "dedup_key": "hatsuboshi-store-antique-doll-goods-2026",
+  "brand": "gaku",
+  "subject": "ハツボシストア「アンティークドール」グッズ発売",
+  "kind": "発売",
+  "note": "ハツボシストアとONLINEでアンティークドールグッズが買える",
+  "reserved_on": "2026-12-05",
+  "occurs_on": "2026-12-18",
+  "title": "ハツボシストア「アンティークドール」グッズラインナップ公開",
+  "url": "https://x.com/gkmas_official/status/2128761854210236586",
+  "source_type": "公式",
+  "facts": [
+   "「アンティークドール」オリジナルグッズのラインナップが公開された。",
+   "商品は12月18日(金)のハツボシストアのオープンから登場する。",
+   "ハツボシストアONLINEでも同日から販売開始。",
+   "リンク: https://x.com/iok",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-18",
+  "src_candidate_id": "202612050226-grok-76"
  }
 ]

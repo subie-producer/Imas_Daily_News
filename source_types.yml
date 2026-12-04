@@ -263,6 +263,7 @@ performer_domains:
 # --- ファン: ファン・サークル活動等の**当事者発信** ---
 # 自分の営みを自分で発信しているもの。他所の発表を写しているものは 二次情報 へ。
 fan_domains:
+  - semuinu.doorblog.jp   # 合議で追加: 記事末尾「by kiokoi」、会社概要なし。個人ブログのまとめ投稿
   - colapoke.paseriinu.com # 合議で追加: 運営者情報に個人運営と明記。公式告知の整理も個人ならファン
   - page.yokohama         # 合議で追加: 運営者情報で個人運営と明記。イベント告知を言い換えて掲載
   - salinabo.doorblog.jp  # 合議で追加: 運営者情報なし。個人ブログとみて、内容によらずファン
@@ -297,6 +298,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - awa-news.squarespace.com # 合議で追加: 一般配信サービスAWA自身のニュース。催し・配信企画の一次発信
   - glimspanky.com        # 合議で追加: 「クライアイ」制作者本人の公式。相手の出演情報は作品の演者の根拠にならず
   - 7net.omni7.jp         # 合議で追加: 多作品を扱う一般通販。学マス限定グッズの販売元として掲載
   - pia-arena-mm.jp       # 合議で追加: 会場の一次発信。ぴあ株式会社運営の会場サイト(会場・主催者側)
@@ -736,6 +738,7 @@ x_accounts:
     - famitsu
     - GamerNeJp
   二次情報:
+    - imassc_gameo        # 合議で追加: 公式の試聴動画公開を伝える。自主取材の形跡なし
     - vtuberwire          # 合議で追加: VTuber配信を紹介する媒体。自ら取材の形跡は読み取れず
     - gacha_radar         # 合議で追加: 他所発表の設置店舗情報を伝える媒体。自ら取材の形跡なし
     - animegoods60630     # 合議で追加: 予約情報を伝える情報系名。販売元と示す材料は要約に無い
@@ -747,6 +750,10 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - su42_mike_31hh      # 合議で追加: 個人がMフェス2026でアイドルモチーフのタグを作成
+    - sk0810ik            # 合議で追加: 個人によるシンデレラガールズの好きな顔紹介の投稿
+    - Is162_U123          # 合議で追加: 個人によるSideMのアキネイター風ファン動画投稿
+    - InTime07            # 合議で追加: 個人アカウントによる所恵美のファンイラスト投稿
     - w_xxq_1192          # 合議で追加: 個人アカウントによる野々原茜の誕生日祝いのファン投稿
     - santa_youtube5      # 合議で追加: 個人名義で同期ライブ動画を発信していると見える
     - iz_mameP            # 合議で追加: 個人名義の楽曲動画発信と見える。制作関与の情報はない
@@ -1495,6 +1502,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=5NofAb0jW0k: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2128806538802557135(公式)。告知のショートMVそのもの。ゲーム内楽曲のMVで、告知と同じ曲・企画の視聴ページ
+  www.kotobukiya.co.jp/event/detail/1357/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20145(公式)。リンク元が同URLを「ARC-FLAGS」の特設サイトと明記。ページは403で未
   youtube.com/watch?v=A-A3XXqokLw: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2128416589641138177(公式)。デレミリ合同ライブ記念のよしちづラジオ動画で、告知と同じ番組
   inouehonoka.bitfan.id/contents/468385: 演者   # リンク元から引き継ぎ(合議で関係を確認): https://x.com/inoue_honokuma/status/2122630859622949291(演者)。八景島のシンデレラガールズ特別ステージの出演告知で、告知と同じ催し
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURE5RWVMzSFpYS00yVjgxR0lWSjNGOVlKUS4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128414688862245339(公式)。秦谷美鈴の誕生日メッセージ募集フォームで、告知と同じ募集

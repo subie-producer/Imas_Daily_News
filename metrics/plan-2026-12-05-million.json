@@ -1,0 +1,203 @@
+{
+ "decisions": {
+  "million-november-jewel-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実体は9.5周年生配信(12/7)。11/27の記事と同内容で新事実なし、当日トリガーも無い"
+  },
+  "millionradio-700th-broadcast-gift-2026": {
+   "action": "article",
+   "angle": "MillionRADIO放送700回記念で、12月10日23:59までに劇場へ入場するとミリオンジュエル390個がもらえる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は二次情報。校閲で確認"
+  },
+  "million-arc-flags-pop-up-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催し。新事実は無く、12/5の入場案内に統合"
+  },
+  "million-95th-anniversary-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27の記事に日時・出演・内容が既出。野々原茜ガシャは12/3の記事で既報。配信は12/7で今日ではない"
+  },
+  "million-platinum-star-treasure-dance-dance-dance-midpoint-2026": {
+   "action": "article",
+   "angle": "『プラチナスタートレジャー～ダンス・ダンス・ダンス～』は12月7日20:59まで。ショートMV公開と海美・瑞希の4コマも添えて、元気・チケット消費倍率の使い方を伝える。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内のトリガー。ショートMV・4コマ漫画を統合"
+  },
+  "million-dance-dance-dance-short-mv-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベント"
+  },
+  "million-dance-dance-dance-gasha-comics-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベント・施策"
+  },
+  "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05": {
+   "action": "article",
+   "angle": "コトブキヤ日本橋の「ARC-FLAGS POP UP CORNER」は12月5日、開店時からフリー入場の予定。混雑時は規制入場や整理券に切り替わる場合がある。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/4の整理券記事に無い新事実。親主題(開催概要)を統合"
+  },
+  "fan-sketch-ts-2026-12-04": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の落書き投稿。ファン面はgeneral面の担当"
+  },
+  "fan-akane-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  "million-tsubasa-figure-asobi-reservation-2026": {
+   "action": "article",
+   "angle": "伊吹翼フィギュア「伊吹 翼-The Animation-」のメーカー受注締切は12月8日で、ASOBI STOREとコトブキヤショップで予約できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。締切まで3日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-millionradio-700th-broadcast-gift-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "MillionRADIO放送700回記念で、12月10日23:59までに劇場へ入場するとミリオンジュエル390個がもらえる。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "millionradio-700th-broadcast-gift-2026",
+    "candidate_ids": [
+     "202612041234-explore-7"
+    ]
+   },
+   {
+    "slug": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "『プラチナスタートレジャー～ダンス・ダンス・ダンス～』は12月7日20:59まで。ショートMV公開と海美・瑞希の4コマも添えて、元気・チケット消費倍率の使い方を伝える。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+    "candidate_ids": [
+     "202612050226-grok-29",
+     "202612050226-grok-30",
+     "202612050226-grok-31"
+    ]
+   },
+   {
+    "slug": "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05",
+    "brand": "million",
+    "rank": "small",
+    "angle": "コトブキヤ日本橋の「ARC-FLAGS POP UP CORNER」は12月5日、開店時からフリー入場の予定。混雑時は規制入場や整理券に切り替わる場合がある。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05",
+    "candidate_ids": [
+     "202612050226-grok-33",
+     "202612041838-explore-18"
+    ]
+   },
+   {
+    "slug": "million-tsubasa-figure-asobi-reservation-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "伊吹翼フィギュア「伊吹 翼-The Animation-」のメーカー受注締切は12月8日で、ASOBI STOREとコトブキヤショップで予約できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-tsubasa-figure-asobi-reservation-2026",
+    "candidate_ids": [
+     "sched-2026-12-05-million-tsubasa-figure-asobi-reservation-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-november-jewel-bonus-2026",
+    "reason": "既報",
+    "note": "実体は9.5周年生配信(12/7)。11/27の記事と同内容で新事実なし、当日トリガーも無い"
+   },
+   {
+    "dedup_key": "million-95th-anniversary-stream-2026",
+    "reason": "既報",
+    "note": "11/27の記事に日時・出演・内容が既出。野々原茜ガシャは12/3の記事で既報。配信は12/7で今日ではない"
+   },
+   {
+    "dedup_key": "fan-sketch-ts-2026-12-04",
+    "reason": "個人の話題",
+    "note": "個人の落書き投稿。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "fan-akane-birthday-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+   }
+  ],
+  "cross_brand": []
+ }
+}

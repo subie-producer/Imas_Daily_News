@@ -298,6 +298,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - coco-store.jp         # 合議で追加: 運営会社デザインココのEC。ライセンス商品を企画販売、学園アイマス品も扱う
   - awa-news.squarespace.com # 合議で追加: 一般配信サービスAWA自身のニュース。催し・配信企画の一次発信
   - glimspanky.com        # 合議で追加: 「クライアイ」制作者本人の公式。相手の出演情報は作品の演者の根拠にならず
   - 7net.omni7.jp         # 合議で追加: 多作品を扱う一般通販。学マス限定グッズの販売元として掲載
@@ -546,6 +547,10 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - u7dJD6O1ca8         # 機械で追加: @imas-official「【#学マス】 お互い見習いたいところは？#初星学園放送部 #」
+    - FTxQ4tIGOaU         # 機械で追加: @KamizuruCosmo「【Big Walk】まだまだ広がる世界を探索＆協力＆謎解き！」
+    - 50MVX2z8TYI         # 機械で追加: @UtagawaLetora「【雑談】レトラと午後GO！【#ヴイアラ / レトラ】」
+    - v9YbR9pwcDk         # 機械で追加: @imas-official「【ミリシタ】ゲーム内楽曲『ダンス・ダンス・ダンス』MV【アイ」
     - rohWFxIsxq0         # 機械で追加: @KamizuruCosmo「【朝活】初見さん大歓迎！高評価数でお昼ご飯の値段が決まる朝の」
     - hDQaE9Y1LX4         # 機械で追加: @imas-official「【シャニマス】『しるしひとつ』杜野 凛世【アイドルマスター】」
     - 0t4sk-jcLPA         # 機械で追加: @imas-official「【シャニマス】『SUNSHOWER』緋田 美琴【アイドルマス」
@@ -750,6 +755,17 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yLVREeuiXXpUBhX     # 合議で追加: 個人が劇場版SideMの鑑賞感想を投稿
+    - sironagazato        # 合議で追加: 個人が博多での応援上映を投稿
+    - kikurageroom        # 合議で追加: 個人がミリシタの衣装をそろえた投稿
+    - kanonp765           # 合議で追加: 個人がヴイアライヴスタッフの麻雀大会出演を応援
+    - eI5E76ymBw97551     # 合議で追加: 個人がシンデレラ公演の曲順を報告
+    - blue_seamoon        # 合議で追加: 個人が劇場版SideMの応援上映参加を投稿
+    - aoki_jun0923        # 合議で追加: 個人が金沢のアイドルの実家を訪問した投稿
+    - YukoP_210820        # 合議で追加: 個人が劇場版SideMをきっかけにした反応を発信
+    - Rin_683_kuramot     # 合議で追加: 個人のファンがコラボ参加の体験を投稿
+    - NEWnyusankin        # 合議で追加: 個人が千奈と広のファン漫画を投稿
+    - K1tune_0112         # 合議で追加: 個人が清夏のファン名刺作品を投稿
     - su42_mike_31hh      # 合議で追加: 個人がMフェス2026でアイドルモチーフのタグを作成
     - sk0810ik            # 合議で追加: 個人によるシンデレラガールズの好きな顔紹介の投稿
     - Is162_U123          # 合議で追加: 個人によるSideMのアキネイター風ファン動画投稿
@@ -1261,6 +1277,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - animega_machida     # 合議で追加: グッズ「くるみたぴぬい」の予約案内を出す販売側
     - BANDAIFN            # 合議で追加: Mフェス2026コラボ商品の予約受付を行う販売側の一次発信
     - kurogoma_cyan       # 合議で追加: ミリシタのコラボイラストを制作した側の一次発信(推定)
     - fice_ltd            # 合議で追加: 学マスサイクルジャージの再受注告知。商品を作る会社の発信と推定
@@ -1502,6 +1519,7 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  asobiticket2.asobistore.jp/receptions/0959c905-0c22-490c-9c49-a3d9a4a11f7f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20372(公式)。告知記載の12/19公演リセールの受付ページ。同じ公演の申込先
   youtube.com/watch?v=5NofAb0jW0k: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2128806538802557135(公式)。告知のショートMVそのもの。ゲーム内楽曲のMVで、告知と同じ曲・企画の視聴ページ
   www.kotobukiya.co.jp/event/detail/1357/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20145(公式)。リンク元が同URLを「ARC-FLAGS」の特設サイトと明記。ページは403で未
   youtube.com/watch?v=A-A3XXqokLw: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2128416589641138177(公式)。デレミリ合同ライブ記念のよしちづラジオ動画で、告知と同じ番組

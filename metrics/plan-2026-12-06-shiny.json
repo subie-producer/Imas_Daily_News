@@ -1,0 +1,476 @@
+{
+ "decisions": {
+  "shiny-sonic-heart-complete-joushou-days": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で試聴公開と12/8 0時の次回予告を記事化済み。新事実なし"
+  },
+  "shiny-still-blue-archive-watch-party-2026": {
+   "action": "article",
+   "angle": "Still blue DAY1・DAY2の同時視聴会が12月26・27日10:30から。キャスト生出演のコメンタリー付きで、アーカイブは28日23:59まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-slang-award-2026-nominations": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で流行語大賞のノミネートと13日までの投票を記事化済み"
+  },
+  "tours-christmas-fes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3号で冬優子の先行登場とキャンペーンを記事化済み。新事実なし"
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "article",
+   "angle": "Still blue物販整理券(グッズ・CD/映像)の抽選受付は12月9日23:59まで。あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "会場限定CD(12/19発売)も同じ記事に入れる"
+  },
+  "shiny-jinrai-tekka-3dmv-x-present-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で記事化済み。締切は13日で3日以内ではない"
+  },
+  "shiny-jimushiny-24th-page-sympathy-for-the-idol-part-2-2026": {
+   "action": "article",
+   "angle": "『事務的光空記録』24th page「Sympathy For The Idol(後編)」が12月5日に公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-paracolle-step-up-2026-12": {
+   "action": "article",
+   "angle": "パラコレセレチケ付き72時間ステップアップガシャは12月7日23:59まで。ステップごとの内容と消費ジュエルを整理する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shiny-parakore-step-up-2026-12 を統合して書く。終了まで3日以内"
+  },
+  "shiny-story-samuzora-pokapoka-sanpotabi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-scenario-samuzora-pokapoka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ寒空ぽかぽか散歩旅。報酬内容を補う素材として統合"
+  },
+  "fuyuko-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファンの生誕祭投稿。culture は general 面の扱い。誕生日施策は12/4号で記事化済み"
+  },
+  "noctchill-questionnaire-2027": {
+   "action": "article",
+   "angle": "ノクチルなんでもランキングのアンケートは本日23:59が回答締切。パンフレット掲載の可能性あり",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-mono-edge-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号でΣ Desireグッズの12月20日までの受注を記事化済み。締切は3日以内ではない"
+  },
+  "shinyson-fuyuko-birthday-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号でシャニソンの冬優子誕生日施策とガシャを記事化済み"
+  },
+  "shiny-scenario-samuzora-pokapoka-2026": {
+   "action": "article",
+   "angle": "シナリオイベント「寒空ぽかぽか散歩旅」が12月8日から31日23:59まで開催。限定ミッションの報酬はコミュ・SSRサポートなど",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shiny-story-samuzora-pokapoka-sanpotabi-2026 を統合"
+  },
+  "shiny-maintenance-2026-12-08": {
+   "action": "article",
+   "angle": "12月8日12:00〜15:00にメンテナンス。10連無料ガシャは前日までに引き、中断中の283ステージは事前に終えておく",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "メンテナンスは roundup に入れず単独にする"
+  },
+  "shiny-still-blue-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で公式リセールの13日までの受付を記事化済み。新事実もトリガーも無い"
+  },
+  "shinyson-fumage-jewel-sale-2026": {
+   "action": "article",
+   "angle": "シャニソンWEB STOREで、Fumage復刻記念の1回限定プリズムジュエル12,000個(10,000円)を12月31日まで販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-parakore-step-up-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-paracolle-step-up-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ72時間ステップアップガシャ。公式の素材を主、こちらを統合"
+  },
+  "shiny-refrac7ions-lonely-date-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で試聴公開と12/8 0時の次回予告を記事化済み"
+  },
+  "shiny-noctchill-multicolor-light-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "noctchill-goods-presale-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じnoctchill公式グッズ受注の最終日。マルチカラーライトは目玉商品として入れる"
+  },
+  "shiny-mattari-hbtk-ikyu-clip-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で記事化済み"
+  },
+  "shiny-buzzword-award-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で記事化済み。投票締切は13日で3日以内ではない"
+  },
+  "shiny-sweets-paradise-goods-online-2026": {
+   "action": "article",
+   "angle": "スイパラのシャニマスコラボグッズ通販は12月9日23:59まで。あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Yahoo!ショッピング内スイパラショップ。商品と価格は11/22号の本文にある"
+  },
+  "noctchill-goods-presale-2027": {
+   "action": "article",
+   "angle": "noctchill公式グッズ事前販売の受注は本日12月6日が最終日。ASOBI STOREで注文できる最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shiny-noctchill-goods-2027 と shiny-noctchill-multicolor-light-2026 を統合"
+  },
+  "shiny-noctchill-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "noctchill-goods-presale-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じnoctchill公式グッズ事前販売の受注最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-still-blue-archive-watch-party-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Still blue DAY1・DAY2の同時視聴会が12月26・27日10:30から。キャスト生出演のコメンタリー付きで、アーカイブは28日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-archive-watch-party-2026",
+    "candidate_ids": [
+     "202612050733-explore-5"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-venue-goods",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue物販整理券(グッズ・CD/映像)の抽選受付は12月9日23:59まで。あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "candidate_ids": [
+     "202612051234-explore-8",
+     "202612051234-explore-9",
+     "sched-2026-12-06-shiny-still-blue-2026-venue-goods-締切前",
+     "sched-2026-12-06-shiny-still-blue-2026-venue-goods-締切前-src1",
+     "sched-2026-12-06-shiny-still-blue-2026-venue-goods-締切前-src2"
+    ]
+   },
+   {
+    "slug": "shiny-jimushiny-24th-page-sympathy-for-the-idol-part-2-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『事務的光空記録』24th page「Sympathy For The Idol(後編)」が12月5日に公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-jimushiny-24th-page-sympathy-for-the-idol-part-2-2026",
+    "candidate_ids": [
+     "202612051833-explore-8"
+    ]
+   },
+   {
+    "slug": "shiny-paracolle-step-up-2026-12",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "パラコレセレチケ付き72時間ステップアップガシャは12月7日23:59まで。ステップごとの内容と消費ジュエルを整理する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-paracolle-step-up-2026-12",
+    "candidate_ids": [
+     "202612052334-explore-6",
+     "202612060223-grok-41"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-questionnaire-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチルなんでもランキングのアンケートは本日23:59が回答締切。パンフレット掲載の可能性あり",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "noctchill-questionnaire-2027",
+    "candidate_ids": [
+     "202612060223-grok-34",
+     "202612060223-grok-114",
+     "sched-2026-12-06-noctchill-questionnaire-2027-締切"
+    ]
+   },
+   {
+    "slug": "shiny-scenario-samuzora-pokapoka-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シナリオイベント「寒空ぽかぽか散歩旅」が12月8日から31日23:59まで開催。限定ミッションの報酬はコミュ・SSRサポートなど",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+    "candidate_ids": [
+     "202612060223-grok-37",
+     "202612060223-explore-4"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-08",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "12月8日12:00〜15:00にメンテナンス。10連無料ガシャは前日までに引き、中断中の283ステージは事前に終えておく",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-maintenance-2026-12-08",
+    "candidate_ids": [
+     "202612060223-grok-38"
+    ]
+   },
+   {
+    "slug": "shiny-shinyson-fumage-jewel-sale-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンWEB STOREで、Fumage復刻記念の1回限定プリズムジュエル12,000個(10,000円)を12月31日まで販売",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shinyson-fumage-jewel-sale-2026",
+    "candidate_ids": [
+     "202612060223-grok-40",
+     "202612060223-grok-113"
+    ]
+   },
+   {
+    "slug": "shiny-sweets-paradise-goods-online-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "スイパラのシャニマスコラボグッズ通販は12月9日23:59まで。あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-sweets-paradise-goods-online-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-shiny-sweets-paradise-goods-online-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-presale-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "noctchill公式グッズ事前販売の受注は本日12月6日が最終日。ASOBI STOREで注文できる最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "noctchill-goods-presale-2027",
+    "candidate_ids": [
+     "sched-2026-12-06-noctchill-goods-presale-2027-締切",
+     "sched-2026-12-06-noctchill-goods-presale-2027-締切-src1",
+     "202612060223-grok-43",
+     "sched-2026-12-06-shiny-noctchill-multicolor-light-2026-締切",
+     "sched-2026-12-06-shiny-noctchill-goods-2027-締切",
+     "sched-2026-12-06-shiny-noctchill-goods-2027-締切-src1",
+     "sched-2026-12-06-shiny-noctchill-goods-2027-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-sonic-heart-complete-joushou-days",
+    "reason": "既報",
+    "note": "12/5号で試聴公開と12/8 0時の次回予告を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-slang-award-2026-nominations",
+    "reason": "既報",
+    "note": "12/5号で流行語大賞のノミネートと13日までの投票を記事化済み"
+   },
+   {
+    "dedup_key": "tours-christmas-fes-2026",
+    "reason": "既報",
+    "note": "12/3号で冬優子の先行登場とキャンペーンを記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "reason": "既報",
+    "note": "12/5号で記事化済み。締切は13日で3日以内ではない"
+   },
+   {
+    "dedup_key": "fuyuko-birthday-2026",
+    "reason": "面違い",
+    "note": "ファンの生誕祭投稿。culture は general 面の扱い。誕生日施策は12/4号で記事化済み"
+   },
+   {
+    "dedup_key": "shiny-style-collection-mono-edge-2026",
+    "reason": "既報",
+    "note": "12/4号でΣ Desireグッズの12月20日までの受注を記事化済み。締切は3日以内ではない"
+   },
+   {
+    "dedup_key": "shinyson-fuyuko-birthday-gasha-2026",
+    "reason": "既報",
+    "note": "12/4号でシャニソンの冬優子誕生日施策とガシャを記事化済み"
+   },
+   {
+    "dedup_key": "shiny-still-blue-tickets",
+    "reason": "既報",
+    "note": "12/5号で公式リセールの13日までの受付を記事化済み。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-lonely-date-preview-2026",
+    "reason": "既報",
+    "note": "12/5号で試聴公開と12/8 0時の次回予告を記事化済み"
+   },
+   {
+    "dedup_key": "shiny-mattari-hbtk-ikyu-clip-2026",
+    "reason": "既報",
+    "note": "12/5号で記事化済み"
+   },
+   {
+    "dedup_key": "shiny-buzzword-award-2026",
+    "reason": "既報",
+    "note": "12/5号で記事化済み。投票締切は13日で3日以内ではない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

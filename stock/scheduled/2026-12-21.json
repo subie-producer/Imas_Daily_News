@@ -737,5 +737,63 @@
   "via": "watch",
   "verify": "confirmed",
   "src_candidate_id": "update-876a5471b3da"
+ },
+ {
+  "id": "sched-2026-12-21-gakuen-matsurinoyu-seibu-goods-2027-締切前",
+  "dedup_key": "gakuen-matsurinoyu-seibu-goods-2027",
+  "brand": "gaku",
+  "subject": "学マス×祭の湯グッズ Chugaionline予約",
+  "kind": "締切前",
+  "note": "締切3日前。Chugaionlineで祭の湯コラボグッズを予約できる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-24",
+  "title": "祭の湯・西武鉄道コラボグッズが2027年3月発売予定",
+  "url": "https://j-hobby.net/mate/1707141.html",
+  "source_type": "二次情報",
+  "facts": [
+   "記事掲載日は2026年12月4日。発売元は中外鉱業株式会社。",
+   "商品は2027年3月中発売予定。",
+   "アクリルフィギュアスタンド祭の湯ver.は全13種、各2,200円（税込）。",
+   "アクリルフィギュアスタンド西武鉄道ver.は全3種、各2,200円（税込）。",
+   "ミニキャラアクリルスタンド ポテくまくんver.は全13種、各1,320円（税込）。",
+   "トレーディング箔押しマット缶バッジ祭の湯ver.は全1種、660円（税込）。",
+   "トレーディングホロ缶バッジ祭の湯ミニキャラver.は全1種、660円（税込）。",
+   "トレーディングクリアカード祭の湯ver.は全1種、550円（税込）。",
+   "ケロリン×学園アイドルマスター ミニケロリン桶キーホルダー祭の湯ver.は全1種、990円（税込）。",
+   "トレーディング銭湯鍵風木札キーホルダー祭の湯ver.は全1種、770円（税込）。",
+   "ICカードステッカー西武鉄道ver.は全3種、715円（税込）。",
+   "御朱印紙は全1種、550円（税込）。",
+   "御朱印帳は全1種、3,300円（税込）。",
+   "扇子は全3種、各3,520円（税込）。",
+   "祭の湯ver.のアクリルフィギュアスタンドとミニキャラアクリルスタンドのラインナップは、花海咲季、月村手毬、藤田ことね、雨夜 燕、有村麻央、葛城リーリヤ、倉本千奈、紫雲清夏、篠澤 広、十王星南、秦谷美鈴、花海佑芽、姫崎莉波。",
+   "西武鉄道ver.のアクリルフィギュアスタンドとICカードステッカーのラインナップは、花海咲季、月村手毬、藤田ことね。",
+   "扇子のラインナップは1年1組、1年2組、3年1組。",
+   "エンゲージメント: 中",
+   "言及アイドル: 花海咲季、月村手毬、藤田ことね、雨夜 燕、有村麻央、葛城リーリヤ、倉本千奈、紫雲清夏、篠澤 広、十王星南、秦谷美鈴、花海佑芽、姫崎莉波"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612052334-explore-12"
+ },
+ {
+  "id": "sched-2026-12-21-gakuen-matsurinoyu-seibu-goods-2027-締切前-src1",
+  "dedup_key": "gakuen-matsurinoyu-seibu-goods-2027",
+  "brand": "gaku",
+  "subject": "学マス×祭の湯グッズ Chugaionline予約",
+  "kind": "締切前",
+  "note": "締切3日前。Chugaionlineで祭の湯コラボグッズを予約できる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-24",
+  "title": "中外鉱業株式会社「学園アイドルマスター × 西武秩父駅前温泉祭の湯」",
+  "url": "https://www.chugai-contents.jp/blog/event/gakuen_idolmaster_matsuri/",
+  "source_type": "当事者",
+  "facts": [
+   "Chugaionlineの予約期間は2026年11月30日10時から12月24日23時59分まで。期間中に予約したすべての人に発送する。一部商品は準備数に達し次第、期間中でも受付を終了する場合がある。価格はすべて税込。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612052334-explore-12",
+  "companion_of": "sched-2026-12-21-gakuen-matsurinoyu-seibu-goods-2027-締切前",
+  "src_dedup_key": "gakuen-matsurinoyu-seibu-goods-2027"
  }
 ]

@@ -1,0 +1,188 @@
+{
+ "decisions": {
+  "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3〜12/5号で内容は既報。終了は12/20でトリガーも無い"
+  },
+  "million-dance-dance-dance-short-mv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ショートMVは12/5号の記事に既出。新事実なし"
+  },
+  "million-platinum-star-treasure-dance-dance-dance-midpoint-2026": {
+   "action": "article",
+   "angle": "ミリシタのイベント「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は明日12月7日20:59に終了する。元気2倍・チケット4倍消費で集められる残り期間を伝える。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内のトリガー"
+  },
+  "million-premium-pickup-sr-gasha-2026-12": {
+   "action": "article",
+   "angle": "「プレミアムピックアップSRガシャ」で伊吹翼・田中琴葉・箱崎星梨花・ロコの限定SRが登場し、新衣装「チャーミング・ラテアート」が付く。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報に無い新しいガシャ。公式X出典"
+  },
+  "million-dance-dance-dance-costume-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で単体記事にしない"
+  },
+  "million-kanazawa-fan-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で単体記事にしない"
+  },
+  "million-kurumi-tapinui-vol4-5-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号で予約開始を記事化済み。一店舗の告知で、締切12/17も3日以内ではない"
+  },
+  "millionradio-700th-broadcast-gift-2026": {
+   "action": "article",
+   "angle": "MillionRADIO放送700回を記念し、12月10日23:59までの入場でミリオンジュエル390個を受け取れる(受取期限は12月16日)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "持ち越し。未報の新情報。出典は二次情報なので校閲で確認"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "article",
+   "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」は12月9日14:59に終了する。限定の海美・瑞希・真を引くなら残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切前。終了3日前のトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタのイベント「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は明日12月7日20:59に終了する。元気2倍・チケット4倍消費で集められる残り期間を伝える。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-platinum-star-treasure-dance-dance-dance-midpoint-2026",
+    "candidate_ids": [
+     "202612060223-grok-27"
+    ]
+   },
+   {
+    "slug": "million-premium-pickup-sr-gasha-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「プレミアムピックアップSRガシャ」で伊吹翼・田中琴葉・箱崎星梨花・ロコの限定SRが登場し、新衣装「チャーミング・ラテアート」が付く。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "million-premium-pickup-sr-gasha-2026-12",
+    "candidate_ids": [
+     "202612060223-grok-28"
+    ]
+   },
+   {
+    "slug": "million-millionradio-700th-broadcast-gift-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "MillionRADIO放送700回を記念し、12月10日23:59までの入場でミリオンジュエル390個を受け取れる(受取期限は12月16日)。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "millionradio-700th-broadcast-gift-2026",
+    "candidate_ids": [
+     "202612041234-explore-7"
+    ]
+   },
+   {
+    "slug": "million-dance-dance-dance-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」は12月9日14:59に終了する。限定の海美・瑞希・真を引くなら残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前",
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前-src1",
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前-src2",
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前-src3",
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前-src4",
+     "sched-2026-12-06-million-dance-dance-dance-gacha-2026-締切前-src5"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-arc-flags-pop-up-corner-nippombashi-entry-2026-12-05",
+    "reason": "既報",
+    "note": "12/3〜12/5号で内容は既報。終了は12/20でトリガーも無い"
+   },
+   {
+    "dedup_key": "million-dance-dance-dance-short-mv-2026",
+    "reason": "既報",
+    "note": "ショートMVは12/5号の記事に既出。新事実なし"
+   },
+   {
+    "dedup_key": "million-dance-dance-dance-costume-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で単体記事にしない"
+   },
+   {
+    "dedup_key": "million-kanazawa-fan-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で単体記事にしない"
+   },
+   {
+    "dedup_key": "million-kurumi-tapinui-vol4-5-2027",
+    "reason": "既報",
+    "note": "12/2号で予約開始を記事化済み。一店舗の告知で、締切12/17も3日以内ではない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "shiny-sweets-paradise-goods-online-2026": {
+  "title": "スイパラのシャニマスコラボグッズ通販は12月9日23:59まで。あと3日",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 通販ページでは商品と価格を確認できましたが、12月9日23:59の販売締切は確認できませんでした。締切を記したページは二次情報で、公式・準公式または報道の出典を確保できていません。",
+  "candidate_ids": [
+   "sched-2026-12-06-shiny-sweets-paradise-goods-online-2026-締切前"
+  ]
+ },
+ "gaku-sena-birthday-stream-2026": {
+  "title": "十王星南の生誕記念配信が、あす12月7日0時に十王星南チャンネルで公開される",
+  "stage": "執筆で見送り",
+  "why": "SOURCE_MISMATCH 公式アカウントの投稿を転載した素材では公開予定が2026年12月7日0:00ですが、公式のアイドルマスターチャンネルの配信ページでは「2026年12月6日 11:58 PM」と表示され、公開時刻が一致しません。記事の軸となる公開日時を確定で",
+  "candidate_ids": [
+   "202612051833-explore-12"
+  ]
+ },
+ "million-millionradio-700th-broadcast-gift-2026": {
+  "title": "MillionRADIO放送700回を記念し、12月10日23:59までの入場でミリオンジュエル390個を受け取れる(受取期限は12月16日)。",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE ミリシタ内のプレゼント施策は公式告知が必要ですが、素材の二次情報ページしか確認できず、公式・準公式・報道の出典に到達できませんでした。",
+  "candidate_ids": [
+   "202612041234-explore-7"
+  ]
+ },
+ "dsva-valiv-situation-voice-ka-i-2026-11": {
+  "title": "vα-livシチュエーションボイス第十七弾、あらすじ公開",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 2026年11月25日公開の公式ニュースと2026年11月26日号で、あらすじと配役は既報です。12月5日の公式投稿は同じあらすじの再掲で、新しい事実として報じる内容がありません。販売情報と締切も既報で、締切は発行後7日です。",
+  "candidate_ids": [
+   "202612060223-grok-74",
+   "202612060223-grok-140"
+  ]
+ },
+ "joint-imas-cardfolio-clash-match-premium-pack-2026": {
+  "title": "CLASH M@TCH!!カードフォリオ、受注は12月6日まで",
+  "stage": "校閲ブロック",
+  "why": "P1 P1: 同じ知らせの重複。「CLASH M@TCH!!」公式グッズの事前二次販売(12月6日がASOBI STOREの受注最終日)の記事に、カードフォリオ プレミアムパック(1BOX 6,000円、ASOBI STORE、2027年2月中旬",
+  "candidate_ids": [
+   "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切",
+   "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切-src1",
+   "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切-src2",
+   "202612060223-grok-89",
+   "202612060223-grok-106",
+   "sched-2026-12-06-cardfolio-clash-match-mika-kotoha-締切",
+   "sched-2026-12-06-cardfolio-clash-match-mika-kotoha-締切-src1"
+  ]
+ }
+}

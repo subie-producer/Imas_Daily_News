@@ -1,0 +1,278 @@
+{
+ "decisions": {
+  "cg-15th-party-watchalong-2026": {
+   "action": "article",
+   "angle": "DAY2同時視聴上映会が本日17時に開始、DAY2の配信URLとコメント付きアーカイブURLが公開済みで、アーカイブは12月7日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "URL公開(party-2026)とDAY1コメント付きアーカイブ公開を統合"
+  },
+  "cinderella-15th-anniversary-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-watchalong-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ同時視聴上映会。DAY2の配信URL・アーカイブURLが新事実"
+  },
+  "cinderella-marine-symphony-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5の記事にスペシャルステージの日程・出演・販売期間が全て掲載済み。当日のトリガーなし"
+  },
+  "cinderella-15th-anniversary-hourglass-cd-2026": {
+   "action": "article",
+   "angle": "HOURGLASS関連の出典ページに、12月3日付でSpecialページとCampaignページが新たに公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更は特設ページ追加。詳細が薄いため、執筆と校閲が出典で確認できる範囲で書く"
+  },
+  "cg-athome-apple-of-my-ai-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受付期間・日程・出演は既報(12/1の二次先行12月13日締切の記事あり)。締切は7日先でトリガーなし"
+  },
+  "cg-15th-party-day1-comment-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-watchalong-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY1のコメント付きアーカイブ公開は同じ上映会の施策"
+  },
+  "cg-15th-party-day1-chill-party-dj-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "CHILL-PartyのDJは10/15に紹介済み。アーカイブ期限も既報"
+  },
+  "cg-15th-party-day1-snow-love-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Snow＊Loveと歌唱者は11/29のDAY1の24曲の記事に掲載済み"
+  },
+  "cg-15th-party-day1-love-party-dj-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "DAY1の披露内容・出演は既報、アーカイブ期限も既報"
+  },
+  "cg-15th-party-day1-cross-over-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "DAY1の演奏曲は11/29のセットリスト記事に掲載済み。新事実なし"
+  },
+  "cg-new-civilian-clothes-visual-09-2026": {
+   "action": "article",
+   "angle": "新私服ビジュアルの全身姿、第9弾・第10弾が公式ポータルで公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第10弾を統合。同じ連続公開の施策"
+  },
+  "cg-new-civilian-clothes-visual-10-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-new-civilian-clothes-visual-09-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新私服ビジュアル公開企画の第10弾"
+  },
+  "cg-15th-party-day2-fan-setlist-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿。DAY2の曲順は11/29に公開済み"
+  },
+  "cg-yokohama-collab-fan-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の参加報告で、新しい事実が無い"
+  },
+  "cg-sweet-melty-whip-general-sales-2026": {
+   "action": "article",
+   "angle": "Sweet Melty Whip商品のホビーショップ・MEDICOS ONLINE SHOPでの受注は12月9日まであと3日(特典なし)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切前。受注期間と特典なしは既報の再提示"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-15th-party-watchalong-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "DAY2同時視聴上映会が本日17時に開始、DAY2の配信URLとコメント付きアーカイブURLが公開済みで、アーカイブは12月7日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-15th-party-watchalong-2026",
+    "candidate_ids": [
+     "202612050733-explore-12",
+     "202612052334-explore-2",
+     "202612060223-grok-16",
+     "202612060223-grok-102",
+     "202612060223-grok-104",
+     "202612060223-grok-105",
+     "202612060223-grok-108",
+     "202612060223-grok-109",
+     "202612060223-grok-145",
+     "sched-2026-12-06-cg-15th-party-watchalong-2026-開始",
+     "202612051234-watch-0",
+     "sched-2026-12-06-cinderella-15th-anniversary-party-2026-開始",
+     "sched-2026-12-06-cinderella-15th-anniversary-party-2026-開始-src1",
+     "202612060223-grok-15"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-15th-anniversary-hourglass-cd-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "HOURGLASS関連の出典ページに、12月3日付でSpecialページとCampaignページが新たに公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cinderella-15th-anniversary-hourglass-cd-2026",
+    "candidate_ids": [
+     "update-db1651a86fdd"
+    ]
+   },
+   {
+    "slug": "cg-new-civilian-clothes-visual-09-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新私服ビジュアルの全身姿、第9弾・第10弾が公式ポータルで公開された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-new-civilian-clothes-visual-09-2026",
+    "candidate_ids": [
+     "202612060223-grok-23",
+     "202612060223-grok-24"
+    ]
+   },
+   {
+    "slug": "cg-sweet-melty-whip-general-sales-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Sweet Melty Whip商品のホビーショップ・MEDICOS ONLINE SHOPでの受注は12月9日まであと3日(特典なし)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-sweet-melty-whip-general-sales-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-cg-sweet-melty-whip-general-sales-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-marine-symphony-2027",
+    "reason": "既報",
+    "note": "12/5の記事にスペシャルステージの日程・出演・販売期間が全て掲載済み。当日のトリガーなし"
+   },
+   {
+    "dedup_key": "cg-athome-apple-of-my-ai-2027",
+    "reason": "既報",
+    "note": "受付期間・日程・出演は既報(12/1の二次先行12月13日締切の記事あり)。締切は7日先でトリガーなし"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-chill-party-dj-2026",
+    "reason": "既報",
+    "note": "CHILL-PartyのDJは10/15に紹介済み。アーカイブ期限も既報"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-snow-love-2026",
+    "reason": "既報",
+    "note": "Snow＊Loveと歌唱者は11/29のDAY1の24曲の記事に掲載済み"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-love-party-dj-2026",
+    "reason": "既報",
+    "note": "DAY1の披露内容・出演は既報、アーカイブ期限も既報"
+   },
+   {
+    "dedup_key": "cg-15th-party-day1-cross-over-2026",
+    "reason": "既報",
+    "note": "DAY1の演奏曲は11/29のセットリスト記事に掲載済み。新事実なし"
+   },
+   {
+    "dedup_key": "cg-15th-party-day2-fan-setlist-report-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿。DAY2の曲順は11/29に公開済み"
+   },
+   {
+    "dedup_key": "cg-yokohama-collab-fan-visit-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人の参加報告で、新しい事実が無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

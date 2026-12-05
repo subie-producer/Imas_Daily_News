@@ -883,5 +883,56 @@
   "src_candidate_id": "202612010220-grok-78",
   "companion_of": "sched-2026-12-28-shiny-fumage-jewel-sale-2026-締切前",
   "src_dedup_key": "shiny-thunderous-exodus-jewel-sale-2026"
+ },
+ {
+  "id": "sched-2026-12-28-shinyson-fumage-jewel-sale-2026-締切前",
+  "dedup_key": "shinyson-fumage-jewel-sale-2026",
+  "brand": "shiny",
+  "subject": "シャニソン Fumage復刻記念ジュエル販売 締切3日前",
+  "kind": "締切前",
+  "note": "12月31日11:59:59までの1回限定ジュエル12,000個を購入できる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-31",
+  "title": "シャニソンWEB STORE Fumage復刻記念ジュエル販売",
+  "url": "https://webstore.asobistore.jp/shinycolors-song-for-prism",
+  "source_type": "公式",
+  "facts": [
+   "Fumage復刻記念 1回限定！プリズムジュエル12,000個を販売。",
+   "価格: 10,000円",
+   "購入可能回数: 1回",
+   "商品内容: 有償ジュエル12,000個、おまけの虹の結晶50個",
+   "2026年12月31日11:59:59(UTC+09:00)まで購入可能",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-31",
+  "link_from": "https://x.com/imassc_prism/status/2129048126963228719",
+  "src_candidate_id": "202612060223-grok-40"
+ },
+ {
+  "id": "sched-2026-12-28-shinyson-fumage-jewel-sale-2026-締切前-src1",
+  "dedup_key": "shinyson-fumage-jewel-sale-2026",
+  "brand": "shiny",
+  "subject": "シャニソン Fumage復刻記念ジュエル販売 締切3日前",
+  "kind": "締切前",
+  "note": "12月31日11:59:59までの1回限定ジュエル12,000個を購入できる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-31",
+  "title": "シャニソンWEB STORE Fumage復刻記念ジュエル販売",
+  "url": "https://x.com/imassc_prism/status/2129048126963228719",
+  "source_type": "公式",
+  "facts": [
+   "／",
+   "Fumage復刻記念🦋",
+   "1回限定ジュエルセール開催中！",
+   "＼",
+   "ASOBI STOREでは約4⃣0⃣％お得にジュエルを購入できますよ～✨"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612060223-grok-113",
+  "companion_of": "sched-2026-12-28-shinyson-fumage-jewel-sale-2026-締切前",
+  "src_dedup_key": "shinyson-fumage-jewel-sale-2026"
  }
 ]

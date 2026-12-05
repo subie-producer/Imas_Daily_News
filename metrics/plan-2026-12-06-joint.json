@@ -1,0 +1,298 @@
+{
+ "decisions": {
+  "tours-christmas-fes-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月3日号の同キャンペーン記事と同じ内容で、新事実・当日のトリガーなし"
+  },
+  "demirimi-clash-radio-yoshichizu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月4日号で告知済み。配信は終了し、新しい事実なし"
+  },
+  "tours-rhythm-live-festival-2027-preliminaries": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月5日号のランキング更新記事で既報。次回更新は12月11日でトリガーなし"
+  },
+  "clash-match-goods-secondary-2026": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!公式グッズの事前二次販売は本日12月6日が受注最終日で、ASOBI STOREで注文できる最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "deremilli・cg-ml の主題を統合。出典の価格・商品更新は既報の範囲か確認して書く"
+  },
+  "tours-prime-match-fes-2026-round-2": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-prime-match-fes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2マッチング終了の知らせ"
+  },
+  "tours-mio-honda-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "誕生日は12月1日で終了。12月1日・3日号で既報"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11月28日号で既報。締切12月13日は3日以内でなく、新事実なし"
+  },
+  "joint-clash-match-cardfolio-premium-pack-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注中の告知"
+  },
+  "cg-million-clash-match-cardfolio-premium-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注中の告知"
+  },
+  "xr-live-revival-ticket-sales-2026": {
+   "action": "article",
+   "angle": "xR LIVE REVIVALのASOBI TICKET公式リセール受付が本日9時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。一般先着は12月5日で終了済みなので、リセール終了に絞る"
+  },
+  "deremilli-official-goods-presale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "clash-match-goods-secondary-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ事前二次販売の受注最終日"
+  },
+  "imas-cardfolio-clash-match-premium-pack-2026": {
+   "action": "article",
+   "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックのASOBI STORE受注は本日12月6日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注とは別商品の記事。MR公開の既報は新事実に数えない"
+  },
+  "rhythm-live-recording-p-station-nagoya-2026": {
+   "action": "article",
+   "angle": "リズムライブ記録会がきょう15時からPステ名古屋で開かれる(抽選整理券制)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開催。参加費・特典は既報なので簡潔に"
+  },
+  "cardfolio-clash-match-mika-kotoha": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-cardfolio-clash-match-premium-pack-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カードフォリオ受注最終日の記事に統合"
+  },
+  "tours-prime-match-fes-2026": {
+   "action": "article",
+   "angle": "ツアマス第1回プライムマッチフェスの第2マッチングが本日25時59分(翌1時59分)で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "round-2 を統合。参加方法は既報"
+  },
+  "cg-ml-clash-match-advance-goods-sale-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "clash-match-goods-secondary-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ事前二次販売の受注最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-clash-match-goods-secondary-2026",
+    "brand": "joint",
+    "rank": "large",
+    "angle": "CLASH M@TCH!!公式グッズの事前二次販売は本日12月6日が受注最終日で、ASOBI STOREで注文できる最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "clash-match-goods-secondary-2026",
+    "candidate_ids": [
+     "update-63fbb5d93621",
+     "202612060223-grok-88",
+     "202612060223-grok-91",
+     "202612060223-grok-93",
+     "202612060223-grok-94",
+     "202612060223-grok-100",
+     "202612060223-grok-103",
+     "202612060223-grok-107",
+     "202612060223-grok-110",
+     "sched-2026-12-06-clash-match-goods-secondary-2026-締切",
+     "sched-2026-12-06-clash-match-goods-secondary-2026-締切-src1",
+     "sched-2026-12-06-deremilli-official-goods-presale-2026-締切",
+     "sched-2026-12-06-deremilli-official-goods-presale-2026-締切-src1",
+     "sched-2026-12-06-deremilli-official-goods-presale-2026-締切-src2",
+     "sched-2026-12-06-deremilli-official-goods-presale-2026-締切-src3",
+     "sched-2026-12-06-cg-ml-clash-match-advance-goods-sale-2027-締切",
+     "sched-2026-12-06-cg-ml-clash-match-advance-goods-sale-2027-締切-src1",
+     "sched-2026-12-06-cg-ml-clash-match-advance-goods-sale-2027-締切-src2"
+    ]
+   },
+   {
+    "slug": "joint-xr-live-revival-ticket-sales-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "xR LIVE REVIVALのASOBI TICKET公式リセール受付が本日9時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "xr-live-revival-ticket-sales-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-xr-live-revival-ticket-sales-2026-締切",
+     "sched-2026-12-06-xr-live-revival-ticket-sales-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-imas-cardfolio-clash-match-premium-pack-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "カードフォリオ「CLASH M@TCH!!」プレミアムパックのASOBI STORE受注は本日12月6日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "imas-cardfolio-clash-match-premium-pack-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切",
+     "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切-src1",
+     "sched-2026-12-06-imas-cardfolio-clash-match-premium-pack-2026-締切-src2",
+     "202612060223-grok-89",
+     "202612060223-grok-106",
+     "sched-2026-12-06-cardfolio-clash-match-mika-kotoha-締切",
+     "sched-2026-12-06-cardfolio-clash-match-mika-kotoha-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-rhythm-live-recording-p-station-nagoya-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "リズムライブ記録会がきょう15時からPステ名古屋で開かれる(抽選整理券制)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "rhythm-live-recording-p-station-nagoya-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-rhythm-live-recording-p-station-nagoya-2026-開始"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス第1回プライムマッチフェスの第2マッチングが本日25時59分(翌1時59分)で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-prime-match-fes-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-tours-prime-match-fes-2026-終了",
+     "sched-2026-12-06-tours-prime-match-fes-2026-終了-src1",
+     "202612060223-grok-80"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-christmas-fes-campaign-2026",
+    "reason": "既報",
+    "note": "12月3日号の同キャンペーン記事と同じ内容で、新事実・当日のトリガーなし"
+   },
+   {
+    "dedup_key": "demirimi-clash-radio-yoshichizu-2026",
+    "reason": "既報",
+    "note": "12月4日号で告知済み。配信は終了し、新しい事実なし"
+   },
+   {
+    "dedup_key": "tours-rhythm-live-festival-2027-preliminaries",
+    "reason": "既報",
+    "note": "12月5日号のランキング更新記事で既報。次回更新は12月11日でトリガーなし"
+   },
+   {
+    "dedup_key": "tours-mio-honda-birthday-2026",
+    "reason": "既報",
+    "note": "誕生日は12月1日で終了。12月1日・3日号で既報"
+   },
+   {
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "reason": "既報",
+    "note": "11月28日号で既報。締切12月13日は3日以内でなく、新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

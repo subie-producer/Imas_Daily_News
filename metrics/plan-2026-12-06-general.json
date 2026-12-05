@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "kanae-fan-art-feature-2026": {
+   "action": "article",
+   "angle": "pixivisionが氷渡香名江のファンアート特集を掲載し、ファンが描いた作品が紹介された",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "xr-live-revival-resale-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-ticket-sales-2026",
+   "reason": "",
+   "note": "合同面が同じリセール締切を記事にしている"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-kanae-fan-art-feature-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "pixivisionが氷渡香名江のファンアート特集を掲載し、ファンが描いた作品が紹介された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "kanae-fan-art-feature-2026",
+    "candidate_ids": [
+     "202612060223-explore-8"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-ticket-sales-2026",
+    "dedup_key": "xr-live-revival-resale-2026",
+    "note": "合同面が同じリセール締切を記事にしている"
+   }
+  ]
+ }
+}

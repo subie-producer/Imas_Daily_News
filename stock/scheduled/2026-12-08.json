@@ -1057,5 +1057,79 @@
   "via": "grok",
   "verify": "confirmed",
   "src_candidate_id": "202612050226-grok-46"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-maintenance-2026-12-08-締切",
+  "dedup_key": "shiny-maintenance-2026-12-08",
+  "brand": "shiny",
+  "subject": "シャニマス 10連無料ガシャと283ステージの期限(12時メンテ開始)",
+  "kind": "締切",
+  "note": "12時のメンテ前に10連無料ガシャを引き、283ステージを終えられる最終日",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-08",
+  "title": "シャニマスのメンテナンス告知",
+  "url": "https://x.com/imassc_official/status/2129093415015256123",
+  "source_type": "公式",
+  "facts": [
+   "メンテナンス時間: 2026年12月8日12:00～15:00(予定)",
+   "開催中の10連無料ガシャは12月8日のメンテナンス前まで引ける。",
+   "12月8日12:00予定のメンテナンス後は、メンテナンス前に中断した283ステージのデータを再開できなくなるため、事前に終了するよう案内。",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-08",
+  "src_candidate_id": "202612060223-grok-38"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-scenario-samuzora-pokapoka-2026-開始",
+  "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+  "brand": "shiny",
+  "subject": "シャニマス「寒空ぽかぽか散歩旅」開始",
+  "kind": "開始",
+  "note": "イベント開始日。限定ミッションに挑戦してシナリオポイントを集められる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-08",
+  "title": "シナリオイベント「寒空ぽかぽか散歩旅」開催告知",
+  "url": "https://x.com/imassc_official/status/2129093661770010734",
+  "source_type": "公式",
+  "facts": [
+   "283プロの物語を描くシナリオイベント「寒空ぽかぽか散歩旅」を開催予定。",
+   "開催期間: 2026年12月8日～2026年12月31日23:59(予定)",
+   "予告動画を紹介した。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-08",
+  "deadline": "2026-12-31",
+  "src_candidate_id": "202612060223-grok-37"
+ },
+ {
+  "id": "sched-2026-12-08-shiny-scenario-samuzora-pokapoka-2026-開始-src1",
+  "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+  "brand": "shiny",
+  "subject": "シャニマス「寒空ぽかぽか散歩旅」開始",
+  "kind": "開始",
+  "note": "イベント開始日。限定ミッションに挑戦してシナリオポイントを集められる",
+  "reserved_on": "2026-12-06",
+  "occurs_on": "2026-12-08",
+  "title": "シナリオイベント「寒空ぽかぽか散歩旅」開催決定",
+  "url": "https://gameo.jp/imassc/171419",
+  "source_type": "二次情報",
+  "facts": [
+   "開催期間: 2026年12月8日 ～ 2026年12月31日 23:59まで（予定）",
+   "２８３プロのアイドルをプロデュースして、イベント限定ミッションを達成する。",
+   "ミッションで得たシナリオポイントは、イベントショップで報酬と交換できる。",
+   "報酬はイベント限定コミュ、イベント限定SSRサポートアイドル、プチセレクションチケット、ホームユニット用背景、各種トレーニングチケット。",
+   "エンゲージメント: 中"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-08",
+  "deadline": "2026-12-31",
+  "src_candidate_id": "202612060223-explore-4",
+  "companion_of": "sched-2026-12-08-shiny-scenario-samuzora-pokapoka-2026-開始",
+  "src_dedup_key": "shiny-story-samuzora-pokapoka-sanpotabi-2026"
  }
 ]

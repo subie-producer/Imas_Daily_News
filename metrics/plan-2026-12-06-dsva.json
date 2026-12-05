@@ -1,0 +1,283 @@
+{
+ "decisions": {
+  "valiv-activity-survey-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実質は3rdLIVE 2次先行(12/15締切)で既報と同内容、締切も3日以内でない。麻雀は別主題"
+  },
+  "valiv-hires-price-off-2026-winter": {
+   "action": "article",
+   "angle": "moraでvα-livのハイレゾ作品が1,100円から770円になるプライスオフを2027年1月20日まで実施",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cosmo-big-walk-stream-2026-12-04": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信出演(上水流宇宙・レトラ・灯里愛夏)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-afternoon-chat-2026-12-05": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信出演(上水流宇宙・レトラ・灯里愛夏)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "katsumata-shiso-kourinsai-mahjong-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出演は26:00(12/6 2時)で終了済み。スタッフ個人のアイマス外企画"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号に同内容(日程・料金・締切12/15)。新事実なく締切も3日以内でない"
+  },
+  "valiv-situation-voice-ka-i-2026-11": {
+   "action": "article",
+   "angle": "シチュエーションボイス第十七弾「なぜか怪異にばっかりモテるのだがボイス」がBOOTHで12月13日まで販売中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "dsva-letora-birthday-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズの別URL"
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号と同内容。販売締切12/13は3日以内でない"
+  },
+  "valiv-manaka-letora-anone-soredene-short-2026-12-04": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信出演(上水流宇宙・レトラ・灯里愛夏)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "鬼武者配信。踊ってみたショートの事実は既報で除く"
+  },
+  "fans-cheer-katsumata-mahjong-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "ファン投稿のみで、麻雀大会も終了済み"
+  },
+  "letora-birthday-online-live-2026-report": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/11開催済みライブのレポートで当日のトリガーなし。アーカイブ販売は既報"
+  },
+  "letora-birthday-goods-2026": {
+   "action": "article",
+   "angle": "レトラのバースデー記念グッズセット2026(税込11,000円)の受注が本日23時59分で最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "set-2026と別URL分を統合"
+  },
+  "letora-birthday-goods-set-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注締切"
+  },
+  "manaka-members-only-stream-2026-12-06": {
+   "action": "article",
+   "angle": "灯里愛夏のメンバー限定配信が本日18時から始まる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-hires-price-off-2026-winter",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "moraでvα-livのハイレゾ作品が1,100円から770円になるプライスオフを2027年1月20日まで実施",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "valiv-hires-price-off-2026-winter",
+    "candidate_ids": [
+     "202612051833-explore-14"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-situation-voice-ka-i-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "シチュエーションボイス第十七弾「なぜか怪異にばっかりモテるのだがボイス」がBOOTHで12月13日まで販売中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "valiv-situation-voice-ka-i-2026-11",
+    "candidate_ids": [
+     "202612060223-grok-74",
+     "202612060223-grok-140"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-goods-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラのバースデー記念グッズセット2026(税込11,000円)の受注が本日23時59分で最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 55,
+    "dedup_key": "letora-birthday-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-letora-birthday-goods-2026-締切",
+     "202612060223-grok-75",
+     "sched-2026-12-06-letora-birthday-goods-set-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-members-only-stream-2026-12-06",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏のメンバー限定配信が本日18時から始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "manaka-members-only-stream-2026-12-06",
+    "candidate_ids": [
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src1",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src2",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src3",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src4",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src5",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src6",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src7",
+     "sched-2026-12-06-manaka-members-only-stream-2026-12-06-開始-src8"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "vα-livメンバーの配信出演(上水流宇宙・レトラ・灯里愛夏)",
+    "lead_score": 0,
+    "dedup_key": "cosmo-big-walk-stream-2026-12-04",
+    "candidate_ids": [
+     "202612052334-explore-13",
+     "202612052334-explore-14",
+     "202612060223-grok-78",
+     "202612060223-grok-135",
+     "202612060223-grok-138",
+     "202612060223-grok-141",
+     "202612060223-grok-142",
+     "202612060223-grok-143"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "reason": "既報",
+    "note": "実質は3rdLIVE 2次先行(12/15締切)で既報と同内容、締切も3日以内でない。麻雀は別主題"
+   },
+   {
+    "dedup_key": "katsumata-shiso-kourinsai-mahjong-2026",
+    "reason": "その他",
+    "note": "出演は26:00(12/6 2時)で終了済み。スタッフ個人のアイマス外企画"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "12/2号に同内容(日程・料金・締切12/15)。新事実なく締切も3日以内でない"
+   },
+   {
+    "dedup_key": "letora-birthday-online-live-archive-2026",
+    "reason": "既報",
+    "note": "12/2号と同内容。販売締切12/13は3日以内でない"
+   },
+   {
+    "dedup_key": "fans-cheer-katsumata-mahjong-2026",
+    "reason": "出典不足",
+    "note": "ファン投稿のみで、麻雀大会も終了済み"
+   },
+   {
+    "dedup_key": "letora-birthday-online-live-2026-report",
+    "reason": "既報",
+    "note": "11/11開催済みライブのレポートで当日のトリガーなし。アーカイブ販売は既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

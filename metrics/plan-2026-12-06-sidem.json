@@ -1,0 +1,583 @@
+{
+ "decisions": {
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号で価格・商品・受注期間を既報。締切は12/13でトリガーなし"
+  },
+  "sidem-remember-shot-fair-5th-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で第5弾2/27開催を記事化済み"
+  },
+  "sidem-315-episode-idol-one-panel-update-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "source_changeは表示の更新のみ。12/6更新は別主題で扱う"
+  },
+  "sidem-315-mode-vol2-spring-goods-2026": {
+   "action": "article",
+   "angle": "「315 MODE」vol.1・vol.2 SPRINGグッズの受注は本日12月6日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "315mode-vol1-spring-lookbookを統合"
+  },
+  "sidem-mfes-highlighter-collection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号「Mフェス記念ハイライター4色を予約販売」と同じ"
+  },
+  "sidem-mfes-unit-earcuff-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号「SideMイヤーカフ、予約は1月4日まで」と同じ"
+  },
+  "sidem-whats-it-taste-like-cds-2027": {
+   "action": "article",
+   "angle": "「What's it taste like?」3作に、アニメイト創業40周年フェアのWEB応募用シリアルコード特典が加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: フェア・特典の追加"
+  },
+  "sidem-fbfes-movie-goods-2026": {
+   "action": "article",
+   "angle": "劇場版SideM公開記念グッズの受注は本日23時59分まで、ASOBI STOREで最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "sidem-fanfes-wgf-movie-goods-deadline-2026を統合"
+  },
+  "sidem-mfes-winter-wonderland-theme-cd-2026": {
+   "action": "article",
+   "angle": "Mフェステーマ曲CD「Season's Greetings Party！」にアニメイト創業40周年フェアのシリアルコード応募が加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: フェア・特典の追加"
+  },
+  "sidem-producer-meeting-ajewelholic-goods-2027": {
+   "action": "article",
+   "angle": "SideMプロミ2027の公式グッズ事前販売は本日12月6日が受注最終日",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材12件"
+  },
+  "sidem-allday-loving-playlist-2026": {
+   "action": "article",
+   "angle": "Café Parade「ALLDAY LOVING!」がApple Music公式プレイリスト「最新ソング：アニメ」に選出された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fanfes-wgf-movie-goods-deadline-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-movie-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注締切"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "長野公演連動ストーリーで、W「ナイスでクールなガチバトル！」とBeit「誇れるように」の一部が新たに紹介された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報はAltessimoとJupiterの2曲のみ"
+  },
+  "sidem-315-night-outside-recording-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号でお便り募集12/9締切を記事化済み。3日以内の締切だが12/9は3日後でも既報の知らせ、新事実なし"
+  },
+  "sidem-315night-2026-12-04": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/4放送済みで終了した番組紹介"
+  },
+  "sidem-wsi-ticket": {
+   "action": "article",
+   "angle": "Wanna step in幕張公演のアソビストア一般会員先行は本日23時59分が抽選受付の最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。当日締切"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/26号で配信チケット5種を記事化済み。新事実・トリガーなし"
+  },
+  "sidem-movie-fan-response-37": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-movie-fan-response-43": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-movie-fan-response-44": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-movie-fan-response-48": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-movie-fan-response-49": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-315-episode-one-scene-2026-12": {
+   "action": "article",
+   "angle": "315 PASSION CONTENTSの「アイドルたちの1コマ」が12月6日に更新された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/5更新とは別の更新"
+  },
+  "sidem-fbfes-wgf-3rd-week-run-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3・12/4号で3週目上映・週替わり映像・入場者特典を記事化済み。新事実なし"
+  },
+  "sidem-joypolis3-2026": {
+   "action": "article",
+   "angle": "SideM in JOYPOLIS 3は本日12月6日が最終日、後半コラボメニューとバースデーステッカー配布も終了する",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "joypolis-3-2026・joypolis3-second-halfを統合"
+  },
+  "sidem-joypolis-3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-joypolis3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催の最終日"
+  },
+  "sidem-joypolis3-second-half-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-joypolis3-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催の最終日"
+  },
+  "sidem-knick-knacks-vol2-hands-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-knick-knacks-vol-2-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催しの最終日"
+  },
+  "sidem-knick-knacks-vol-2-2026": {
+   "action": "article",
+   "angle": "SideM knick-knacks Vol.2は本日12月6日が最終日、ハンズ15店舗とANICLOSET.オンラインストアで買える最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "knick-knacks-vol2-hands-2026を統合"
+  },
+  "315mode-vol1-spring-lookbook": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-mode-vol2-spring-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-315-mode-vol2-spring-goods-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "「315 MODE」vol.1・vol.2 SPRINGグッズの受注は本日12月6日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-315-mode-vol2-spring-goods-2026",
+    "candidate_ids": [
+     "update-514c8a3bcf03",
+     "202612051833-watch-0",
+     "202612051833-explore-11",
+     "sched-2026-12-06-sidem-315-mode-vol2-spring-goods-2026-終了",
+     "sched-2026-12-06-sidem-315-mode-vol2-spring-goods-2026-終了-src1",
+     "sched-2026-12-06-sidem-315-mode-vol2-spring-goods-2026-締切",
+     "sched-2026-12-06-sidem-315-mode-vol2-spring-goods-2026-締切-src1",
+     "sched-2026-12-06-315mode-vol1-spring-lookbook-締切",
+     "sched-2026-12-06-315mode-vol1-spring-lookbook-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-cds-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like?」3作に、アニメイト創業40周年フェアのWEB応募用シリアルコード特典が加わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-whats-it-taste-like-cds-2027",
+    "candidate_ids": [
+     "update-4cb90c3ae244"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-movie-goods-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "劇場版SideM公開記念グッズの受注は本日23時59分まで、ASOBI STOREで最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-fbfes-movie-goods-2026",
+    "candidate_ids": [
+     "202612052334-watch-0",
+     "sched-2026-12-06-sidem-fbfes-movie-goods-2026-締切",
+     "202612060223-grok-52",
+     "202612060223-grok-123"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-winter-wonderland-theme-cd-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェステーマ曲CD「Season's Greetings Party！」にアニメイト創業40周年フェアのシリアルコード応募が加わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-winter-wonderland-theme-cd-2026",
+    "candidate_ids": [
+     "update-888f9ed38c54"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "brand": "sidem",
+    "rank": "large",
+    "angle": "SideMプロミ2027の公式グッズ事前販売は本日12月6日が受注最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-goods-2027",
+    "candidate_ids": [
+     "202612060223-grok-50",
+     "202612060223-grok-120",
+     "202612060223-grok-121",
+     "202612060223-grok-122",
+     "202612060223-grok-124",
+     "202612060223-grok-125",
+     "202612060223-grok-126",
+     "202612060223-grok-128",
+     "202612060223-grok-129",
+     "202612060223-grok-130",
+     "sched-2026-12-06-sidem-producer-meeting-ajewelholic-goods-2027-締切",
+     "sched-2026-12-06-sidem-producer-meeting-ajewelholic-goods-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-allday-loving-playlist-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Café Parade「ALLDAY LOVING!」がApple Music公式プレイリスト「最新ソング：アニメ」に選出された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-allday-loving-playlist-2026",
+    "candidate_ids": [
+     "202612060223-grok-51"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリーで、W「ナイスでクールなガチバトル！」とBeit「誇れるように」の一部が新たに紹介された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612060223-grok-53",
+     "202612060223-grok-54",
+     "202612060223-grok-55",
+     "202612060223-grok-56"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-ticket",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Wanna step in幕張公演のアソビストア一般会員先行は本日23時59分が抽選受付の最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "sidem-wsi-ticket",
+    "candidate_ids": [
+     "202612060223-grok-59",
+     "sched-2026-12-06-sidem-wsi-ticket-締切",
+     "sched-2026-12-06-sidem-wsi-ticket-締切-src1",
+     "sched-2026-12-06-sidem-wsi-ticket-締切-src2",
+     "sched-2026-12-06-sidem-wsi-ticket-締切-src3"
+    ]
+   },
+   {
+    "slug": "sidem-315-episode-one-scene-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315 PASSION CONTENTSの「アイドルたちの1コマ」が12月6日に更新された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-315-episode-one-scene-2026-12",
+    "candidate_ids": [
+     "202612060223-grok-119",
+     "202612060223-grok-127"
+    ]
+   },
+   {
+    "slug": "sidem-joypolis3-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM in JOYPOLIS 3は本日12月6日が最終日、後半コラボメニューとバースデーステッカー配布も終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 35,
+    "dedup_key": "sidem-joypolis3-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-sidem-joypolis3-2026-終了",
+     "sched-2026-12-06-sidem-joypolis-3-2026-終了",
+     "sched-2026-12-06-sidem-joypolis-3-2026-終了-src1",
+     "sched-2026-12-06-sidem-joypolis3-second-half-2026-終了"
+    ]
+   },
+   {
+    "slug": "sidem-knick-knacks-vol-2-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM knick-knacks Vol.2は本日12月6日が最終日、ハンズ15店舗とANICLOSET.オンラインストアで買える最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-knick-knacks-vol-2-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-千秋楽",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-千秋楽-src1",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-千秋楽-src2",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-千秋楽-src3",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-終了",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-終了-src1",
+     "sched-2026-12-06-sidem-knick-knacks-vol-2-2026-終了-src2",
+     "sched-2026-12-06-sidem-knick-knacks-vol2-hands-2026-千秋楽"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "reason": "既報",
+    "note": "12/4号で価格・商品・受注期間を既報。締切は12/13でトリガーなし"
+   },
+   {
+    "dedup_key": "sidem-remember-shot-fair-5th-2027",
+    "reason": "既報",
+    "note": "12/5号で第5弾2/27開催を記事化済み"
+   },
+   {
+    "dedup_key": "sidem-315-episode-idol-one-panel-update-2026-10",
+    "reason": "既報",
+    "note": "source_changeは表示の更新のみ。12/6更新は別主題で扱う"
+   },
+   {
+    "dedup_key": "sidem-mfes-highlighter-collection-2026",
+    "reason": "既報",
+    "note": "12/5号「Mフェス記念ハイライター4色を予約販売」と同じ"
+   },
+   {
+    "dedup_key": "sidem-mfes-unit-earcuff-2026",
+    "reason": "既報",
+    "note": "12/5号「SideMイヤーカフ、予約は1月4日まで」と同じ"
+   },
+   {
+    "dedup_key": "sidem-315-night-outside-recording-2026",
+    "reason": "既報",
+    "note": "12/5号でお便り募集12/9締切を記事化済み。3日以内の締切だが12/9は3日後でも既報の知らせ、新事実なし"
+   },
+   {
+    "dedup_key": "sidem-315night-2026-12-04",
+    "reason": "その他",
+    "note": "12/4放送済みで終了した番組紹介"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "reason": "既報",
+    "note": "11/26号で配信チケット5種を記事化済み。新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-movie-fan-response-37",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-movie-fan-response-43",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-movie-fan-response-44",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-movie-fan-response-48",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-movie-fan-response-49",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "reason": "既報",
+    "note": "12/3・12/4号で3週目上映・週替わり映像・入場者特典を記事化済み。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

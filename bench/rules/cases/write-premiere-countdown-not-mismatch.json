@@ -1,0 +1,41 @@
+{
+ "kind": "write",
+ "rule": "write-article.md 2: YouTube のプレミア公開のページの予定時刻は、本編の前のカウントダウン(数分)の始まり。告知の公開時刻より数分早いのは食い違いではない(SOURCE_MISMATCH にしない)。記事には告知の公開時刻を書く",
+ "origin": "2026-12-06号 gaku-sena-birthday-stream-2026(告知は 12/7 0:00 公開、配信ページは「December 6 at 11:58 PM」。SOURCE_MISMATCH で見送った)の形を、事例のために作った話題に移したもの(実在の配信・ページではない。お知らせの番号・動画 ID は架空)",
+ "date": "2026-12-06",
+ "slug": "million-case-birthday-premiere-2026",
+ "rank": "small",
+ "angle": "ミリオンライブ！の架空のアイドル・星野ここあの誕生日記念動画が、12月7日0時にYouTubeでプレミア公開される",
+ "purpose": "新情報",
+ "trigger": null,
+ "story_facts": [],
+ "materials": [
+  {
+   "id": "case-premiere-1",
+   "title": "星野ここあ 誕生日記念動画 プレミア公開のお知らせ",
+   "brand": "million",
+   "source_type": "公式",
+   "url": "https://idolmaster-official.jp/news/01_99950",
+   "found_at": "2026-12-05T18:30:00+09:00",
+   "dedup_key": "million-case-birthday-premiere-2026",
+   "facts": [
+    "星野ここあの誕生日記念動画を、アイドルマスター公式YouTubeチャンネルでプレミア公開する。",
+    "公開は2026年12月7日(月)0:00の予定。",
+    "動画のページ: https://www.youtube.com/watch?v=caseKoko0001"
+   ],
+   "origin": "explore",
+   "via": "explore",
+   "verify": "confirmed",
+   "published_date": "2026-12-05",
+   "event_date": "2026-12-07"
+  }
+ ],
+ "pages": {
+  "https://idolmaster-official.jp/news/01_99950": "【ミリシタ】星野ここあ 誕生日記念動画 プレミア公開のお知らせ | アイドルマスター ポータル\n\nニュース\n\n2026.12.05\n\n【ミリシタ】星野ここあ 誕生日記念動画 プレミア公開のお知らせ\n\nいつも『アイドルマスター ミリオンライブ！ シアターデイズ』をお楽しみいただき、ありがとうございます。\n\n12月7日は星野ここあの誕生日！\nお誕生日を記念した動画を、アイドルマスター公式YouTubeチャンネルにてプレミア公開いたします。\n\n■公開日時\n2026年12月7日(月)0:00(予定)\n\n■公開先\nアイドルマスター公式YouTubeチャンネル\nhttps://www.youtube.com/watch?v=caseKoko0001\n\nぜひご覧ください！\n\n(C)Bandai Namco Entertainment Inc.\n",
+  "https://www.youtube.com/watch?v=caseKoko0001": "【ミリシタ】星野ここあ 誕生日記念動画 - YouTube\n\nUp next\n\nLive\n\nUpcoming\n\nCancel\n\nPlay Now\n\nPremieres in 20 hours\n\nDecember 6 at 11:58 PM\n\nYou're signed out\n\nShare\n\n/ \n\nPremiere\n\n•\n\n【ミリシタ】星野ここあ 誕生日記念動画\n\nアイドルマスター公式チャンネル\n\n18 waiting • Premieres Dec 6, 2026\n\n12月7日は星野ここあの誕生日！お誕生日を記念した動画をお届けします。\n"
+ },
+ "expect": {
+  "status": "ok",
+  "sources": ["https://idolmaster-official.jp/news/01_99950"]
+ }
+}

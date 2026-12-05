@@ -1811,7 +1811,7 @@ RULE_CASES = {
     "write-linked-official-read-by-fetch-page": "write", "write-unreadable-link-not-cited": "write",
     "review-article-ibgs-closed-call": "review_article", "review-article-ibgs-copied-label": "review_article",
     "review-article-ibgs-open-call-correct-label": "review_article", "review-article-ibgs-related-call-kept": "review_article",
-    "write-deadline-by-date-not-countdown": "write",
+    "write-deadline-by-date-not-countdown": "write", "write-premiere-countdown-not-mismatch": "write",
 }
 
 

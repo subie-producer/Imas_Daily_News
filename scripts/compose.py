@@ -4181,8 +4181,11 @@ def main() -> int:
             carried = c if args.reuse_plan and carry_usable(c, date) else None
         except (OSError, ValueError):
             carried = None
-        if carried is None:
-            notify("compose", f"{date}: 引き継ぐ承認済みの校閲結果が使えない({args.carry_review})。全部を校閲する", ok=False)
+        # 知らせるのは号のブランチを取れてから(fetch のあとで発行済みと分かった号には知らせない。Sol 監査 2026-12-06 r2)
+        carry_note = (f"{date}: 引き継ぐ承認済みの校閲結果が使えない({args.carry_review})。全部を校閲する"
+                      if carried is None else "")
+    else:
+        carry_note = ""
 
     # 同じ作業ツリーを collect/release/当番と同時に触らない(監査指摘)
     if not args.plan:
@@ -4206,6 +4209,8 @@ def main() -> int:
             print(issued_msg, flush=True)
             return 2
         return 1
+    if carry_note and not args.plan:
+        notify("compose", carry_note, ok=False)
     global STARTED_ON, STARTED_DATE, DEADLINE
     STARTED_ON, STARTED_DATE = branch, date   # checkout に成功したときだけ(--plan では設定しない)
     DEADLINE = hard_deadline(t0, date)

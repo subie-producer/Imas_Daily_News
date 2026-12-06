@@ -9997,8 +9997,35 @@ def test_compose_refuses_issued_edition(tmp: Path):
         check(stale and code == 2 and not sent and f"edition/{fd}" not in branches + remote_branches,
               f"手元の origin/main が古いとき、発行済みの号のブランチを作った・知らせた: 古い {stale} exit {code} 通知 {sent} "
               f"手元 {branches!r} origin {remote_branches!r}")
+        # 古い origin/main と、読めない引き継ぎの校閲結果の組み合わせでも知らせない(Sol 監査 2026-12-06 r2 must_fix)
+        C("update-ref", "refs/remotes/origin/main", "main")       # 手元の origin/main を、clone した時点(号の前)へ戻して古くする
+        sys.argv = ["compose.py", "--date", fd, "--reuse-plan", "--carry-review", str(tmp / "missing.json")]
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = compose.main()
+        check(not pipelib.issued_on_main(fd) or code == 2, "手元を古くできていない")
+        check(code == 2 and not sent, f"古い origin/main で、発行済みの号に引き継ぐ校閲結果が使えないことを知らせた: exit {code} 通知 {sent}")
+
+        # 未発行の号では、号のブランチを取れたあとに知らせる(遅らせても知らせは失わない)
+        class Noted(Exception):
+            pass
+
+        def note(*a, **k):
+            sent.append(a)
+            if "校閲結果が使えない" in str(a):
+                raise Noted
+        compose.notify = note
+        compose.checkout_edition_branch = lambda *a, **k: True
+        sys.argv = ["compose.py", "--date", "2099-12-08", "--reuse-plan", "--carry-review", str(tmp / "missing.json")]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                compose.main()
+            noted = False
+        except Noted:
+            noted = True
+        check(noted, f"未発行の号で、引き継ぐ校閲結果が使えないことを知らせない: {sent}")
     finally:
         pipelib.ROOT, compose.ROOT, compose.notify, pipelib.notify, compose.job_lock, sys.argv = saved
+        compose.checkout_edition_branch = pipelib.checkout_edition_branch
 
 
 def test_late_added_real_lint(tmp: Path):

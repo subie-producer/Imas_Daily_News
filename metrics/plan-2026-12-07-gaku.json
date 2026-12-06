@@ -1,0 +1,319 @@
+{
+ "decisions": {
+  "gakumas-tsubame-2nd-3rd-single-interview": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月5日号で記事化済み。新事実・当日のトリガー無し"
+  },
+  "gaku-season-solo-collection-yuki-doke-ni-preview-2026": {
+   "action": "article",
+   "angle": "Season Solo Collectionが予約受付中で、公式が「雪解けに」の試聴動画を公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は二次情報の転載。出典の足りるかは執筆・校閲で判断"
+  },
+  "gaku-high-res-price-off-2026": {
+   "action": "article",
+   "angle": "moraで初星学園のハイレゾ作品が30%オフ、期間は2027年1月20日23:59まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-jio-seinan-birthday-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "joo-sena-birthday-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ生誕記念配信"
+  },
+  "gaku-juo-sena-birthday-set-2026": {
+   "action": "article",
+   "angle": "ASOBI STORE限定の十王星南誕生日記念グッズ4点セット(4,900円)の受注が始まった。お届けは2027年3月上旬以降。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注は配信視聴と別の行動のため別記事"
+  },
+  "joo-sena-birthday-stream-2026": {
+   "action": "article",
+   "angle": "十王星南チャンネルの生誕記念配信2026が、きょう12月7日にYouTubeで視聴できる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公開当日のトリガー。生誕祭の公式投稿・アイマスchの祝福投稿も束ねる"
+  },
+  "fan-juo-sena-birthday-art-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。culture は general 面のみ"
+  },
+  "fan-kanmuri-giku-cover-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの歌ってみた。culture は general 面のみ"
+  },
+  "fan-gakumas-song-quiz-result-2026-12-07": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。単体では記事にしない"
+  },
+  "juo-sena-birthday-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "joo-sena-birthday-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アイマスchの誕生日投稿。同じ生誕企画"
+  },
+  "gakumas-live-tour-hyo-final-tsukuriyo-goods": {
+   "action": "article",
+   "angle": "標ファイナル協賛3商品(法被・A3クリアポスター・B2タペストリー)の一般予約が、きょう12月7日で締切。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。販売サイトにより早期終了あり"
+  },
+  "gaku-gearbeat-concerto-program-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-card-set",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約は同じ受注生産の締切。12/22番組は既報で新事実なし"
+  },
+  "gaku-gearbeat-concerto-card-set": {
+   "action": "article",
+   "angle": "Gearbeat Concertoのカードセット(15,600円)は、きょう23:59までの注文が受注生産、以降は数量限定販売になる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "gaku-shinosawa-hiro-birthday-message-2026": {
+   "action": "article",
+   "angle": "篠澤広への誕生日お祝いメッセージと「ひとこと」の募集が、きょう12月7日(予定)で締切。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "gaku-google-play-thanksgiving-2026": {
+   "action": "article",
+   "angle": "Google Play大感謝祭がきょう開幕し、学マスの謎解きレッスン(ダイヤモンド・バレー)を無料で遊べる。事前登録は8:59まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開幕"
+  },
+  "shinozawa-hiro-birthday-message-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-shinosawa-hiro-birthday-message-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ募集の別出典"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Season Solo Collectionが予約受付中で、公式が「雪解けに」の試聴動画を公開した。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "candidate_ids": [
+     "202612061834-explore-10"
+    ]
+   },
+   {
+    "slug": "gaku-high-res-price-off-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "moraで初星学園のハイレゾ作品が30%オフ、期間は2027年1月20日23:59まで。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-high-res-price-off-2026",
+    "candidate_ids": [
+     "202612062334-explore-15"
+    ]
+   },
+   {
+    "slug": "gaku-juo-sena-birthday-set-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ASOBI STORE限定の十王星南誕生日記念グッズ4点セット(4,900円)の受注が始まった。お届けは2027年3月上旬以降。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-juo-sena-birthday-set-2026",
+    "candidate_ids": [
+     "202612070221-grok-42",
+     "202612070221-grok-91"
+    ]
+   },
+   {
+    "slug": "gaku-joo-sena-birthday-stream-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "十王星南チャンネルの生誕記念配信2026が、きょう12月7日にYouTubeで視聴できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "joo-sena-birthday-stream-2026",
+    "candidate_ids": [
+     "202612070221-grok-43",
+     "202612070221-grok-92",
+     "202612070221-grok-93",
+     "202612070221-grok-94",
+     "202612070221-grok-95",
+     "202612070221-grok-96",
+     "202612070221-grok-97",
+     "sched-2026-12-07-joo-sena-birthday-stream-2026-開始",
+     "202612070221-explore-6",
+     "202612070221-grok-62"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "標ファイナル協賛3商品(法被・A3クリアポスター・B2タペストリー)の一般予約が、きょう12月7日で締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gakumas-live-tour-hyo-final-tsukuriyo-goods",
+    "candidate_ids": [
+     "sched-2026-12-07-gakumas-live-tour-hyo-final-tsukuriyo-goods-締切",
+     "sched-2026-12-07-gakumas-live-tour-hyo-final-tsukuriyo-goods-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-card-set",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concertoのカードセット(15,600円)は、きょう23:59までの注文が受注生産、以降は数量限定販売になる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-gearbeat-concerto-card-set",
+    "candidate_ids": [
+     "sched-2026-12-07-gaku-gearbeat-concerto-card-set-締切",
+     "sched-2026-12-07-gaku-gearbeat-concerto-card-set-締切-src1",
+     "sched-2026-12-07-gaku-gearbeat-concerto-program-2026-締切",
+     "sched-2026-12-07-gaku-gearbeat-concerto-program-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-shinosawa-hiro-birthday-message-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "篠澤広への誕生日お祝いメッセージと「ひとこと」の募集が、きょう12月7日(予定)で締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-shinosawa-hiro-birthday-message-2026",
+    "candidate_ids": [
+     "sched-2026-12-07-gaku-shinosawa-hiro-birthday-message-2026-締切",
+     "sched-2026-12-07-shinozawa-hiro-birthday-message-2026-締切",
+     "sched-2026-12-07-shinozawa-hiro-birthday-message-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-google-play-thanksgiving-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Google Play大感謝祭がきょう開幕し、学マスの謎解きレッスン(ダイヤモンド・バレー)を無料で遊べる。事前登録は8:59まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-google-play-thanksgiving-2026",
+    "candidate_ids": [
+     "sched-2026-12-07-gaku-google-play-thanksgiving-2026-開幕"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gakumas-tsubame-2nd-3rd-single-interview",
+    "reason": "既報",
+    "note": "12月5日号で記事化済み。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "fan-juo-sena-birthday-art-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン創作。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-kanmuri-giku-cover-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファンの歌ってみた。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-gakumas-song-quiz-result-2026-12-07",
+    "reason": "個人の話題",
+    "note": "個人の投稿。単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

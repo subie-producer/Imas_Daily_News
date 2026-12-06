@@ -1,0 +1,42 @@
+{
+ "decisions": {
+  "xr-live-revival-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号に品番・価格・収録曲まで掲載済み。会場物販は合同面も記事化。新事実なし、販売12/12は3日以内でない"
+  },
+  "765as-cross-fandom-interest-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件のみで未確認。単体では記事にしない"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-goods-2026",
+    "reason": "既報",
+    "note": "12/5号に品番・価格・収録曲まで掲載済み。会場物販は合同面も記事化。新事実なし、販売12/12は3日以内でない"
+   },
+   {
+    "dedup_key": "765as-cross-fandom-interest-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿1件のみで未確認。単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

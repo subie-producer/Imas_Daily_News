@@ -1,0 +1,391 @@
+{
+ "decisions": {
+  "lisani-tokyo-2027": {
+   "action": "article",
+   "angle": "LISANI！TOKYO 2027の公式ページに終演予定20:30が追記された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終演時刻は既報本文に無い新事実"
+  },
+  "shiny-parakore-step-up-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-paracolle-step-up-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じパラコレステップアップ。新曲試聴は既報(12/8予告)"
+  },
+  "shiny-trendy-words-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5に流行語大賞の記事済み。新事実・当日トリガー無し"
+  },
+  "shiny-jimushiny-24th-page-sympathy-for-the-idol-part-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/6に後編公開の記事済み"
+  },
+  "shiny-orchestra-radiant-chord-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更はログイン画面の文言のみで読者に関わらない"
+  },
+  "shiny-scenario-samuzora-pokapoka-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/6に12月8日開始の記事済み。開始は明日でトリガー無し"
+  },
+  "shiny-paracolle-ticket-step-up-gacha-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-paracolle-step-up-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ"
+  },
+  "shiny-upcoming-idol-teaser-2026-12-08": {
+   "action": "article",
+   "angle": "12月8日15:00から近日登場アイドルのチラ見せが始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同内容の shiny-new-idol-teaser を統合"
+  },
+  "shiny-style-monochrome-edge-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION「モノクロエッジStyle」の公式グッズ全ラインナップと価格",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報無し。グッズ多数(セット5,000円ほか)"
+  },
+  "mattari-hbtk-reading-clip-2026-12-06": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5にアイキュー回公開の記事済み。切り抜き動画のみ"
+  },
+  "fuyuko-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ冬優子誕生日施策(シャニソン)"
+  },
+  "shiny-maintenance-2026-12-08": {
+   "action": "article",
+   "angle": "12月8日12:00〜15:00のメンテ前に、10連無料ガシャと283ステージの中断データに注意",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了・メンテが3日以内"
+  },
+  "shiny-still-blue-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5の記事と同内容。締切は13日で3日超"
+  },
+  "shiny-orchestra-ribbon-keychain-2027": {
+   "action": "article",
+   "angle": "シャニマスオケ2027グッズ事前販売ファイナルに、アクリルチャーム付きリボンキーホルダーが登場(受注12月13日まで)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "リボンキーホルダーは既報本文に無い"
+  },
+  "fuyuko-whisper-voice-stepup-rerun-2026": {
+   "action": "article",
+   "angle": "黛冬優子ささやきボイス付きステップアップガシャが12月8日11:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内"
+  },
+  "shiny-new-idol-teaser-2026-12-08": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-upcoming-idol-teaser-2026-12-08",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じチラ見せ告知"
+  },
+  "shiny-sweets-paradise-goods-online-2026": {
+   "action": "article",
+   "angle": "スイーツパラダイスのシャニマスコラボグッズ通販(Yahoo!ショッピング)は12月9日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了2日前。carried"
+  },
+  "shiny-song-for-prism-fuyuko-birthday-gasha-2026": {
+   "action": "article",
+   "angle": "シャニソン冬優子誕生日記念ガシャは12月10日23:59まで、終了3日前",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。フォトパックの件も含める"
+  },
+  "shiny-still-blue-2026-banpresto-truck": {
+   "action": "article",
+   "angle": "Still blue会場のBANPRESTO TRUCKちびぐるみ整理券の事前抽選は12月10日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。締切まで3日"
+  },
+  "shiny-paracolle-step-up-2026-12": {
+   "action": "article",
+   "angle": "パラコレセレチケ付きステップアップガシャは本日12月7日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-lisani-tokyo-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "LISANI！TOKYO 2027の公式ページに終演予定20:30が追記された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "lisani-tokyo-2027",
+    "candidate_ids": [
+     "update-9646608ba267"
+    ]
+   },
+   {
+    "slug": "shiny-upcoming-idol-teaser-2026-12-08",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "12月8日15:00から近日登場アイドルのチラ見せが始まる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-upcoming-idol-teaser-2026-12-08",
+    "candidate_ids": [
+     "202612070221-explore-4",
+     "202612070221-grok-33"
+    ]
+   },
+   {
+    "slug": "shiny-style-monochrome-edge-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "SHINY Style COLLECTION「モノクロエッジStyle」の公式グッズ全ラインナップと価格",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-style-monochrome-edge-2026",
+    "candidate_ids": [
+     "202612070221-grok-24",
+     "202612070221-grok-89"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-08",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "12月8日12:00〜15:00のメンテ前に、10連無料ガシャと283ステージの中断データに注意",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-maintenance-2026-12-08",
+    "candidate_ids": [
+     "202612070221-grok-28"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-ribbon-keychain-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスオケ2027グッズ事前販売ファイナルに、アクリルチャーム付きリボンキーホルダーが登場(受注12月13日まで)",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-orchestra-ribbon-keychain-2027",
+    "candidate_ids": [
+     "202612070221-grok-31"
+    ]
+   },
+   {
+    "slug": "shiny-fuyuko-whisper-voice-stepup-rerun-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "黛冬優子ささやきボイス付きステップアップガシャが12月8日11:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "fuyuko-whisper-voice-stepup-rerun-2026",
+    "candidate_ids": [
+     "202612070221-grok-32"
+    ]
+   },
+   {
+    "slug": "shiny-sweets-paradise-goods-online-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "スイーツパラダイスのシャニマスコラボグッズ通販(Yahoo!ショッピング)は12月9日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-sweets-paradise-goods-online-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-shiny-sweets-paradise-goods-online-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン冬優子誕生日記念ガシャは12月10日23:59まで、終了3日前",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+    "candidate_ids": [
+     "sched-2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切前",
+     "sched-2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切前-src1",
+     "sched-2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切前-src2",
+     "sched-2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切前-src3",
+     "202612070221-grok-26"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-banpresto-truck",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Still blue会場のBANPRESTO TRUCKちびぐるみ整理券の事前抽選は12月10日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-still-blue-2026-banpresto-truck",
+    "candidate_ids": [
+     "sched-2026-12-07-shiny-still-blue-2026-banpresto-truck-締切前",
+     "sched-2026-12-07-shiny-still-blue-2026-banpresto-truck-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-paracolle-step-up-2026-12",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "パラコレセレチケ付きステップアップガシャは本日12月7日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-paracolle-step-up-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-07-shiny-paracolle-step-up-2026-12-終了",
+     "sched-2026-12-07-shiny-paracolle-step-up-2026-12-終了-src1",
+     "202612061233-explore-0",
+     "202612070221-explore-3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-trendy-words-2026",
+    "reason": "既報",
+    "note": "12/5に流行語大賞の記事済み。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "shiny-jimushiny-24th-page-sympathy-for-the-idol-part-2-2026",
+    "reason": "既報",
+    "note": "12/6に後編公開の記事済み"
+   },
+   {
+    "dedup_key": "shiny-orchestra-radiant-chord-goods-2027",
+    "reason": "既報",
+    "note": "出典の変更はログイン画面の文言のみで読者に関わらない"
+   },
+   {
+    "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+    "reason": "既報",
+    "note": "12/6に12月8日開始の記事済み。開始は明日でトリガー無し"
+   },
+   {
+    "dedup_key": "mattari-hbtk-reading-clip-2026-12-06",
+    "reason": "既報",
+    "note": "12/5にアイキュー回公開の記事済み。切り抜き動画のみ"
+   },
+   {
+    "dedup_key": "shiny-still-blue-tickets",
+    "reason": "既報",
+    "note": "12/5の記事と同内容。締切は13日で3日超"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "decisions": {
+  "sidem-315-mode-vol2-spring-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12月6日に終了済み。12月3・5・6日号で記事化済みで新事実なし"
+  },
+  "sidem-315-episode-idol-one-panel-update-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の更新は日付表示の変化のみ。12月5・6日号で更新を記事化済み"
+  },
+  "sidem-remember-shot-fair-5th-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月5日号で日程・描き下ろし・特典まで記事化済み。新事実なし"
+  },
+  "sidem-producer-meeting-2027-goods-preorder": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12月6日で終了済み。12月5・6日号で記事化済み"
+  },
+  "sidem-mfes-highlighter-collection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月5日号でハイライター4色の予約販売を記事化済み。新事実・当日のトリガーなし"
+  },
+  "sidem-mfes-tufave-unit-earcuff-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月5日号でイヤーカフの予約(1月4日まで)を記事化済み。新事実なし"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェス対象商品欄に、Jupiterの月替わりテーマソング第13弾(2,200円)とF＠NTASTIC BATTLE FESのBlu-ray(26,400円)が掲載された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新。対象商品の追加・入れ替えが読者に関わる変更"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "SideM FANFES WSI長野公演と連動するCafé Paradeのストーリー「おもてなしの心で」が公開され、もふもふえんの「走って、休んで、また走って」も案内された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にCafé Parade・もふもふえんの話は無い。WとBeitは12月6日号で既報なので触れる程度にする"
+  },
+  "sidem-315-episode-one-scene-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月6日号の「アイドルたちの1コマ12月6日更新」と同じ知らせ"
+  },
+  "sidem-allday-loving-playlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月6日号でApple Music選出を記事化済み。出典は未確認でもある"
+  },
+  "sidem-mfes-2026-315-shop": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月1日号で「315!!!SHOPで25日まで」を記事化済み。新事実なし"
+  },
+  "sidem-marunouchi-live-audio-fes-2026": {
+   "action": "article",
+   "angle": "丸の内ピカデリー映画祭で、劇場版SideMの全回応援上映のライブ音響上映が12月23〜31日に行われ、チケットは12月11日22時に発売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "新しい上映企画。出典が未確認なので、執筆と校閲で確かめる"
+  },
+  "sidem-fbfes-wgf-3rd-week-run-2026": {
+   "action": "article",
+   "angle": "劇場版SideMの3週目上映は12月10日までで、締切まで3日。週替わり映像と入場者プレゼント第2弾は在庫のある劇場のみの配布",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内に迫るという当日のトリガーで記事にする。新事実はムビチケデジタルカードの3週目以降の絵柄の追加公開のみ"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのMフェス対象商品欄に、Jupiterの月替わりテーマソング第13弾(2,200円)とF＠NTASTIC BATTLE FESのBlu-ray(26,400円)が掲載された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-b2bc55694c72"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM FANFES WSI長野公演と連動するCafé Paradeのストーリー「おもてなしの心で」が公開され、もふもふえんの「走って、休んで、また走って」も案内された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612070221-grok-34",
+     "202612070221-grok-35",
+     "202612070221-grok-38",
+     "202612070221-grok-39"
+    ]
+   },
+   {
+    "slug": "sidem-marunouchi-live-audio-fes-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "丸の内ピカデリー映画祭で、劇場版SideMの全回応援上映のライブ音響上映が12月23〜31日に行われ、チケットは12月11日22時に発売される",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-marunouchi-live-audio-fes-2026",
+    "candidate_ids": [
+     "202612070221-grok-41"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideMの3週目上映は12月10日までで、締切まで3日。週替わり映像と入場者プレゼント第2弾は在庫のある劇場のみの配布",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-wgf-3rd-week-run-2026",
+    "candidate_ids": [
+     "202612040732-explore-3",
+     "202612050226-grok-154"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-315-mode-vol2-spring-goods-2026",
+    "reason": "既報",
+    "note": "受注は12月6日に終了済み。12月3・5・6日号で記事化済みで新事実なし"
+   },
+   {
+    "dedup_key": "sidem-315-episode-idol-one-panel-update-2026-10",
+    "reason": "既報",
+    "note": "出典の更新は日付表示の変化のみ。12月5・6日号で更新を記事化済み"
+   },
+   {
+    "dedup_key": "sidem-remember-shot-fair-5th-2027",
+    "reason": "既報",
+    "note": "12月5日号で日程・描き下ろし・特典まで記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-producer-meeting-2027-goods-preorder",
+    "reason": "既報",
+    "note": "受注は12月6日で終了済み。12月5・6日号で記事化済み"
+   },
+   {
+    "dedup_key": "sidem-mfes-highlighter-collection-2026",
+    "reason": "既報",
+    "note": "12月5日号でハイライター4色の予約販売を記事化済み。新事実・当日のトリガーなし"
+   },
+   {
+    "dedup_key": "sidem-mfes-tufave-unit-earcuff-2026",
+    "reason": "既報",
+    "note": "12月5日号でイヤーカフの予約(1月4日まで)を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-315-episode-one-scene-2026-12",
+    "reason": "既報",
+    "note": "12月6日号の「アイドルたちの1コマ12月6日更新」と同じ知らせ"
+   },
+   {
+    "dedup_key": "sidem-allday-loving-playlist-2026",
+    "reason": "既報",
+    "note": "12月6日号でApple Music選出を記事化済み。出典は未確認でもある"
+   },
+   {
+    "dedup_key": "sidem-mfes-2026-315-shop",
+    "reason": "既報",
+    "note": "12月1日号で「315!!!SHOPで25日まで」を記事化済み。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

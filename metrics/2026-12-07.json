@@ -1,0 +1,164 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-07T02:23:49+09:00",
+   "edition": "2026-12-07",
+   "started_at": "2026-12-07T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 357,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 3,
+    "explore:sidem": 1,
+    "explore:gakuen": 3,
+    "explore:dsva": 1,
+    "explore:joint-other": 1,
+    "explore:trend": 1,
+    "grok_week_searches": 477,
+    "grok:765as": 1,
+    "grok:cinderella": 27,
+    "grok:million": 6,
+    "grok:shiny": 12,
+    "grok:sidem": 9,
+    "grok:gakuen": 9,
+    "grok:dsva": 26,
+    "grok:joint-other": 5,
+    "grok:trend": 11,
+    "grok_searches:million": 6,
+    "grok_searches:gaku": 6,
+    "grok_searches:shiny": 6,
+    "grok_searches:general": 9,
+    "grok_searches:765": 5,
+    "grok_searches:sidem": 9,
+    "grok_searches:dsva": 7,
+    "grok_searches:cg": 10,
+    "grok_searches:joint": 9
+   },
+   "normalized": 118,
+   "added": 101,
+   "verify": {
+    "confirmed": 88,
+    "unconfirmed": 29,
+    "failed": 1
+   },
+   "duration_s": 1408
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-07T02:26:38+09:00",
+   "edition": "2026-12-07",
+   "started_at": "2026-12-07T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1278,
+   "elapsed_s": 176
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-07T03:44:10+09:00",
+   "edition": "2026-12-07",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 37,
+   "written": 29,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 98,
+    "covered": 98,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "cg-15th-anniversary-party-2026",
+    "gaku-high-res-price-off-2026"
+   ],
+   "stages_min": {
+    "選定": 1.6369202772776286,
+    "執筆": 13.637062589327494,
+    "出典の判定": 1.3783610781033835,
+    "組版": 1.0319692611694335,
+    "校閲": 0.6266082127888998,
+    "校閲1波": 0.6266082127888998
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "shiny-sweets-paradise-goods-online-2026",
+    "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "dsva-letora-julia-ryuseigun-short-2026",
+    "million-millionradio-700th-broadcast-gift-2026",
+    "shiny-orchestra-ribbon-keychain-2027",
+    "sidem-marunouchi-live-audio-fes-2026"
+   ],
+   "duration_s": 2629
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "decisions": {
+  "xr-live-revival-2026-general-sale": {
+   "action": "article",
+   "angle": "12月12・13日のxR LIVE REVIVAL会場物販の時間・購入制限・会場オリジナルCDとノベル先行販売を伝える",
+   "claimed_slug": "",
+   "lead_score": 30,
+   "merge_into": "",
+   "note": "",
+   "purpose": "新情報",
+   "rank": "small",
+   "reason": ""
+  },
+  "tours-christmas-fes-campaign-2026": {
+   "action": "article",
+   "angle": "クリスマスFES 2026キャンペーンの景品交換期間(1月12日まで)と冬優子カード全12種のブラインド仕様",
+   "claimed_slug": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "note": "12月3日の既報に無い交換期間・カード種類が新事実。tours-christmas-fes-2026の素材も統合",
+   "purpose": "新情報",
+   "rank": "small",
+   "reason": ""
+  },
+  "clash-match-2027-goods-presale": {
+   "action": "drop",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "note": "12月6日で受注終了。12月3〜6日に既報、新事実も当日トリガーも無い",
+   "purpose": "",
+   "rank": "",
+   "reason": "既報"
+  },
+  "union-arena-producer-card-fes-2027": {
+   "action": "article",
+   "angle": "ユニオンアリーナ3on3大会(2027年1月10日・幕張メッセ)の応募が12月20日まで、CG・SC・学マスのデッキで挑む",
+   "claimed_slug": "",
+   "lead_score": 25,
+   "merge_into": "",
+   "note": "応募期間・当選発表12月25日あり",
+   "purpose": "新情報",
+   "rank": "medium",
+   "reason": ""
+  },
+  "starlight-dining-chinese-maid-plush-2027": {
+   "action": "drop",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "note": "変更後の行はログイン・メニュー等のページ共通部分のみ。読者に関わる変更は確認できない。受注は11月9日に終了済み",
+   "purpose": "",
+   "rank": "",
+   "reason": "その他"
+  },
+  "pstation-nakano-tours-meetup-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "note": "Pステ名古屋の記録会は12月6日に終了し、12月6日号で記事化済み",
+   "purpose": "",
+   "rank": "",
+   "reason": "既報"
+  },
+  "tours-prime-match-fes-2026": {
+   "action": "article",
+   "angle": "プライムマッチフェスの第3マッチングが本日12月7日7時に始まり、12月13日25時59分まで",
+   "claimed_slug": "",
+   "lead_score": 20,
+   "merge_into": "",
+   "note": "素材の第2マッチングは終了済み。本日開始の第3回は11月17日・11月28日の既報の日程が根拠",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "reason": ""
+  },
+  "tours-christmas-fes-2026": {
+   "action": "merge",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "tours-christmas-fes-campaign-2026",
+   "note": "同じキャンペーンの着こなし紹介",
+   "purpose": "",
+   "rank": "",
+   "reason": ""
+  },
+  "joint-clash-match-cardfolio-premium-pack-2027": {
+   "action": "drop",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "note": "「明日まで」の受注は12月6日に終了済み。12月2日号で既報のカードフォリオ施策",
+   "purpose": "",
+   "rank": "",
+   "reason": "その他"
+  },
+  "cg-million-clash-match-cardfolio-premium-2027": {
+   "action": "drop",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "note": "同上。受注は12月6日に終了済みで、joint側の同内容の投稿とも重複",
+   "purpose": "",
+   "rank": "",
+   "reason": "重複"
+  },
+  "bandainamco-am-co-jp-32": {
+   "action": "article",
+   "angle": "ツアマスRHYTHM LIVE FESTIVAL 2027の予選・エントリー締切(12月10日25:59)まで3日、最終予選ランキングは12月11日12時ごろ公開",
+   "claimed_slug": "",
+   "lead_score": 60,
+   "merge_into": "",
+   "note": "続報予約(締切前)。予選ランキング更新の素材もここに統合",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "reason": ""
+  },
+  "tours-festival-2027-preliminary-ranking-2026": {
+   "action": "merge",
+   "angle": "",
+   "claimed_slug": "",
+   "lead_score": 0,
+   "merge_into": "bandainamco-am-co-jp-32",
+   "note": "同じ大会の予選終了まで3日の予約。予選ランキング確認と12月11日の最終公開を同記事に入れる",
+   "purpose": "",
+   "rank": "",
+   "reason": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-xr-live-revival-2026-general-sale",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "12月12・13日のxR LIVE REVIVAL会場物販の時間・購入制限・会場オリジナルCDとノベル先行販売を伝える",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "xr-live-revival-2026-general-sale",
+    "candidate_ids": [
+     "202612060732-explore-0"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-fes-campaign-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "クリスマスFES 2026キャンペーンの景品交換期間(1月12日まで)と冬優子カード全12種のブラインド仕様",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-christmas-fes-campaign-2026",
+    "candidate_ids": [
+     "202612060732-explore-7",
+     "202612070221-grok-110"
+    ]
+   },
+   {
+    "slug": "joint-union-arena-producer-card-fes-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "ユニオンアリーナ3on3大会(2027年1月10日・幕張メッセ)の応募が12月20日まで、CG・SC・学マスのデッキで挑む",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "union-arena-producer-card-fes-2027",
+    "candidate_ids": [
+     "202612061834-explore-14"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "プライムマッチフェスの第3マッチングが本日12月7日7時に始まり、12月13日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-prime-match-fes-2026",
+    "candidate_ids": [
+     "202612070221-grok-60"
+    ]
+   },
+   {
+    "slug": "joint-bandainamco-am-co-jp-32",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "ツアマスRHYTHM LIVE FESTIVAL 2027の予選・エントリー締切(12月10日25:59)まで3日、最終予選ランキングは12月11日12時ごろ公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "bandainamco-am-co-jp-32",
+    "candidate_ids": [
+     "sched-2026-12-07-bandainamco-am-co-jp-32-締切前",
+     "sched-2026-12-07-tours-festival-2027-preliminary-ranking-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "clash-match-2027-goods-presale",
+    "reason": "既報",
+    "note": "12月6日で受注終了。12月3〜6日に既報、新事実も当日トリガーも無い"
+   },
+   {
+    "dedup_key": "starlight-dining-chinese-maid-plush-2027",
+    "reason": "その他",
+    "note": "変更後の行はログイン・メニュー等のページ共通部分のみ。読者に関わる変更は確認できない。受注は11月9日に終了済み"
+   },
+   {
+    "dedup_key": "pstation-nakano-tours-meetup-2026-12",
+    "reason": "既報",
+    "note": "Pステ名古屋の記録会は12月6日に終了し、12月6日号で記事化済み"
+   },
+   {
+    "dedup_key": "joint-clash-match-cardfolio-premium-pack-2027",
+    "reason": "その他",
+    "note": "「明日まで」の受注は12月6日に終了済み。12月2日号で既報のカードフォリオ施策"
+   },
+   {
+    "dedup_key": "cg-million-clash-match-cardfolio-premium-2027",
+    "reason": "重複",
+    "note": "同上。受注は12月6日に終了済みで、joint側の同内容の投稿とも重複"
+   }
+  ],
+  "cross_brand": []
+ }
+}

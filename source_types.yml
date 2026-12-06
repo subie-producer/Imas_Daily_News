@@ -147,6 +147,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - applion.jp            # 合議で追加: 編集部名のみ。ゲーム速報は公式発表を言い換えた定型記事
   - collabo-db.com        # 合議で追加: 他社のニュースリリースを引用して伝えるコラボ情報DB
   - gameshipmedia.com     # 合議で追加: 公式発表の内容を言い換えた速報。独自取材の形跡なし
   - times.abema.tv        # 合議で追加: 公式発表を言い換えて掲載。取材の形跡なし。ABEMAのニュース媒体
@@ -269,6 +270,7 @@ performer_domains:
 # --- ファン: ファン・サークル活動等の**当事者発信** ---
 # 自分の営みを自分で発信しているもの。他所の発表を写しているものは 二次情報 へ。
 fan_domains:
+  - liliuu.livedoor.blog  # 合議で追加: 社名・運営者情報なし。個人ブログでツイートを転載したまとめ記事
   - semuinu.doorblog.jp   # 合議で追加: 記事末尾「by kiokoi」、会社概要なし。個人ブログのまとめ投稿
   - colapoke.paseriinu.com # 合議で追加: 運営者情報に個人運営と明記。公式告知の整理も個人ならファン
   - page.yokohama         # 合議で追加: 運営者情報で個人運営と明記。イベント告知を言い換えて掲載
@@ -553,6 +555,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - FA1oOg8wpXw         # 機械で追加: @TomoriManaka「【メン限】ほどよいざつだん。」
     - u7dJD6O1ca8         # 機械で追加: @imas-official「【#学マス】 お互い見習いたいところは？#初星学園放送部 #」
     - FTxQ4tIGOaU         # 機械で追加: @KamizuruCosmo「【Big Walk】まだまだ広がる世界を探索＆協力＆謎解き！」
     - 50MVX2z8TYI         # 機械で追加: @UtagawaLetora「【雑談】レトラと午後GO！【#ヴイアラ / レトラ】」
@@ -761,6 +764,15 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yoshihal18          # 合議で追加: シンデレラ15thPARTYで個人がファンフラスタを贈った投稿
+    - xsimizuimas         # 合議で追加: 個人の『冠菊』ファンカバー動画の投稿
+    - sosaku_aka_nunu     # 合議で追加: 他作品ファンが765ASに関心を寄せる個人の投稿
+    - rarumiria           # 合議で追加: 個人の『仮装狂騒曲』踊ってみた動画の投稿
+    - mikageStation       # 合議で追加: 個人の橘ありすのチャイナ服イラスト投稿
+    - huurai0             # 合議で追加: 関心度・人気投票の結果を伝える個人の投稿(運営主体の記載なし)
+    - cos_38              # 合議で追加: アイマスのコスプレが6人に増えたという個人の投稿
+    - Sayasaya2553        # 合議で追加: 個人の十王星南の誕生日ファンアート投稿
+    - RYiwL3AYZTsz54c     # 合議で追加: 個人の学マス楽曲検定の全問正解投稿。個人に紐づく発信
     - yLVREeuiXXpUBhX     # 合議で追加: 個人が劇場版SideMの鑑賞感想を投稿
     - sironagazato        # 合議で追加: 個人が博多での応援上映を投稿
     - kikurageroom        # 合議で追加: 個人がミリシタの衣装をそろえた投稿
@@ -1525,6 +1537,12 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=tcUu2G0q4Kw: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129501117344084334(公式)。告知された上水流宇宙の「Tell me」踊ってみた動画と同じ
+  youtube.com/watch?v=qAy8gEL_ANs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129508645989974241(公式)。告知された「アナタボシ」3人踊ってみたショートと同じ動画
+  youtube.com/watch?v=_bhRn_ubwIg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2129419243188101132(公式)。同じ朝活配信のアーカイブ。告知の12/6配信と一致
+  shop.asobistore.jp/products/detail/241200-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2129606798462378178(公式)。十王星南誕生日記念セットの商品ページで、告知の受注対象と一致
+  asobiticket2.asobistore.jp/receptions/75a6c581-a595-423d-9028-aecd26a8348e: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20372(公式)。告知の12/20公演受付URLと同じ。Still blue公演のチケット受付
+  youtube.com/watch?v=lsECgFJw0x8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129142484668432738(公式)。告知の「流星群」コラボ歌唱動画そのもの。ページ冒頭も同じ曲の歌ってみた
   asobiticket2.asobistore.jp/receptions/0959c905-0c22-490c-9c49-a3d9a4a11f7f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20372(公式)。告知記載の12/19公演リセールの受付ページ。同じ公演の申込先
   youtube.com/watch?v=5NofAb0jW0k: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2128806538802557135(公式)。告知のショートMVそのもの。ゲーム内楽曲のMVで、告知と同じ曲・企画の視聴ページ
   www.kotobukiya.co.jp/event/detail/1357/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20145(公式)。リンク元が同URLを「ARC-FLAGS」の特設サイトと明記。ページは403で未

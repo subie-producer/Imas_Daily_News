@@ -1,0 +1,151 @@
+{
+ "decisions": {
+  "million-premium-pickup-sr-gasha-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/6号「限定SR4人に新衣装」と「限定ガシャ、12月9日終了」で既報。新しい事実も当日のトリガーも無い"
+  },
+  "demirimi-clash-goods-preorder-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典更新だが「変更前」の行が無く変更点を確認できない。受注は12/6で終了済みで、既報の範囲を超える読者に関わる変更が見えない"
+  },
+  "million-platinum-star-treasure-dance-dance-dance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "mlsh-platinum-treasure-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの公式投稿(台詞のみ)。新情報は無く、イベント終了の記事に統合"
+  },
+  "millionradio-700th-broadcast-gift-2026": {
+   "action": "article",
+   "angle": "MillionRADIO放送700回を記念し、12月10日23:59までに劇場に入場した全員へミリオンジュエル390個、受取は12月16日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。既報なし、期限内で読者が取れる行動がある"
+  },
+  "millishita-hop-step-10th-live-2026": {
+   "action": "article",
+   "angle": "ミリシタ9.5周年記念生配信が本日19時から。ニコニコ・YouTube・Xで視聴でき、10thライブの最新情報なども扱う",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。配信は当日。出演者・配信先は既報だが当日のトリガー"
+  },
+  "mlsh-platinum-treasure-dance-2026": {
+   "action": "article",
+   "angle": "「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は本日20:59が最終日。イベントptとエンブレム集めと玲音カードの受け取りも同時刻まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。ショートMV・台詞投稿・イベント紹介の主題を統合"
+  },
+  "million-dance-dance-dance-short-mv-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "mlsh-platinum-treasure-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの終了日の記事に統合。ショートMVは12/5号で既報"
+  },
+  "million-dance-dance-dance-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "mlsh-platinum-treasure-dance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの終了日の記事に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-millionradio-700th-broadcast-gift-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "MillionRADIO放送700回を記念し、12月10日23:59までに劇場に入場した全員へミリオンジュエル390個、受取は12月16日まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "millionradio-700th-broadcast-gift-2026",
+    "candidate_ids": [
+     "202612041234-explore-7"
+    ]
+   },
+   {
+    "slug": "million-millishita-hop-step-10th-live-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリシタ9.5周年記念生配信が本日19時から。ニコニコ・YouTube・Xで視聴でき、10thライブの最新情報なども扱う",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "millishita-hop-step-10th-live-2026",
+    "candidate_ids": [
+     "sched-2026-12-07-millishita-hop-step-10th-live-2026-開始",
+     "sched-2026-12-07-millishita-hop-step-10th-live-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "million-mlsh-platinum-treasure-dance-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「プラチナスタートレジャー～ダンス・ダンス・ダンス～」は本日20:59が最終日。イベントptとエンブレム集めと玲音カードの受け取りも同時刻まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "mlsh-platinum-treasure-dance-2026",
+    "candidate_ids": [
+     "sched-2026-12-07-mlsh-platinum-treasure-dance-2026-終了",
+     "202612070221-grok-22",
+     "sched-2026-12-07-million-dance-dance-dance-short-mv-2026-終了",
+     "sched-2026-12-07-million-dance-dance-dance-short-mv-2026-終了-src1",
+     "sched-2026-12-07-million-dance-dance-dance-short-mv-2026-終了-src2",
+     "sched-2026-12-07-million-dance-dance-dance-event-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-premium-pickup-sr-gasha-2026-12",
+    "reason": "既報",
+    "note": "12/6号「限定SR4人に新衣装」と「限定ガシャ、12月9日終了」で既報。新しい事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "demirimi-clash-goods-preorder-2026",
+    "reason": "既報",
+    "note": "出典更新だが「変更前」の行が無く変更点を確認できない。受注は12/6で終了済みで、既報の範囲を超える読者に関わる変更が見えない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

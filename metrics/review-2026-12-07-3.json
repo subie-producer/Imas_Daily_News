@@ -1,0 +1,502 @@
+{
+ "verdict": "block",
+ "blockers": [
+  {
+   "file": "docs/_posts/2026-12-07-cg-15th-anniversary-party-2026.md",
+   "issue": "見出し(frontmatter の title)が語の途中で切れている(\"ANNIVERS\")。機械的に壊れたテキストで、読者には作品名として読めない。出典の公式表記は \"THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~\" で、F1199 がこの名称を裏付けている。",
+   "quote": "見出し「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERS」",
+   "rule_id": "R16",
+   "repair": "rewrite_claim",
+   "fact_ids": [
+    "F1199",
+    "F1181"
+   ],
+   "expected": "見出しが、出典の公式表記どおりの作品名(\"THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~\")を途切れなく含んでいる。",
+   "scope": "article:2026-12-07-cg-15th-anniversary-party-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-high-res-price-off-2026.md",
+   "issue": "770円の作品一覧が出典と食い違う。出典の770円作品は「Fighting My Way」「初」「Luna say maybe」を含むが、本文は「Fighting」と短く書き、「初」と「Luna say maybe」を欠いている。作品名の途中を切った表記は出典と一致しない。",
+   "quote": "白線、Fighting",
+   "rule_id": "R4",
+   "repair": "rewrite_claim",
+   "fact_ids": [
+    "F105",
+    "F106",
+    "F107"
+   ],
+   "expected": "770円の作品一覧が出典の770円作品(Fighting My Way・初・Luna say maybe を含む)と一致し、作品名が出典どおりの全名で書かれている。",
+   "scope": "article:2026-12-07-gaku-high-res-price-off-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-high-res-price-off-2026.md",
+   "issue": "見出しが作品の名前を略語の「学マス」で書いている。作品は公式の表記で書く基準(ibgs 境界5・検品ゲート)に当たる。リード・本文は「学園アイドルマスター」と公式の表記で書いている。",
+   "quote": "学マス初星学園ハイレゾ、1月20日まで30％オフ",
+   "rule_id": "R17",
+   "repair": "rewrite_claim",
+   "fact_ids": [
+    "F2"
+   ],
+   "expected": "見出しの作品名が公式の表記「学園アイドルマスター」になっている。",
+   "scope": "article:2026-12-07-gaku-high-res-price-off-2026.md"
+  }
+ ],
+ "comments": [
+  {
+   "file": "docs/_posts/2026-12-07-cg-15th-anniversary-party-2026.md",
+   "issue": "分量不足(rank lead、目安1000字)。本文は約350字にとどまる。出典にある購入判断に効く情報を足せる。たとえば「購入後の払戻は対応しない(重複購入も含む)」は 01_20501 にある。一般論での水増しは不要。",
+   "scope": "article:2026-12-07-cg-15th-anniversary-party-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-cg-15th-anniversary-party-2026.md",
+   "issue": "リードの「購入者は23時59分までアーカイブを視聴できる」は、出典の「（予定）」を落としている。本文のアーカイブ期間の段落では「（予定）」が残っているので、リードも揃えるとよい。",
+   "scope": "article:2026-12-07-cg-15th-anniversary-party-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-cg-15th-anniversary-party-2026.md",
+   "issue": "見出しが作品名だけで、今日の話題(本日18時で配信チケットの販売が終わる)が見出しから分からない。ニュースの中核が見出しで伝わる形にできるとよい。",
+   "scope": "article:2026-12-07-cg-15th-anniversary-party-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-high-res-price-off-2026.md",
+   "issue": "再校閲の確認: 出典ページ(mora、当事者)は収集時点と同じ内容で、ページ題名・価格・期間・3,360円と2,139円の作品は本文と一致する。R5(当事者の告知)、R7、R8、R10(既報なし)、R11(キャンペーン継続中)、R12(期間内で有効)はいずれも当たらない。",
+   "scope": "article:2026-12-07-gaku-high-res-price-off-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-high-res-price-off-2026.md",
+   "issue": "キャンペーンは2026年12月4日に始まり、紙面の発行日の3日前から出ている。期間中なので取り上げ自体は問題ないが、本文は「今だけ」の期間の話として読めるよう、期限(2027年1月20日23時59分)を見出しかリードに残すとよい。",
+   "scope": "article:2026-12-07-gaku-high-res-price-off-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-marunouchi-live-audio-fes-2026.md",
+   "issue": "見出し「SideM劇場版、丸の内でライブ音響上映」の「SideM劇場版」は作品の公式表記ではない(出典の告知は『アイドルマスター SideM F＠NTASTIC BATTLE FES Whogoesfirst』で、リードはこれに合わせている)。見出しもリードの表記に揃えると、何の作品かが読者に伝わりやすい。ブロックではない。",
+   "scope": "article:2026-12-07-sidem-marunouchi-live-audio-fes-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-marunouchi-live-audio-fes-2026.md",
+   "issue": "根拠は当事者(映画祭の告知アカウント)の投稿 1 件だけ。R5 の対象かは判断が分かれる。丸の内ピカデリーが開催する映画館の映画祭で、公式・準公式の告知や報道は見つからなかった(検索で確認、公式の告知は未確認)。今回は R5 に当てはまらないとして approve にした。公式の発表が見つかれば出典に足すとよい。",
+   "scope": "article:2026-12-07-sidem-marunouchi-live-audio-fes-2026.md"
+  },
+  {
+   "file": "-",
+   "issue": "candidates/2026-12-07.json にある公式発表のうち、締切が本日の『SideMプロミ2027 イベント公式グッズ事前販売（受注は本日締め切り）』(202612062334-watch-0) が紙面に無い。digest にも載っていない。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "『vα-liv 3rdLIVE＆MEETING アソビストア一般会員2次先行』(公式、12/7 候補に複数件)が紙面に無い。dsva の記事は 12/6 の動画・配信まとめと同時視聴会のみ。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "『ATHOME xR LIVE「Apple of my アイ」アソビストア会員二次先行』(cg、公式)が候補にあるが紙面に無い。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "『ヴイアライヴ シチュエーションボイス第十七弾』(dsva、公式)や『シンデレラガール総選挙2026 上位7人のカバー曲公募』(準公式)も候補にあるが紙面に無い。落とされた理由は私からは見えない。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "面のバランス: 本日の記事は CG 15周年・シャニマス・学マス・ツアマス・ミリシタ・SideM・dsva が混在し、dsva は 12/6 まとめと同時視聴会の 2 本のみ。候補数が多い dsva と cg の一部は紙面に出ていない。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "digest「本日」の締切表示などの主題は記事と対応している。ただし digest の『明日』の3行(京都出張所、JR東海 推し旅、伊吹翼フィギュア)には slug が無く、本日の候補には対応する記事も無い。digest 側で確認が必要かもしれない。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md は slug と file 名が『cosmo ace combat 8 stream report 2026-10-21』だが、記事の内容はレトラ BIRTHDAY ONLINE LIVE 2026 の 12/12 同時視聴会。slug が古い題材のまま残っている可能性がある。",
+   "scope": "paper"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md",
+   "issue": "リード・見出しの「12月12日14時から」は公式の「実施日時 2026年12月12日(土) 14:00～(予定)」の(予定)が落ちている。出典は予定と明記しているので、日時が確定したように読めない書き方にするとよい(F1・F35)。",
+   "scope": "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md",
+   "issue": "記事の中核は12月6日付の公式告知「同時視聴上映会の実施が決定」だが、本文・リードは告知日や『決定した』ことに触れていない。新しい発表だと読者に分かるよう、告知日を入れると新規性が伝わる(出典の掲載日 2026-12-06、F34)。",
+   "scope": "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md",
+   "issue": "見出しの「同時視聴会」は公式の名称「同時視聴上映会」と違う。リードと同じ「同時視聴上映会」に揃えると表記が統一される(F34)。",
+   "scope": "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md",
+   "issue": "分量はsmall目安250字に対して本文は十分。ただし公式にある出演者・ゲストの情報は根拠にあるが本文には無い。ここは書かなくても問題ない(任意)。",
+   "scope": "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-gearbeat-concerto-card-set.md",
+   "issue": "見出し「学マスカードセット、受注生産は12月7日まで」の「学マス」は略称。商品名の正式表記は「学園アイドルマスター ポップアップストア 2026 ギアビート・コンチェルト 公式トレーディングコレクションカードセット」で、公式ポータルの【学マス】タグとして略称が使われてもいる。ブロックはしないが、見出しを「学園アイドルマスター」に揃えるか、この略称のままにするかを判断してよい。",
+   "scope": "article:2026-12-07-gaku-gearbeat-concerto-card-set.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-gearbeat-concerto-card-set.md",
+   "issue": "本文1段落目の「期限までの注文分は受注生産で」の「期限」は、本文だけを読むと日時が分からない。リードに「12月7日23時59分まで」があるので問題はないが、本文にも日時を書くと単独で読めて分かりやすい。",
+   "scope": "article:2026-12-07-gaku-gearbeat-concerto-card-set.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md",
+   "issue": "タイトル「シャニマス新曲にコール期待、学マス踊ってみたも」は「も」で文が途切れており不自然な日本語。例: 「…学マス『仮装狂騒曲』の踊ってみたも話題に」のように結ぶとよい(判定には影響しない)。",
+   "scope": "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md",
+   "issue": "R14の判断メモ: 段落4の「アイマス関心度・楽曲・ライブ披露曲人気投票2026」は、出典(imashistory.com の投票企画)を見るとファンサイトが主催する投票企画。R14の『ファン主催企画』に当たると読めるが、rank: culture の『ファン発の現象』として扱えるため、ブロックせず記録のみにした。編集判断で外すなら、段落4と見出し・リードの該当部分を削る。",
+   "scope": "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md",
+   "issue": "本文が約290字と短い(rank: culture の目安は未定義)。出典の liliuu のまとめにはほかにもコールへの反応が多数あり、出典にある範囲で具体的な反応を1つ足せば厚みが出る。",
+   "scope": "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md",
+   "issue": "出典の確認結果: 4件とも fetch_page.py で開いて照合した。liliuu の原本は収集時点から変わっていたが、違いは最新記事欄(サイドバー)のみで本文は同じ。X の3投稿(rarumiria・cos_38・huurai0)は本文が記事の記述と一致し、sources に無い根拠 url もない。前回の指摘が残るのは huurai0 の出典のみで、現稿には含まれており問題なし。",
+   "scope": "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-tours-christmas-fes-campaign-2026.md",
+   "issue": "見出しの「ツアマス」は略称。ibgs の「作品は公式の表記で書く」に照らすと、リードの『アイドルマスター TOURS』に合わせる余地がある。ただし公式サイトの題名も【ツアマス】を使っているため、ブロックはしない(前回の校閲と同じ判断)。",
+   "scope": "article:2026-12-07-joint-tours-christmas-fes-campaign-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-tours-christmas-fes-campaign-2026.md",
+   "issue": "日時の書き方が混在している。本文は「7時から」「25時59分まで」、公式表記は「07:00～」「25:59」。表記ゆれとして揃えるとよい。",
+   "scope": "article:2026-12-07-joint-tours-christmas-fes-campaign-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-xr-live-revival-2026-general-sale.md",
+   "issue": "出典の原本(idolmaster-official.jp/news/01_20523)は収集後に内容が変わっているが、この記事の会場物販の記述(日時・会場・購入制限・決済・販売商品)は、いまの版と一致している。ブロックしない。",
+   "scope": "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-xr-live-revival-2026-general-sale.md",
+   "issue": "出典の注意書き「販売場所・販売開始/終了時間は予告なく変更になる場合がございます」「通信環境等の事情により現金外決済を利用できない場合がございます」が本文に無く、販売時間と決済方法を断定的に書いている。読者が当日の変更を想定できるよう、一文加えることを勧める(根拠は既存の F 番号のまま足せる)。",
+   "scope": "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-xr-live-revival-2026-general-sale.md",
+   "issue": "出典 label の「現地チケット締切は明日まで！」は、ページの題名そのもの(2026-12-04 付)で、ibgs の検品ゲートには当たらないと判断した。ただし、この号の時点で終わった受付の文言が読者に見える。label を変えるかは執筆側の判断。",
+   "scope": "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-xr-live-revival-2026-general-sale.md",
+   "issue": "前回の書き直しで変えた lede の「アイドルマスター シンデレラガールズ公式ノベル」は、出典の表記どおりで、指摘の範囲外の変更として問題ない。",
+   "scope": "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-style-monochrome-edge-2026.md",
+   "issue": "R11 に近い懸念（ブロックはしない）: 同じ商品群（Σ Desire のグッズセット・ポストカードブック、受注 12/20 まで）は既報台帳 shiny-style-collection-desire-2026（first_published 2026-12-04）で報じ済み。この号で新しく加わるのは残り6商品の内訳と2027年3月中旬の届け時期で、詳細の追加として成立している。既報との差分を本文で分かるように書くかどうかは執筆の判断。",
+   "scope": "article:2026-12-07-shiny-style-monochrome-edge-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-style-monochrome-edge-2026.md",
+   "issue": "本文の「注文内容と数量を確認のうえ、商品ページから購入できます。」は素材・出典に無い一般の案内文。日付・価格・人名・数量ではないためブロックしないが、出典に根拠のない文は削るか、そのままでよいか判断を残す。",
+   "scope": "article:2026-12-07-shiny-style-monochrome-edge-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md",
+   "issue": "分量不足(rank medium の目安 450字に対し、本文は見出し・リード・リストを除いて約300字台)。ただし出典にある会場・価格・期間・特典条件はすでに書かれており、残りは出典に無い内容なので水増ししないでよい。",
+   "scope": "article:2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md",
+   "issue": "出典は種別『当事者』(アニメイト通販のフェアページ)1件のみ。R5 の『公式・準公式』には当たらないが、フェアの開催主体そのものの告知で、対象商品の内容は同ページと一致するため、ブロックはしない。",
+   "scope": "article:2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-cg-new-civilian-outfits-wave-12-2026.md",
+   "issue": "分量不足(rank: small の目安250字に対し本文は約60字)。素材の X 投稿 2 件には対象アイドル名が本文に無く(画像内のみ)、公式ポータルサイトの URL は素材 facts にあるが記事には無い。一般論で水増しせず、読者が開ける公式ポータル(https://cinderellagirls.idolmaster-official.jp/)を本文か出典で示すとよい。",
+   "scope": "article:2026-12-07-cg-new-civilian-outfits-wave-12-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-cg-pure-botanical-shop-2026.md",
+   "issue": "見出し「シンデレラガールズ特典配布、11日開始」は作品名を短縮形で書いている。公式表記は「アイドルマスター シンデレラガールズ」で、リードは正しく書いているので、見出しも公式表記に寄せるか、文脈上の短縮で足りると判断するなら据え置きでよい。ブロックにはしない(ibgs の「作品は公式の表記で」に照らした注意)。",
+   "scope": "article:2026-12-07-cg-pure-botanical-shop-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-cg-pure-botanical-shop-2026.md",
+   "issue": "分量は medium の目安(450字)に対して本文が十分あり、出典にある会場・日時・購入制限・入場方法は網羅されている。追加の指摘なし。",
+   "scope": "article:2026-12-07-cg-pure-botanical-shop-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-ops-roundup.md",
+   "issue": "本文の「KPFでもらったお土産」の KPF は催しの略称のみ。素材・台帳では公式表記が KPF2026（2026年11月28〜29日）。年を付けた公式表記に直すと読者が催しを特定しやすい。",
+   "scope": "article:2026-12-07-dsva-ops-roundup.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-dsva-ops-roundup.md",
+   "issue": "「灯里愛夏、上水流宇宙、レトラが『アナタボシ』を踊るショート動画」の3人の名は、読んだ X 投稿（「3人で」とだけ）と YouTube ページ（【3人で】）には書かれていない。根拠は候補の『言及アイドル』欄（F1・F6）のみで、R1 には当たらないが、本文・見出しでこの3人を断定するなら素材の根拠どおりに書いたことを確かめておく。",
+   "scope": "article:2026-12-07-dsva-ops-roundup.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods.md",
+   "issue": "見出し「学マス標ファイナル協賛商品、予約は本日締切」は、催しの公式表記「学園アイドルマスター LIVE TOUR -標- ファイナル公演」を縮めている。『標ファイナル』だけでは何のツアーか読み取りにくい。見出しを「学マス LIVE TOUR -標- ファイナル公演の協賛商品、予約は本日締切」などにすると公式表記に近づく。",
+   "scope": "article:2026-12-07-gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-google-play-thanksgiving-2026.md",
+   "issue": "見出し「学マス企画、事前登録は12月7日8時59分まで」に催しの名前(Google Play大感謝祭)が入っていない。何の企画かは伝わるが、催しの主体が分かりにくい。コメント扱い。",
+   "scope": "article:2026-12-07-gaku-google-play-thanksgiving-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-google-play-thanksgiving-2026.md",
+   "issue": "分量が rank small の目安(250字)に届いていない。出典にある事実(14人のアイドル、無料で遊べる、Googleアカウントでの登録)は既に書かれているため、一般論を足さずに埋めるなら、出典の本文にある会場・対象条件を拾う余地は少ない。分量不足のコメントのみ。",
+   "scope": "article:2026-12-07-gaku-google-play-thanksgiving-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-gaku-joo-sena-birthday-stream-2026.md",
+   "issue": "分量不足(rank small、目安250字に対し本文は1文・約40字)。出典の公式投稿には、視聴先が十王星南チャンネル(YouTube)であることと、公開時刻が12月7日0:00(公式告知)であることが書かれているので、本文に加えると埋まる。",
+   "scope": "article:2026-12-07-gaku-joo-sena-birthday-stream-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-bandainamco-am-co-jp-32.md",
+   "issue": "見出しの「ツアマス」は略称。ibgs の「作品は公式の表記で書く」に照らすと、リードと本文の『アイドルマスター TOURS』に合わせる余地がある。ただし公式サイトの題名も【ツアマス】を使っているため、ブロックはしない。",
+   "scope": "article:2026-12-07-joint-bandainamco-am-co-jp-32.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-bandainamco-am-co-jp-32.md",
+   "issue": "日時の書き方が混在している（「7:00から」「25:59まで」と「07:00～」「25:59」。公式表記は07:00と25:59）。表記ゆれとして揃えるとよい。",
+   "scope": "article:2026-12-07-joint-bandainamco-am-co-jp-32.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-tours-prime-match-fes-2026.md",
+   "issue": "本文は公式告知(news/detail/59)の第3マッチング期間(2026年12月7日7:00〜12月13日25:59)、ICカード、初回Dランク、参加条件、プラフェスPtの獲得条件を正しく拾っており、R1〜R5は問題なし。公式ページには「各マッチング期間は変更となる場合があります。予めご了承ください。」の注記もあるが本文に入っていない。期間を断定して書く記事なので、一文添えると読者の誤解を減らせる。",
+   "scope": "article:2026-12-07-joint-tours-prime-match-fes-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-tours-prime-match-fes-2026.md",
+   "issue": "素材の続報予約(sched-)は candidate_ids に無く、依頼文末尾に「続報予約の素材」の節も無かった(依頼ファイルは102行目で終わっている)。このため続報予約の素材は照合していない。candidate_ids は 202612070221-grok-60 の1件のみで、その facts と出典(公式告知・X公式投稿の原文)は照合済み。",
+   "scope": "article:2026-12-07-joint-tours-prime-match-fes-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-union-arena-producer-card-fes-2027.md",
+   "issue": "本文5段落目「上位記念品は…から合計3枚を選べ、どちらも重複選択できる」は命令形の『選べ』で、記事の文体として不自然。『選べる』とするのが自然。",
+   "scope": "article:2026-12-07-joint-union-arena-producer-card-fes-2027.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-joint-union-arena-producer-card-fes-2027.md",
+   "issue": "見出し『ユニアリ3on3、応募は12月20日まで』の『ユニアリ』は『ユニオンアリーナ』の略称で、公式表記ではない(ibgs 検品ゲートの作品の公式表記)。ただし同じ略称が他の紙面記事の見出しでも使われている運用なので、ブロックはしていない。リード・本文は『ユニオンアリーナ「3on3 -プロデューサーカードフェス-」』の公式表記で正しい。",
+   "scope": "article:2026-12-07-joint-union-arena-producer-card-fes-2027.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-lisani-tokyo-2027.md",
+   "issue": "分量不足(rank small の目安250字に対し本文は約150字)。出典の公式ページにある会場・チケット(全席指定13,200円税込、お一人様1公演4枚まで)・出演者など、対象条件を拾えば埋まる。",
+   "scope": "article:2026-12-07-shiny-lisani-tokyo-2027.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-lisani-tokyo-2027.md",
+   "issue": "出典の label「リスアニ！「LISANI！ TOKYO 2027」」に余分な空白があり、本文・見出しの「LISANI！TOKYO」と表記がそろっていない。公式ページの表記に合わせると読みやすい。",
+   "scope": "article:2026-12-07-shiny-lisani-tokyo-2027.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md",
+   "issue": "本文・リードの事実はすべて出典(公式X投稿 2026-12-05 15:00、原文を fetch_page.py で確認済み)と素材の facts に一致。メンテ時間12:00〜15:00(予定)、10連無料ガシャは12/8メンテ前まで、メンテ前に中断した283ステージのデータは再開不可のため事前終了、の3点とも正しい。R1〜R17 とも該当なし。",
+   "scope": "article:2026-12-07-shiny-maintenance-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md",
+   "issue": "既報(2026-12-06 号、台帳 shiny-maintenance-2026-12-08)と published_facts が同一で、新事実はない。ただし締切(10連無料ガシャ・メンテ開始)が1日後に迫っているため、R10 の『3日以内に迫った締切』の例外に当たり、ブロックしない。",
+   "scope": "article:2026-12-07-shiny-maintenance-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md",
+   "issue": "リード『283ステージは中断データが再開できなくなるため事前に終了しよう』は、『メンテ前に中断した』の限定が抜けていて、どの中断データかが曖昧。本文の『開始前に中断した283ステージのデータ』に合わせると分かりやすい(任意)。",
+   "scope": "article:2026-12-07-shiny-maintenance-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md",
+   "issue": "分量不足: rank small の目安 250字に対し本文は約140字。出典にはこれ以上の具体事実(会場・価格・対象条件など)がないため、水増しはしないこと。",
+   "scope": "article:2026-12-07-shiny-maintenance-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md",
+   "issue": "見出し・リードの『シャニマス』『メンテ』は略称・口語。出典の公式投稿も #シャニマス を使っているので、ibgs の『公式の表記』には当たらないと判断した。正式名称は出典ラベルで『アイドルマスター シャイニーカラーズ』として既に示されている。",
+   "scope": "article:2026-12-07-shiny-maintenance-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-paracolle-step-up-2026-12.md",
+   "issue": "見出し「シャニマス、パラコレセレチケガシャは本日終了」は催しの略称。公式表記は「有償限定 72時間限定 パラコレセレチケ付きステップアップガシャ」(公式X・melonpapapapa-n のどちらも同じ)。本文の略称は『…』で示せるが、見出しでは『ステップアップ』が落ちている。見出しを公式表記に寄せるか、今のままでよいか判断してください(ブロックはしない)。",
+   "scope": "article:2026-12-07-shiny-paracolle-step-up-2026-12.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-paracolle-step-up-2026-12.md",
+   "issue": "STEP3の「最後の1枚はSR以上確定」は melonpapapapa-n の表(SR以上確定)に合う。ただし同じページの本文では「STEP3～5では最後の1枚はSSR以上確定！」とあり、ページ内で食い違う。公式Xはこの点に触れていない。表どおりでR4には当たらないが、読者が確かめにくい箇所なので、残す場合は根拠の食い違いを認識したうえで判断してください。",
+   "scope": "article:2026-12-07-shiny-paracolle-step-up-2026-12.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026.md",
+   "issue": "分量不足(rank small、目安250字)。本文とリードは約140字。出典の公式投稿(2128504782449222109)に載るのは、冬優子のPアイドルだけが登場する点、★3専用Pアイドル、【スペシャルオンスペシアル】、開催期間12/10 23:59までで、記事はすべて使っている。水増しは不要。ほかに拾える出典の事実は、別の投稿の素材(2128505034082005206 ほか)にあり、この記事の出典には入っていない。",
+   "scope": "article:2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-still-blue-2026-banpresto-truck.md",
+   "issue": "出典の label 2 の「」が閉じていない(`「【イベント告知】「shiny, the first REFRAC7IONS \" Still blue \"」協賛企業展示エリア 特別企画のご案内` の末尾に」が無い)。バンプレストナビの題名どおりの語句だが、読者向けの表記として閉じ括弧を補うとよい。",
+   "scope": "article:2026-12-07-shiny-still-blue-2026-banpresto-truck.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-still-blue-2026-banpresto-truck.md",
+   "issue": "リードと本文の「Still blue」は、公式の催しの表記「shiny, the first REFRAC7IONS \" Still blue \"」の略。初出は正式名で書き、以降を略すとよい。見出しにも催しの名が無く、「シャニマスの整理券抽選」だけでは何の催しか読み取りにくい(ブランドは入っているので差し戻しはしない)。",
+   "scope": "article:2026-12-07-shiny-still-blue-2026-banpresto-truck.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-still-blue-2026-banpresto-truck.md",
+   "issue": "検証の結果: 本文・リードの日時(応募期間12/3 16:00〜12/10 23:59、当選発表12/14、体験12/19 11〜17時・12/20 11〜16時)、料金(1PLAY500円・現金のみ)、獲得1人1点、整理番号順の案内、LivePocketのみ・1人1回、公演チケットの有無を問わない、の各記述は bsp-prize.jp/campaign/349/ と idolmaster-official.jp/news/01_20491 の本文どおり。原本の照合で変わったのは公式ニュース側のサイドバー・一覧のみで、本記事の内容には影響しない。締切は3日以内なので、続報予約の締切前として新規性を問題にしない(R10・R11の除外)。",
+   "scope": "article:2026-12-07-shiny-still-blue-2026-banpresto-truck.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md",
+   "issue": "分量不足: rank が small(目安 250字)に対して本文が約75字しかない。出典の公式X投稿には、どなたが登場するかの予想を呼びかける一文と、画像1件の添付がある。予想の呼びかけは出典どおりの事実として本文に足せる(一般論での水増しは不要)。",
+   "scope": "article:2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md",
+   "issue": "見出し・リード・本文が同じ事実(近日登場アイドルのチラ見せ、12月8日15時)を3回言い換えている。リードか本文のどちらかで、出典にある別の情報(予想の呼びかけなど)を書き分けると重複が減る。",
+   "scope": "article:2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+   "issue": "本文の「MOVIX三好（12月4日更新）」は、公式ページ側の版の注記をそのまま写したもの。読者にとって「いつの話か」が分からず、版管理の情報に近い。館名だけにするか、注記の扱いを決めるとよい(ブロックはしない)。",
+   "scope": "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+   "issue": "見出し・リードの「劇場版SideM」は作品の公式表記『劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who goes first～』の略。本文の初出で公式表記に寄せると基準に合う(ブロックはしない)。",
+   "scope": "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+   "issue": "リードの「前売券を使え、…楽しめます」の命令形は、他の文の「ください」「ます」調と揃わない。「使えます」などに直すとよい。",
+   "scope": "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+   "issue": "この記事の根拠は、12月10日までの締切が発行日から3日以内に迫っている点(R10の例外)。既報(12月4日の記事)と同じ内容で、新しい事実は無い。締切の案内として成立しているので通すが、締切の日付がずれる場合は再判定が要る。",
+   "scope": "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+   "issue": "公式ページは本文で『全16劇場』と書くが、ページ内の一覧は17館(MOVIX三好を含む)。この記事は館数に触れていないので問題ない。書き直しで『16劇場』と書かないこと。",
+   "scope": "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md"
+  },
+  {
+   "file": "docs/_posts/2026-12-07-sidem-fbfes-wsi-linked-story-2026-12.md",
+   "issue": "分量不足(rank small の目安250字に対し、見出し・リード・本文で約140字)。出典の投稿には催しの公式ページ https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/ への案内があるので、それを本文で伝えれば埋まる。一般論での水増しは不要。",
+   "scope": "article:2026-12-07-sidem-fbfes-wsi-linked-story-2026-12.md"
+  }
+ ],
+ "reviewed": [
+  "article:2026-12-07-cg-15th-anniversary-party-2026.md",
+  "article:2026-12-07-cg-new-civilian-outfits-wave-12-2026.md",
+  "article:2026-12-07-cg-pure-botanical-shop-2026.md",
+  "article:2026-12-07-dsva-ops-roundup.md",
+  "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md",
+  "article:2026-12-07-gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods.md",
+  "article:2026-12-07-gaku-gearbeat-concerto-card-set.md",
+  "article:2026-12-07-gaku-google-play-thanksgiving-2026.md",
+  "article:2026-12-07-gaku-high-res-price-off-2026.md",
+  "article:2026-12-07-gaku-joo-sena-birthday-stream-2026.md",
+  "article:2026-12-07-gaku-juo-sena-birthday-set-2026.md",
+  "article:2026-12-07-gaku-shinosawa-hiro-birthday-message-2026.md",
+  "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md",
+  "article:2026-12-07-joint-bandainamco-am-co-jp-32.md",
+  "article:2026-12-07-joint-tours-christmas-fes-campaign-2026.md",
+  "article:2026-12-07-joint-tours-prime-match-fes-2026.md",
+  "article:2026-12-07-joint-union-arena-producer-card-fes-2027.md",
+  "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md",
+  "article:2026-12-07-million-millishita-hop-step-10th-live-2026.md",
+  "article:2026-12-07-million-mlsh-platinum-treasure-dance-2026.md",
+  "article:2026-12-07-shiny-fuyuko-whisper-voice-stepup-rerun-2026.md",
+  "article:2026-12-07-shiny-lisani-tokyo-2027.md",
+  "article:2026-12-07-shiny-maintenance-2026-12-08.md",
+  "article:2026-12-07-shiny-orchestra-ribbon-keychain-2027.md",
+  "article:2026-12-07-shiny-paracolle-step-up-2026-12.md",
+  "article:2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026.md",
+  "article:2026-12-07-shiny-still-blue-2026-banpresto-truck.md",
+  "article:2026-12-07-shiny-style-monochrome-edge-2026.md",
+  "article:2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md",
+  "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md",
+  "article:2026-12-07-sidem-fbfes-wsi-linked-story-2026-12.md",
+  "article:2026-12-07-sidem-marunouchi-live-audio-fes-2026.md",
+  "article:2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md",
+  "paper"
+ ],
+ "checked": {
+  "article:2026-12-07-dsva-ops-roundup.md": "869caaf0de1d81fc429c8b584560c07b134da94667b3891ec5ad63e9de12f1c2",
+  "article:2026-12-07-gaku-high-res-price-off-2026.md": "458a228b772a40aa38134895ee8d7393e954496d6217a7aa6ece0483c313cbbe",
+  "paper": "8d84d60e6a4371f1c1dc45abe849c9623c679338f9265c7bda59b0c49b83bb90",
+  "article:2026-12-07-gaku-joo-sena-birthday-stream-2026.md": "3c3b3389654c959f26a2ebb968211729284b42565cde65289921166869d8db33",
+  "article:2026-12-07-million-millishita-hop-step-10th-live-2026.md": "1da9cdd159dc30dde65c0f83cab40b8f81c3ab2f602755faee7520c71e54bc93",
+  "article:2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md": "f36c94009d4d11531b1c18a84534154bb34c308220f1fd9659146d6742532184",
+  "article:2026-12-07-shiny-maintenance-2026-12-08.md": "97bbeaa5b049facbcac118b0caffe23b8e2aa4f8d4620d2c53039ed6eddbd258",
+  "article:2026-12-07-gaku-juo-sena-birthday-set-2026.md": "22056d1681cfc371d5ae3913c1d22e84c87fffed5416ca24fa318b76313cdea1",
+  "article:2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md": "0675cdaa6514aa5e2423e414be1a6645dbc84f047c2150442679430c6ec2c01d",
+  "article:2026-12-07-million-mlsh-platinum-treasure-dance-2026.md": "f620f7fc67e8f3f5edb533d021e70992254422b1e5ae25e6d39ee28e54418b27",
+  "article:2026-12-07-shiny-still-blue-2026-banpresto-truck.md": "d0fe7a460097a3fcfccca4bdbb3cfc3b5431eb840458ea98291031caf48b5714",
+  "article:2026-12-07-joint-tours-prime-match-fes-2026.md": "abbbeb940f6937649d84775eb1fe7e2e8cce83ec821e9fbd6ab9a975627d093e",
+  "article:2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026.md": "ffd88fc22a40379aa8b95b9a64639340ad2023eb0e85102b9da1a787b7cd5448",
+  "article:2026-12-07-gaku-shinosawa-hiro-birthday-message-2026.md": "ed259c6cbbd263ac616eb72e5ddbab10183fa50c3db9f95c32c945ccf8953e66",
+  "article:2026-12-07-cg-15th-anniversary-party-2026.md": "f9852b4502ebf1cf3fbb195d4671b5a2050603071e1c7b66e0aeec45372e2577",
+  "article:2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md": "751a73eccd26a4aa6bf9651d317624720e07882c89cf25a39bcbd5bed290457f",
+  "article:2026-12-07-shiny-lisani-tokyo-2027.md": "db0a6e624569be6566c0bcae76f72ae7a6fcc5fa9239c473a74d1a94f19b6d35",
+  "article:2026-12-07-shiny-paracolle-step-up-2026-12.md": "a4d4612e9f2a4671b9bfb9eb94cf926e5f32079c31bb51ee8ba0020294c73f54",
+  "article:2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md": "964c57fd04fa36e96ead09a984455ee4a052adb27ab672e95783a4f93ed623fd",
+  "article:2026-12-07-joint-tours-christmas-fes-campaign-2026.md": "0bbaad27198484e940e7cc31bd425c7bfb78b2da060c8bd2265735806209bd98",
+  "article:2026-12-07-gaku-gearbeat-concerto-card-set.md": "9f0aa5bf0121f1d8448dd2c1cfbb33994b38d3b74dbac29c43610960c90210bc",
+  "article:2026-12-07-gaku-google-play-thanksgiving-2026.md": "a4698c76bbb5ae518bb657fde174092add94d4e6749a68e00bd9bf318fc13dd3",
+  "article:2026-12-07-joint-xr-live-revival-2026-general-sale.md": "df57dc05ecb8bcad2c16ca76db1153426195de25b9ee3aff8d1f2c0bd132ecf3",
+  "article:2026-12-07-shiny-style-monochrome-edge-2026.md": "e652602ae13553b611cb1948a161317c2203546c6926036722a488dd36b5da51",
+  "article:2026-12-07-joint-union-arena-producer-card-fes-2027.md": "ec7c6d333dae8e13a7373dadb2ad518324d05929a5c4e0c2a122c9e7a4c4cacf",
+  "article:2026-12-07-joint-bandainamco-am-co-jp-32.md": "4c9190ce3789f8618c237b708db8697ecd87fde3692396b7609eb6be73cde5fb",
+  "article:2026-12-07-shiny-fuyuko-whisper-voice-stepup-rerun-2026.md": "67068f0c6cb772c30101862e7cacc110b8d42f2d75123a39da7432537432e46a",
+  "article:2026-12-07-gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods.md": "bafca68b520f496158de933b47ded0ee59e9e8c7d080d95f5f6a49fad62c97aa",
+  "article:2026-12-07-sidem-fbfes-wsi-linked-story-2026-12.md": "f211ba68f62d7d026ac0fc3129c03a546bfe2e805039e22fe6c3b2f110b8efb3",
+  "article:2026-12-07-cg-pure-botanical-shop-2026.md": "5d0c66bfab22ef5b58d72e6fc58cefca88fdb17dec38f26b3ee2730c67ad6cd4",
+  "article:2026-12-07-cg-new-civilian-outfits-wave-12-2026.md": "bb0eebd75829c6f828ad22e2f1f7c3d4be5b28324a30931099ce7c01f172d344",
+  "article:2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md": "4c4ce34df09dd1aecd888ebeebaa422f0a66a558d1d56679e72b77d894fb0d57"
+ },
+ "hashes": {
+  "docs/_posts/2026-12-07-cg-15th-anniversary-party-2026.md": "f9852b4502ebf1cf3fbb195d4671b5a2050603071e1c7b66e0aeec45372e2577",
+  "docs/_posts/2026-12-07-cg-new-civilian-outfits-wave-12-2026.md": "bb0eebd75829c6f828ad22e2f1f7c3d4be5b28324a30931099ce7c01f172d344",
+  "docs/_posts/2026-12-07-cg-pure-botanical-shop-2026.md": "5d0c66bfab22ef5b58d72e6fc58cefca88fdb17dec38f26b3ee2730c67ad6cd4",
+  "docs/_posts/2026-12-07-dsva-ops-roundup.md": "869caaf0de1d81fc429c8b584560c07b134da94667b3891ec5ad63e9de12f1c2",
+  "docs/_posts/2026-12-07-dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21.md": "0675cdaa6514aa5e2423e414be1a6645dbc84f047c2150442679430c6ec2c01d",
+  "docs/_posts/2026-12-07-gaku-gakumas-live-tour-hyo-final-tsukuriyo-goods.md": "bafca68b520f496158de933b47ded0ee59e9e8c7d080d95f5f6a49fad62c97aa",
+  "docs/_posts/2026-12-07-gaku-gearbeat-concerto-card-set.md": "9f0aa5bf0121f1d8448dd2c1cfbb33994b38d3b74dbac29c43610960c90210bc",
+  "docs/_posts/2026-12-07-gaku-google-play-thanksgiving-2026.md": "a4698c76bbb5ae518bb657fde174092add94d4e6749a68e00bd9bf318fc13dd3",
+  "docs/_posts/2026-12-07-gaku-high-res-price-off-2026.md": "458a228b772a40aa38134895ee8d7393e954496d6217a7aa6ece0483c313cbbe",
+  "docs/_posts/2026-12-07-gaku-joo-sena-birthday-stream-2026.md": "3c3b3389654c959f26a2ebb968211729284b42565cde65289921166869d8db33",
+  "docs/_posts/2026-12-07-gaku-juo-sena-birthday-set-2026.md": "22056d1681cfc371d5ae3913c1d22e84c87fffed5416ca24fa318b76313cdea1",
+  "docs/_posts/2026-12-07-gaku-shinosawa-hiro-birthday-message-2026.md": "ed259c6cbbd263ac616eb72e5ddbab10183fa50c3db9f95c32c945ccf8953e66",
+  "docs/_posts/2026-12-07-general-shiny-kanzenjosho-days-fan-reactions-2026.md": "751a73eccd26a4aa6bf9651d317624720e07882c89cf25a39bcbd5bed290457f",
+  "docs/_posts/2026-12-07-joint-bandainamco-am-co-jp-32.md": "4c9190ce3789f8618c237b708db8697ecd87fde3692396b7609eb6be73cde5fb",
+  "docs/_posts/2026-12-07-joint-tours-christmas-fes-campaign-2026.md": "0bbaad27198484e940e7cc31bd425c7bfb78b2da060c8bd2265735806209bd98",
+  "docs/_posts/2026-12-07-joint-tours-prime-match-fes-2026.md": "abbbeb940f6937649d84775eb1fe7e2e8cce83ec821e9fbd6ab9a975627d093e",
+  "docs/_posts/2026-12-07-joint-union-arena-producer-card-fes-2027.md": "ec7c6d333dae8e13a7373dadb2ad518324d05929a5c4e0c2a122c9e7a4c4cacf",
+  "docs/_posts/2026-12-07-joint-xr-live-revival-2026-general-sale.md": "df57dc05ecb8bcad2c16ca76db1153426195de25b9ee3aff8d1f2c0bd132ecf3",
+  "docs/_posts/2026-12-07-million-millishita-hop-step-10th-live-2026.md": "1da9cdd159dc30dde65c0f83cab40b8f81c3ab2f602755faee7520c71e54bc93",
+  "docs/_posts/2026-12-07-million-mlsh-platinum-treasure-dance-2026.md": "f620f7fc67e8f3f5edb533d021e70992254422b1e5ae25e6d39ee28e54418b27",
+  "docs/_posts/2026-12-07-shiny-fuyuko-whisper-voice-stepup-rerun-2026.md": "67068f0c6cb772c30101862e7cacc110b8d42f2d75123a39da7432537432e46a",
+  "docs/_posts/2026-12-07-shiny-lisani-tokyo-2027.md": "db0a6e624569be6566c0bcae76f72ae7a6fcc5fa9239c473a74d1a94f19b6d35",
+  "docs/_posts/2026-12-07-shiny-maintenance-2026-12-08.md": "97bbeaa5b049facbcac118b0caffe23b8e2aa4f8d4620d2c53039ed6eddbd258",
+  "docs/_posts/2026-12-07-shiny-paracolle-step-up-2026-12.md": "a4d4612e9f2a4671b9bfb9eb94cf926e5f32079c31bb51ee8ba0020294c73f54",
+  "docs/_posts/2026-12-07-shiny-song-for-prism-fuyuko-birthday-gasha-2026.md": "ffd88fc22a40379aa8b95b9a64639340ad2023eb0e85102b9da1a787b7cd5448",
+  "docs/_posts/2026-12-07-shiny-still-blue-2026-banpresto-truck.md": "d0fe7a460097a3fcfccca4bdbb3cfc3b5431eb840458ea98291031caf48b5714",
+  "docs/_posts/2026-12-07-shiny-style-monochrome-edge-2026.md": "e652602ae13553b611cb1948a161317c2203546c6926036722a488dd36b5da51",
+  "docs/_posts/2026-12-07-shiny-upcoming-idol-teaser-2026-12-08.md": "f36c94009d4d11531b1c18a84534154bb34c308220f1fd9659146d6742532184",
+  "docs/_posts/2026-12-07-sidem-fbfes-wgf-3rd-week-run-2026.md": "964c57fd04fa36e96ead09a984455ee4a052adb27ab672e95783a4f93ed623fd",
+  "docs/_posts/2026-12-07-sidem-fbfes-wsi-linked-story-2026-12.md": "f211ba68f62d7d026ac0fc3129c03a546bfe2e805039e22fe6c3b2f110b8efb3",
+  "docs/_posts/2026-12-07-sidem-mfes-animate-winter-wonderland-2026.md": "4c4ce34df09dd1aecd888ebeebaa422f0a66a558d1d56679e72b77d894fb0d57",
+  "docs/_editions/2026-12-07.md": "adc5d7122649e67e58fa04acb70c2fa64ab19767b973c36cdcfb3bc2a768d85d",
+  "metrics/stories-before-2026-12-07.yml": "5e01d9b75a6dc1ef564fccf5c411b28d278e9e6e685f5c9eb69f7487f635184e"
+ },
+ "run": "20261207T030020.941373"
+}

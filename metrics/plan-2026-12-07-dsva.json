@@ -1,0 +1,183 @@
+{
+ "decisions": {
+  "valiv-letra-birthday-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12月6日で終了済み。価格・内容は12月1日号に既出で新事実なし"
+  },
+  "letora-julia-ryuseigun-short-2026": {
+   "action": "article",
+   "angle": "レトラ公式YouTubeが12月5日、ジュリアと歌う「流星群」コラボ歌ってみた動画を公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は動画ページのみ(未確認)。ジュリアは共演であり合同面にはならない"
+  },
+  "valiv-cosmo-ace-combat-8-stream-report-2026-10-21": {
+   "action": "article",
+   "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の同時視聴上映会が12月12日14時からASOBI STAGEで開かれ、視聴には配信チケットが必要。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同時視聴上映会は既報本文に無い新事実。レポート素材もここへ統合"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月2日号に日程・料金・締切(12月15日)まで既出。締切まで8日で当日のトリガーも無い"
+  },
+  "valiv-anataboshi-dance-short-2026-12": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの踊ってみたショート・配信アーカイブなど、12月6日の動画・配信出演まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3人で「アナタボシ」を踊ったショート"
+  },
+  "valiv-zurumari-tell-me-dance-2026-12": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの踊ってみたショート・配信アーカイブなど、12月6日の動画・配信出演まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "宇宙とマリア・マリオネットが「Tell me」を踊ったショート"
+  },
+  "cosmo-its-me-hajime-dance-views-2026-12": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの踊ってみたショート・配信アーカイブなど、12月6日の動画・配信出演まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "「It's Me」ダンス動画の再生数告知。単体では記事にならない"
+  },
+  "manaka-morning-stream-archive-2026-12-06": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの踊ってみたショート・配信アーカイブなど、12月6日の動画・配信出演まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "愛夏の12月6日朝活配信アーカイブ"
+  },
+  "valiv-situation-voice-ka-i-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11月25・26日号で既報。販売は12月13日までで、締切まで6日あり当日のトリガーも新事実も無い"
+  },
+  "letora-birthday-online-live-2026-report": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-cosmo-ace-combat-8-stream-report-2026-10-21",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11月11日のライブのレポート。同じ公演の同時視聴上映会の記事に素材として統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-letora-julia-ryuseigun-short-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラ公式YouTubeが12月5日、ジュリアと歌う「流星群」コラボ歌ってみた動画を公開した。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "letora-julia-ryuseigun-short-2026",
+    "candidate_ids": [
+     "202612061834-explore-13"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-cosmo-ace-combat-8-stream-report-2026-10-21",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の同時視聴上映会が12月12日14時からASOBI STAGEで開かれ、視聴には配信チケットが必要。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-cosmo-ace-combat-8-stream-report-2026-10-21",
+    "candidate_ids": [
+     "202612062334-watch-1",
+     "202612070221-grok-68",
+     "202612070221-grok-98",
+     "202612070221-grok-104",
+     "202612041838-explore-23"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "vα-livメンバーの踊ってみたショート・配信アーカイブなど、12月6日の動画・配信出演まとめ",
+    "lead_score": 0,
+    "dedup_key": "valiv-anataboshi-dance-short-2026-12",
+    "candidate_ids": [
+     "202612070221-grok-52",
+     "202612070221-grok-105",
+     "202612070221-grok-106",
+     "202612070221-grok-108",
+     "202612070221-grok-109",
+     "202612070221-grok-53",
+     "202612070221-grok-107",
+     "202612070221-grok-55",
+     "202612070221-grok-56"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-letra-birthday-goods-2026",
+    "reason": "既報",
+    "note": "受注は12月6日で終了済み。価格・内容は12月1日号に既出で新事実なし"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "12月2日号に日程・料金・締切(12月15日)まで既出。締切まで8日で当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "valiv-situation-voice-ka-i-2026-11",
+    "reason": "既報",
+    "note": "11月25・26日号で既報。販売は12月13日までで、締切まで6日あり当日のトリガーも新事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

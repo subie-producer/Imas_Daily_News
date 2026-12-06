@@ -1,0 +1,69 @@
+{
+ "decisions": {
+  "shiny-kanzenjosho-days-fan-reactions-2026": {
+   "action": "article",
+   "angle": "ファンの創作・反応まとめ:「完全上昇DAYS」試聴へのコール期待、『仮装狂騒曲』の踊ってみた、コスプレ6人に増えた投稿、人気投票1,000人超を1本で紹介する",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の細切れ話題を1本に束ねる。個人を主役にしない"
+  },
+  "fan-kasou-kyousoukyoku-dance-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-kanzenjosho-days-fan-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本に統合"
+  },
+  "fan-imas-popularity-poll-1000-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-kanzenjosho-days-fan-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本に統合"
+  },
+  "fan-cosplay-alstroemeria-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-kanzenjosho-days-fan-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-shiny-kanzenjosho-days-fan-reactions-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "ファンの創作・反応まとめ:「完全上昇DAYS」試聴へのコール期待、『仮装狂騒曲』の踊ってみた、コスプレ6人に増えた投稿、人気投票1,000人超を1本で紹介する",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-kanzenjosho-days-fan-reactions-2026",
+    "candidate_ids": [
+     "202612061834-explore-7",
+     "202612070221-grok-46",
+     "202612070221-grok-48",
+     "202612070221-grok-66"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

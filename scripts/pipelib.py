@@ -2490,6 +2490,12 @@ def git(*args, check: bool = True) -> subprocess.CompletedProcess:
     return r
 
 
+def issued_on_main(date: str) -> bool:
+    """その号が発行済みか(origin/main に号スナップショットがある。release が発行済みを見分けるのと同じ印)。
+    ROOT は呼び出し時に引く(テストが置き場を差し替えられるように)。"""
+    return git("cat-file", "-e", f"origin/main:docs/_editions/{date}.md", check=False).returncode == 0
+
+
 # WSL のホスト側 DNS プロキシ(10.255.255.254)は断続的に名前解決に失敗する。
 # 数秒後には復旧することが多いので、通信を伴う git 操作は待って再試行する。
 # これが無いと DNS の一瞬の不調だけで収集や発行が落ちる。

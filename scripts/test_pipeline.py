@@ -9931,6 +9931,37 @@ def test_late_added():
     check(ok({**old, "article_count": 40}, raw + "追記") != "", "号の本文を変えられた")
 
 
+def test_compose_refuses_issued_edition(tmp: Path):
+    """発行済みの号(origin/main に号スナップショットがある)に組版を当てると、何も触らず・知らせず exit 2 で終える
+    (2026-12-06、発行後の 12/6 号に組版を当て、目次・ランキング・記事数を書き換えて「lint 赤。当番に渡す」の誤報を出した)。"""
+    import contextlib
+    import io
+    root = tmp / "repo"
+    (root / "docs" / "_editions").mkdir(parents=True)
+    (root / "docs" / "_editions" / "2026-12-06.md").write_text("---\nnumber: 83\n---\n", encoding="utf-8")
+    G = lambda *a, cwd=root: subprocess.run(["git", *a], cwd=cwd, capture_output=True, check=True)
+    for a in (["init", "-q", "-b", "main"], ["config", "user.email", "t@example.com"], ["config", "user.name", "t"],
+              ["add", "-A"], ["commit", "-qm", "issued"]):
+        G(*a)
+    G("update-ref", "refs/remotes/origin/main", "HEAD")      # origin/main に 12/6 号がある(発行済み)
+    saved = (pipelib.ROOT, compose.ROOT, compose.notify, compose.job_lock, sys.argv)
+    sent, locked = [], []
+    try:
+        pipelib.ROOT = compose.ROOT = root
+        compose.notify = lambda *a, **k: sent.append(a)
+        compose.job_lock = lambda *a, **k: locked.append(a)
+        check(pipelib.issued_on_main("2026-12-06") and not pipelib.issued_on_main("2026-12-07"), "発行済みの見分けが違う")
+        out = io.StringIO()
+        sys.argv = ["compose.py", "--date", "2026-12-06", "--reuse-plan"]
+        with contextlib.redirect_stdout(out):
+            code = compose.main()
+        check(code == 2 and not sent and not locked and "発行済み" in out.getvalue() and "late_additions" in out.getvalue(),
+              f"発行済みの号に組版を当てて、止まらない・知らせた・排他を取った: exit {code} 通知 {sent} 排他 {locked}")
+        check(G("status", "--porcelain").stdout == b"", "発行済みの号に組版を当てて、作業ツリーを触った")
+    finally:
+        pipelib.ROOT, compose.ROOT, compose.notify, compose.job_lock, sys.argv = saved
+
+
 def test_late_added_real_lint(tmp: Path):
     """追加掲載を一時の Git で本物の lint に通す(Sol 監査 2026-12-06 の later): 記録と記事を同じ差分で足した号の記事数・面数の
     更新だけを通し、記録の無い追加・既にある記録の使い回し・別の号の更新・目次の変更は止める。"""
@@ -23714,6 +23745,9 @@ def test_x_post_original(tmp: Path):
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="imas-test-"))
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
+    test_compose_refuses_issued_edition(tmp / "issued")
+    # 組版のテストは実在の過去の日付で走らせる(その号は origin/main では発行済み)。発行済みの判定は上の1本で検め、ほかでは外す
+    pipelib.issued_on_main = lambda d: False
     test_x_post_original(tmp / "xpo")
     test_assemble_run_returns_reservations(tmp / "arrr")
     test_lede_contract()

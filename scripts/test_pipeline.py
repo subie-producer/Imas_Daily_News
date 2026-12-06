@@ -22072,10 +22072,11 @@ def test_source_watch(tmp: Path):
     (mt / "docs" / "_posts" / f"{ed}-m.md").write_text("---\n" + article_fm("m", ed, candidate_ids=["cm"], sources=src(u1) + [
         {"label": "中継", "url": tl2, "type": "二次情報"}]) + "---\n" + body, encoding="utf-8")
     (mt / "candidates" / f"{ed}.json").write_text(json.dumps([cand_row("cm", tl)]), encoding="utf-8")
+    u5 = "https://src.example/news/5"     # verified_facts にだけある中継以外の出典(見回る)
     (mt / "docs" / "_posts" / f"{ed}-v.md").write_text("---\n" + article_fm("v", ed, sources=src(u2), verified_facts=[
-        {"fact": "x", "url": "https://nitter.cf/imas_official/status/1"}]) + "---\n" + body, encoding="utf-8")
+        {"fact": "x", "url": "https://nitter.cf/imas_official/status/1"}, {"fact": "y", "url": u5}]) + "---\n" + body, encoding="utf-8")
     murls = sorted(u for a in sw.published(today, mt) for u in a["urls"])
-    check(murls == sorted([u1, u2]), f"X の中継のページを見回りに入れた(または中継以外を落とした): {murls}")
+    check(murls == sorted([u1, u2, u5]), f"X の中継のページを見回りに入れた(または中継以外を落とした): {murls}")
     # 表の中継の全件(サブドメインも)が見回りから外れ、種別は二次情報のまま
     for d in pipelib.source_type_table().get("x_mirror_domains") or []:
         for u in (f"https://{d}/acct", f"https://www.{d}/acct?filter=posts", f"https://sub.{d}/acct/status/1"):

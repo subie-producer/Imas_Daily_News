@@ -4163,6 +4163,16 @@ def main() -> int:
     t0 = time.time()
     date = args.date or edition_date()
     branch = f"edition/{date}"
+    # 発行済みの号(origin/main に号スナップショットがある)は組み直さない。組み直すと目次・ランキング・記事数を書き換え、append-only の
+    # lint 赤を「当番に渡す」と人に知らせる(2026-12-06、発行後に 12/6 号へ記事を戻すのに組版を当て、誤報を出した)。
+    # 発行済みの号へ記事を足すのは late_additions.yml の追加掲載(lint の例外)で、組版の仕事ではない。操作の誤りなので通知しない。
+    # ほかの通知(引き継ぐ校閲結果が使えない等)より先に見る。手元の origin/main が古くてすり抜けても、号のブランチを取る前の
+    # fetch のあとで見直す(checkout_edition_branch の refuse_issued。Sol 監査 2026-12-06)
+    issued_msg = (f"{date} 号は発行済み(origin/main に docs/_editions/{date}.md がある)。組版は発行済みの号を組み直さない。"
+                  "記事を足すなら late_additions.yml の追加掲載で")
+    if not args.plan and pipelib.issued_on_main(date):
+        print(issued_msg, flush=True)
+        return 2
     triggers = None
     carried = None   # --carry-review: 引き継ぐ承認済みの校閲結果(承認でなければ使わず、全部を校閲する)
     if args.carry_review:
@@ -4173,14 +4183,6 @@ def main() -> int:
             carried = None
         if carried is None:
             notify("compose", f"{date}: 引き継ぐ承認済みの校閲結果が使えない({args.carry_review})。全部を校閲する", ok=False)
-
-    # 発行済みの号(main に号スナップショットがある)は組み直さない。組み直すと目次・ランキング・記事数を書き換え、append-only の
-    # lint 赤を「当番に渡す」と人に知らせる(2026-12-06、発行後に 12/6 号へ記事を戻すのに組版を当て、誤報を出した)。
-    # 発行済みの号へ記事を足すのは late_additions.yml の追加掲載(lint の例外)で、組版の仕事ではない。操作の誤りなので通知しない
-    if not args.plan and pipelib.issued_on_main(date):
-        print(f"{date} 号は発行済み(origin/main に docs/_editions/{date}.md がある)。組版は発行済みの号を組み直さない。"
-              "記事を足すなら late_additions.yml の追加掲載で", flush=True)
-        return 2
 
     # 同じ作業ツリーを collect/release/当番と同時に触らない(監査指摘)
     if not args.plan:
@@ -4199,7 +4201,10 @@ def main() -> int:
             return 1
         if too_late_to_start(t0, date):      # 排他を待つ間に締切を過ぎた
             return 1
-    if not args.plan and not checkout_edition_branch(date, "compose"):
+    if not args.plan and not checkout_edition_branch(date, "compose", refuse_issued=True):
+        if pipelib.issued_on_main(date):     # fetch して分かった(待つ間に発行された・手元が古かった)
+            print(issued_msg, flush=True)
+            return 2
         return 1
     global STARTED_ON, STARTED_DATE, DEADLINE
     STARTED_ON, STARTED_DATE = branch, date   # checkout に成功したときだけ(--plan では設定しない)

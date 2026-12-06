@@ -9958,8 +9958,47 @@ def test_compose_refuses_issued_edition(tmp: Path):
         check(code == 2 and not sent and not locked and "発行済み" in out.getvalue() and "late_additions" in out.getvalue(),
               f"発行済みの号に組版を当てて、止まらない・知らせた・排他を取った: exit {code} 通知 {sent} 排他 {locked}")
         check(G("status", "--porcelain").stdout == b"", "発行済みの号に組版を当てて、作業ツリーを触った")
+        # 引き継ぐ校閲結果が読めなくても、発行済みなら先に止めて知らせない(Sol 監査 2026-12-06 must_fix 2)
+        sys.argv = ["compose.py", "--date", "2026-12-06", "--reuse-plan", "--carry-review", str(tmp / "missing.json")]
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = compose.main()
+        check(code == 2 and not sent, f"発行済みの号で、引き継ぐ校閲結果が使えないことを先に知らせた: exit {code} 通知 {sent}")
     finally:
         pipelib.ROOT, compose.ROOT, compose.notify, compose.job_lock, sys.argv = saved
+    # 手元の origin/main が古い(発行前の位置)と入口の判定をすり抜ける。号のブランチを取る前の fetch のあとで見直し、ブランチを作らず・
+    # push せず・知らせずに exit 2(Sol 監査 2026-12-06 must_fix 1)
+    remote = tmp / "remote.git"
+    subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(remote)], capture_output=True, check=True)
+    G("remote", "add", "origin", str(remote))
+    G("push", "-q", "origin", "main")
+    clone = tmp / "clone"
+    subprocess.run(["git", "clone", "-q", str(remote), str(clone)], capture_output=True, check=True)
+    C = lambda *a: subprocess.run(["git", *a], cwd=clone, capture_output=True, check=True)
+    C("config", "user.email", "t@example.com")
+    C("config", "user.name", "t")
+    # 日付は遠い先にする(実在の近い日付だと、その日の発行の締切を過ぎてから走らせたときに締切の判定が先に知らせる)
+    fd = "2099-12-07"
+    (root / "docs" / "_editions" / f"{fd}.md").write_text("---\nnumber: 84\n---\n", encoding="utf-8")
+    G("add", "-A")
+    G("commit", "-qm", "issue")
+    G("push", "-q", "origin", "main")                      # origin ではその号が発行済み。手元の clone の origin/main は古い
+    saved = (pipelib.ROOT, compose.ROOT, compose.notify, pipelib.notify, compose.job_lock, sys.argv)
+    sent, locked = [], []
+    try:
+        pipelib.ROOT = compose.ROOT = clone
+        compose.notify = pipelib.notify = lambda *a, **k: sent.append(a)
+        compose.job_lock = lambda *a, **k: locked.append(a)
+        stale = not pipelib.issued_on_main(fd)
+        sys.argv = ["compose.py", "--date", fd, "--reuse-plan"]
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = compose.main()
+        branches = subprocess.run(["git", "branch", "-a"], cwd=clone, capture_output=True, text=True).stdout
+        remote_branches = subprocess.run(["git", "branch"], cwd=remote, capture_output=True, text=True).stdout
+        check(stale and code == 2 and not sent and f"edition/{fd}" not in branches + remote_branches,
+              f"手元の origin/main が古いとき、発行済みの号のブランチを作った・知らせた: 古い {stale} exit {code} 通知 {sent} "
+              f"手元 {branches!r} origin {remote_branches!r}")
+    finally:
+        pipelib.ROOT, compose.ROOT, compose.notify, pipelib.notify, compose.job_lock, sys.argv = saved
 
 
 def test_late_added_real_lint(tmp: Path):

@@ -2581,8 +2581,10 @@ def _stop_to_oncall(job: str, date: str, msg: str) -> bool:
     return False
 
 
-def checkout_edition_branch(date: str, job: str) -> bool:
-    """edition/<date> を origin と同期して checkout。無ければ main から作る。"""
+def checkout_edition_branch(date: str, job: str, refuse_issued: bool = False) -> bool:
+    """edition/<date> を origin と同期して checkout。無ければ main から作る。
+    refuse_issued(組版): fetch して最新にした origin/main で、その号が発行済みなら何も触らず・知らせずに False を返す
+    (手元の origin/main が古いと入口の判定をすり抜け、発行済みの号のブランチを作り直して push・通知した。Sol 監査 2026-12-06)。"""
     # 前の工程の出典の判定の取引が後始末できずに終わっていたら(SIGKILL 等)、未コミットの変更を見る前に開始時へ戻す(監査指摘 2026-10-14)
     back = recover_classify_txn()
     if back:
@@ -2597,6 +2599,9 @@ def checkout_edition_branch(date: str, job: str) -> bool:
     f = git_net("fetch", "origin", "--prune")
     if f.returncode != 0:
         notify(job, f"origin への fetch に失敗(再試行後も回復せず)。中止:\n{f.stderr.strip()[:200]}", ok=False)
+        return False
+    if refuse_issued and issued_on_main(date):
+        print(f"{date} 号は発行済み(fetch した origin/main に号スナップショットがある)。ブランチを触らずに終える", flush=True)
         return False
     branch = f"edition/{date}"
     # **手元だけにある commit を捨てない。**下の `checkout -B` は手元のブランチを origin の位置へ引き戻すので、前の工程が

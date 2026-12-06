@@ -3702,7 +3702,7 @@ def test_site_maintenance_notice(tmp: Path):
     env_keys = ("FAKE_CODEX_SPEC", "FAKE_FETCH_PAGE", "FAKE_SCRIPTS", "FAKE_MAINTE", "FAKE_STATE", "IMAS_FETCH_PAGES", "PATH")
     saved = (compose.ROOT, pipelib.ROOT, compose.classify_source, compose.storylink.prior_lookup, compose.DEADLINE,
              {k: os.environ.get(k) for k in env_keys}, compose.subprocess.Popen)
-    lint_keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES")
+    lint_keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES", "LATE_ADDED")
     saved_lint, saved_argv = {k: getattr(lint, k) for k in lint_keys}, sys.argv
     marked = lambda s, d: (posts / f"{d}-{s}.md").read_text(encoding="utf-8").count(renderlib.NOTICE_MARK)
     try:
@@ -3769,6 +3769,7 @@ def test_site_maintenance_notice(tmp: Path):
         lint.POSTS, lint.EDITIONS, lint.EDITORIALS = posts, tmp / "docs" / "_editions", tmp / "docs" / "_editorials"
         lint.CANDIDATES, lint.IDOLS = tmp / "candidates", tmp / "docs" / "_data" / "idols.json"
         lint.WITHDRAWN, lint.REWRITES = tmp / "withdrawn.yml", tmp / "rewrites.yml"
+        lint.LATE_ADDED = tmp / "late_additions.yml"
         lint.REVOKED_UPDATES = tmp / "revoked_updates.yml"
         # lint 全体を通す下準備: 名鑑と、書いた号ごとの号スナップショット(一面は portal。Sol 監査 r3 の later)
         import datetime
@@ -9930,6 +9931,89 @@ def test_late_added():
     check(ok({**old, "article_count": 40}, raw + "追記") != "", "号の本文を変えられた")
 
 
+def test_late_added_real_lint(tmp: Path):
+    """追加掲載を一時の Git で本物の lint に通す(Sol 監査 2026-12-06 の later): 記録と記事を同じ差分で足した号の記事数・面数の
+    更新だけを通し、記録の無い追加・既にある記録の使い回し・別の号の更新・目次の変更は止める。"""
+    import contextlib
+    import io
+    import shutil
+    root = tmp / "lintroot"
+    posts, eds = root / "docs" / "_posts", root / "docs" / "_editions"
+    posts.mkdir(parents=True)
+    eds.mkdir(parents=True)
+    shutil.copytree(Path(__file__).resolve().parent.parent / "schema", root / "schema")
+    d, d0 = "2026-12-06", "2026-12-05"
+    ed = lambda day, n, **kw: (eds / f"{day}.md").write_text(
+        "---\n" + json.dumps({"number": 1, "date": day, "article_count": n, "pages": 1, "corrected_count": 0, "lead_slug": "a",
+                              "digest": [{"label": "本日", "rows": [{"slug": "a"}]}], **kw}, ensure_ascii=False) + "\n---\n",
+        encoding="utf-8")
+    post = lambda day, slug: (posts / f"{day}-{slug}.md").write_text("---\n" + article_fm(slug, day) + "---\n本文。\n", encoding="utf-8")
+    ledger = root / "late_additions.yml"
+    rec = lambda post_: f"- post: {post_}\n  at: '{d}'\n  by: 編集長\n  reason: 発行に間に合わなかった記事を戻す\n"
+    for day in (d0, d):
+        post(day, "a")
+        ed(day, 1)
+    G = lambda *a: subprocess.run(["git", *a], cwd=root, capture_output=True, check=True)
+    for a in (["init", "-q", "-b", "main"], ["config", "user.email", "t@example.com"], ["config", "user.name", "t"],
+              ["add", "-A"], ["commit", "-qm", "base"]):
+        G(*a)
+    keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES", "LATE_ADDED")
+    saved, saved_argv = {k: getattr(lint, k) for k in keys}, sys.argv
+
+    def run_lint() -> list[str]:
+        """号の append-only と追加掲載の記録への error の行だけ(ほかの検査の行は見ない)。差分に入るよう先にステージする。"""
+        G("add", "-A")
+        out = io.StringIO()
+        sys.argv = ["lint.py", "--base", "HEAD", "--no-net"]
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+            lint.main()
+        return [l for l in out.getvalue().splitlines()
+                if l.startswith(("::error file=docs/_editions/", "::error file=late_additions.yml::")) and
+                ("append-only" in l or "late_additions" in l)]
+
+    def reset() -> None:
+        G("reset", "-q", "--hard", "HEAD")
+        G("clean", "-qfd")
+    got = {}
+    try:
+        lint.ROOT, lint.DOCS = root, root / "docs"
+        lint.POSTS, lint.EDITIONS, lint.EDITORIALS = posts, eds, root / "docs" / "_editorials"
+        lint.CANDIDATES, lint.IDOLS = root / "candidates", root / "docs" / "_data" / "idols.json"
+        lint.WITHDRAWN, lint.REWRITES = root / "withdrawn.yml", root / "rewrites.yml"
+        lint.REVOKED_UPDATES, lint.LATE_ADDED = root / "revoked_updates.yml", ledger
+        post(d, "b"), ed(d, 2), ledger.write_text(rec(f"{d}-b"), encoding="utf-8")
+        got["記録と記事と記事数"] = run_lint()
+        reset()
+        post(d, "b"), ed(d, 2)
+        got["記録なし"] = run_lint()
+        reset()
+        post(d, "b"), ed(d, 2, digest=[{"label": "本日", "rows": [{"slug": "a"}, {"slug": "b"}]}])
+        ledger.write_text(rec(f"{d}-b"), encoding="utf-8")
+        got["目次の変更"] = run_lint()
+        reset()
+        post(d, "b"), ed(d, 2), ed(d0, 5), ledger.write_text(rec(f"{d}-b"), encoding="utf-8")
+        got["別の号の更新"] = run_lint()
+        reset()
+        # 確定した記録を、別の記事の追加に使い回す
+        post(d, "b"), ed(d, 2), ledger.write_text(rec(f"{d}-b"), encoding="utf-8")
+        G("add", "-A")
+        G("commit", "-qm", "late")
+        post(d, "c"), ed(d, 3)
+        got["記録の使い回し"] = run_lint()
+        reset()
+        ledger.write_text("", encoding="utf-8")
+        got["記録を消した"] = run_lint()
+    finally:
+        for k, v in saved.items():
+            setattr(lint, k, v)
+        sys.argv = saved_argv
+    check(got["記録と記事と記事数"] == [], f"本物の lint が正しい追加掲載を止めた: {got['記録と記事と記事数']}")
+    for case in ("記録なし", "目次の変更", "別の号の更新", "記録の使い回し", "記録を消した"):
+        check(got[case] != [], f"本物の lint が {case} を通した")
+    check(any(d0 in l for l in got["別の号の更新"]) and any("末尾への追記だけ" in l for l in got["記録を消した"]),
+          f"本物の lint の止め方の理由が違う: {got}")
+
+
 def test_rewrites(tmp: Path):
     """書き直し(rewrites.yml)の例外は、編集長が認めた範囲の記事の、本文と内容の欄だけ(監査指摘: 記録を足せば何でも通った)。"""
     rec = lambda post, at="2026-10-08": {"post": post, "at": at, "by": "編集長", "reason": "r"}
@@ -14387,7 +14471,7 @@ def test_correction_append_only(tmp: Path):
     for a in (["init", "-q", "-b", "main"], ["config", "user.email", "t@example.com"], ["config", "user.name", "t"],
               ["add", "-A"], ["commit", "-qm", "base"]):
         subprocess.run(["git", *a], cwd=root, capture_output=True, check=True)
-    keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES")
+    keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES", "LATE_ADDED")
     saved, saved_argv = {k: getattr(lint, k) for k in keys}, sys.argv
 
     def run_lint() -> list[str]:
@@ -14402,6 +14486,7 @@ def test_correction_append_only(tmp: Path):
         lint.POSTS, lint.EDITIONS, lint.EDITORIALS = posts, root / "docs" / "_editions", root / "docs" / "_editorials"
         lint.CANDIDATES, lint.IDOLS = root / "candidates", root / "docs" / "_data" / "idols.json"
         lint.WITHDRAWN, lint.REWRITES = root / "withdrawn.yml", root / "rewrites.yml"
+        lint.LATE_ADDED = root / "late_additions.yml"
         lint.REVOKED_UPDATES = root / "revoked_updates.yml"
         write([first, second], "本文(訂正した)。\n")
         ok_lines = run_lint()
@@ -22356,7 +22441,7 @@ def test_article_updates_render(tmp: Path):
     for a in (["init", "-q", "-b", "main"], ["config", "user.email", "t@example.com"], ["config", "user.name", "t"],
               ["add", "-A"], ["commit", "-qm", "base"]):
         G(*a)
-    keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES")
+    keys = ("ROOT", "DOCS", "POSTS", "EDITIONS", "EDITORIALS", "CANDIDATES", "IDOLS", "WITHDRAWN", "REWRITES", "REVOKED_UPDATES", "LATE_ADDED")
     saved, saved_argv = {k: getattr(lint, k) for k in keys}, sys.argv
     ledger = root / "revoked_updates.yml"
     row = lambda at, post=f"{d}-k": f"- post: {post}\n  at: '{at}'\n  reason: 予定どおりの配信を変更とした誤った追記\n"
@@ -22375,6 +22460,7 @@ def test_article_updates_render(tmp: Path):
         lint.POSTS, lint.EDITIONS, lint.EDITORIALS = posts, root / "docs" / "_editions", root / "docs" / "_editorials"
         lint.CANDIDATES, lint.IDOLS = root / "candidates", root / "docs" / "_data" / "idols.json"
         lint.WITHDRAWN, lint.REWRITES = root / "withdrawn.yml", root / "rewrites.yml"
+        lint.LATE_ADDED = root / "late_additions.yml"
         lint.REVOKED_UPDATES = ledger
         p.write_text(fm_with([wrong, entry, later]), encoding="utf-8")
         got["追記"] = run_lint()
@@ -23791,6 +23877,7 @@ def main() -> int:
     test_withdrawal(tmp / "wd")
     test_rewrites(tmp / "rw")
     test_late_added()
+    test_late_added_real_lint(tmp / "late")
     test_compose_classifies_after_revise(tmp / "car")
     test_carry_late_candidates(tmp / "clc")
     test_carry_dropped_candidates(tmp / "cdc")

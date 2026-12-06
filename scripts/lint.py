@@ -325,13 +325,14 @@ def revoked_record_errors(old_rows: list, rows: list, removed_now: set[tuple[str
     return errs
 
 
-def load_withdrawn(text: str | None = None, path: Path = WITHDRAWN) -> tuple[list[dict], list[str]]:
+def load_withdrawn(text: str | None = None, path: Path | None = None) -> tuple[list[dict], list[str]]:
     """取り下げた記事の記録(編集長の判断で紙面から外した記事)。戻りは (記録の並び, 形式の誤り)。
     append-only の例外: 記録のある記事の削除と、**同じ差分で**その号の機械算出値(記事数・面数)の更新を通す。
     1行 = post(docs/_posts のファイル名。拡張子なし)・at(取り下げた日)・by(判断した人)・reason(理由)。どれも空でない文字列。
     記録は末尾への追記しかできない(黙って消したことにしない)。text を渡せばそれを読む(基準コミットの版との照合用)。
     後からの追加掲載の記録(late_additions.yml。load_late_added)も同じ形で、path を変えて読む。"""
     if text is None:
+        path = WITHDRAWN if path is None else path   # 呼び出し時に解決する(テストが WITHDRAWN を差し替えられるように)
         if not path.exists():
             return [], []
         text = path.read_text(encoding="utf-8")

@@ -37,3 +37,5 @@ metrics/cli-versions.json
 metrics/cli-blocked.json
 # 持ち主を取るパーサが無い URL の種類について、当番に依頼した日(同じ依頼を出し直さないための記録)
 metrics/parser-requests.json
+# Claude Code の個人設定(先の約束で終えるのを止める Stop フック)
+.claude/settings.local.json

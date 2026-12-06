@@ -5317,8 +5317,11 @@ def test_deadline_publish_boundary(tmp: Path):
     escalated: list[list] = []
     saved = (compose.time, compose.job_lock, compose.checkout_edition_branch, sys.argv, oncall.BACKLOG,
              pipelib.job_lock, pipelib.checkout_edition_branch, pipelib.escalate, pipelib._ESCALATED, list(pipelib.ANOMALIES), _time.time)
+    saved_issued = pipelib.issued_on_main
     backlog = lambda: [r for r in oncall.backlog_open() if r.get("stage") == "compose"]
     try:
+        # 実在の過去の日付で走らせる(その号は本物の origin/main では発行済み)。発行済みの判定は test_compose_refuses_issued_edition で検める
+        pipelib.issued_on_main = lambda d: False
         oncall.BACKLOG = tmp / "oncall-backlog.jsonl"
         pipelib.escalate = lambda stage, date, reason, **k: escalated.append([stage, date, k.get("rerun")]) or True
         compose.time = types.SimpleNamespace(time=lambda: clock["now"], sleep=lambda s: None)
@@ -5358,6 +5361,7 @@ def test_deadline_publish_boundary(tmp: Path):
         (compose.time, compose.job_lock, compose.checkout_edition_branch, sys.argv, oncall.BACKLOG,
          pipelib.job_lock, pipelib.checkout_edition_branch, pipelib.escalate, pipelib._ESCALATED, anomalies, _time.time) = saved
         pipelib.ANOMALIES[:] = anomalies
+        pipelib.issued_on_main = saved_issued
         pipelib.STOPPING.clear()    # 途中終了の後始末(stop_groups)が立てた「終えるところ」を、後のテストのために戻す
 
 
@@ -10009,12 +10013,15 @@ def test_compose_refuses_issued_edition(tmp: Path):
         class Noted(Exception):
             pass
 
+        order: list[str] = []
+
         def note(*a, **k):
             sent.append(a)
             if "校閲結果が使えない" in str(a):
+                order.append("notify")
                 raise Noted
         compose.notify = note
-        compose.checkout_edition_branch = lambda *a, **k: True
+        compose.checkout_edition_branch = lambda *a, **k: order.append("checkout") or True
         sys.argv = ["compose.py", "--date", "2099-12-08", "--reuse-plan", "--carry-review", str(tmp / "missing.json")]
         try:
             with contextlib.redirect_stdout(io.StringIO()):
@@ -10022,7 +10029,8 @@ def test_compose_refuses_issued_edition(tmp: Path):
             noted = False
         except Noted:
             noted = True
-        check(noted, f"未発行の号で、引き継ぐ校閲結果が使えないことを知らせない: {sent}")
+        check(noted and order == ["checkout", "notify"],
+              f"未発行の号で、引き継ぐ校閲結果が使えないことを知らせない・号のブランチを取る前に知らせた: {order} {sent}")
     finally:
         pipelib.ROOT, compose.ROOT, compose.notify, pipelib.notify, compose.job_lock, sys.argv = saved
         compose.checkout_edition_branch = pipelib.checkout_edition_branch
@@ -10481,7 +10489,9 @@ def _compose_selection(root: Path, date: str, path_head: str) -> tuple[object, s
              "DEADLINE", "STARTED_ON", "STARTED_DATE")
     saved = {n: getattr(compose, n) for n in names}
     saved_other = (pipelib.ROOT, assemble.ROOT, assemble.SCHEDULED, list(pipelib.ANOMALIES), sys.argv, os.environ.get("PATH", ""),
-                   signal.getsignal(signal.SIGTERM))
+                   signal.getsignal(signal.SIGTERM), pipelib.issued_on_main)
+    # 実在の過去の日付で走らせる(その号は本物の origin/main では発行済み)。発行済みの判定は test_compose_refuses_issued_edition で検める
+    pipelib.issued_on_main = lambda d: False
 
     def stop(*a, **k):
         raise _StopBeforeWriting()
@@ -10512,6 +10522,7 @@ def _compose_selection(root: Path, date: str, path_head: str) -> tuple[object, s
         sys.argv = saved_other[4]
         os.environ["PATH"] = saved_other[5]
         signal.signal(signal.SIGTERM, saved_other[6])
+        pipelib.issued_on_main = saved_other[7]
 
 
 def test_compose_selection_from_cli(tmp: Path):
@@ -23812,8 +23823,6 @@ def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="imas-test-"))
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
     test_compose_refuses_issued_edition(tmp / "issued")
-    # 組版のテストは実在の過去の日付で走らせる(その号は origin/main では発行済み)。発行済みの判定は上の1本で検め、ほかでは外す
-    pipelib.issued_on_main = lambda d: False
     test_x_post_original(tmp / "xpo")
     test_assemble_run_returns_reservations(tmp / "arrr")
     test_lede_contract()

@@ -34,7 +34,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import page_archive
 from pipelib import (CODEX_WRITE_MODEL, ENV, FETCH_RECORD_ENV, REVIEW_MODEL, ROOT, anomaly, append_metric, changed_record, cli_check,
-                     classify_source, next_slot_is, now_jst, notify, partial_output, prompt_file, read_answer, record_rows, render_prompt,
+                     classify_source, is_x_mirror, next_slot_is, now_jst, notify, partial_output, prompt_file, read_answer, record_rows, render_prompt,
                      run_group, save_raw, schema_ok, timer_times)
 
 RECHECK_DAYS = 60                   # 見回る記事を探す範囲(発行した号の日付から)
@@ -73,8 +73,11 @@ def watch_runs_per_day(root: Path = ROOT) -> int:
 
 
 def _is_x(url: str) -> bool:
+    """X か X の中継(source_types.yml の x_mirror_domains)か。どちらも見回らない。
+    中継のタイムラインは投稿のたびに変わり、記事と関係のない変化を出典の更新にする(2026-12-06 号の誤った続報リンク)。"""
     import urllib.parse
-    return (urllib.parse.urlsplit(str(url or "")).hostname or "").lower().removeprefix("www.") in X_HOSTS
+    host = (urllib.parse.urlsplit(str(url or "")).hostname or "").lower().removeprefix("www.")
+    return host in X_HOSTS or is_x_mirror(str(url or ""))
 
 
 def _load_json(p: Path):
@@ -86,7 +89,7 @@ def _load_json(p: Path):
 
 def published(today: str, root: Path = ROOT, days: int = RECHECK_DAYS) -> list[dict]:
     """発行した号(today までの days 日)の記事: id(ファイル名)・号・slug・見出し・面・話題キー・event_date・素材の締切・出典の url
-    (sources・verified_facts・素材の url。X は除く)。"""
+    (sources・verified_facts・素材の url。X と X の中継は除く)。"""
     d0 = datetime.date.fromisoformat(today)
     lo = (d0 - datetime.timedelta(days=days)).isoformat()
     cands: dict[str, dict] = {}

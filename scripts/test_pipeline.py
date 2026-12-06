@@ -22046,6 +22046,21 @@ def test_source_watch(tmp: Path):
     act = {a["slug"] for a in sw.active(arts, today, tmp)}
     check(act == {"a", "c", "d"}, f"読者にまだ効く記事の見分け: {act}")
     check(all(not sw._is_x(u) for a in arts for u in a["urls"]), "X の出典を見回りに入れた")
+    # X の中継(teapawt 等)のタイムラインは投稿のたびに変わる。出典・素材のどちらにあっても見回らない
+    # (2026-12-06 号: 素材の teapawt のタイムラインの変化が、無関係な記事への続報リンクになった)。中継以外の出典は見回る
+    mt = tmp / "mirror"
+    (mt / "docs" / "_posts").mkdir(parents=True)
+    (mt / "candidates").mkdir()
+    tl, tl2 = "https://teapawt.net/gkmas_official?filter=posts", "https://sub.teapawt.org/valiv_official"
+    (mt / "docs" / "_posts" / f"{ed}-m.md").write_text("---\n" + article_fm("m", ed, candidate_ids=["cm"], sources=src(u1) + [
+        {"label": "中継", "url": tl2, "type": "二次情報"}]) + "---\n" + body, encoding="utf-8")
+    (mt / "candidates" / f"{ed}.json").write_text(json.dumps([cand_row("cm", tl)]), encoding="utf-8")
+    murls = [u for a in sw.published(today, mt) for u in a["urls"]]
+    check(murls == [u1], f"X の中継のページを見回りに入れた(または中継以外を落とした): {murls}")
+    check(pipelib.classify_source(tl) == "二次情報" and pipelib.classify_source(tl2) == "二次情報",
+          "X の中継の種別が二次情報でない")
+    check(not sw._is_x("https://news.example/teapawt.net/a") and not pipelib.is_x_mirror("https://notteapawt.net/a"),
+          "X の中継でないページを中継と見た")
     # 一巡の保証: 対象が多ければ1回の上限と並列を上げ、見込みの一巡は2日以内
     many = [{"urls": [f"https://many.example/{i}"]} for i in range(900)]
     for i in range(900):

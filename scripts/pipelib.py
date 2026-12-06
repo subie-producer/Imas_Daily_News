@@ -4315,8 +4315,8 @@ def _check_table(t: dict, p) -> None:
     import collections
     seen = collections.defaultdict(list)
     for key in ("official_domains", "semi_official_domains", "press_domains",
-                "secondary_domains", "fan_domains", "party_domains", "performer_domains",
-                "official_paths", "semi_official_paths", "party_paths"):
+                "secondary_domains", "x_mirror_domains", "discovery_only_domains", "fan_domains", "party_domains",
+                "performer_domains", "official_paths", "semi_official_paths", "party_paths"):
         for v in t.get(key) or []:
             seen[v].append(key)
     for group in ("x_accounts", "x_posts", "video_ids", "video_channels"):
@@ -4603,7 +4603,7 @@ def own_source_type(url: str, t: dict | None = None) -> str:
     # 演者(出演者の所属事務所のサイト)もドメインで持つ(合議が答えてよい種別。監査指摘 2026-10-14: 保存先が無く KeyError)
     for key, label in (("official_domains", "公式"), ("semi_official_domains", "準公式"),
                        ("press_domains", "報道"), ("secondary_domains", "二次情報"),
-                       ("discovery_only_domains", "二次情報"),
+                       ("x_mirror_domains", "二次情報"), ("discovery_only_domains", "二次情報"),
                        ("fan_domains", "ファン"), ("party_domains", "当事者"), ("performer_domains", "演者")):
         if host in set(t.get(key) or []):
             return label
@@ -4622,7 +4622,7 @@ def own_source_type(url: str, t: dict | None = None) -> str:
     #    個別指定・特設サイト・種類の後に見るので、上の判断を覆さない
     for key, label in (("semi_official_domains", "準公式"), ("press_domains", "報道"),
                        ("secondary_domains", "二次情報"),
-                       ("discovery_only_domains", "二次情報"),
+                       ("x_mirror_domains", "二次情報"), ("discovery_only_domains", "二次情報"),
                        ("fan_domains", "ファン"), ("party_domains", "当事者"), ("performer_domains", "演者")):
         for d in t.get(key) or []:
             if host.endswith("." + d):
@@ -4642,6 +4642,15 @@ def is_discovery_only(url: str) -> bool:
     host = (u.hostname or "").removeprefix("www.")
     return any(host == d or host.endswith("." + d)
                for d in source_type_table().get("discovery_only_domains") or [])
+
+
+def is_x_mirror(url: str) -> bool:
+    """X の中継(X の投稿・タイムラインを写して表示する閲覧サイト。source_types.yml の x_mirror_domains)か。"""
+    import urllib.parse
+    u = urllib.parse.urlparse(url if "//" in url else "//" + url)
+    host = (u.hostname or "").lower().removeprefix("www.")
+    return any(host == d or host.endswith("." + d)
+               for d in source_type_table().get("x_mirror_domains") or [])
 
 
 # --- facts の裏取り(日付・金額が出典本文にあるか) ----------------------------

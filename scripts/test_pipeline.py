@@ -4769,6 +4769,23 @@ def test_table_write_and_reload(tmp: Path):
         check(t["video_channels"].get("ファン") == ["Somebody"], f"チャンネルの追加: {t['video_channels']}")
         check(t["party_domains"].count("c.example") == 1, f"ドメインが二重に入った: {t['party_domains']}")
         check(pipelib.classify_source("https://youtu.be/CCCCCCCCCCC") == "ファン", "足した種別で判定されない")
+        # X の中継の節(x_mirror_domains)は合議の書き足しで消えず、中継は二次情報のまま。
+        # 同じドメインを中継と別の種別に載せた表は書けない(2026-12-06 に節を新設。Sol 監査 later)
+        mirror = p.read_text(encoding="utf-8") + "x_mirror_domains:\n  - relay.example   # 中継\n"
+        pipelib.write_source_table(mirror, p)
+        cs.add_domains({"copy.example": ("二次情報", "転載")})
+        t = yaml.safe_load(p.read_text(encoding="utf-8"))
+        check(t.get("x_mirror_domains") == ["relay.example"] and t.get("secondary_domains") == ["copy.example"],
+              f"合議の書き足しで中継の節が崩れた: {t.get('x_mirror_domains')} / {t.get('secondary_domains')}")
+        check(pipelib.classify_source("https://relay.example/acct") == "二次情報"
+              and pipelib.classify_source("https://m.relay.example/acct") == "二次情報", "X の中継が二次情報にならない")
+        for bad in ("x_mirror_domains:\n  - relay.example\nsecondary_domains:\n  - relay.example\n",
+                    "x_mirror_domains:\n  - relay.example\nparty_domains:\n  - relay.example\n"):
+            try:
+                pipelib.parse_source_table(bad, p)
+                check(False, f"中継と別の種別に同じドメインを載せた表が通った: {bad!r}")
+            except SystemExit:
+                pass
         # 検査に通らない表はディスクに届かない
         before = p.read_text(encoding="utf-8")
         try:
@@ -22055,10 +22072,15 @@ def test_source_watch(tmp: Path):
     (mt / "docs" / "_posts" / f"{ed}-m.md").write_text("---\n" + article_fm("m", ed, candidate_ids=["cm"], sources=src(u1) + [
         {"label": "中継", "url": tl2, "type": "二次情報"}]) + "---\n" + body, encoding="utf-8")
     (mt / "candidates" / f"{ed}.json").write_text(json.dumps([cand_row("cm", tl)]), encoding="utf-8")
-    murls = [u for a in sw.published(today, mt) for u in a["urls"]]
-    check(murls == [u1], f"X の中継のページを見回りに入れた(または中継以外を落とした): {murls}")
-    check(pipelib.classify_source(tl) == "二次情報" and pipelib.classify_source(tl2) == "二次情報",
-          "X の中継の種別が二次情報でない")
+    (mt / "docs" / "_posts" / f"{ed}-v.md").write_text("---\n" + article_fm("v", ed, sources=src(u2), verified_facts=[
+        {"fact": "x", "url": "https://nitter.cf/imas_official/status/1"}]) + "---\n" + body, encoding="utf-8")
+    murls = sorted(u for a in sw.published(today, mt) for u in a["urls"])
+    check(murls == sorted([u1, u2]), f"X の中継のページを見回りに入れた(または中継以外を落とした): {murls}")
+    # 表の中継の全件(サブドメインも)が見回りから外れ、種別は二次情報のまま
+    for d in pipelib.source_type_table().get("x_mirror_domains") or []:
+        for u in (f"https://{d}/acct", f"https://www.{d}/acct?filter=posts", f"https://sub.{d}/acct/status/1"):
+            check(sw._is_x(u) and pipelib.classify_source(u) == "二次情報", f"X の中継 {u} の扱い")
+    check(len(pipelib.source_type_table().get("x_mirror_domains") or []) >= 6, "X の中継の節が表に無い")
     check(not sw._is_x("https://news.example/teapawt.net/a") and not pipelib.is_x_mirror("https://notteapawt.net/a"),
           "X の中継でないページを中継と見た")
     # 一巡の保証: 対象が多ければ1回の上限と並列を上げ、見込みの一巡は2日以内

@@ -9910,6 +9910,26 @@ def test_withdrawal(tmp: Path):
         check(lint.load_withdrawn(text)[1] != [], f"取り下げの記録の形式の誤り({what})を通した")
 
 
+def test_late_added():
+    """発行済みの号への追加掲載(late_additions.yml): 記録を足し記事も足した号だけ、記事数・面数の更新を通す(2026-12-06、
+    十王星南の配信の知らせを発行後に同じ号へ戻したとき、号の記事数の更新が append-only で止まった)。"""
+    rec = {"post": "2026-12-06-a", "at": "2026-12-06", "by": "編集長", "reason": "r"}
+    check(lint.late_added_record_errors([], [rec], {"2026-12-06-a"}) == [], "記事を足した追記を止めた")
+    check(lint.late_added_record_errors([], [rec], set()) != [], "記事の追加を伴わない記録の追記を通した")
+    check(lint.late_added_record_errors([rec], [], set()) != [], "記録の削除を通した")
+    check(lint.late_added_record_errors([rec], [{**rec, "reason": "書き換え"}], set()) != [], "記録の書き換えを通した")
+    check(lint.load_late_added("- post: 2026-12-06-a\n  at: '2026-12-06'\n  by: 編集長\n  reason: r\n") == ([rec], []), "正しい記録を読めない")
+    check(lint.load_late_added("- post: 2026-12-06-a\n  at: '2026-12-06'\n") [1] != [], "項目の欠けた記録を通した")
+    old = {"number": 83, "article_count": 39, "pages": 8, "digest": [{"rows": []}], "lead_slug": "x", "ranking": [{"n": 1}]}
+    raw = "---\nnumber: 83\n---\n本文\n"
+    ok = lambda new, new_raw=raw: lint.edition_late_addition_ok(old, new, raw, new_raw)
+    check(ok({**old, "article_count": 40}) == "", "記事数の更新を止めた")
+    check(ok({**old, "article_count": 40, "pages": 9}) == "", "面数の更新を止めた")
+    for k, v in (("digest", []), ("lead_slug", "y"), ("ranking", []), ("corrected_count", 1), ("number", 84)):
+        check(ok({**old, "article_count": 40, k: v}) != "", f"追加掲載に紛れて {k} を変えられた")
+    check(ok({**old, "article_count": 40}, raw + "追記") != "", "号の本文を変えられた")
+
+
 def test_rewrites(tmp: Path):
     """書き直し(rewrites.yml)の例外は、編集長が認めた範囲の記事の、本文と内容の欄だけ(監査指摘: 記録を足せば何でも通った)。"""
     rec = lambda post, at="2026-10-08": {"post": post, "at": at, "by": "編集長", "reason": "r"}
@@ -23770,6 +23790,7 @@ def main() -> int:
     test_oncall_ensure_edition(tmp / "ee")
     test_withdrawal(tmp / "wd")
     test_rewrites(tmp / "rw")
+    test_late_added()
     test_compose_classifies_after_revise(tmp / "car")
     test_carry_late_candidates(tmp / "clc")
     test_carry_dropped_candidates(tmp / "cdc")

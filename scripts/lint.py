@@ -160,6 +160,7 @@ def schema_check(rep, path, validator, data):
 
 
 WITHDRAWN = ROOT / "withdrawn.yml"
+LATE_ADDED = ROOT / "late_additions.yml"
 
 
 def _is_date(s: str) -> bool:
@@ -324,15 +325,16 @@ def revoked_record_errors(old_rows: list, rows: list, removed_now: set[tuple[str
     return errs
 
 
-def load_withdrawn(text: str | None = None) -> tuple[list[dict], list[str]]:
+def load_withdrawn(text: str | None = None, path: Path = WITHDRAWN) -> tuple[list[dict], list[str]]:
     """取り下げた記事の記録(編集長の判断で紙面から外した記事)。戻りは (記録の並び, 形式の誤り)。
-    append-only の例外はこれだけ: 記録のある記事の削除と、**同じ差分で**その号の機械算出値(記事数・面数)の更新を通す。
+    append-only の例外: 記録のある記事の削除と、**同じ差分で**その号の機械算出値(記事数・面数)の更新を通す。
     1行 = post(docs/_posts のファイル名。拡張子なし)・at(取り下げた日)・by(判断した人)・reason(理由)。どれも空でない文字列。
-    記録は末尾への追記しかできない(黙って消したことにしない)。text を渡せばそれを読む(基準コミットの版との照合用)。"""
+    記録は末尾への追記しかできない(黙って消したことにしない)。text を渡せばそれを読む(基準コミットの版との照合用)。
+    後からの追加掲載の記録(late_additions.yml。load_late_added)も同じ形で、path を変えて読む。"""
     if text is None:
-        if not WITHDRAWN.exists():
+        if not path.exists():
             return [], []
-        text = WITHDRAWN.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8")
     try:
         rows = yaml.safe_load(text)
     except yaml.YAMLError as e:
@@ -387,6 +389,38 @@ def edition_withdrawal_ok(old: dict, new: dict, old_raw: str, new_raw: str, gone
         return "目次(digest)の変更が、取り下げた記事の行を除くことだけになっていない"
     if new.get("lead_slug") != old.get("lead_slug") and old.get("lead_slug") not in gone:
         return "取り下げていない一面(lead_slug)を差し替えている"
+    return ""
+
+
+def load_late_added(text: str | None = None) -> tuple[list[dict], list[str]]:
+    """発行済みの号へ後から足した記事の記録(編集長の判断。発行に間に合わなかった記事を、読者に効くうちに同じ号へ戻す)。
+    形は取り下げの記録と同じ: post・at(足した日)・by(判断した人)・reason。末尾への追記だけ。"""
+    return load_withdrawn(text, LATE_ADDED)
+
+
+def late_added_record_errors(old_rows: list, rows: list, added_now: set[str]) -> list[str]:
+    """追加掲載の記録の差分の検査。記録は末尾への追記だけで、追記した記録はこの差分で実際に足した記事のものに限る。"""
+    errs = []
+    if rows[:len(old_rows)] != old_rows:
+        errs.append("追加掲載の記録が消された・書き換えられた・並べ替えられた(記録は末尾への追記だけ)")
+    for r in rows[len(old_rows):]:
+        if isinstance(r, dict) and r.get("post") not in added_now:
+            errs.append(f"追加掲載の記録 {r.get('post')} に対応する記事の追加が、この差分に無い")
+    return errs
+
+
+# 追加掲載に伴って号スナップショットで変わってよい項目。目次・一面・ランキングは発行時のまま(足した記事は本文の面にだけ出る)
+LATE_ADDED_EDITION_KEYS = {"article_count", "pages"}
+
+
+def edition_late_addition_ok(old: dict, new: dict, old_raw: str, new_raw: str) -> str:
+    """追加掲載に伴う号スナップショットの変更か。"" なら認める、でなければ理由。
+    変わってよいのは記事数・面数だけ(値は号の照合で実記事数・ブランド数と確かめる)。本文は生の文字列で完全一致。"""
+    diff_keys = {k for k in set(old) | set(new) if old.get(k) != new.get(k)}
+    if diff_keys - LATE_ADDED_EDITION_KEYS:
+        return f"追加掲載で変えてよい項目(記事数・面数)の外を変えている: {sorted(diff_keys - LATE_ADDED_EDITION_KEYS)}"
+    if old_raw.partition("\n---")[2] != new_raw.partition("\n---")[2]:
+        return "追加掲載で号の本文を変えている"
     return ""
 
 
@@ -948,6 +982,9 @@ def main() -> int:
     rows, errs = load_withdrawn()
     for e in errs:
         rep.error(WITHDRAWN, f"取り下げの記録: {e}")
+    la_rows, la_errs = load_late_added()
+    for e in la_errs:
+        rep.error(LATE_ADDED, f"追加掲載の記録: {e}")
     rv_rows, rv_errs = load_revoked_updates()
     for e in rv_errs:
         rep.error(REVOKED_UPDATES, f"その後の動きの取り消しの記録: {e}")
@@ -969,6 +1006,14 @@ def main() -> int:
         old_rows = load_withdrawn(r_old.stdout)[0] if r_old.returncode == 0 else []
         for e in withdrawal_record_errors(old_rows, rows, deleted_now):
             rep.error(WITHDRAWN, e)
+        # 追加掲載(late_additions.yml): この差分で記録を足し、記事も足した号だけ、記事数・面数の更新を通す
+        added_now = {Path(e[1]).stem for e in diff_entries if e[0] == "A" and e[1].startswith("docs/_posts/")}
+        r_la_old = git("show", f"{base}:late_additions.yml")
+        la_old_rows = load_late_added(r_la_old.stdout)[0] if r_la_old.returncode == 0 else []
+        for e in late_added_record_errors(la_old_rows, la_rows, added_now):
+            rep.error(LATE_ADDED, e)
+        late_added_dates = set() if la_errs else {
+            r["post"][:10] for r in la_rows[len(la_old_rows):] if isinstance(r, dict) and r.get("post") in added_now}
         # 書き直し(rewrites.yml): この差分で記録を足した記事だけ、訂正の注記なしの書き直しを通す
         rw_rows, rw_errs = load_rewrites()
         for e in rw_errs:
@@ -1035,6 +1080,11 @@ def main() -> int:
                         # 取り下げに伴う変更(記事数・面数・目次の行・一面)。値は上の照合(実記事数・lead 記事との一致)で確かめている
                         why = edition_withdrawal_ok(old, new_fm, r.stdout, (ROOT / p).read_text(encoding="utf-8"),
                                                     gone_by_date[dm.group(1)])
+                        if why:
+                            rep.error(ROOT / p, f"append-only 違反: {why}")
+                        continue
+                    if dm and dm.group(1) in late_added_dates:
+                        why = edition_late_addition_ok(old, new_fm, r.stdout, (ROOT / p).read_text(encoding="utf-8"))
                         if why:
                             rep.error(ROOT / p, f"append-only 違反: {why}")
                         continue

@@ -45,6 +45,7 @@
   brand: gaku
   subject: 学マス「標」ゲーム内実装
   watch: 実装時期・他アイドル登場時期の詳細(9/9はつぼし放課後とーくで「ガラクタロードよりもう少し先」と言及、正式時期は未定。判明次第 triggers へ)
+  removed_on: '2026-12-08'
 - dedup_key: shiny-axe8-2026
   brand: shiny
   subject: Project "ReLight" AXE8 第2弾(イルミネーションスターズ「I=WE」)
@@ -536,3 +537,23 @@
   watch: 「近日公開予定」とされた全14名のビジュアルと詳細の公開(判明次第 triggers へ)
   added_on: '2026-12-03'
   removed_on: '2026-12-05'
+- dedup_key: igp-umi-2026
+  brand: million
+  subject: ミリシタ 高坂海美のアイグラ実装
+  watch: 2026年12月末とされた正式な実装日(判明次第 triggers へ)
+  added_on: '2026-12-08'
+- dedup_key: millishita-countdown-2026-2027
+  brand: million
+  subject: ミリシタカウントダウン！2026-2027
+  watch: 「詳細は後日発表」とされた開催内容・日時(判明次第 triggers へ)
+  added_on: '2026-12-08'
+- dedup_key: yakusoku-implementation-2026
+  brand: million
+  subject: ミリシタ『約束』実装
+  watch: 「詳細は後日発表」とされた実装日などの詳細(判明次第 triggers へ)
+  added_on: '2026-12-08'
+- dedup_key: igp-true-ending-design
+  brand: million
+  subject: ミリシタ 中谷育のTrue Ending報酬デザイン変更
+  watch: 「近日中」とされた称号・BG GrafiXのデザイン変更の実施日(判明次第 triggers へ)
+  added_on: '2026-12-08'

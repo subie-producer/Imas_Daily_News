@@ -1,0 +1,137 @@
+{
+ "decisions": {
+  "milishita-cinderella-relit-crossover-2027": {
+   "action": "article",
+   "angle": "ミリシタ×シンデレラガールズのコラボ「re:Lit Crossover」が2027年1月に開催、Quart-ette ver.と志希・フレデリカの「Neon Sphere」が登場",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "joint-clash-match-cardfolio-premium-pack-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12月6日で終了済み。12月3〜6日号でCLASH M@TCH!!の受注期限を記事化済みで、新事実も当日のトリガーも無い"
+  },
+  "cg-million-clash-match-cardfolio-premium-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同一施策の別アカウント投稿。受注は12月6日で終了済みで、既報と同じ内容"
+  },
+  "tours-rhythm-live-festival-qualifier-extension-2027": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027の予選とエントリーは12月10日25時59分で締切、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "imas-radio-2026-12-08": {
+   "action": "article",
+   "angle": "IM＠S RADIOが今夜20時からYouTubeで放送、平田宏美と若林直美が出演しメンバーシップ限定アフタートークもある",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-momoko-halloween-community-2026": {
+   "action": "article",
+   "angle": "周防桃子の誕生日コミュ動画は今日19時で公開終了、ハロウィンコミュは12月9日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ハロウィンコミュ終了日は公式サイトと公式Xで表記が異なる(8日/9日の25:59)ので注意"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-milishita-cinderella-relit-crossover-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "ミリシタ×シンデレラガールズのコラボ「re:Lit Crossover」が2027年1月に開催、Quart-ette ver.と志希・フレデリカの「Neon Sphere」が登場",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "milishita-cinderella-relit-crossover-2027",
+    "candidate_ids": [
+     "202612072338-explore-59"
+    ]
+   },
+   {
+    "slug": "joint-tours-rhythm-live-festival-qualifier-extension-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "RHYTHM LIVE FESTIVAL 2027の予選とエントリーは12月10日25時59分で締切、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tours-rhythm-live-festival-qualifier-extension-2027",
+    "candidate_ids": [
+     "sched-2026-12-08-tours-rhythm-live-festival-qualifier-extension-2027-締切前",
+     "sched-2026-12-08-tours-rhythm-live-festival-qualifier-extension-2027-締切前-src1"
+    ]
+   },
+   {
+    "slug": "joint-imas-radio-2026-12-08",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "IM＠S RADIOが今夜20時からYouTubeで放送、平田宏美と若林直美が出演しメンバーシップ限定アフタートークもある",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "imas-radio-2026-12-08",
+    "candidate_ids": [
+     "sched-2026-12-08-imas-radio-2026-12-08-開始"
+    ]
+   },
+   {
+    "slug": "joint-tours-momoko-halloween-community-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "周防桃子の誕生日コミュ動画は今日19時で公開終了、ハロウィンコミュは12月9日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "tours-momoko-halloween-community-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-tours-momoko-halloween-community-2026-終了",
+     "sched-2026-12-08-tours-momoko-halloween-community-2026-終了-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "joint-clash-match-cardfolio-premium-pack-2027",
+    "reason": "既報",
+    "note": "受注は12月6日で終了済み。12月3〜6日号でCLASH M@TCH!!の受注期限を記事化済みで、新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "cg-million-clash-match-cardfolio-premium-2027",
+    "reason": "既報",
+    "note": "同一施策の別アカウント投稿。受注は12月6日で終了済みで、既報と同じ内容"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1283,5 +1283,31 @@
   "event_date": "2026-12-11",
   "deadline": "2027-01-11",
   "src_candidate_id": "202612070221-explore-0"
+ },
+ {
+  "id": "sched-2027-01-11-millionstars-kotobukiya-taikai-2026-27-終了",
+  "dedup_key": "millionstars-kotobukiya-taikai-2026-27",
+  "brand": "million",
+  "subject": "MILLIONSTARS 2026⇒2027 大忘年会×新年会",
+  "kind": "終了",
+  "note": "催事の最終日、コトブキヤ秋葉原館5Fに行ける最後の日",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2027-01-11",
+  "title": "MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@(コトブキヤ秋葉原館)",
+  "url": "https://idolmaster-official.jp/news/01_20555",
+  "source_type": "公式",
+  "facts": [
+   "コトブキヤ秋葉原館にて開催される「MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@」の詳細情報が解禁",
+   "開催場所: コトブキヤ秋葉原館5F",
+   "【開催期間】2026年12月26日（土）～2027年1月11日（月・祝）",
+   "特設サイト: https://www.kotobukiya.co.jp/event/detail/1439/",
+   "「忘年会」と「新年会」テーマのパーティードレスに身を包んだアイドルたちのグッズが盛りだくさん",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-26",
+  "deadline": "2027-01-11",
+  "src_candidate_id": "202612071834-watch-5"
  }
 ]

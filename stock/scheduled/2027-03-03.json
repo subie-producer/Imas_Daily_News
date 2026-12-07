@@ -529,5 +529,83 @@
   "verify": "unconfirmed",
   "link_from": "https://x.com/animatekyobashi/status/2125175154594677174",
   "src_candidate_id": "202611250223-grok-37"
+ },
+ {
+  "id": "sched-2027-03-03-gaku-kaname-metamorphose-mv-7m-2026-発売",
+  "dedup_key": "gaku-kaname-metamorphose-mv-7m-2026",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single「メタモルフォーゼ」発売",
+  "kind": "発売",
+  "note": "1st Single「メタモルフォーゼ」の発売日。店頭・通販で購入できる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2027-03-03",
+  "title": "氷渡香名江「メタモルフォーゼ」MVが700万回再生突破",
+  "url": "https://prtimes.jp/main/html/rd/p/000002417.000051316.html",
+  "source_type": "当事者",
+  "facts": [
+   "氷渡香名江（CV. 安倍彩野夏）の1st Single「メタモルフォーゼ」のMusic Videoが、公開後18日間でYouTube再生数700万回を突破した。",
+   "「メタモルフォーゼ」は、竹内アンナが作詞・作曲、名村武が編曲を担当した。",
+   "Music Videoの監督はCoalowl。",
+   "氷渡香名江 1st Single「メタモルフォーゼ」は予約受付中。",
+   "ジャケットには完全新規描き下ろしイラストを使用。",
+   "収録曲は「メタモルフォーゼ」「初 [氷渡香名江 Solo ver.]」「Campus mode!! [氷渡香名江 Solo ver.]」「メタモルフォーゼ [Instrumental]」「初 [Instrumental]」「Campus mode!! [Instrumental]」。",
+   "発売日: 2027年3月3日（水）",
+   "販売価格: 2,500円（税込）",
+   "氷渡香名江は、倉本千奈に仕える近侍として紹介されている。",
+   "エンゲージメント: 高",
+   "言及アイドル: 氷渡香名江、倉本千奈"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "src_candidate_id": "202612072338-explore-68"
+ },
+ {
+  "id": "sched-2027-03-03-gaku-kaname-metamorphose-mv-7m-2026-発売-src1",
+  "dedup_key": "gaku-kaname-metamorphose-mv-7m-2026",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single「メタモルフォーゼ」発売",
+  "kind": "発売",
+  "note": "1st Single「メタモルフォーゼ」の発売日。店頭・通販で購入できる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2027-03-03",
+  "title": "氷渡香名江「メタモルフォーゼ」MVが700万回再生",
+  "url": "https://dengekionline.com/article/202612/96442",
+  "source_type": "報道",
+  "facts": [
+   "氷渡香名江の1st Single「メタモルフォーゼ」のMusic Videoが、公開後18日間でYouTube再生数700万回を突破した。",
+   "氷渡香名江の声優は安倍彩野夏。",
+   "「メタモルフォーゼ」は作詞・作曲を竹内アンナ、編曲を名村武が手掛けた。",
+   "エンゲージメント: 高",
+   "言及アイドル: 氷渡香名江"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "src_candidate_id": "202612080220-explore-12",
+  "companion_of": "sched-2027-03-03-gaku-kaname-metamorphose-mv-7m-2026-発売",
+  "src_dedup_key": "gaku-metamorphose-mv-7m-2026"
+ },
+ {
+  "id": "sched-2027-03-03-gaku-kaname-metamorphose-mv-7m-2026-発売-src2",
+  "dedup_key": "gaku-kaname-metamorphose-mv-7m-2026",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single「メタモルフォーゼ」発売",
+  "kind": "発売",
+  "note": "1st Single「メタモルフォーゼ」の発売日。店頭・通販で購入できる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2027-03-03",
+  "title": "『メタモルフォーゼ』MVが700万再生",
+  "url": "https://x.com/gkmas_official/status/2129772910059364663",
+  "source_type": "公式",
+  "facts": [
+   "『メタモルフォーゼ』のMusic Videoが700万再生を突破した。",
+   "YouTube: https://www.youtube.com/watch?v=Y_I_NOHVwzI&feature=youtu.be",
+   "リンク: https://www.youtube.com/watch?v=Y_I_NOHVwzI&feature=youtu.be",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612080220-grok-68",
+  "companion_of": "sched-2027-03-03-gaku-kaname-metamorphose-mv-7m-2026-発売",
+  "src_dedup_key": "gaku-metamorphose-7m-2026"
  }
 ]

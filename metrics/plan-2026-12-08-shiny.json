@@ -1,0 +1,522 @@
+{
+ "decisions": {
+  "shiny-still-blue-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で13日までと既報。新事実なし"
+  },
+  "shiny-still-blue-2026-asahi-limit": {
+   "action": "article",
+   "angle": "Still blue(12/19・20)で芹沢あさひ役・田中有紀さんが脚の怪我のためパフォーマンスを一部制限して歌唱、払戻なし",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式の出演内容変更"
+  },
+  "shiny-upcoming-idol-teaser-2026-12-08": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-idol-teaser-2026-12-08",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ近日登場アイドルの予告"
+  },
+  "shiny-scenario-samuzora-pokapoka-sanpotabi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-scenario-samuzora-pokapoka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一イベント"
+  },
+  "shiny-jr-tokai-kyoto-login-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-jr-tabi-kyoto-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "特別ログボ・新幹線模型・SSR真乃シリアルは新情報として統合"
+  },
+  "shiny-refrac7ions-broken-halo-preview-2026": {
+   "action": "article",
+   "angle": "Σ Desire新曲「Broken Halo」試聴動画が公開、次は12月11日0時、予習用S-SSRもミッション報酬に",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "完全上昇DAYSの0時公開分を統合"
+  },
+  "shiny-prism-loop-costume-gacha-2026": {
+   "action": "article",
+   "angle": "シャニソン円環の新衣装ガシャ第1弾・第2弾が開催中、★3確率1.5倍",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundupは2件しかなく3件未満のためsmall"
+  },
+  "shiny-style-monochrome-edge-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7号に全商品・価格・12/20締切あり。新事実なし、締切も遠い"
+  },
+  "shiny-buzzword-award-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で13日締切まで既報。締切は5日先"
+  },
+  "shiny-idol-teaser-2026-12-08": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-idol-teaser-2026-12-08",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ予告"
+  },
+  "shiny-mattari-hbtk-reading-clip-2026-12-06": {
+   "action": "article",
+   "angle": "「まったりHBTK」朗読コーナー切り抜きが公開、今週はアイキューから音声、シャニラジは火曜23時放送",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/5号でアイキュー回は報じ済みの可能性あり。校閲で判断"
+  },
+  "shiny-orchestra-2027-goods-final-2026": {
+   "action": "article",
+   "angle": "シャニマスオケ2027公式グッズ事前販売ファイナル、リボンキーホルダー(アクリルチャーム付き)の受注は12月13日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし、carried"
+  },
+  "fan-hana-shanisong-christmas-short-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作の動画。shiny面にcultureなし"
+  },
+  "fuyuko-whisper-voice-stepup-rerun-2026": {
+   "action": "article",
+   "angle": "黛冬優子ささやきボイス付きステップアップガシャ復刻は本日11:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日終了"
+  },
+  "shiny-sweets-paradise-goods-online-2026": {
+   "action": "article",
+   "angle": "スイーツパラダイス コラボグッズの通販は明日12月9日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切1日前のトリガー。carried2回目"
+  },
+  "shiny-jr-tabi-kyoto-2026": {
+   "action": "article",
+   "angle": "シャニマス×JR東海「推し旅」京都キャンペーンが本日開始、車内ボイスドラマ・スタンプラリー・特別ログボ(新幹線模型、真乃SSRシリアル)",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "oshitabi-kyoto・login-bonusを統合。素材3件"
+  },
+  "shiny-kyoto-official-shop-2026": {
+   "action": "article",
+   "angle": "アイドルマスター オフィシャルショップ京都出張所がイオンモールKYOTOで本日開店(2027年3月7日まで)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "行動が別(グッズ購入)のため単独"
+  },
+  "shiny-jr-tokai-oshitabi-kyoto-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-jr-tabi-kyoto-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ推し旅キャンペーン"
+  },
+  "shiny-coherent-light-episode-29-part-2": {
+   "action": "article",
+   "angle": "「コヒーレントライト」の次回更新が本日12月8日、カドコミで読める",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。更新予定日が今日"
+  },
+  "shiny-event-ketsujitsu-no-saki-2026": {
+   "action": "article",
+   "angle": "シナリオイベント「結実、の先に」復刻は本日11:59で終了、イベントショップの報酬交換も最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "story-ketsujitsuを統合"
+  },
+  "shiny-winter-festival-2026": {
+   "action": "article",
+   "angle": "フェスイベント「ウィンター・フェスティバル」は本日11:59で終了、西城樹里のSRサポート報酬も最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "reward-juriを統合"
+  },
+  "shiny-story-ketsujitsu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-event-ketsujitsu-no-saki-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一イベント"
+  },
+  "shiny-winter-festival-reward-juri-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-winter-festival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一イベントの報酬"
+  },
+  "shiny-refrac7ions-song-kanzen-joushou-days": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-broken-halo-preview-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "0時公開の次の試聴動画=Broken Halo"
+  },
+  "shiny-maintenance-2026-12-08": {
+   "action": "article",
+   "angle": "本日12時からメンテナンス、10連無料ガシャと283ステージはその前に",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日のトリガー"
+  },
+  "shiny-scenario-samuzora-pokapoka-2026": {
+   "action": "article",
+   "angle": "シナリオイベント「寒空ぽかぽか散歩旅」が本日開始、12月31日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "sanpotabiを統合"
+  },
+  "shiny-new-idol-teaser-2026-12-08": {
+   "action": "article",
+   "angle": "シャニマスの近日登場アイドルが本日15:00に登場",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "upcoming-idol-teaser・idol-teaserを統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-still-blue-2026-asahi-limit",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue(12/19・20)で芹沢あさひ役・田中有紀さんが脚の怪我のためパフォーマンスを一部制限して歌唱、払戻なし",
+    "purpose": "新情報",
+    "lead_score": 90,
+    "dedup_key": "shiny-still-blue-2026-asahi-limit",
+    "candidate_ids": [
+     "202612071234-watch-0"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-broken-halo-preview-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Σ Desire新曲「Broken Halo」試聴動画が公開、次は12月11日0時、予習用S-SSRもミッション報酬に",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-refrac7ions-broken-halo-preview-2026",
+    "candidate_ids": [
+     "202612080220-grok-47",
+     "sched-2026-12-08-shiny-refrac7ions-song-kanzen-joushou-days-開始"
+    ]
+   },
+   {
+    "slug": "shiny-prism-loop-costume-gacha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン円環の新衣装ガシャ第1弾・第2弾が開催中、★3確率1.5倍",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-prism-loop-costume-gacha-2026",
+    "candidate_ids": [
+     "202612080220-grok-48"
+    ]
+   },
+   {
+    "slug": "shiny-mattari-hbtk-reading-clip-2026-12-06",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「まったりHBTK」朗読コーナー切り抜きが公開、今週はアイキューから音声、シャニラジは火曜23時放送",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-mattari-hbtk-reading-clip-2026-12-06",
+    "candidate_ids": [
+     "202612080220-grok-52"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-2027-goods-final-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスオケ2027公式グッズ事前販売ファイナル、リボンキーホルダー(アクリルチャーム付き)の受注は12月13日まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-orchestra-2027-goods-final-2026",
+    "candidate_ids": [
+     "202612080220-grok-53"
+    ]
+   },
+   {
+    "slug": "shiny-fuyuko-whisper-voice-stepup-rerun-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "黛冬優子ささやきボイス付きステップアップガシャ復刻は本日11:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "fuyuko-whisper-voice-stepup-rerun-2026",
+    "candidate_ids": [
+     "202612080220-grok-55",
+     "202612080220-grok-90",
+     "sched-2026-12-08-fuyuko-whisper-voice-stepup-rerun-2026-締切"
+    ]
+   },
+   {
+    "slug": "shiny-sweets-paradise-goods-online-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "スイーツパラダイス コラボグッズの通販は明日12月9日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-sweets-paradise-goods-online-2026",
+    "candidate_ids": [
+     "sched-2026-12-06-shiny-sweets-paradise-goods-online-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-jr-tabi-kyoto-2026",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "シャニマス×JR東海「推し旅」京都キャンペーンが本日開始、車内ボイスドラマ・スタンプラリー・特別ログボ(新幹線模型、真乃SSRシリアル)",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-jr-tabi-kyoto-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-jr-tabi-kyoto-2026-開始",
+     "202612080220-grok-46",
+     "sched-2026-12-08-shiny-jr-tokai-oshitabi-kyoto-2026-開始",
+     "sched-2026-12-08-shiny-jr-tokai-oshitabi-kyoto-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "shiny-kyoto-official-shop-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "アイドルマスター オフィシャルショップ京都出張所がイオンモールKYOTOで本日開店(2027年3月7日まで)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-kyoto-official-shop-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-kyoto-official-shop-2026-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-coherent-light-episode-29-part-2",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「コヒーレントライト」の次回更新が本日12月8日、カドコミで読める",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-coherent-light-episode-29-part-2",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-coherent-light-episode-29-part-2-開始",
+     "sched-2026-12-08-shiny-coherent-light-episode-29-part-2-開始-src1"
+    ]
+   },
+   {
+    "slug": "shiny-event-ketsujitsu-no-saki-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シナリオイベント「結実、の先に」復刻は本日11:59で終了、イベントショップの報酬交換も最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-event-ketsujitsu-no-saki-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-event-ketsujitsu-no-saki-2026-終了",
+     "sched-2026-12-08-shiny-story-ketsujitsu-2026-終了"
+    ]
+   },
+   {
+    "slug": "shiny-winter-festival-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "フェスイベント「ウィンター・フェスティバル」は本日11:59で終了、西城樹里のSRサポート報酬も最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-winter-festival-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-winter-festival-2026-終了",
+     "sched-2026-12-08-shiny-winter-festival-reward-juri-2026-終了",
+     "sched-2026-12-08-shiny-winter-festival-reward-juri-2026-終了-src1"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-08",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "本日12時からメンテナンス、10連無料ガシャと283ステージはその前に",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-maintenance-2026-12-08",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-maintenance-2026-12-08-締切"
+    ]
+   },
+   {
+    "slug": "shiny-scenario-samuzora-pokapoka-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シナリオイベント「寒空ぽかぽか散歩旅」が本日開始、12月31日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-scenario-samuzora-pokapoka-2026-開始",
+     "sched-2026-12-08-shiny-scenario-samuzora-pokapoka-2026-開始-src1",
+     "202612071834-explore-8"
+    ]
+   },
+   {
+    "slug": "shiny-new-idol-teaser-2026-12-08",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスの近日登場アイドルが本日15:00に登場",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-new-idol-teaser-2026-12-08",
+    "candidate_ids": [
+     "sched-2026-12-08-shiny-new-idol-teaser-2026-12-08-開始",
+     "202612071234-explore-2",
+     "202612080220-grok-51"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-still-blue-resale-2026",
+    "reason": "既報",
+    "note": "12/5号で13日までと既報。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-style-monochrome-edge-2026",
+    "reason": "既報",
+    "note": "12/7号に全商品・価格・12/20締切あり。新事実なし、締切も遠い"
+   },
+   {
+    "dedup_key": "shiny-buzzword-award-2026",
+    "reason": "既報",
+    "note": "12/5号で13日締切まで既報。締切は5日先"
+   },
+   {
+    "dedup_key": "fan-hana-shanisong-christmas-short-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作の動画。shiny面にcultureなし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

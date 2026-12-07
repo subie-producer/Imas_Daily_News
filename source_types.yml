@@ -147,6 +147,9 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - automaton-media.com   # 合議で追加: Cygamesの発表を言い換えて伝える記事、独自取材の形跡なし
+  - xtwittertrends.com    # 合議で追加: X由来の順位を写して掲載。Xと無関係と明記、運営者情報は見つからず
+  - fanmetry.jp           # 合議で追加: 公式発表をもとにAI・機械集計で記事化。署名は編集部、定型構成
   - applion.jp            # 合議で追加: 編集部名のみ。ゲーム速報は公式発表を言い換えた定型記事
   - collabo-db.com        # 合議で追加: 他社のニュースリリースを引用して伝えるコラボ情報DB
   - gameshipmedia.com     # 合議で追加: 公式発表の内容を言い換えた速報。独自取材の形跡なし
@@ -270,6 +273,7 @@ performer_domains:
 # --- ファン: ファン・サークル活動等の**当事者発信** ---
 # 自分の営みを自分で発信しているもの。他所の発表を写しているものは 二次情報 へ。
 fan_domains:
+  - dere-ken.com          # 合議で追加: トップ下部の運営者欄が個人名。趣味のブログ運営と明記
   - liliuu.livedoor.blog  # 合議で追加: 社名・運営者情報なし。個人ブログでツイートを転載したまとめ記事
   - semuinu.doorblog.jp   # 合議で追加: 記事末尾「by kiokoi」、会社概要なし。個人ブログのまとめ投稿
   - colapoke.paseriinu.com # 合議で追加: 運営者情報に個人運営と明記。公式告知の整理も個人ならファン
@@ -306,6 +310,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - ministop-print.com    # 合議で追加: 学マスのブロマイドを商品一覧で販売。運営者は未確認、フッターは Double C
   - coco-store.jp         # 合議で追加: 運営会社デザインココのEC。ライセンス商品を企画販売、学園アイマス品も扱う
   - awa-news.squarespace.com # 合議で追加: 一般配信サービスAWA自身のニュース。催し・配信企画の一次発信
   - glimspanky.com        # 合議で追加: 「クライアイ」制作者本人の公式。相手の出演情報は作品の演者の根拠にならず
@@ -764,6 +769,12 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - ki18061689          # 合議で追加: 個人アカウントの応援広告(はんげつであえたら開催記念)
+    - homy_1KCCZ          # 合議で追加: 個人アカウントの応援広告(十時愛梨の誕生日祝い)
+    - hiyoriHC            # 合議で追加: 個人アカウントのファン制作動画(鈴木羽那ショート)
+    - Yaskiyo_manager     # 合議で追加: 個人アカウントのファン投稿(パーティー会場へのフラワーギフト)
+    - Vo01Can             # 合議で追加: 個人アカウントのファン投稿(十王星南の誕生日祝い)
+    - Sa_26Fe             # 合議で追加: 個人アカウントのファン投稿(ヴイアラ3rd参加の報告)
     - yoshihal18          # 合議で追加: シンデレラ15thPARTYで個人がファンフラスタを贈った投稿
     - xsimizuimas         # 合議で追加: 個人の『冠菊』ファンカバー動画の投稿
     - sosaku_aka_nunu     # 合議で追加: 他作品ファンが765ASに関心を寄せる個人の投稿
@@ -1295,6 +1306,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - stellaworth         # 合議で追加: 販売元ショップ(stellaworth.co.jp)がCD予約と発売日を告知
     - animega_machida     # 合議で追加: グッズ「くるみたぴぬい」の予約案内を出す販売側
     - BANDAIFN            # 合議で追加: Mフェス2026コラボ商品の予約受付を行う販売側の一次発信
     - kurogoma_cyan       # 合議で追加: ミリシタのコラボイラストを制作した側の一次発信(推定)
@@ -1537,6 +1549,13 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=UfF610FGdDk: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2129898570853855344(公式)。リンク先は告知の『Hop-Step-10th!』24/7 Live Stream
+  youtube.com/watch?v=Og_nJOrhkqY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2129954081548750852(公式)。リンク先は告知の十時愛梨誕生日お祝いムービーと同じ動画
+  youtube.com/watch?v=FAMTxPOU4v8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2127598582249263587(公式)。リンク先は告知の12/1放送『まったりHBTK』#411の配信ページ
+  youtube.com/watch?v=EF2gppcEXSU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2129721548877582770(公式)。リンク先は告知の上水流宇宙「Jellyous 踊ってみた」動画そのもの
+  shop.kotobukiya.co.jp/shop/g/g4934054081844/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20172(公式)。リンク先はフィギュアの予約ページで、告知の伊吹翼フィギュアと同じ商品
+  youtube.com/watch?v=9QzqFqCYA0o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20293(公式)。リンク元の告知と同じ9.5周年ミリシタ生配信の視聴URL
+  youtube.com/watch?v=qMYgbimpWbo: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2128701082943807935(公式)。リンク元の生誕記念配信告知と、リンク先の十王星南生誕記念配信2026の配信ページ
   youtube.com/watch?v=tcUu2G0q4Kw: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129501117344084334(公式)。告知された上水流宇宙の「Tell me」踊ってみた動画と同じ
   youtube.com/watch?v=qAy8gEL_ANs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129508645989974241(公式)。告知された「アナタボシ」3人踊ってみたショートと同じ動画
   youtube.com/watch?v=_bhRn_ubwIg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2129419243188101132(公式)。同じ朝活配信のアーカイブ。告知の12/6配信と一致

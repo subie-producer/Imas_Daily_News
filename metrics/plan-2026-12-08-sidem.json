@@ -1,0 +1,161 @@
+{
+ "decisions": {
+  "sidem-joypolis3-after-sales-2026": {
+   "action": "article",
+   "angle": "SideM in JOYPOLIS 3のオリジナルグッズ事後通販が12月12日12時からアニメイト通販で始まり、3,000円ごとに名札風カード全7種をランダム1枚プレゼント",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更で通販実施が新たに判明"
+  },
+  "imasch-member-radio-2026-12": {
+   "action": "article",
+   "angle": "アイマスchのメンバー限定ラジオが12月17日19時から配信、MCは宮﨑雅也(花園百々人役)、ゲストは中村繪里子",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "今夜のIM＠S RADIOとは別の催し"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後の facts はログイン画面の文言のみで読者に関わる変更なし。内容は11月27日号の記事と同じ"
+  },
+  "sidem-aji-project-cd-whats-it-taste-like-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "出典が個人のXで未確認。公式発表が出れば記事にできる"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "長野公演連動ストーリーのC.FIRST『情熱のトラス』とS.E.M『届け！情熱のエール』がチラ見せされた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Café Paradeは既報のため触れる程度。C.FIRSTとS.E.Mが新しい"
+  },
+  "sidem-marunouchi-live-audio-fes-2026": {
+   "action": "article",
+   "angle": "丸の内ピカデリー映画祭で12月23日から31日までSideM劇場版 Whogoesfirstをライブ音響・全回応援上映、チケットは12月11日22時発売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。主催の当事者発信で、今回新しく発表された上映"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶が今日からアニメイト札幌・山形・川越・川西・広島の5店で12月24日まで販売",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始日。5店の販売期間は11月28日号で既報のため、今日の開始を伝える"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-joypolis3-after-sales-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM in JOYPOLIS 3のオリジナルグッズ事後通販が12月12日12時からアニメイト通販で始まり、3,000円ごとに名札風カード全7種をランダム1枚プレゼント",
+    "purpose": "新情報",
+    "lead_score": 45,
+    "dedup_key": "sidem-joypolis3-after-sales-2026",
+    "candidate_ids": [
+     "202612071234-explore-4"
+    ]
+   },
+   {
+    "slug": "sidem-imasch-member-radio-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アイマスchのメンバー限定ラジオが12月17日19時から配信、MCは宮﨑雅也(花園百々人役)、ゲストは中村繪里子",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "imasch-member-radio-2026-12",
+    "candidate_ids": [
+     "202612071834-watch-0"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリーのC.FIRST『情熱のトラス』とS.E.M『届け！情熱のエール』がチラ見せされた",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612080220-grok-58",
+     "202612080220-grok-59",
+     "202612080220-grok-60",
+     "202612080220-grok-61"
+    ]
+   },
+   {
+    "slug": "sidem-marunouchi-live-audio-fes-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "丸の内ピカデリー映画祭で12月23日から31日までSideM劇場版 Whogoesfirstをライブ音響・全回応援上映、チケットは12月11日22時発売",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-marunouchi-live-audio-fes-2026",
+    "candidate_ids": [
+     "202612070221-grok-41"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶が今日からアニメイト札幌・山形・川越・川西・広島の5店で12月24日まで販売",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-sidem-mfes-label-cans-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "reason": "既報",
+    "note": "変更後の facts はログイン画面の文言のみで読者に関わる変更なし。内容は11月27日号の記事と同じ"
+   },
+   {
+    "dedup_key": "sidem-aji-project-cd-whats-it-taste-like-2027",
+    "reason": "出典不足",
+    "note": "出典が個人のXで未確認。公式発表が出れば記事にできる"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "gaku-season-solo-collection-yuki-doke-ni-preview-2026": {
+  "title": "Season Solo Collectionの予約受付中、「雪解けに」の試聴動画が公開",
+  "stage": "執筆で見送り",
+  "why": "SOURCE_MISMATCH 素材の公式アカウント投稿は、取得したページ上では試聴動画公開の記載を確認できませんでした。準公式ページで予約受付と収録曲「雪解けに」は確認できましたが、記事の軸となる試聴動画の公開を確かめられないため、見送ります。",
+  "candidate_ids": [
+   "202612061834-explore-10"
+  ]
+ },
+ "shiny-orchestra-2027-goods-final-2026": {
+  "title": "シャニマスオケ、キーホルダー受注は12月13日まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 既報と同じ内容の再掲で、新しい事実や当日のトリガーがなく、記事として成立しないため号から外します。",
+  "candidate_ids": [
+   "202612080220-grok-53"
+  ]
+ },
+ "shiny-prism-loop-costume-gacha-2026": {
+  "title": "シャニソン、円環新衣装ガシャ第1・2弾",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 校閲指摘I1のとおり、素材の告知内容は既報と同じで、新しい発表・開催期間の変更・対象追加などの記事の中核となる新事実がありません。記事を号から外します。",
+  "candidate_ids": [
+   "202612080220-grok-48"
+  ]
+ },
+ "shiny-sweets-paradise-goods-online-2026": {
+  "title": "シャニマスのスイパラ通販、12月9日0時まで",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式スイーツパラダイスのコラボページ（https://www.sweets-paradise.jp/collaboration/shinycolors）を確認しましたが、Yahoo!ショッピングでの後日販売予定の記載のみで、販売期間は確認できませんでした。素材の gameo.jp は",
+  "candidate_ids": [
+   "sched-2026-12-06-shiny-sweets-paradise-goods-online-2026-締切前"
+  ]
+ },
+ "sidem-marunouchi-live-audio-fes-2026": {
+  "title": "SideM劇場版、丸の内でライブ音響上映",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE https://www.liveaudio-fes.com/ は fetch_page.py で本文を取得し、丸の内ピカデリーの開催期間が12月23日（水）～12月31日（木）であることを確認しました。ただし出力の「出典の種別」は「未確認」で、R5の条件を満たす公式・準公式・報道の出",
+  "candidate_ids": [
+   "202612070221-grok-41"
+  ]
+ },
+ "cg-yamanashi-walk-wander-2026": {
+  "title": "やまなし WALK & WANDER、庭園イルミ20時まで",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 「やまなし WALK & WANDER」の公式ポータル（https://cinderellagirls.idolmaster-official.jp/news/page/7/）を fetch_page.py で確認しましたが、20時までの営業時間は確認できませんでした。ハーブ庭園 旅",
+  "candidate_ids": [
+   "update-259f3a1d7a55"
+  ]
+ },
+ "gaku-high-res-price-off-2026": {
+  "title": "初星学園ハイレゾ、moraで30％オフ",
+  "stage": "校閲ブロック",
+  "why": "R16 「1,100円から770円の作品」の作品一覧が「アイヴイ」「初」の途中で途切れ、閉じ括弧がない。「初」は後続段落にも出るので重複している。素材の順序では「アイヴイ」の次は「Fluorite」「clumsy trick」で、この2作品が本文に",
+  "candidate_ids": [
+   "202612062334-explore-15"
+  ]
+ }
+}

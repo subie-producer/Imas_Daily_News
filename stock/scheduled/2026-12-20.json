@@ -1567,5 +1567,40 @@
   "src_candidate_id": "202612070221-grok-89",
   "companion_of": "sched-2026-12-20-shiny-style-monochrome-edge-2026-締切",
   "src_dedup_key": "shiny-style-monochrome-edge-2026"
+ },
+ {
+  "id": "sched-2026-12-20-shiny-still-blue-2026-asahi-limit-千秋楽",
+  "dedup_key": "shiny-still-blue-2026-asahi-limit",
+  "brand": "shiny",
+  "subject": "shiny, the first REFRAC7IONS \"Still blue\" 2日目",
+  "kind": "千秋楽",
+  "note": "国立代々木競技場第一体育館で公演最終日が行われる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2026-12-20",
+  "title": "shiny 「Still blue」田中有紀様（芹沢あさひ役）の出演内容変更",
+  "url": "https://idolmaster-official.jp/news/01_20490",
+  "source_type": "公式",
+  "facts": [
+   "公演名: 「shiny, the first REFRAC7IONS \" Still blue \"」",
+   "実施予定日: 2026年12月19日(土)、20日(日)",
+   "会場: 国立代々木競技場 第一体育館",
+   "出演者の変更: 本公演に出演を予定していた田中 有紀様（芹沢 あさひ役）は脚の怪我のため、万全な状態でのパフォーマンスが難しいと判断され、パフォーマンスを一部制限したうえで歌唱することになった",
+   "歌唱: 当初予定していた楽曲すべてに参加いただく予定だが、ご本人の体調が最優先のため予定していた内容を変更する場合もある",
+   "払戻: 今回の出演内容変更に伴う払戻は受け付けない",
+   "イベント公式サイト: https://idolmaster-official.jp/live_event/REFRAC7IONS_Still_blue/",
+   "エンゲージメント: 高",
+   "言及アイドル: 芹沢あさひ",
+   "「shiny, the first REFRAC7IONS \" Still blue \"」は2026年12月19日(土)、20日(日)に国立代々木競技場 第一体育館で実施予定。",
+   "田中 有紀さん（芹沢 あさひ役）は脚の怪我のため、パフォーマンスを一部制限したうえで歌唱する。",
+   "歌唱は当初予定していた楽曲すべてに参加予定。",
+   "本人の体調を最優先とするため、予定していた内容を変更する場合がある。",
+   "今回の出演内容変更に伴う払戻は受け付けない。",
+   "エンゲージメント: 中",
+   "言及アイドル: 芹沢 あさひ"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-19",
+  "src_candidate_id": "202612071234-watch-0"
  }
 ]

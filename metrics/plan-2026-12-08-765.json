@@ -1,0 +1,71 @@
+{
+ "decisions": {
+  "xr-live-revival-resale-2026": {
+   "action": "article",
+   "angle": "xR LIVE REVIVAL「はんげつであえたら」の現地チケット一般販売2次(先着)が今日12月8日18:00に開始、各公演前日23:00まで・1公演2枚まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は一般1次・リセール・物販。2次販売は既報本文に無い新事実で、開始が当日"
+  },
+  "hangetsu-revival-fan-ads-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン主催の応援広告で出典は個人のSNS投稿のみ(未確認)"
+  },
+  "imas-radio-2026-12-08-broadcast": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-imas-radio-2026-12-08",
+   "reason": "",
+   "note": "今夜20時のIM＠S RADIO放送は合同面が記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-xr-live-revival-resale-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "xR LIVE REVIVAL「はんげつであえたら」の現地チケット一般販売2次(先着)が今日12月8日18:00に開始、各公演前日23:00まで・1公演2枚まで",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "xr-live-revival-resale-2026",
+    "candidate_ids": [
+     "202612071834-watch-3",
+     "202612080220-grok-17",
+     "202612080220-grok-91",
+     "202612080220-grok-92",
+     "202612080220-grok-93"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "hangetsu-revival-fan-ads-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン主催の応援広告で出典は個人のSNS投稿のみ(未確認)"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-imas-radio-2026-12-08",
+    "dedup_key": "imas-radio-2026-12-08-broadcast",
+    "note": "今夜20時のIM＠S RADIO放送は合同面が記事化済み"
+   }
+  ]
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "decisions": {
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "山梨周遊イベントの出典が更新され、ガーデンイルミネーションは12月25日までの土日と24・25日が20時までと判明",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "営業時間の記載が追加された点を新事実とする"
+  },
+  "cinderella-weekly-news-2026-12-06": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "過去1週間のまとめで未確認、新事実なし"
+  },
+  "cg-pure-botanical-shop-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-07号の記事に購入特典・購入制限が既出、新事実なし。開始は12/11で3日以内の期日でもない"
+  },
+  "deresute-emergency-maintenance-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-starlight-stage-emergency-maintenance-update-2026-12-07",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ緊急メンテナンス"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-01号の記事に日程・券種・価格が既出。締切12/13は5日先で3日以内でない"
+  },
+  "cg-starlight-stage-emergency-maintenance-update-2026-12-07": {
+   "action": "article",
+   "angle": "デレステの緊急メンテナンスは、NHNテコラス管理サーバーへの不正アクセスの痕跡を受けた影響調査で、続報は12月8日以降に案内される",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3件(開始・影響調査・同一出来事)を1本に統合"
+  },
+  "cg-starlight-stage-emergency-maintenance-2026-12-07": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-starlight-stage-emergency-maintenance-update-2026-12-07",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ緊急メンテナンスの開始告知"
+  },
+  "cg-totoki-airi-birthday-support-ad-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン有志の応援広告、個人の投稿のみで未確認"
+  },
+  "cg-15th-party-fan-flowers-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンのフラワーギフトへの個人の投稿、未確認。culture は general 面のみ"
+  },
+  "cinderella-totoki-airi-birthday-2026": {
+   "action": "article",
+   "angle": "十時愛梨の誕生日の今日12月8日、アイマスchがお祝いムービーを公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式発信、先例に喜多見柚の誕生日記事あり"
+  },
+  "cg-15th-party-watchalong-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同時視聴上映会とコメント付きアーカイブは12-05/12-06号に既出。アーカイブは12/7 23:59で終了済み"
+  },
+  "cg-15th-party-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "修正版への差し替えは12-05号に既出。アーカイブ視聴は12/7で終了済み"
+  },
+  "cg-parfait-coquette-celebration-animo-2026": {
+   "action": "article",
+   "angle": "Parfait Coquette Celebrationの事後通販(Animo、特典なし)の受付は12月11日17時まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切前。通販ページと対象グッズは既報の再掲"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "山梨周遊イベントの出典が更新され、ガーデンイルミネーションは12月25日までの土日と24・25日が20時までと判明",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-259f3a1d7a55"
+    ]
+   },
+   {
+    "slug": "cg-starlight-stage-emergency-maintenance-update-2026-12-07",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "デレステの緊急メンテナンスは、NHNテコラス管理サーバーへの不正アクセスの痕跡を受けた影響調査で、続報は12月8日以降に案内される",
+    "purpose": "新情報",
+    "lead_score": 90,
+    "dedup_key": "cg-starlight-stage-emergency-maintenance-update-2026-12-07",
+    "candidate_ids": [
+     "202612080220-grok-19",
+     "202612080220-explore-0",
+     "202612080220-grok-20"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-totoki-airi-birthday-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "十時愛梨の誕生日の今日12月8日、アイマスchがお祝いムービーを公開",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cinderella-totoki-airi-birthday-2026",
+    "candidate_ids": [
+     "202612080220-grok-89"
+    ]
+   },
+   {
+    "slug": "cg-parfait-coquette-celebration-animo-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Parfait Coquette Celebrationの事後通販(Animo、特典なし)の受付は12月11日17時まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-parfait-coquette-celebration-animo-2026",
+    "candidate_ids": [
+     "sched-2026-12-08-cg-parfait-coquette-celebration-animo-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-weekly-news-2026-12-06",
+    "reason": "既報",
+    "note": "過去1週間のまとめで未確認、新事実なし"
+   },
+   {
+    "dedup_key": "cg-pure-botanical-shop-2026",
+    "reason": "既報",
+    "note": "12-07号の記事に購入特典・購入制限が既出、新事実なし。開始は12/11で3日以内の期日でもない"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "reason": "既報",
+    "note": "12-01号の記事に日程・券種・価格が既出。締切12/13は5日先で3日以内でない"
+   },
+   {
+    "dedup_key": "cg-totoki-airi-birthday-support-ad-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン有志の応援広告、個人の投稿のみで未確認"
+   },
+   {
+    "dedup_key": "cg-15th-party-fan-flowers-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファンのフラワーギフトへの個人の投稿、未確認。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "cg-15th-party-watchalong-2026",
+    "reason": "既報",
+    "note": "同時視聴上映会とコメント付きアーカイブは12-05/12-06号に既出。アーカイブは12/7 23:59で終了済み"
+   },
+   {
+    "dedup_key": "cg-15th-party-archive-2026",
+    "reason": "既報",
+    "note": "修正版への差し替えは12-05号に既出。アーカイブ視聴は12/7で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

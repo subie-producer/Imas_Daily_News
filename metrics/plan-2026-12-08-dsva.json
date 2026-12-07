@@ -1,0 +1,167 @@
+{
+ "decisions": {
+  "valiv-activity-survey-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "グッズ受注は12月6日で終了済み。残りの事実(ジュリア出演・12/15先行)は既報で、各主題で扱う"
+  },
+  "valiv-cosmo-ace-combat-8-stream-report-2026-10-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日の同時視聴上映会は12月7日号に全事実が掲載済み。12日は4日後で当日のトリガー未満"
+  },
+  "valiv-letora-birthday-live-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は同時視聴上映会の告知追加とグッズ受注の本日締切で、いずれも12月6・7日号で既報。読者に関わる新しい変更なし"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月2日号に日程・締切・料金が掲載済みで、facts に新事実なし。締切12月15日は7日後でトリガー未満"
+  },
+  "kamizuru-jellyous-million-views-2026": {
+   "action": "article",
+   "angle": "上水流宇宙の「Jellyous 踊ってみた」ショートが100万回再生を超え、自身3本目の100万再生超えとなった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式アカウントの投稿が出典。事実は短いので短い記事"
+  },
+  "letora-julia-gunjo-initiation-short-2026": {
+   "action": "article",
+   "angle": "レトラと765プロのジュリアが「群青イニシエーション」を歌うコラボショートが公開され、同じくジュリアとの「流星群」歌ってみたも公開されている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "流星群の主題(letora-julia-ryuseigun-short-2026)を統合した、レトラ×ジュリアのコラボ動画の記事"
+  },
+  "valiv-third-live-new-attendees-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "未確認のファン個人の投稿で、身内の話にとどまる"
+  },
+  "letora-julia-ryuseigun-short-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-julia-gunjo-initiation-short-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じレトラ×ジュリアのコラボ動画の話題。素材を群青イニシエーションの記事へ統合"
+  },
+  "valiv-situation-voice-ka-i-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11月26日号で配役・販売情報が既報。販売終了は12月13日で5日後、当日のトリガー未満で新事実もない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-kamizuru-jellyous-million-views-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙の「Jellyous 踊ってみた」ショートが100万回再生を超え、自身3本目の100万再生超えとなった",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "kamizuru-jellyous-million-views-2026",
+    "candidate_ids": [
+     "202612080220-grok-76"
+    ]
+   },
+   {
+    "slug": "dsva-letora-julia-gunjo-initiation-short-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラと765プロのジュリアが「群青イニシエーション」を歌うコラボショートが公開され、同じくジュリアとの「流星群」歌ってみたも公開されている",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "letora-julia-gunjo-initiation-short-2026",
+    "candidate_ids": [
+     "202612080220-grok-77",
+     "202612080220-grok-109",
+     "202612080220-grok-113",
+     "202612061834-explore-13"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "reason": "既報",
+    "note": "グッズ受注は12月6日で終了済み。残りの事実(ジュリア出演・12/15先行)は既報で、各主題で扱う"
+   },
+   {
+    "dedup_key": "valiv-cosmo-ace-combat-8-stream-report-2026-10-21",
+    "reason": "既報",
+    "note": "12月12日の同時視聴上映会は12月7日号に全事実が掲載済み。12日は4日後で当日のトリガー未満"
+   },
+   {
+    "dedup_key": "valiv-letora-birthday-live-2026",
+    "reason": "既報",
+    "note": "出典の変更は同時視聴上映会の告知追加とグッズ受注の本日締切で、いずれも12月6・7日号で既報。読者に関わる新しい変更なし"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "12月2日号に日程・締切・料金が掲載済みで、facts に新事実なし。締切12月15日は7日後でトリガー未満"
+   },
+   {
+    "dedup_key": "valiv-third-live-new-attendees-report-2026",
+    "reason": "出典不足",
+    "note": "未確認のファン個人の投稿で、身内の話にとどまる"
+   },
+   {
+    "dedup_key": "valiv-situation-voice-ka-i-2026-11",
+    "reason": "既報",
+    "note": "11月26日号で配役・販売情報が既報。販売終了は12月13日で5日後、当日のトリガー未満で新事実もない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

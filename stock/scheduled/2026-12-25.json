@@ -1223,5 +1223,32 @@
   "event_date": "2027-01-10",
   "deadline": "2026-12-20",
   "src_candidate_id": "202612061834-explore-14"
+ },
+ {
+  "id": "sched-2026-12-25-million-linkage-blue-zeal-2026-開幕",
+  "dedup_key": "million-linkage-blue-zeal-2026",
+  "brand": "million",
+  "subject": "ミリオンリンケージ Blue Zeal：在りし日の青炎編",
+  "kind": "開幕",
+  "note": "リンケージ開幕。千早・ジュリアのSSRと「餞の鳥」(15時追加)を見に行ける",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2026-12-25",
+  "title": "ミリオンリンケージ Blue Zeal",
+  "url": "https://x.com/imasml_theater/status/2129884727742267491",
+  "source_type": "公式",
+  "facts": [
+   "「ミリオンリンケージ ～Blue Zeal:在りし日の青炎編～」を近日開催予定。",
+   "『D/Zeal』の世界とリンケージし、ドラマCDで描かれたストーリーの少し前の話。",
+   "SSR「永遠のライブ 如月千早」。",
+   "SSR「染めて、染まって ジュリア」。",
+   "公式まとめでは2026年12月25日（金）開催予定、楽曲「餞の鳥 (Blue Zeal ver.)」を同日15時追加予定。",
+   "エンゲージメント: 中",
+   "言及アイドル: 如月千早、ジュリア"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-25",
+  "link_from": "https://x.com/imasml_theater/status/2129927271737917802",
+  "src_candidate_id": "202612080220-grok-39"
  }
 ]

@@ -1,0 +1,360 @@
+{
+ "decisions": {
+  "joo-sena-birthday-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5・12/6・12/7号で記事化済み。新事実も当日のトリガーも無い"
+  },
+  "gaku-kaname-metamorphose-mv-7m-2026": {
+   "action": "article",
+   "angle": "氷渡香名江「メタモルフォーゼ」MVが公開18日で700万回再生を突破、1st Singleは2027年3月3日発売で予約受付中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "600万再生(12/3号)とは別の節目。他2主題を統合"
+  },
+  "juoh-seina-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "Xトレンド集計サイトのみ。ファン界隈の話題で単体の記事にならない"
+  },
+  "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更点は他作品タグの並びのみで、締切・品目・価格の変更は無い。表示の変化"
+  },
+  "gaku-shirube-gacha-temari-rinami-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-temari-rinami-shirube-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「標」ガシャの告知"
+  },
+  "gaku-juo-sena-birthday-set-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7号で価格・内容・お届け時期まで記事化済み。新事実無し"
+  },
+  "gaku-metamorphose-mv-7m-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kaname-metamorphose-mv-7m-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ700万再生の知らせ"
+  },
+  "gaku-kaigou-story-event-end-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-update-2026-39",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "「乖轟」イベントの本日終了。続報予約の記事に統合"
+  },
+  "gaku-unbalance-kaigou-gasha-end-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-update-2026-39",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "「乖轟」ガシャも同じ10:59終了。同じ施策として統合"
+  },
+  "gaku-temari-rinami-shirube-gasha-2026": {
+   "action": "article",
+   "angle": "手毬・莉波の新プロデュースアイドル【標】が登場するガシャが今日12月8日11時から開催、思い出衣装も同時に追加",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "思い出衣装の主題と「標」ガシャ告知の主題を統合した記事"
+  },
+  "gaku-asari-produce-seminar-2026": {
+   "action": "article",
+   "angle": "「あさり先生のプロデュースゼミ」が今日12月8日11時から開催",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "過去の記事は11月開催分で、今回は新しい開催"
+  },
+  "gaku-kanae-idol-road-2026": {
+   "action": "article",
+   "angle": "「アイドルへの道」に氷渡香名江が12月8日から登場、挑戦条件は初星課題60クリアとTrue End達成",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-memory-costumes-temari-rinami-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-temari-rinami-shirube-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同日11時開始の「標」施策として同じ記事に統合"
+  },
+  "gaku-metamorphose-7m-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kaname-metamorphose-mv-7m-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ700万再生の知らせ"
+  },
+  "fan-joo-sena-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで単体では記事にしない。この面はculture対象外"
+  },
+  "gaku-ministop-print-2026-12-08": {
+   "action": "article",
+   "angle": "ミニストッププリントに学マスのブロマイド16種が12月8日に追加",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は二次情報。出典が足りるかは執筆・校閲で判断"
+  },
+  "gaku-season-solo-collection-yuki-doke-ni-preview-2026": {
+   "action": "article",
+   "angle": "Season Solo Collectionの予約受付中、「雪解けに」の試聴動画が公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。既報に無い事実。出典は二次情報で、記事にできるかは執筆・校閲で判断"
+  },
+  "gaku-high-res-price-off-2026": {
+   "action": "article",
+   "angle": "初星学園のハイレゾ作品がmoraで30%オフ、期間は2027年1月20日23時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。既報無し、当事者の出典あり"
+  },
+  "gaku-update-2026-39": {
+   "action": "article",
+   "angle": "ストーリーイベント「乖轟」と「アンバランス 乖轟ガシャ」が今日10時59分に終了、最終日",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。イベントとガシャの終了2主題を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-kaname-metamorphose-mv-7m-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江「メタモルフォーゼ」MVが公開18日で700万回再生を突破、1st Singleは2027年3月3日発売で予約受付中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-kaname-metamorphose-mv-7m-2026",
+    "candidate_ids": [
+     "202612072338-explore-68",
+     "202612080220-explore-12",
+     "202612080220-grok-68"
+    ]
+   },
+   {
+    "slug": "gaku-temari-rinami-shirube-gasha-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "手毬・莉波の新プロデュースアイドル【標】が登場するガシャが今日12月8日11時から開催、思い出衣装も同時に追加",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "gaku-temari-rinami-shirube-gasha-2026",
+    "candidate_ids": [
+     "202612080220-grok-64",
+     "202612080220-explore-10",
+     "202612080220-grok-67"
+    ]
+   },
+   {
+    "slug": "gaku-asari-produce-seminar-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「あさり先生のプロデュースゼミ」が今日12月8日11時から開催",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-asari-produce-seminar-2026",
+    "candidate_ids": [
+     "202612080220-grok-65"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-idol-road-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「アイドルへの道」に氷渡香名江が12月8日から登場、挑戦条件は初星課題60クリアとTrue End達成",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-kanae-idol-road-2026",
+    "candidate_ids": [
+     "202612080220-grok-66"
+    ]
+   },
+   {
+    "slug": "gaku-ministop-print-2026-12-08",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ミニストッププリントに学マスのブロマイド16種が12月8日に追加",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-ministop-print-2026-12-08",
+    "candidate_ids": [
+     "202612080220-grok-73"
+    ]
+   },
+   {
+    "slug": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Season Solo Collectionの予約受付中、「雪解けに」の試聴動画が公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "candidate_ids": [
+     "202612061834-explore-10"
+    ]
+   },
+   {
+    "slug": "gaku-high-res-price-off-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園のハイレゾ作品がmoraで30%オフ、期間は2027年1月20日23時59分まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-high-res-price-off-2026",
+    "candidate_ids": [
+     "202612062334-explore-15"
+    ]
+   },
+   {
+    "slug": "gaku-update-2026-39",
+    "brand": "gaku",
+    "rank": "large",
+    "angle": "ストーリーイベント「乖轟」と「アンバランス 乖轟ガシャ」が今日10時59分に終了、最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 55,
+    "dedup_key": "gaku-update-2026-39",
+    "candidate_ids": [
+     "sched-2026-12-08-gaku-update-2026-39-終了",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src1",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src2",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src3",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src4",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src5",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src6",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src7",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src8",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src9",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src10",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src11",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src12",
+     "sched-2026-12-08-gaku-update-2026-39-終了-src13",
+     "202612080220-grok-62",
+     "202612080220-grok-63"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "joo-sena-birthday-stream-2026",
+    "reason": "既報",
+    "note": "12/5・12/6・12/7号で記事化済み。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "juoh-seina-birthday-2026",
+    "reason": "出典不足",
+    "note": "Xトレンド集計サイトのみ。ファン界隈の話題で単体の記事にならない"
+   },
+   {
+    "dedup_key": "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "reason": "その他",
+    "note": "変更点は他作品タグの並びのみで、締切・品目・価格の変更は無い。表示の変化"
+   },
+   {
+    "dedup_key": "gaku-juo-sena-birthday-set-2026",
+    "reason": "既報",
+    "note": "12/7号で価格・内容・お届け時期まで記事化済み。新事実無し"
+   },
+   {
+    "dedup_key": "fan-joo-sena-birthday-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで単体では記事にしない。この面はculture対象外"
+   }
+  ],
+  "cross_brand": []
+ }
+}

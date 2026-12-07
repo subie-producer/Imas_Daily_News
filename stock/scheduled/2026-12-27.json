@@ -1341,5 +1341,74 @@
   "verify": "unconfirmed",
   "deadline": "2026-12-28",
   "src_candidate_id": "202612050733-explore-5"
+ },
+ {
+  "id": "sched-2026-12-27-sidem-wsi-story-cfirst-jonetsu-no-truss-2026-千秋楽",
+  "dedup_key": "sidem-wsi-story-cfirst-jonetsu-no-truss-2026",
+  "brand": "sidem",
+  "subject": "F＠NTASTIC BATTLE FES 長野公演 2日目",
+  "kind": "千秋楽",
+  "note": "ホクト文化ホールで長野公演最終日が行われる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2026-12-27",
+  "title": "長野公演連動ストーリー C.FIRST『情熱のトラス』を公開",
+  "url": "https://x.com/SideM_official/status/2129818187084472347",
+  "source_type": "公式",
+  "facts": [
+   "SideMFANFES_WSI長野公演と連動したストーリーとして、C.FIRST『情熱のトラス』をチラ見せした。",
+   "リンク: https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+   "エンゲージメント: 低",
+   "言及アイドル: 天峰秀、花園百々人、眉見鋭心"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-26",
+  "src_candidate_id": "202612080220-grok-58"
+ },
+ {
+  "id": "sched-2026-12-27-sidem-wsi-story-cfirst-jonetsu-no-truss-2026-千秋楽-src1",
+  "dedup_key": "sidem-wsi-story-cfirst-jonetsu-no-truss-2026",
+  "brand": "sidem",
+  "subject": "F＠NTASTIC BATTLE FES 長野公演 2日目",
+  "kind": "千秋楽",
+  "note": "ホクト文化ホールで長野公演最終日が行われる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2026-12-27",
+  "title": "長野公演連動ストーリー S.E.M『届け！情熱のエール』を公開",
+  "url": "https://x.com/SideM_official/status/2129818193522991485",
+  "source_type": "公式",
+  "facts": [
+   "SideMFANFES_WSI長野公演と連動したストーリーとして、S.E.M『届け！情熱のエール』をチラ見せした。",
+   "リンク: https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+   "エンゲージメント: 低",
+   "言及アイドル: 硲道夫、舞田類、山下次郎"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-26",
+  "src_candidate_id": "202612080220-grok-59",
+  "companion_of": "sched-2026-12-27-sidem-wsi-story-cfirst-jonetsu-no-truss-2026-千秋楽",
+  "src_dedup_key": "sidem-wsi-story-sem-todoke-jonetsu-no-yell-2026"
+ },
+ {
+  "id": "sched-2026-12-27-sidem-wsi-story-cfirst-jonetsu-no-truss-2026-千秋楽-src2",
+  "dedup_key": "sidem-wsi-story-cfirst-jonetsu-no-truss-2026",
+  "brand": "sidem",
+  "subject": "F＠NTASTIC BATTLE FES 長野公演 2日目",
+  "kind": "千秋楽",
+  "note": "ホクト文化ホールで長野公演最終日が行われる",
+  "reserved_on": "2026-12-08",
+  "occurs_on": "2026-12-27",
+  "title": "バンダイナムコエンターテインメント公式サイト「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～」",
+  "url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+  "source_type": "公式",
+  "facts": [
+   "「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～」の長野公演は2026年12月26日・27日にホクト文化ホールで開催予定。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612080220-grok-58",
+  "companion_of": "sched-2026-12-27-sidem-wsi-story-cfirst-jonetsu-no-truss-2026-千秋楽",
+  "src_dedup_key": "sidem-wsi-story-cfirst-jonetsu-no-truss-2026"
  }
 ]

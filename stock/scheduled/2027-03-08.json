@@ -1,0 +1,63 @@
+[
+ {
+  "id": "sched-2027-03-08-cg-anime-free-streaming-15th-終了",
+  "dedup_key": "cg-anime-free-streaming-15th",
+  "brand": "cg",
+  "subject": "シンデレラガールズ アニメ全25話 無料公開の最終日",
+  "kind": "終了",
+  "note": "YouTubeアイドルマスターchで全25話を無料で見られる最終日",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2027-03-08",
+  "title": "アニメ「アイドルマスターシンデレラガールズ」全25話 無料公開（15周年）",
+  "url": "https://idolmaster-official.jp/news/01_20568",
+  "source_type": "公式",
+  "facts": [
+   "15周年を記念して、アニメ「アイドルマスターシンデレラガールズ」全25話の無料公開が決定",
+   "無料公開: 本日から2027年3月8日まで",
+   "無料公開先: YouTubeアイドルマスターch",
+   "英語字幕にも対応",
+   "エンゲージメント: 高",
+   "15周年を記念して、アニメ「アイドルマスターシンデレラガールズ」全25話を無料公開",
+   "無料公開期間: 本日から2027年3月8日まで、YouTubeアイドルマスターchにて無料公開",
+   "シンデレラガールズ15周年を記念して、テレビアニメ全25話を無料公開する。",
+   "公開先はYouTubeアイドルマスターch。",
+   "公開期間: 2026年12月8日から2027年3月8日まで。",
+   "英語字幕に対応している。",
+   "アイドルマスター シンデレラガールズ15周年を記念し、アニメ全25話を無料公開する。",
+   "無料公開期間: 2026年12月8日から2027年3月8日まで",
+   "公開先はYouTubeアイドルマスターチャンネル。"
+  ],
+  "via": "watch",
+  "verify": "unconfirmed",
+  "deadline": "2027-03-08",
+  "link_from": "https://imasnews765.com/?p=32739",
+  "src_candidate_id": "202612081235-watch-4"
+ },
+ {
+  "id": "sched-2027-03-08-cg-anime-free-streaming-15th-終了-src1",
+  "dedup_key": "cg-anime-free-streaming-15th",
+  "brand": "cg",
+  "subject": "シンデレラガールズ アニメ全25話 無料公開の最終日",
+  "kind": "終了",
+  "note": "YouTubeアイドルマスターchで全25話を無料で見られる最終日",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2027-03-08",
+  "title": "アニメ『アイドルマスター シンデレラガールズ』全25話を無料公開",
+  "url": "https://x.com/imas_CGofficial/status/2130135285883367763",
+  "source_type": "公式",
+  "facts": [
+   "アイドルマスターチャンネルでアニメ『アイドルマスター シンデレラガールズ』全25話を無料公開。",
+   "公開期間: 2027年3月8日まで。",
+   "英語字幕に対応している。",
+   "YouTube: https://www.youtube.com/playlist?list=PLfYgjC4vab44",
+   "リンク: https://www.youtube.com/playlist?list=PLfYgjC4vab44",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-03-08",
+  "src_candidate_id": "202612090217-grok-21",
+  "companion_of": "sched-2027-03-08-cg-anime-free-streaming-15th-終了",
+  "src_dedup_key": "cg-anime-free-streaming-2026"
+ }
+]

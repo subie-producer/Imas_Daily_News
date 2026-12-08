@@ -133,5 +133,49 @@
   "src_candidate_id": "202611090235-grok-113",
   "companion_of": "sched-2027-03-17-gaku-duet-song-collection-2-2026-発売",
   "src_dedup_key": "gaku-duet-song-collection-2-2026"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection-crossfire-preview-2026-発売",
+  "dedup_key": "gaku-duet-song-collection-crossfire-preview-2026",
+  "brand": "gaku",
+  "subject": "Duet Song Collection第2弾「クロスファイア」発売",
+  "kind": "発売",
+  "note": "CD「クロスファイア」(特装盤・通常盤)が発売され、購入できる",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2027-03-17",
+  "title": "Duet Song Collection第2弾「クロスファイア」試聴動画公開",
+  "url": "https://x.com/gkmas_official/status/2130225887790485745",
+  "source_type": "公式",
+  "facts": [
+   "「クロスファイア」の試聴動画を公開した。",
+   "CD用の新規描き下ろしジャケットイラストを案内した。",
+   "ASOBI STOREで特装盤を予約受付中。",
+   "リンク: https://gakuen-label.idolmaster-official.jp/news/duetsongcollection2",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612090217-grok-91"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection-crossfire-preview-2026-発売-src1",
+  "dedup_key": "gaku-duet-song-collection-crossfire-preview-2026",
+  "brand": "gaku",
+  "subject": "Duet Song Collection第2弾「クロスファイア」発売",
+  "kind": "発売",
+  "note": "CD「クロスファイア」(特装盤・通常盤)が発売され、購入できる",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2027-03-17",
+  "title": "学園アイドルマスター（学マス）レーベル公式サイト「【学園アイドルマスター】『初星学園 Duet Song Collection』第2弾 発売決定！」(2026-11-08)",
+  "url": "https://gakuen-label.idolmaster-official.jp/news/duetsongcollection2",
+  "source_type": "公式",
+  "facts": [
+   "「初星学園 Duet Song Collection」第2弾「クロスファイア」の発売日は2027年3月17日。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612090217-grok-91",
+  "companion_of": "sched-2027-03-17-gaku-duet-song-collection-crossfire-preview-2026-発売",
+  "src_dedup_key": "gaku-duet-song-collection-crossfire-preview-2026"
  }
 ]

@@ -1250,5 +1250,36 @@
   "event_date": "2026-12-25",
   "link_from": "https://x.com/imasml_theater/status/2129927271737917802",
   "src_candidate_id": "202612080220-grok-39"
+ },
+ {
+  "id": "sched-2026-12-25-manaka-bonno-year-end-stream-2026-開始",
+  "dedup_key": "manaka-bonno-year-end-stream-2026",
+  "brand": "dsva",
+  "subject": "灯里愛夏 年末企画配信",
+  "kind": "開始",
+  "note": "22時から配信で、応募された煩悩が紹介される",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2026-12-25",
+  "title": "灯里愛夏の年末企画で煩悩を募集",
+  "url": "https://x.com/TomoriManaka/status/2130275852495827378",
+  "source_type": "公式",
+  "facts": [
+   "灯里愛夏が2026年12月25日 22:00から、応募者の煩悩をお焚き上げし、その灯火でクリスマスケーキにろうそくを差して食べる企画を行う。",
+   "募集〆切: 2026年12月15日 23:59まで",
+   "募集フォームでは、配信内で紹介する煩悩を募集している。",
+   "応募した煩悩は配信内で紹介し、愛夏が燃やす（配信内の演出）。",
+   "煩悩は配信で扱いやすい文章量に改変される場合がある。",
+   "1回の応募につき煩悩1つ。1人で複数回応募できる。",
+   "すべての煩悩を紹介できない場合がある。",
+   "応募フォーム: https://docs.google.com/forms/d/e/1FAIpQLSdwZx-i7xhf8vwZV8Dc4se7GZ1oVhGGUAwDy4wEIgjFWQrfWQ/viewform?usp=send_form",
+   "リンク: https://docs.google.com/forms/d/e/1FAIpQLSdwZx-i7xhf8vwZV8Dc4se7GZ1oVhGGUAwDy4wEIgjFWQrfWQ/viewform?usp=send_form",
+   "エンゲージメント: 中",
+   "言及アイドル: 灯里愛夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-25",
+  "deadline": "2026-12-15",
+  "src_candidate_id": "202612090217-grok-108"
  }
 ]

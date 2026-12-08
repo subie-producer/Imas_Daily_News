@@ -1,0 +1,74 @@
+{
+ "decisions": {
+  "hangetsu-revival-fanart-2026-12-08": {
+   "action": "article",
+   "angle": "再演を祝うファンイラスト、亜季ぬい用のトイボ衣装制作、異次元フェス3周年の振り返りなど、きょうのファン創作と記念日の盛り上がりをまとめて紹介する",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本にまとめる"
+  },
+  "cg-toybox-doll-costume-fanwork-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hangetsu-revival-fanart-2026-12-08",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン創作としてculture記事に統合"
+  },
+  "ijigen-fes-third-anniversary-reactions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hangetsu-revival-fanart-2026-12-08",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "記念日の盛り上がりとしてculture記事に統合"
+  },
+  "imas-radio-makino-listener-reaction-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-imas-radio-makino-yui-archive-2026-12",
+   "reason": "",
+   "note": "IM＠S RADIO 12月8日放送回は合同面が記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-hangetsu-revival-fanart-2026-12-08",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "再演を祝うファンイラスト、亜季ぬい用のトイボ衣装制作、異次元フェス3周年の振り返りなど、きょうのファン創作と記念日の盛り上がりをまとめて紹介する",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "hangetsu-revival-fanart-2026-12-08",
+    "candidate_ids": [
+     "202612090217-grok-18",
+     "202612090217-grok-23",
+     "202612090217-grok-114"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": [
+   {
+    "slug": "joint-imas-radio-makino-yui-archive-2026-12",
+    "dedup_key": "imas-radio-makino-listener-reaction-2026",
+    "note": "IM＠S RADIO 12月8日放送回は合同面が記事化済み"
+   }
+  ]
+ }
+}

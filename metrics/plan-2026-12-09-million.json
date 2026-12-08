@@ -1,0 +1,671 @@
+{
+ "decisions": {
+  "million-relit-crossover-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「1月コラボ」記事に曲・報酬とも既出"
+  },
+  "million-tsubasa-figure-asobi-reservation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実体は10thライブ先行受付。12-08記事に日程・券種・受付期間・当落とも既出で期日も遠い"
+  },
+  "milishita-9-5th-asobi-jewel-party-2026": {
+   "action": "article",
+   "angle": "ASOBI STOREの「Jewel★Party！」は2027年1月31日まで。対象のミリオンジュエル購入でオリジナル壁紙、抽選で39名にアクリルカード、ジュエル最大17.5%増量",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "jewel-party-campaign/jewel-bonus/illustration を統合"
+  },
+  "millionstars-kotobukiya-taikai-2026-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容(場所・期間・テーマ)"
+  },
+  "million-95th-stream-autograph-shikishi-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "応募は12月7日23:59で終了済み"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事に公演名・日程・券種・料金・特典とも既出"
+  },
+  "famkuji-vol3-million-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "million-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事あり。二次情報で配信時刻のみ追加、未確認"
+  },
+  "million-9-5th-stream-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "SNSトレンド集計サイトのみ。配信は既に終了"
+  },
+  "off-time-voice-vol4-portal": {
+   "action": "article",
+   "angle": "アイドルマスター ポータルでOff Time Voice Series vol.4が再生可能に。ID Link連携と12月8日時点の所持記録が条件",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-collection-2026-12": {
+   "action": "article",
+   "angle": "「ミリコレ！～MILLIONLIVE COLLECTION～」が本日12月9日15時から開催。詳細は開催後に案内",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開始が当日"
+  },
+  "theaterdays-version-9-0-500": {
+   "action": "article",
+   "angle": "ミリシタVer.9.0.500は配信中で、強制アップデートが本日12時ごろに実施される",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "door-deco-irodori-panel-2026": {
+   "action": "article",
+   "angle": "イベント期間限定ショップの「ドアデコ/いろどりパネルセット」は本日14時59分まで販売",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "igp-true-ending-design": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「育の称号とBG GrafiX」と同内容"
+  },
+  "million-95th-anniversary-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "igp-flash-gp-refund-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容。開始は11日で当日ではない"
+  },
+  "igp-trial-campaign-end-2026": {
+   "action": "article",
+   "angle": "アイグラのイメージトレーニング&フリーレッスンお試しキャンペーンは12月10日23時59分まで、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内"
+  },
+  "jewels-alexandrite-coral-citrine": {
+   "action": "article",
+   "angle": "宝石「アレキサンドライト」「コーラル」「シトリン」が追加され、プラチナガシャ10回チケット+宝石3個のアレキサンドライトセットS/Lが登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "yakusoku-implementation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "millishita-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "igp-umi-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "off-time-voice-series-vol5": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "million-247-live-stream-2026": {
+   "action": "article",
+   "angle": "「Hop-Step-10th! 9.5th Anniversary 24/7 Live Stream」は明日12月10日22時に開始、24時間配信で11日22時まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開始前日。既報だが期日の伝え直し"
+  },
+  "jewel-party-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "milishita-9-5th-asobi-jewel-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "jewel-party-jewel-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "milishita-9-5th-asobi-jewel-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "asobi-jewel-party-illustration-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "milishita-9-5th-asobi-jewel-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "dreaming-39-live-2026": {
+   "action": "article",
+   "angle": "「Dreaming！」39人ライブVer.が近日実装、メインコミュ165話「私たちの Dreaming!」も追加予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "milishita-cinderella-relit-crossover-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「1月コラボ」記事と同内容"
+  },
+  "criminally-dinner-revive-gasha-2026": {
+   "action": "article",
+   "angle": "マンスリー・オルタナティブ[REVIVE]「ドラマ『Criminally Dinner』ガシャ」を近日開催、SSRは星井美希と中谷育",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gradation-tour-bingo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「Gradation」12月開催、SR報酬は2人 と同内容"
+  },
+  "snapshot-memories-gasha-2026": {
+   "action": "article",
+   "angle": "Snapshot Memoriesガシャが12月に実装、横山奈緒「サプライズはあとから」と望月杏奈「楽しい時間の、その先へ」を告知",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "blue-zeal-linkage-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「Blue Zealを12月25日開催」に既出"
+  },
+  "zenryoku-dreaming-girls-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08記事と同内容"
+  },
+  "little-devil-mizugi-2026": {
+   "action": "article",
+   "angle": "ミリシタの「衣装購入」に「リトルデビルミズギ」が登場予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "事実は1文のみ、短い記事"
+  },
+  "million-mu-popup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "第三者アカウントの投稿のみ、公式未確認"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "article",
+   "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」は本日14時59分に終了。海美・瑞希・真の限定カードと新規SR篠宮可憐を引ける最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。素材6件"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-milishita-9-5th-asobi-jewel-party-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ASOBI STOREの「Jewel★Party！」は2027年1月31日まで。対象のミリオンジュエル購入でオリジナル壁紙、抽選で39名にアクリルカード、ジュエル最大17.5%増量",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "milishita-9-5th-asobi-jewel-party-2026",
+    "candidate_ids": [
+     "202612081833-watch-0",
+     "202612090217-grok-40",
+     "202612090217-grok-41",
+     "202612090217-grok-42"
+    ]
+   },
+   {
+    "slug": "million-off-time-voice-vol4-portal",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイドルマスター ポータルでOff Time Voice Series vol.4が再生可能に。ID Link連携と12月8日時点の所持記録が条件",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "off-time-voice-vol4-portal",
+    "candidate_ids": [
+     "202612090217-grok-25"
+    ]
+   },
+   {
+    "slug": "million-collection-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「ミリコレ！～MILLIONLIVE COLLECTION～」が本日12月9日15時から開催。詳細は開催後に案内",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-collection-2026-12",
+    "candidate_ids": [
+     "202612090217-grok-26"
+    ]
+   },
+   {
+    "slug": "million-theaterdays-version-9-0-500",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタVer.9.0.500は配信中で、強制アップデートが本日12時ごろに実施される",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "theaterdays-version-9-0-500",
+    "candidate_ids": [
+     "202612090217-grok-27"
+    ]
+   },
+   {
+    "slug": "million-door-deco-irodori-panel-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "イベント期間限定ショップの「ドアデコ/いろどりパネルセット」は本日14時59分まで販売",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "door-deco-irodori-panel-2026",
+    "candidate_ids": [
+     "202612090217-grok-28"
+    ]
+   },
+   {
+    "slug": "million-igp-trial-campaign-end-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイグラのイメージトレーニング&フリーレッスンお試しキャンペーンは12月10日23時59分まで、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "igp-trial-campaign-end-2026",
+    "candidate_ids": [
+     "202612090217-grok-33"
+    ]
+   },
+   {
+    "slug": "million-jewels-alexandrite-coral-citrine",
+    "brand": "million",
+    "rank": "small",
+    "angle": "宝石「アレキサンドライト」「コーラル」「シトリン」が追加され、プラチナガシャ10回チケット+宝石3個のアレキサンドライトセットS/Lが登場",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "jewels-alexandrite-coral-citrine",
+    "candidate_ids": [
+     "202612090217-grok-34"
+    ]
+   },
+   {
+    "slug": "million-247-live-stream-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「Hop-Step-10th! 9.5th Anniversary 24/7 Live Stream」は明日12月10日22時に開始、24時間配信で11日22時まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-247-live-stream-2026",
+    "candidate_ids": [
+     "202612090217-grok-39"
+    ]
+   },
+   {
+    "slug": "million-dreaming-39-live-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「Dreaming！」39人ライブVer.が近日実装、メインコミュ165話「私たちの Dreaming!」も追加予定",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "dreaming-39-live-2026",
+    "candidate_ids": [
+     "202612090217-grok-43"
+    ]
+   },
+   {
+    "slug": "million-criminally-dinner-revive-gasha-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "マンスリー・オルタナティブ[REVIVE]「ドラマ『Criminally Dinner』ガシャ」を近日開催、SSRは星井美希と中谷育",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "criminally-dinner-revive-gasha-2026",
+    "candidate_ids": [
+     "202612090217-grok-45"
+    ]
+   },
+   {
+    "slug": "million-snapshot-memories-gasha-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Snapshot Memoriesガシャが12月に実装、横山奈緒「サプライズはあとから」と望月杏奈「楽しい時間の、その先へ」を告知",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "snapshot-memories-gasha-2026",
+    "candidate_ids": [
+     "202612090217-grok-47"
+    ]
+   },
+   {
+    "slug": "million-little-devil-mizugi-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタの「衣装購入」に「リトルデビルミズギ」が登場予定",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "little-devil-mizugi-2026",
+    "candidate_ids": [
+     "202612090217-grok-50"
+    ]
+   },
+   {
+    "slug": "million-dance-dance-dance-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「みんなでダンス・ダンス・ダンス！ガシャ」は本日14時59分に終了。海美・瑞希・真の限定カードと新規SR篠宮可憐を引ける最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了",
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src1",
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src2",
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src3",
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src4",
+     "sched-2026-12-09-million-dance-dance-dance-gacha-2026-終了-src5"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-relit-crossover-2027",
+    "reason": "既報",
+    "note": "12-08「1月コラボ」記事に曲・報酬とも既出"
+   },
+   {
+    "dedup_key": "million-tsubasa-figure-asobi-reservation-2026",
+    "reason": "既報",
+    "note": "実体は10thライブ先行受付。12-08記事に日程・券種・受付期間・当落とも既出で期日も遠い"
+   },
+   {
+    "dedup_key": "millionstars-kotobukiya-taikai-2026-27",
+    "reason": "既報",
+    "note": "12-08記事と同内容(場所・期間・テーマ)"
+   },
+   {
+    "dedup_key": "million-95th-stream-autograph-shikishi-2026",
+    "reason": "その他",
+    "note": "応募は12月7日23:59で終了済み"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "12-08記事に公演名・日程・券種・料金・特典とも既出"
+   },
+   {
+    "dedup_key": "famkuji-vol3-million-2026",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "million-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12-08記事あり。二次情報で配信時刻のみ追加、未確認"
+   },
+   {
+    "dedup_key": "million-9-5th-stream-trend-2026",
+    "reason": "出典不足",
+    "note": "SNSトレンド集計サイトのみ。配信は既に終了"
+   },
+   {
+    "dedup_key": "igp-true-ending-design",
+    "reason": "既報",
+    "note": "12-08「育の称号とBG GrafiX」と同内容"
+   },
+   {
+    "dedup_key": "million-95th-anniversary-site-2026",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "igp-flash-gp-refund-2026",
+    "reason": "既報",
+    "note": "12-08記事と同内容。開始は11日で当日ではない"
+   },
+   {
+    "dedup_key": "yakusoku-implementation-2026",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "millishita-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "igp-umi-2026",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "off-time-voice-series-vol5",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "milishita-cinderella-relit-crossover-2027",
+    "reason": "既報",
+    "note": "12-08「1月コラボ」記事と同内容"
+   },
+   {
+    "dedup_key": "gradation-tour-bingo-2026",
+    "reason": "既報",
+    "note": "12-08「Gradation」12月開催、SR報酬は2人 と同内容"
+   },
+   {
+    "dedup_key": "blue-zeal-linkage-2026",
+    "reason": "既報",
+    "note": "12-08「Blue Zealを12月25日開催」に既出"
+   },
+   {
+    "dedup_key": "zenryoku-dreaming-girls-2027",
+    "reason": "既報",
+    "note": "12-08記事と同内容"
+   },
+   {
+    "dedup_key": "million-mu-popup-2026",
+    "reason": "出典不足",
+    "note": "第三者アカウントの投稿のみ、公式未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

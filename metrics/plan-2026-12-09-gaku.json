@@ -1,0 +1,421 @@
+{
+ "decisions": {
+  "gaku-shirube-temari-rinami-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-temari-rinami-shirube-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ。12/8に開始記事済み"
+  },
+  "gakumas-round1-vol2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変化は無関係な他企画の掲載のみ。ROUND1の条件に変更なし"
+  },
+  "gakuen-hr-2026-december-live": {
+   "action": "article",
+   "angle": "12月21日19時から生配信「初星学園HR ～2026年末も一度きりきりだもんねSP～」を実施し、飯田ヒカルら5人と山本Pが出演する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "hatsuboshi-hr-year-end を統合"
+  },
+  "ichiban-kuji-gakuen-part7-2026": {
+   "action": "article",
+   "angle": "一番くじ 学園アイドルマスター Part7が12月12日から順次発売、A賞リーリヤ・B賞清夏・C賞莉波の1/7フィギュア、1回850円",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kaname-metamorphose-mv-7m-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8に700万再生の記事済み、新事実なし"
+  },
+  "gaku-gearbeat-concerto-card-set": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12/7終了。出典の変化はアクスタ商品の表示のみ"
+  },
+  "gaku-duet-song-collection-2-2026": {
+   "action": "article",
+   "angle": "Duet Song Collection第2弾「クロスファイア」の試聴動画が公開され、描き下ろしジャケットも判明した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日・価格は既報"
+  },
+  "gaku-nee-icchau-200man-views-2026": {
+   "action": "article",
+   "angle": "「ねえ、言っちゃうよ。」のMVがYouTubeで200万再生を突破した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-4koma-185-2026": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: 開催中の施策・公式の定期更新(4コマ第185話)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-4koma-184-2026": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: 開催中の施策・公式の定期更新(4コマ第184話)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-ministop-print-16-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-lawson-print-16-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じブロマイド追加。ミニストップ分はローソン記事に併記"
+  },
+  "gaku-lawson-print-16-2026": {
+   "action": "article",
+   "angle": "ローソンプリントとミニストッププリントに学マスのブロマイド16種が追加され、30％の確率でサイン入り絵柄が出る",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ミニストップは12/8に記事済みのため、ローソン分を新事実に"
+  },
+  "gaku-memory-costume-event-2026": {
+   "action": "roundup",
+   "angle": "開催中のイベント: 月村手毬・姫崎莉波の思い出衣装イベント",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-asari-produce-seminar-2026": {
+   "action": "roundup",
+   "angle": "開催中のイベント: あさり先生のプロデュースゼミ(12月15日10時59分まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-idol-road-hiwatari-kanae-2026": {
+   "action": "roundup",
+   "angle": "開催中の施策: 「アイドルへの道」に氷渡香名江が登場",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-temari-rinami-shirube-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ: 手毬・莉波「標」ガシャ(12月15日10時59分まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shirube-gasha を統合"
+  },
+  "gaku-year-end-hatsuboshi-quiz-2026": {
+   "action": "article",
+   "angle": "ゲーム内「どやっと☆年末初星クイズ」の回答は12月21日19時29分まで、正解者に報酬",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "生配信とは読者の行動が別"
+  },
+  "gaku-hatsuboshi-hr-year-end-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakuen-hr-2026-december-live",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ生配信"
+  },
+  "gaku-login-communication-error-resolved-2026-12-08": {
+   "action": "article",
+   "angle": "タイトル画面から進めない通信エラーが解消し、補填・お詫びは確定次第ゲーム内お知らせで案内される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-season-solo-collection-yuki-doke-ni-preview-2026": {
+   "action": "article",
+   "angle": "Season Solo Collection「雪解けに」の試聴動画が公開され、予約を受け付け中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のため執筆・校閲で出典確認"
+  },
+  "gaku-high-res-price-off-2026": {
+   "action": "article",
+   "angle": "moraで初星学園のハイレゾ作品が30％オフ、2027年1月20日23時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-radio-guests-2026-12-09": {
+   "action": "article",
+   "angle": "初星学園放送部の12月9日放送回に七瀬つむぎ・天音ゆかりがゲスト出演、きょう視聴できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。hatsuboshi-radio-guests を統合"
+  },
+  "hatsuboshi-radio-guests-2026-12-09": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-radio-guests-2026-12-09",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ放送回"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gakuen-hr-2026-december-live",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "12月21日19時から生配信「初星学園HR ～2026年末も一度きりきりだもんねSP～」を実施し、飯田ヒカルら5人と山本Pが出演する",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "candidate_ids": [
+     "202612081235-watch-5",
+     "202612090217-grok-149",
+     "202612090217-grok-102"
+    ]
+   },
+   {
+    "slug": "gaku-ichiban-kuji-gakuen-part7-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "一番くじ 学園アイドルマスター Part7が12月12日から順次発売、A賞リーリヤ・B賞清夏・C賞莉波の1/7フィギュア、1回850円",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "ichiban-kuji-gakuen-part7-2026",
+    "candidate_ids": [
+     "202612081235-explore-19"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-2-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Duet Song Collection第2弾「クロスファイア」の試聴動画が公開され、描き下ろしジャケットも判明した",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-duet-song-collection-2-2026",
+    "candidate_ids": [
+     "202612090217-grok-91"
+    ]
+   },
+   {
+    "slug": "gaku-nee-icchau-200man-views-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「ねえ、言っちゃうよ。」のMVがYouTubeで200万再生を突破した",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-nee-icchau-200man-views-2026",
+    "candidate_ids": [
+     "202612090217-grok-92"
+    ]
+   },
+   {
+    "slug": "gaku-lawson-print-16-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ローソンプリントとミニストッププリントに学マスのブロマイド16種が追加され、30％の確率でサイン入り絵柄が出る",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-lawson-print-16-2026",
+    "candidate_ids": [
+     "202612090217-grok-96",
+     "202612090217-grok-95"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-hatsuboshi-quiz-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ゲーム内「どやっと☆年末初星クイズ」の回答は12月21日19時29分まで、正解者に報酬",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-2026",
+    "candidate_ids": [
+     "202612090217-grok-101"
+    ]
+   },
+   {
+    "slug": "gaku-login-communication-error-resolved-2026-12-08",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "タイトル画面から進めない通信エラーが解消し、補填・お詫びは確定次第ゲーム内お知らせで案内される",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-login-communication-error-resolved-2026-12-08",
+    "candidate_ids": [
+     "202612090217-grok-103"
+    ]
+   },
+   {
+    "slug": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Season Solo Collection「雪解けに」の試聴動画が公開され、予約を受け付け中",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-season-solo-collection-yuki-doke-ni-preview-2026",
+    "candidate_ids": [
+     "202612061834-explore-10"
+    ]
+   },
+   {
+    "slug": "gaku-high-res-price-off-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "moraで初星学園のハイレゾ作品が30％オフ、2027年1月20日23時59分まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-high-res-price-off-2026",
+    "candidate_ids": [
+     "202612062334-explore-15"
+    ]
+   },
+   {
+    "slug": "gaku-radio-guests-2026-12-09",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部の12月9日放送回に七瀬つむぎ・天音ゆかりがゲスト出演、きょう視聴できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-radio-guests-2026-12-09",
+    "candidate_ids": [
+     "sched-2026-12-09-gaku-radio-guests-2026-12-09-開始",
+     "sched-2026-12-09-gaku-radio-guests-2026-12-09-その他",
+     "sched-2026-12-09-hatsuboshi-radio-guests-2026-12-09-開始"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "定常運営まとめ: 開催中の施策・公式の定期更新(4コマ第185話)",
+    "lead_score": 0,
+    "dedup_key": "gaku-4koma-185-2026",
+    "candidate_ids": [
+     "202612090217-grok-93",
+     "202612090217-grok-94",
+     "202612090217-grok-97",
+     "202612090217-grok-98",
+     "202612090217-grok-99",
+     "202612090217-grok-100",
+     "202612080733-explore-14"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gakumas-round1-vol2",
+    "reason": "その他",
+    "note": "出典の変化は無関係な他企画の掲載のみ。ROUND1の条件に変更なし"
+   },
+   {
+    "dedup_key": "gaku-kaname-metamorphose-mv-7m-2026",
+    "reason": "既報",
+    "note": "12/8に700万再生の記事済み、新事実なし"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-card-set",
+    "reason": "既報",
+    "note": "受注は12/7終了。出典の変化はアクスタ商品の表示のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -840,5 +840,60 @@
   "src_candidate_id": "202612052334-explore-12",
   "companion_of": "sched-2026-12-24-gakuen-matsurinoyu-seibu-goods-2027-締切",
   "src_dedup_key": "gakuen-matsurinoyu-seibu-goods-2027"
+ },
+ {
+  "id": "sched-2026-12-24-sidem-mfes-label-cans-2026-開始",
+  "dedup_key": "sidem-mfes-label-cans-2026",
+  "brand": "sidem",
+  "subject": "SideM Mフェス ららぽーと沼津1F入口での販売開始",
+  "kind": "開始",
+  "note": "ららぽーと沼津1F入口でラベル缶の販売が始まる",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2026-12-24",
+  "title": "出典の更新: SideM Mフェスのラベル缶、12月1日全国発売",
+  "url": "https://www.google.com/maps/d/viewer?mid=1oLR4rz1OqefYD7DiLM2teP0lNmJSKrw&ll=35.530375507342015%2C135.45038510000003&z=5",
+  "source_type": "当事者",
+  "facts": [
+   "変更後(12月8日3時36分に読んだ版): 表示回数 55,630 回",
+   "変更後(12月8日3時36分に読んだ版): 公開: 昨日（12:23）",
+   "変更後(12月8日3時36分に読んだ版): 【12/24~販売開始】ららぽーと沼津１F入口",
+   "変更前(12月6日18時40分に読んだ版): 表示回数 52,416 回",
+   "変更前(12月6日18時40分に読んだ版): 公開: 4 日前",
+   "変更前(12月6日18時40分に読んだ版): ららぽーと沼津１F入口",
+   "変更前(12月6日18時40分に読んだ版): 地図データ ©2026 Google, TMap Mobility",
+   "変更後(12月8日8時22分に読んだ版): 表示回数 55,809 回",
+   "変更後(12月8日8時22分に読んだ版): 公開: 昨日（12:23）",
+   "変更後(12月8日8時22分に読んだ版): 【12/24~販売開始】ららぽーと沼津１F入口"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "src_candidate_id": "update-ed1c55d9bc2e"
+ },
+ {
+  "id": "sched-2026-12-24-sidem-mfes-label-cans-2026-開始-src1",
+  "dedup_key": "sidem-mfes-label-cans-2026",
+  "brand": "sidem",
+  "subject": "SideM Mフェス ららぽーと沼津1F入口での販売開始",
+  "kind": "開始",
+  "note": "ららぽーと沼津1F入口でラベル缶の販売が始まる",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2026-12-24",
+  "title": "出典の更新: SideM Mフェスのラベル缶、本日発売",
+  "url": "https://www.google.com/maps/d/viewer?mid=1oLR4rz1OqefYD7DiLM2teP0lNmJSKrw&ll=35.530375507341994%2C135.45038510000003&z=5",
+  "source_type": "当事者",
+  "facts": [
+   "変更後(12月8日8時22分に読んだ版): 表示回数 55,809 回",
+   "変更後(12月8日8時22分に読んだ版): 公開: 昨日（12:23）",
+   "変更後(12月8日8時22分に読んだ版): 【12/24~販売開始】ららぽーと沼津１F入口",
+   "変更前(12月6日18時40分に読んだ版): 表示回数 52,416 回",
+   "変更前(12月6日18時40分に読んだ版): 公開: 4 日前",
+   "変更前(12月6日18時40分に読んだ版): ららぽーと沼津１F入口",
+   "変更前(12月6日18時40分に読んだ版): 地図データ ©2026 Google, TMap Mobility"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "src_candidate_id": "update-cd34d57ec983",
+  "companion_of": "sched-2026-12-24-sidem-mfes-label-cans-2026-開始",
+  "src_dedup_key": "sidem-mfes-label-cans-2026"
  }
 ]

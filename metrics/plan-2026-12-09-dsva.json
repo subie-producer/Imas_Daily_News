@@ -1,0 +1,150 @@
+{
+ "decisions": {
+  "valiv-cosmo-ace-combat-8-stream-report-2026-10-21": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ同時視聴上映会。facts は12/7の既報と同じなので、新事実のある相手に統合"
+  },
+  "letora-julia-gunjo-initiation-short-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8号で記事化済み。新しい事実なし"
+  },
+  "letora-birthday-live-archive-2026": {
+   "action": "article",
+   "angle": "12月12日14時の同時視聴上映会はアーカイブ購入者限定で、視聴ページは12月10日15時から入れる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/7号の本文にない参加条件と視聴ページ公開時刻が新事実"
+  },
+  "manaka-jsp3-clip-2026-12-08": {
+   "action": "article",
+   "angle": "灯里愛夏の『JSP3』切り抜き動画「愛夏監視員、自認おばちゃんになることで異常を手中に収める」が公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常まとめは3件未満なので単独の small"
+  },
+  "cosmo-shintakarajima-cheerdance-2026-12-08": {
+   "action": "article",
+   "angle": "上水流宇宙が「新宝島(チアダンスver.)」の踊ってみたショート動画をYouTubeとTikTokで公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常まとめは3件未満なので単独の small"
+  },
+  "manaka-bonno-year-end-stream-2026": {
+   "action": "article",
+   "angle": "灯里愛夏が12月25日22時の配信で燃やす煩悩を、12月15日23時59分まで募集している",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式の新企画。応募手続きと締切あり"
+  },
+  "my-new-gear-valiv-stock-restock-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人Xの未確認報告のみで、公式出典なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-letora-birthday-live-archive-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "12月12日14時の同時視聴上映会はアーカイブ購入者限定で、視聴ページは12月10日15時から入れる",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "letora-birthday-live-archive-2026",
+    "candidate_ids": [
+     "202612090217-grok-104",
+     "202612080733-explore-19"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-jsp3-clip-2026-12-08",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏の『JSP3』切り抜き動画「愛夏監視員、自認おばちゃんになることで異常を手中に収める」が公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "manaka-jsp3-clip-2026-12-08",
+    "candidate_ids": [
+     "202612090217-grok-106",
+     "202612090217-grok-142",
+     "202612090217-grok-144"
+    ]
+   },
+   {
+    "slug": "dsva-cosmo-shintakarajima-cheerdance-2026-12-08",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が「新宝島(チアダンスver.)」の踊ってみたショート動画をYouTubeとTikTokで公開した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cosmo-shintakarajima-cheerdance-2026-12-08",
+    "candidate_ids": [
+     "202612090217-grok-107",
+     "202612090217-grok-143"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-bonno-year-end-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏が12月25日22時の配信で燃やす煩悩を、12月15日23時59分まで募集している",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "manaka-bonno-year-end-stream-2026",
+    "candidate_ids": [
+     "202612090217-grok-108"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "letora-julia-gunjo-initiation-short-2026",
+    "reason": "既報",
+    "note": "12/8号で記事化済み。新しい事実なし"
+   },
+   {
+    "dedup_key": "my-new-gear-valiv-stock-restock-2026-12",
+    "reason": "出典不足",
+    "note": "個人Xの未確認報告のみで、公式出典なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

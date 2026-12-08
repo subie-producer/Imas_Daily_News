@@ -1,0 +1,291 @@
+{
+ "decisions": {
+  "deresute-emergency-maintenance-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8号の記事と同内容。続報の新事実なし"
+  },
+  "cg-athome-xr-live-radio": {
+   "action": "article",
+   "angle": "ATHOME xR LIVE開催記念ラジオの配信決定と、おたより募集が12月13日23:59まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-anime-free-streaming-15th": {
+   "action": "article",
+   "angle": "15周年を記念し、アニメ全25話がアイドルマスターchで2027年3月8日まで無料公開(英語字幕対応)",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-pure-botanical-shop-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7号で購入特典と購入制限を掲載済み。配布開始は11日で当日トリガーなし"
+  },
+  "cg-anime-free-streaming-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-anime-free-streaming-15th",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ無料公開の知らせ"
+  },
+  "cg-15th-party-fan-travel-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "cinderella15th-party-day2-backstage-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の紹介"
+  },
+  "cg-sweet-melty-whip-general-sales-2026": {
+   "action": "article",
+   "angle": "Sweet Melty Whip商品のホビーショップ・MEDICOS ONLINE SHOPでの受注は本日12月9日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "山梨周遊イベントの出典が更新され、ガーデンイルミネーション期間(12月25日までの土日と24・25日)は20:00までと案内された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "営業時間の追加が読者に関わる変更"
+  },
+  "cg-15th-party-watchalong-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "上映会・アーカイブは12/7で終了済み"
+  },
+  "cg-15th-party-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で差し替えを報じ済み。視聴期限も12/7で終了"
+  },
+  "cinderella-yokohama-cosmoworld-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-cosmoworld-air-cabin-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  },
+  "cinderella-yokohama-cosmoworld-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-cosmoworld-air-cabin-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  },
+  "cg-yokohama-cosmoworld-air-cabin-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-cosmoworld-air-cabin-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  },
+  "cg-cosmoworld-air-cabin-2026": {
+   "action": "article",
+   "angle": "横浜コスモワールド・AIR CABINコラボが本日12月9日で最終日。物販・キッチンカーは18:00まで、AIR CABINは運休日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-cosmo-world-air-cabin-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-cosmoworld-air-cabin-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-athome-xr-live-radio",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "ATHOME xR LIVE開催記念ラジオの配信決定と、おたより募集が12月13日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-athome-xr-live-radio",
+    "candidate_ids": [
+     "202612081235-watch-0",
+     "202612090217-grok-131",
+     "202612090217-grok-146"
+    ]
+   },
+   {
+    "slug": "cg-anime-free-streaming-15th",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "15周年を記念し、アニメ全25話がアイドルマスターchで2027年3月8日まで無料公開(英語字幕対応)",
+    "purpose": "新情報",
+    "lead_score": 80,
+    "dedup_key": "cg-anime-free-streaming-15th",
+    "candidate_ids": [
+     "202612081235-watch-4",
+     "202612090217-grok-148",
+     "202612090217-grok-21"
+    ]
+   },
+   {
+    "slug": "cg-sweet-melty-whip-general-sales-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Sweet Melty Whip商品のホビーショップ・MEDICOS ONLINE SHOPでの受注は本日12月9日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-sweet-melty-whip-general-sales-2026",
+    "candidate_ids": [
+     "202612090217-grok-125",
+     "sched-2026-12-09-cg-sweet-melty-whip-general-sales-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "山梨周遊イベントの出典が更新され、ガーデンイルミネーション期間(12月25日までの土日と24・25日)は20:00までと案内された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-259f3a1d7a55"
+    ]
+   },
+   {
+    "slug": "cg-cosmoworld-air-cabin-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "横浜コスモワールド・AIR CABINコラボが本日12月9日で最終日。物販・キッチンカーは18:00まで、AIR CABINは運休日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-cosmoworld-air-cabin-2026",
+    "candidate_ids": [
+     "sched-2026-12-09-cg-cosmoworld-air-cabin-2026-千秋楽",
+     "sched-2026-12-09-cg-cosmoworld-air-cabin-2026-千秋楽-src1",
+     "sched-2026-12-09-cg-cosmoworld-air-cabin-2026-終了",
+     "sched-2026-12-09-cg-cosmoworld-air-cabin-2026-終了-src1",
+     "sched-2026-12-09-cg-cosmoworld-air-cabin-2026-終了-src2",
+     "sched-2026-12-09-cinderella-yokohama-cosmoworld-collab-2026-千秋楽",
+     "sched-2026-12-09-cinderella-yokohama-cosmoworld-2026-終了",
+     "sched-2026-12-09-cg-yokohama-cosmoworld-air-cabin-2026-終了",
+     "sched-2026-12-09-cg-yokohama-cosmoworld-air-cabin-2026-終了-src1",
+     "sched-2026-12-09-cg-cosmo-world-air-cabin-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deresute-emergency-maintenance-2026-12",
+    "reason": "既報",
+    "note": "12/8号の記事と同内容。続報の新事実なし"
+   },
+   {
+    "dedup_key": "cg-pure-botanical-shop-2026",
+    "reason": "既報",
+    "note": "12/7号で購入特典と購入制限を掲載済み。配布開始は11日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "cg-15th-party-fan-travel-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cinderella15th-party-day2-backstage-story-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の紹介"
+   },
+   {
+    "dedup_key": "cg-15th-party-watchalong-2026",
+    "reason": "既報",
+    "note": "上映会・アーカイブは12/7で終了済み"
+   },
+   {
+    "dedup_key": "cg-15th-party-archive-2026",
+    "reason": "既報",
+    "note": "12/5号で差し替えを報じ済み。視聴期限も12/7で終了"
+   }
+  ],
+  "cross_brand": []
+ }
+}

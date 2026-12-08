@@ -832,5 +832,32 @@
   "verify": "confirmed",
   "event_date": "2026-12-18",
   "src_candidate_id": "202612050226-grok-76"
+ },
+ {
+  "id": "sched-2026-12-18-gaku-year-end-hatsuboshi-quiz-2026-締切前",
+  "dedup_key": "gaku-year-end-hatsuboshi-quiz-2026",
+  "brand": "gaku",
+  "subject": "どやっと☆年末初星クイズ 回答締切まで3日",
+  "kind": "締切前",
+  "note": "ゲーム内で年末初星クイズに回答でき、締切は12月21日19時29分",
+  "reserved_on": "2026-12-09",
+  "occurs_on": "2026-12-21",
+  "title": "「どやっと☆年末初星クイズ」開催",
+  "url": "https://x.com/gkmas_official/status/2130133552717332519",
+  "source_type": "公式",
+  "facts": [
+   "ゲーム内で「どやっと☆年末初星クイズ」の問題を出題。",
+   "第1問は、2026/12/21放送の生配信時点で選抜試験・本戦を含むH.I.Fの総プロデュース挑戦回数に最も近い選択肢を問う。",
+   "ゲームにログインして回答する。",
+   "正解は12/21の生配信で発表。",
+   "回答締切: 12/21 (月) 19:29 まで (予定)",
+   "正解者には報酬がある。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-21",
+  "deadline": "2026-12-21",
+  "src_candidate_id": "202612090217-grok-101"
  }
 ]

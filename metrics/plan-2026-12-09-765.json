@@ -1,0 +1,43 @@
+{
+ "decisions": {
+  "xr-live-revival-osaka-ticket-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-resale-2026",
+   "reason": "",
+   "note": "同じ公演の一般販売2次の話題。xR LIVE REVIVALは共同主催で、合同面が記事化済み。"
+  },
+  "yukiho-cheer-ad-hommachi-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン企画者による応援広告で、公式の発表ではない。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "yukiho-cheer-ad-hommachi-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン企画者による応援広告で、公式の発表ではない。"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-resale-2026",
+    "dedup_key": "xr-live-revival-osaka-ticket-2026",
+    "note": "同じ公演の一般販売2次の話題。xR LIVE REVIVALは共同主催で、合同面が記事化済み。"
+   }
+  ]
+ }
+}

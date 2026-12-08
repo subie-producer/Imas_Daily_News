@@ -1,0 +1,229 @@
+{
+ "decisions": {
+  "shiny-akihabara-lottery-stock-2026-10-27": {
+   "action": "article",
+   "angle": "アトレ秋葉原店のSideM抽選くじは12月7日更新で、A賞個人賞の冬馬・薫・信玄・想楽・百々人が在庫なし",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の在庫更新。SideMの在庫は8月以降の記事に無い"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶販売場所マップに、ららぽーと沼津1F入口が12月24日から販売開始と追加された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報に沼津の記載なし"
+  },
+  "sidem-birthday-celebration-bouquet-2026-feb": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4に3月生まれ分の受注を記事化済み。締切は12/14頃で3日以内ではなく新事実も無い"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトMフェス対象商品欄に、ぱしゃこれクリアVer.全24種、C.FIRSTのアクリルブロック、大河タケルのミニアクリルスタンドが掲載された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/7記事の掲載リストからの変更点を記事にする"
+  },
+  "sidem-mfes-315pronight-public-recording-2026": {
+   "action": "article",
+   "angle": "MフェステーマソングCD発売記念「315プロNight!」出張版公開録音の、イラスト・お便り募集が12月9日で締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/5に同じ募集を記事化済みだが、締切が当日のためトリガーあり"
+  },
+  "sidem-whats-it-taste-like-story-episode-3": {
+   "action": "article",
+   "angle": "新CDシリーズ『What's it taste like?』連動ストーリー第3話「ほろ苦な試練！？」が本日12月9日に公開予定",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公開当日のトリガー"
+  },
+  "sidem-nagano-story-set-serial-delivery-2026": {
+   "action": "article",
+   "angle": "長野公演ストーリーセット購入者へ、本日12月9日からシリアルコードをメールで順次送付し、公開・販売は12月10日開始",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にシリアル送付日・12/10公開の記載なし"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "article",
+   "angle": "長野公演の「冬馬のバターチキンカレーパン出張販売所」の事前整理券が12月12日21時からLivePocketで先着受付",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "11/27記事では整理券の受付日時は後日案内だった。今回、日時が判明"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "C.FIRSTとS.E.Mの紹介は12/8号で記事化済み"
+  },
+  "sidem-marunouchi-live-audio-fes-2026": {
+   "action": "article",
+   "angle": "丸の内ピカデリー映画祭で、F＠NTASTIC BATTLE FES Who goes firstのライブ音響・応援上映が12月23〜31日に開催され、チケットは12月11日22時発売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "映画館主催の公式上映で、ファン主催ではない。出典の確認は執筆と校閲が判断"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-shiny-akihabara-lottery-stock-2026-10-27",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アトレ秋葉原店のSideM抽選くじは12月7日更新で、A賞個人賞の冬馬・薫・信玄・想楽・百々人が在庫なし",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-akihabara-lottery-stock-2026-10-27",
+    "candidate_ids": [
+     "202612080733-explore-13"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶販売場所マップに、ららぽーと沼津1F入口が12月24日から販売開始と追加された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "update-ed1c55d9bc2e",
+     "update-cd34d57ec983"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトMフェス対象商品欄に、ぱしゃこれクリアVer.全24種、C.FIRSTのアクリルブロック、大河タケルのミニアクリルスタンドが掲載された",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-0f4ef939973c"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-315pronight-public-recording-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "MフェステーマソングCD発売記念「315プロNight!」出張版公開録音の、イラスト・お便り募集が12月9日で締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes-315pronight-public-recording-2026",
+    "candidate_ids": [
+     "202612090217-grok-85"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-story-episode-3",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "新CDシリーズ『What's it taste like?』連動ストーリー第3話「ほろ苦な試練！？」が本日12月9日に公開予定",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-whats-it-taste-like-story-episode-3",
+    "candidate_ids": [
+     "202612090217-grok-86"
+    ]
+   },
+   {
+    "slug": "sidem-nagano-story-set-serial-delivery-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演ストーリーセット購入者へ、本日12月9日からシリアルコードをメールで順次送付し、公開・販売は12月10日開始",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-nagano-story-set-serial-delivery-2026",
+    "candidate_ids": [
+     "202612090217-grok-87"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演の「冬馬のバターチキンカレーパン出張販売所」の事前整理券が12月12日21時からLivePocketで先着受付",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "candidate_ids": [
+     "202612090217-grok-88",
+     "202612090217-grok-141"
+    ]
+   },
+   {
+    "slug": "sidem-marunouchi-live-audio-fes-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "丸の内ピカデリー映画祭で、F＠NTASTIC BATTLE FES Who goes firstのライブ音響・応援上映が12月23〜31日に開催され、チケットは12月11日22時発売",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-marunouchi-live-audio-fes-2026",
+    "candidate_ids": [
+     "202612070221-grok-41"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-birthday-celebration-bouquet-2026-feb",
+    "reason": "既報",
+    "note": "12/4に3月生まれ分の受注を記事化済み。締切は12/14頃で3日以内ではなく新事実も無い"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "reason": "既報",
+    "note": "C.FIRSTとS.E.Mの紹介は12/8号で記事化済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "decisions": {
+  "xr-live-revival-resale-2026": {
+   "action": "article",
+   "angle": "12月12・13日の4公演の出演アイドル(第四公演のフロント12人・サポート7人を含む)と、一般販売2次が12月11日23時までの公演前日まで続くこと",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文に無い第四公演の出演者が新しい事実。公演が間近で締切も3日以内。"
+  },
+  "imasch-member-radio-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月8日号の記事に日時・出演者・無料パート・メンバーシップ・お便り募集が全て載っており、新事実も当日のトリガーも無い。"
+  },
+  "imas-radio-makino-yui-archive-2026-12": {
+   "action": "article",
+   "angle": "IM＠S RADIO 12月8日放送の本編とアフタートークのアーカイブが公開され、ゲストの牧野由依からメッセージが届いた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アフタートーク主題を統合。アーカイブURLは放送後の新情報。"
+  },
+  "imas-radio-makino-yui-aftertalk-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-radio-makino-yui-archive-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ放送の関連。アフタートークのアーカイブ案内に統合。開始告知は終了済み。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-xr-live-revival-resale-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "12月12・13日の4公演の出演アイドル(第四公演のフロント12人・サポート7人を含む)と、一般販売2次が12月11日23時までの公演前日まで続くこと",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "xr-live-revival-resale-2026",
+    "candidate_ids": [
+     "202612080733-explore-20",
+     "202612081235-explore-6",
+     "202612090217-grok-15",
+     "202612090217-grok-129",
+     "202612090217-grok-132",
+     "202612090217-grok-133"
+    ]
+   },
+   {
+    "slug": "joint-imas-radio-makino-yui-archive-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "IM＠S RADIO 12月8日放送の本編とアフタートークのアーカイブが公開され、ゲストの牧野由依からメッセージが届いた",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-radio-makino-yui-archive-2026-12",
+    "candidate_ids": [
+     "202612090217-grok-112",
+     "202612090217-grok-130",
+     "202612090217-grok-113"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imasch-member-radio-2026-12",
+    "reason": "既報",
+    "note": "12月8日号の記事に日時・出演者・無料パート・メンバーシップ・お便り募集が全て載っており、新事実も当日のトリガーも無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

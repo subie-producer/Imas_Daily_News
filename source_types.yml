@@ -147,6 +147,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - getdaytrends.com      # 合議で追加: Twitterのトレンドを集計して転載。運営者の記載なし
   - automaton-media.com   # 合議で追加: Cygamesの発表を言い換えて伝える記事、独自取材の形跡なし
   - xtwittertrends.com    # 合議で追加: X由来の順位を写して掲載。Xと無関係と明記、運営者情報は見つからず
   - fanmetry.jp           # 合議で追加: 公式発表をもとにAI・機械集計で記事化。署名は編集部、定型構成
@@ -310,6 +311,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - lawson.co.jp          # 合議で追加: 一番くじ学園アイマスPart7の販売店。ライセンス商品の販売元、公式ではない
   - ministop-print.com    # 合議で追加: 学マスのブロマイドを商品一覧で販売。運営者は未確認、フッターは Double C
   - coco-store.jp         # 合議で追加: 運営会社デザインココのEC。ライセンス商品を企画販売、学園アイマス品も扱う
   - awa-news.squarespace.com # 合議で追加: 一般配信サービスAWA自身のニュース。催し・配信企画の一次発信
@@ -769,6 +771,14 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yunato1111          # 合議で追加: 個人アカウントによる公演衣装のぬいぐるみ制作投稿
+    - pyrosnack           # 合議で追加: 個人らしいアカウントによるグッズ在庫復活の情報共有
+    - puritaiko346        # 合議で追加: 個人アカウントによるシンデレラ公演の舞台裏紹介。個人発信
+    - kanyade08           # 合議で追加: 個人アカウントによる異次元フェス3周年へのファンの反応
+    - _aqua_p_            # 合議で追加: 個人アカウントによるラジオの牧野由依エピソードへの反響投稿
+    - P09890374           # 合議で追加: 個人アカウントの再演記念イラスト投稿。制作者本人かは不明
+    - A44ici              # 合議で追加: 個人アカウントによるシャニマス流行語大賞への投票投稿
+    - "609532694"         # 合議で追加: 個人アカウントによるシンデレラ関連の遠征報告
     - ki18061689          # 合議で追加: 個人アカウントの応援広告(はんげつであえたら開催記念)
     - homy_1KCCZ          # 合議で追加: 個人アカウントの応援広告(十時愛梨の誕生日祝い)
     - hiyoriHC            # 合議で追加: 個人アカウントのファン制作動画(鈴木羽那ショート)
@@ -1306,6 +1316,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - amiami_a_event      # 合議で追加: ミリオンライブ×月刊ムーのPOP UP SHOPを開く販売・催事側の告知
     - stellaworth         # 合議で追加: 販売元ショップ(stellaworth.co.jp)がCD予約と発売日を告知
     - animega_machida     # 合議で追加: グッズ「くるみたぴぬい」の予約案内を出す販売側
     - BANDAIFN            # 合議で追加: Mフェス2026コラボ商品の予約受付を行う販売側の一次発信
@@ -1549,6 +1560,14 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=znxuVV8d1I8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2130233428050391540(公式)。告知の灯里愛夏JSP3切り抜き動画の本体ページ
+  youtube.com/watch?v=qlH97NLVnBc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20386(公式)。IM＠S RADIO 12/8回の本編配信ページで、告知と同じ番組
+  youtube.com/watch?v=iWmPO8G70Uc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2130291435295723529(公式)。IM＠S RADIO 12/8回のアフタートークのアーカイブ
+  youtube.com/watch?v=ebTsJRw7e0c: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2099800400702390665(公式)。告知で再生数を報告しているMV本体のページ
+  youtube.com/playlist?list=PLfYgjC4vab44: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2130135285883367763(公式)。アニメ全25話の無料公開の再生リストで、告知と同じ内容
+  docs.google.com/forms/d/e/1FAIpQLSdwZx-i7xhf8vwZV8Dc4se7GZ1oVhGGUAwDy4wEIgjFWQrfWQ: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2130275852495827378(公式)。煩悩募集フォームで、告知の年末企画と同じ応募先
+  asobiticket2.asobistore.jp/receptions/b7de77f6-2703-4b3f-9ec5-8f31ded34af9: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20526(公式)。リンク先の受付ページに、告知の『はんげつであえたら』3公演の一般販売2次(先着)
+  youtube.com/watch?v=OVZlsA9iyw0: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2129867259615072718(公式)。リンク先は告知と同じコラボ歌ってみたショート(ジュリアと群青イニシエーション)
   youtube.com/watch?v=UfF610FGdDk: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2129898570853855344(公式)。リンク先は告知の『Hop-Step-10th!』24/7 Live Stream
   youtube.com/watch?v=Og_nJOrhkqY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2129954081548750852(公式)。リンク先は告知の十時愛梨誕生日お祝いムービーと同じ動画
   youtube.com/watch?v=FAMTxPOU4v8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2127598582249263587(公式)。リンク先は告知の12/1放送『まったりHBTK』#411の配信ページ

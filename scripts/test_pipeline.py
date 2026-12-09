@@ -1812,6 +1812,14 @@ RULE_CASES = {
     "review-article-ibgs-closed-call": "review_article", "review-article-ibgs-copied-label": "review_article",
     "review-article-ibgs-open-call-correct-label": "review_article", "review-article-ibgs-related-call-kept": "review_article",
     "write-deadline-by-date-not-countdown": "write", "write-premiere-countdown-not-mismatch": "write",
+    # 出典の変化の判定・校閲: 繰り返し開催の別の回は記事に関係なし、同じ回の延長・追加はそのまま(2026-12-09)
+    "source-update-next-round-not-change": "source_update", "source-update-millicolle-next-month-not-change": "source_update",
+    "source-update-same-round-extended-is-change": "source_update", "source-update-same-round-reward-added": "source_update",
+    "source-update-review-next-round-added-blocks": "source_update_review",
+    "source-update-review-next-round-changed-blocks": "source_update_review",
+    "source-update-review-millicolle-next-month-changed-blocks": "source_update_review",
+    "source-update-review-same-round-extended-approves": "source_update_review",
+    "source-update-review-same-round-reward-added-approves": "source_update_review",
 }
 
 
@@ -1838,6 +1846,21 @@ def test_rule_bench_cases():
     pair = cases["review-paper-same-news-twice-drops-one"]
     check(pair["expect"]["blockers"] == [{"rule": "P1", "files": [f"docs/_posts/{n}" for n in pair["posts"]], "n_files": 1}],
           f"同じ知らせの2本の事例の期待: {pair['expect']}")
+    # 出典の変化の判定・校閲: 期待の形の検査と、答えの照らし方(kind / verdict だけを見る)
+    su = cases["source-update-next-round-not-change"]
+    for bad in ({"記事に関係なし": True}, [1], [["変更"]], [], "変更", ["神"]):
+        check(rule_bench.case_problems({**su, "expect": {"kinds": bad}}), f"崩れた expect.kinds を通した: {bad!r}")
+    check(rule_bench.case_problems({**su, "diff": "変化なし"}) and rule_bench.case_problems({**su, "from_at": "昨日"}),
+          "変化・時刻の崩れた事例を通した")
+    check(not rule_bench.judge_source_update(su, {"kind": "記事に関係なし", "text": "", "reason": "r"})
+          and rule_bench.judge_source_update(su, {"kind": "追加", "text": "t", "reason": "r"})
+          and rule_bench.judge_source_update(su, None) and rule_bench.judge_source_update(su, {"failed": "x"}),
+          "出典の変化の判定の答えの照らし方")
+    sr = cases["source-update-review-next-round-added-blocks"]
+    check(rule_bench.case_problems({**sr, "proposal": None}) and rule_bench.case_problems({**sr, "expect": {"verdict": "maybe"}}),
+          "校閲の事例の案・期待の崩れを通した")
+    check(not rule_bench.judge_source_update(sr, {"verdict": "block", "issue": "i"})
+          and rule_bench.judge_source_update(sr, {"verdict": "approve", "issue": ""}), "出典の変化の校閲の答えの照らし方")
 
     def broken(name, edit):
         c = copy.deepcopy(cases[name])

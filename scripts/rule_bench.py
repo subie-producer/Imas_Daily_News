@@ -220,7 +220,9 @@ def source_update_case_problems(case: dict) -> list[str]:
     if not isinstance(case.get("diff"), str) or not re.search(r"(?m)^[-+]", case["diff"]):
         p.append("diff(- と + の行を持つ変化)が無い")
     if case["kind"] == "source_update":
-        if set(exp) != {"kinds"} or not exp["kinds"] or not set(exp["kinds"]) <= set(SOURCE_UPDATE_KINDS):
+        ks = exp.get("kinds")
+        if (set(exp) != {"kinds"} or not isinstance(ks, list) or not ks
+                or not all(isinstance(k, str) and k in SOURCE_UPDATE_KINDS for k in ks)):
             p.append(f"expect は kinds({SOURCE_UPDATE_KINDS} から許すものの配列)だけ")
     else:
         prop = case.get("proposal")

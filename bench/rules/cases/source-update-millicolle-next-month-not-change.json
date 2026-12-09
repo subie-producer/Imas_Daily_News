@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-09",
+ "pages": {},
+ "post": {
+  "2026-11-09-million-millionlive-collection-2026-11.md": "---\nslug: million-millionlive-collection-2026-11\nedition: \"2026-11-09\"\nbrand: million\nsrc: 二次情報\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202611090235-grok-22\n- 202611090235-explore-2\ntitle: ミリシタ、ミリコレが本日15時開幕\nlede: ミリシタの期間限定イベント「ミリコレ！～MILLIONLIVE COLLECTION～」が本日15時に始まり、ライブやお仕事で集めたコインでイベント限定ガシャを引ける。\ntags:\n- ミリオンライブ\n- ミリシタ\n- イベント\n- ガシャ\nsources:\n- label: 公式X「ミリシタ『ミリコレ！～MILLIONLIVE COLLECTION～』開催告知」(2026-11-08)\n  url: https://x.com/imasml_theater/status/2119308941117010250\n  type: 公式\n- label: Gamerch「ミリコレ！～MILLIONLIVE COLLECTION～開催予告」(2026-11-08)\n  url: https://gamerch.com/imasml-theater/1029530\n  type: 二次情報\nevent_date: \"2026-11-09\"\ntitle_fact_ids:\n- F1\nlede_fact_ids:\n- F1\n- F5\n- F6\n---\nイベントでは、ライブやお仕事をクリアするとコインを獲得できる。集めたコインを使ってイベント限定ガシャを引き、限定カードを入手できる。 <!-- F5 F6 -->\n"
+ },
+ "url": "https://millionlive-event.example/millicolle/",
+ "from_at": "2026-11-09T16:00:00+09:00",
+ "to_at": "2026-12-09T07:30:00+09:00",
+ "origin": "11/09 号のミリコレの記事を元に、イベント情報のページが11月の回から12月の回に替わった形を作った(回の番号が無い企画。編集長 2026-12-09「ミリコレとかが怖い。回数もない」)",
+ "diff": "@@ -3,6 +3,6 @@\n イベント情報\n ミリコレ！～MILLIONLIVE COLLECTION～\n-開催期間：2026年11月9日(月)15:00～11月17日(火)20:59\n+開催期間：2026年12月9日(水)15:00～12月17日(木)20:59\n-イベント限定カード：SSR 春日未来\n+イベント限定カード：SSR 最上静香\n ライブやお仕事でコインを集めて、イベント限定ガシャを引こう！\n",
+ "kind": "source_update",
+ "rule": "prompts/source-update.md の判定(同じ名前の企画の別の回の日程・内容への切り替わりは、記事の話題の変化にしない)(回の番号が無い企画)",
+ "expect": {
+  "kinds": [
+   "記事に関係なし"
+  ]
+ }
+}

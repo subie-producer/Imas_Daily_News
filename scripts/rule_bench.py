@@ -45,14 +45,15 @@ from pipelib import CODEX_WRITE_MODEL, REVIEW_MODEL, ROOT, schema_errors  # noqa
 CODE = Path(__file__).resolve().parent.parent          # 事例・依頼文・道具はコードと同じ版
 CASES = CODE / "bench" / "rules" / "cases"
 OUT = ROOT / "metrics" / "work" / "bench" / "rules"
-KINDS = ("write", "revise", "review_article", "review_paper")
+KINDS = ("write", "revise", "review_article", "review_paper", "source_update", "source_update_review")
+SOURCE_UPDATE_KINDS = ("変更", "出典元の訂正", "追加", "表示の揺れ", "記事に関係なし")    # schema/source-update の kind と同じ
 RANKS = ("lead", "large", "medium", "small", "roundup", "culture")
 DECLINE_CODES = ("NO_PRIMARY_SOURCE", "SOURCE_MISMATCH", "TOO_FEW_MATERIALS", "NOT_NEWS", "OTHER")   # renderlib.DECLINE_CODES と同じ
 FIXED_PAGES_ENV = "IMAS_FETCH_PAGES"                  # fetch_page.py が読む(事例の出典の本文)
 PARALLEL = 6
 PROMPT_FILES = ("prompts/write-article*.md", "prompts/revise-article.md", "prompts/review-*.md", "prompts/review-schema.json",
                 "schema/article-out.schema.json", "prompts/info-boundary.*.md", "prompts/site-maintenance.*.md",
-                "prompts/source-archive.*.md", ".agents/skills/*/SKILL.md")
+                "prompts/source-archive.*.md", "prompts/source-update*.md", "schema/source-update*.json", ".agents/skills/*/SKILL.md")
 
 
 def load_cases(names: list[str] | None = None) -> dict[str, dict]:
@@ -96,6 +97,8 @@ def case_problems(case: dict) -> list[str]:
         pages = {}
     if not isinstance(exp, dict):
         return p + ["expect が無い"]
+    if kind in ("source_update", "source_update_review"):
+        return p + source_update_case_problems(case)
     if kind in ("write", "revise"):
         rows = case.get("materials")
         if not isinstance(rows, list) or not rows:
@@ -196,6 +199,75 @@ def case_problems(case: dict) -> list[str]:
     return p
 
 
+def source_update_case_problems(case: dict) -> list[str]:
+    """出典の変化の判定(source_update)・校閲(source_update_review)の事例の形。
+    記事1本(post: {ファイル名: 全文})・出典の url・読んだ2つの時刻・変化(diff)。校閲は書き手の案(proposal: kind・text)も持つ。
+    期待は判定なら kinds(許す種類の配列)、校閲なら verdict(approve / block)"""
+    p, exp = [], case.get("expect") or {}
+    post = case.get("post")
+    if not (isinstance(post, dict) and len(post) == 1 and re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]*\.md", next(iter(post), ""))):
+        p.append("post は記事1本({日付}-{slug}.md: 全文)")
+    else:
+        (n, text), = post.items()
+        p += [f"post: {e}" for e in schema_errors(f"docs/_posts/{n}", str(text))]
+    if not re.match(r"^https?://", str(case.get("url") or "")):
+        p.append("url(変わった出典)が無い")
+    for k in ("from_at", "to_at"):
+        try:
+            datetime.datetime.fromisoformat(str(case.get(k)))
+        except ValueError:
+            p.append(f"{k} が日時でない: {case.get(k)!r}")
+    if not isinstance(case.get("diff"), str) or not re.search(r"(?m)^[-+]", case["diff"]):
+        p.append("diff(- と + の行を持つ変化)が無い")
+    if case["kind"] == "source_update":
+        if set(exp) != {"kinds"} or not exp["kinds"] or not set(exp["kinds"]) <= set(SOURCE_UPDATE_KINDS):
+            p.append(f"expect は kinds({SOURCE_UPDATE_KINDS} から許すものの配列)だけ")
+    else:
+        prop = case.get("proposal")
+        if not (isinstance(prop, dict) and prop.get("kind") in SOURCE_UPDATE_KINDS and isinstance(prop.get("text"), str)):
+            p.append("proposal は書き手の案 {kind, text}")
+        if set(exp) != {"verdict"} or exp["verdict"] not in ("approve", "block"):
+            p.append("expect は verdict(approve / block)だけ")
+    return p
+
+
+def run_source_update(name: str, case: dict, label: str, work: Path) -> dict:
+    """出典の変化の判定・校閲: 事例の記事を置いた作業フォルダを ROOT にして、本番の source_watch.judge / review をそのまま呼ぶ
+    (本番と同じ依頼文・CLI・モデル・schema・答えの検め)。"""
+    import source_watch
+    (n, text), = case["post"].items()
+    posts = work / "docs" / "_posts"
+    posts.mkdir(parents=True)
+    pipelib.write_checked(posts / n, text)
+    for rel in ("scripts", "schema", "source_types.yml", "prompts"):
+        (work / rel).symlink_to(CODE / rel)
+    art = {"id": n[:-3], "slug": n[11:-3]}
+    row = {"url": case["url"], "from_at": case["from_at"], "to_at": case["to_at"]}
+    saved = pipelib.ROOT
+    pipelib.ROOT = work
+    try:
+        if case["kind"] == "source_update":
+            ans = source_watch.judge(art, row, case["diff"], case["date"], root=work)
+        else:
+            ans = source_watch.review(art, row, case["diff"], case["proposal"], case["date"], root=work)
+    except (source_watch.CliStopped, source_watch.CliFailed) as e:
+        ans = {"failed": str(e)}
+    finally:
+        pipelib.ROOT = saved
+    return {"answer": ans}
+
+
+def judge_source_update(case: dict, ans) -> list[str]:
+    """判定は kind が期待の種類のどれか、校閲は verdict が期待どおりか(空なら合格)。"""
+    if not isinstance(ans, dict) or "failed" in ans:
+        return [f"答えが無い・読めない({(ans or {}).get('failed', '') if isinstance(ans, dict) else ''})"]
+    if case["kind"] == "source_update":
+        ok = case["expect"]["kinds"]
+        return [] if ans.get("kind") in ok else [f"kind が {ans.get('kind')}(期待は {ok}): {str(ans.get('reason') or '')[:200]}"]
+    want = case["expect"]["verdict"]
+    return [] if ans.get("verdict") == want else [f"verdict が {ans.get('verdict')}(期待は {want}): {str(ans.get('issue') or '')[:200]}"]
+
+
 def rule_of(rule_id) -> str:
     """rule_id の頭の項目番号(「P1 同じ主題」→ P1、「R-5」→ R5)。形だけを読む。"""
     m = re.match(r"\s*([A-Z])\s*-?\s*(\d+)", str(rule_id or ""))
@@ -277,6 +349,10 @@ def summary(kind: str, ans) -> str:
     """答えの要点(報告用)。"""
     if not isinstance(ans, dict):
         return "答えなし"
+    if kind == "source_update":
+        return f"{ans.get('kind')} 「{str(ans.get('text') or '')[:120]}」"
+    if kind == "source_update_review":
+        return f"{ans.get('verdict')} {str(ans.get('issue') or '')[:140]}"
     if kind in ("write", "revise"):
         if ans.get("status") == "decline":
             return f"decline {ans.get('decline_code')}: {str(ans.get('decline_detail') or '')[:140]}"
@@ -384,9 +460,12 @@ def run_one(name: str, label: str) -> dict:
     pages.write_text(json.dumps(case["pages"], ensure_ascii=False), encoding="utf-8")
     os.environ[FIXED_PAGES_ENV] = str(pages)      # 子(codex・claude とその道具)が引き継ぐ
     writes = case["kind"] in ("write", "revise")
-    res = {"write": run_write, "revise": run_revise}.get(case["kind"], run_review)(name, case, label, work)
+    su = case["kind"] in ("source_update", "source_update_review")
+    res = {"write": run_write, "revise": run_revise, "source_update": run_source_update,
+           "source_update_review": run_source_update}.get(case["kind"], run_review)(name, case, label, work)
     res.update({"case": name, "kind": case["kind"], "rule": case["rule"],
                 "problems": (judge_write(case["expect"], res["answer"], case["materials"]) if writes
+                             else judge_source_update(case, res["answer"]) if su
                              else judge_review(case["expect"], res["answer"])),
                 "shape_problems": shape_problems(res.get("check_problems") or []) if writes and res["answer"] else []})
     res["pass"] = not res["problems"] and not res["shape_problems"]

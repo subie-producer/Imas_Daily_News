@@ -132,19 +132,12 @@ def published(today: str, root: Path = ROOT, days: int = RECHECK_DAYS) -> list[d
 
 
 def active(arts: list[dict], today: str, root: Path = ROOT) -> list[dict]:
-    """読者にまだ効く記事: event_date か素材の締切が今日以降、または話題に今日以降の続報予約があり、その話題のいちばん新しい号の記事。
-    続報予約で効くのは話題の最新の記事だけ: 毎月の企画は回をまたいで同じ話題キーになることがあり、次の回の予約で終わった回の記事まで
-    見回ると、出典のページが次の回に替わったのを「変更」と読む(2026-12-09: 11/05 号の第10回のゼミの記事が、第11回の予約で見回られた)。"""
+    """読者にまだ効く記事: event_date か素材の締切が今日以降、または話題に今日以降の続報予約がある。"""
     reserved: set[str] = set()
     for p in (root / "stock" / "scheduled").glob("*.json"):
         if p.stem >= today:
             reserved |= {str(r.get("dedup_key")) for r in _load_json(p) or [] if isinstance(r, dict) and r.get("dedup_key")}
-    newest: dict[str, str] = {}
-    for a in arts:
-        for k in a["keys"] & reserved:
-            newest[k] = max(newest.get(k, ""), a["edition"])
-    return [a for a in arts if a["event_date"] >= today or any(d >= today for d in a["deadlines"])
-            or any(newest[k] == a["edition"] for k in a["keys"] & reserved)]
+    return [a for a in arts if a["event_date"] >= today or any(d >= today for d in a["deadlines"]) or a["keys"] & reserved]
 
 
 def last_checked(url: str) -> str:

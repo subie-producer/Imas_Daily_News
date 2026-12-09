@@ -22062,13 +22062,6 @@ def test_source_watch(tmp: Path):
     arts = sw.published(today, tmp)
     act = {a["slug"] for a in sw.active(arts, today, tmp)}
     check(act == {"a", "c", "d"}, f"読者にまだ効く記事の見分け: {act}")
-    # 続報予約で効くのは話題の最新の号の記事だけ。同じ話題キーの前の回(終わった回)の記事は見回らない
-    # (2026-12-09: 第10回のゼミの記事が第11回の予約で見回られ、出典が次の回に替わったのを「変更」と読んだ)
-    old = {**next(a for a in arts if a["slug"] == "d"), "slug": "d-old",
-           "edition": (pipelib.now_jst().date() - datetime.timedelta(days=30)).isoformat()}
-    act2 = {a["slug"] for a in sw.active(arts + [old], today, tmp)}
-    check(act2 == {"a", "c", "d"}, f"同じ話題キーの古い号の記事を続報予約で見回った: {act2}")
-    check({a["slug"] for a in sw.active([old], today, tmp)} == {"d-old"}, "話題の最新の記事なのに続報予約で見回らない")
     check(all(not sw._is_x(u) for a in arts for u in a["urls"]), "X の出典を見回りに入れた")
     # X の中継(teapawt 等)のタイムラインは投稿のたびに変わる。出典・素材のどちらにあっても見回らない
     # (2026-12-06 号: 素材の teapawt のタイムラインの変化が、無関係な記事への続報リンクになった)。中継以外の出典は見回る

@@ -143,6 +143,7 @@ x_mirror_domains:
   - xitter.gq             # 合議で追加: Nitter代替のX閲覧プロキシ。公式アカウントの投稿を転載表示
   - xitter.cf             # 合議で追加: X閲覧用の非公式フロントエンド。公式Xの投稿を写して表示する媒体
   - teapawt.net           # 合議で追加: 中継先が公式でも、サイト自体は第三者の中継。相手の根拠は中継先の話
+  - search.yahoo.co.jp    # Yahoo!リアルタイム検索(X の投稿の検索結果・自動まとめ)。検索のたびに変わる(2026-12-09 号の見回りで実例)
 
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
@@ -246,7 +247,6 @@ secondary_domains:
   - zutapoke.com          # 学マスまとめ(ファン運営)
   - imasnews765.com       # アイマスニュース765(公式ツイート引用主体のまとめ)
   - aimasupay.hatenablog.com
-  - search.yahoo.co.jp    # リアルタイム検索の自動まとめページ
   - games.o-yake.com
   - skypenguin.net
   - blog.toyget.com

@@ -22106,7 +22106,10 @@ def test_source_watch(tmp: Path):
     for d in pipelib.source_type_table().get("x_mirror_domains") or []:
         for u in (f"https://{d}/acct", f"https://www.{d}/acct?filter=posts", f"https://sub.{d}/acct/status/1"):
             check(sw._is_x(u) and pipelib.classify_source(u) == "二次情報", f"X の中継 {u} の扱い")
-    check(len(pipelib.source_type_table().get("x_mirror_domains") or []) >= 6, "X の中継の節が表に無い")
+    check(len(pipelib.source_type_table().get("x_mirror_domains") or []) >= 7, "X の中継の節が表に無い")
+    # Yahoo!リアルタイム検索の公式アカウントの検索結果(2026-12-09 号の見回りで、投稿のたびに変わるページを見張っていた実例)
+    yrt = "https://search.yahoo.co.jp/realtime/search?btid=MjAwNDQwMDI3NTQ1MzYyODU0Ng%3D%3D&ei=UTF-8&fr=rts_ddtw&p=id%3Agkmas_official&rkf=2"
+    check(sw._is_x(yrt) and pipelib.classify_source(yrt) == "二次情報", "Yahoo!リアルタイム検索を見回りから外さない")
     check(not sw._is_x("https://news.example/teapawt.net/a") and not pipelib.is_x_mirror("https://notteapawt.net/a"),
           "X の中継でないページを中継と見た")
     # 一巡の保証: 対象が多ければ1回の上限と並列を上げ、見込みの一巡は2日以内

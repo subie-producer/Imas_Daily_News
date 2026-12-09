@@ -1820,6 +1820,8 @@ RULE_CASES = {
     "source-update-review-millicolle-next-month-changed-blocks": "source_update_review",
     "source-update-review-same-round-extended-approves": "source_update_review",
     "source-update-review-same-round-reward-added-approves": "source_update_review",
+    "source-update-millicolle-same-round-extended-is-change": "source_update",
+    "source-update-review-millicolle-same-round-extended-approves": "source_update_review",
 }
 
 

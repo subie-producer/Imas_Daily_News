@@ -1665,5 +1665,58 @@
   "src_candidate_id": "202612090217-grok-145",
   "companion_of": "sched-2026-12-20-shiny-refrac7ions-still-blue-2026-bakusute-talk-開始",
   "src_dedup_key": "still-blue-bakusute-talk-2026"
+ },
+ {
+  "id": "sched-2026-12-20-gaku-hiwatari-kanae-1st-release-event-2026-締切",
+  "dedup_key": "gaku-hiwatari-kanae-1st-release-event-2026",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1stリリース記念イベント応募締切",
+  "kind": "締切",
+  "note": "23:59までCLUB animateでイベント応募を申し込める最終日",
+  "reserved_on": "2026-12-10",
+  "occurs_on": "2026-12-20",
+  "title": "氷渡香名江 1st Singleリリース記念イベントの応募受付",
+  "url": "https://x.com/gkmas_official/status/2130468126886338616",
+  "source_type": "公式",
+  "facts": [
+   "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベントの応募受付中と案内された。",
+   "応募締切: 2026年12月20日(日)23:59。",
+   "締切直前はアクセスが集中する場合があるため、早めの申込を呼びかけている。",
+   "エンゲージメント: 低",
+   "言及アイドル: 氷渡香名江"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-20",
+  "src_candidate_id": "202612100226-grok-74"
+ },
+ {
+  "id": "sched-2026-12-20-cyber-planet-popup-general-order-2026-締切前",
+  "dedup_key": "cyber-planet-popup-general-order-2026",
+  "brand": "million",
+  "subject": "Cyber Planet POP UP SHOP商品 MEDICOS受注締切の3日前",
+  "kind": "締切前",
+  "note": "MEDICOS ONLINE SHOPでの受注が12月23日まで。まだ予約できる",
+  "reserved_on": "2026-12-10",
+  "occurs_on": "2026-12-23",
+  "title": "Cyber Planet POP UP SHOP商品一般予約",
+  "url": "https://x.com/medicos_et_02/status/2130590776681763221",
+  "source_type": "当事者",
+  "facts": [
+   "「アイドルマスター ミリオンライブ！」Cyber Planet POP UP SHOP販売商品の一般販売予約を受付中。",
+   "MEDICOS ONLINE SHOPの受注期間：～2026年12月23日(水)まで。",
+   "MEDICOS ONLINE SHOPの受注には特典が付属しない。",
+   "掲載商品の一例：BIGアクリルネームプレートキーホルダー、描き下ろしイラストカードセット、描き下ろしB2タペストリー、描き下ろし等身大タペストリー、アクリルブロックコレクション、描き下ろしホログラムクリアカードコレクション。",
+   "商品ページ掲載価格：BIGアクリルネームプレートキーホルダー各2,200円、描き下ろしイラストカードセット660円、B2タペストリー各3,850円、等身大タペストリー各8,800円、アクリルブロックコレクションBOX4,950円・単品990円、ホログラムクリアカードコレクションBOX4,400円・単品440円。",
+   "商品ページでは一般発売を2月後半と表示。",
+   "リンク: https://t.co/JO26SLqoQJ",
+   "エンゲージメント: 中",
+   "リンク: https://medicos-e-shop.net/products/list?category_id=2950"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-23",
+  "link_from": "https://medicos-e-shop.net/products/list?category_id=2950",
+  "src_candidate_id": "202612100226-grok-44"
  }
 ]

@@ -1,0 +1,370 @@
+{
+ "decisions": {
+  "cg-anime-free-stream-2026": {
+   "action": "article",
+   "angle": "アニメ無料配信記念の英語公式Xプレゼント企画(JBL Go 4を20名、12月18日PT 23:59まで、フォロー+リポストで応募)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "無料公開自体は12-09号で既報。新事実はプレゼント企画"
+  },
+  "deresute-maintenance-2026-12-09": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-starlight-stage-maintenance-update-2026-12-09",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-anime-free-episodes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09号の全25話無料公開と同内容"
+  },
+  "apple-of-my-ai-radio-2026": {
+   "action": "article",
+   "angle": "Apple of my アイ開催記念ラジオ第1回(#UNICUS)・第2回(スウィート・ソアー)のおたより募集は12月13日23:59まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。チケット先行とは読者の行動が別"
+  },
+  "cg-asuka-heritage-collab-2026": {
+   "action": "article",
+   "angle": "奈良県明日香村×シンデレラガールズのコラボが12月17日から2027年3月4日まで、9企業参加・デジタルスタンプラリー全8か所",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-anime-free-streaming-15th": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09号で記事化済み、新事実なし"
+  },
+  "cinderella-girls-anime-free-streaming-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09号の無料公開記事と同内容(作品紹介のみ)"
+  },
+  "deresute-maintenance-update-2026-12-08": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-starlight-stage-maintenance-update-2026-12-09",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-starlight-stage-maintenance-update-2026-12-09": {
+   "action": "article",
+   "angle": "デレステの緊急メンテナンスは12月9日も再開の見通しなく、続報は12月10日以降に公式アカウントで案内",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "NHNテコラス管理サーバーへの不正アクセス関連の4件を統合"
+  },
+  "cg-starlight-stage-security-investigation-2026-12-08": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-starlight-stage-maintenance-update-2026-12-09",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-party-fan-flowerstands-chiyo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿。cg面にculture枠なし"
+  },
+  "cg-15th-party-fan-flowerstands-hotaru-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿。cg面にculture枠なし"
+  },
+  "cg-momoka-debut-anniversary-fan-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "chojun-ready-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン反応。ファン面(general)の話題"
+  },
+  "imas-xmas-fanart-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作。ファン面(general)の話題"
+  },
+  "cg-musical-new-work-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15周年開催記念グッズ受注(12月20日まで)は11-28号で既報、新事実・当日トリガーなし"
+  },
+  "cg-anime-free-stream-giveaway-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-anime-free-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-rose-tea-parlor-2026-seoul": {
+   "action": "article",
+   "angle": "Rose Tea Parlorコラボカフェがソウル ホンデ店で本日12月10日開幕、27日まで(テーマ「Rose Tea Parlor」「Crescent Princess」)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開幕)"
+  },
+  "cinderella-last-order-hub-2026": {
+   "action": "article",
+   "angle": "シンデレラ×HUB「-The Last Order-」は12月13日の最終日まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "Apple of my アイ現地チケットのアソビストア一般会員二次先行は12月13日23:59まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。ラジオおたよりとは別行動"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-anime-free-stream-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アニメ無料配信記念の英語公式Xプレゼント企画(JBL Go 4を20名、12月18日PT 23:59まで、フォロー+リポストで応募)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-anime-free-stream-2026",
+    "candidate_ids": [
+     "202612090734-watch-0",
+     "202612092333-explore-1",
+     "202612100226-grok-135"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-radio-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Apple of my アイ開催記念ラジオ第1回(#UNICUS)・第2回(スウィート・ソアー)のおたより募集は12月13日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "apple-of-my-ai-radio-2026",
+    "candidate_ids": [
+     "202612090734-explore-5",
+     "202612100226-grok-116",
+     "202612100226-grok-117",
+     "202612100226-grok-139"
+    ]
+   },
+   {
+    "slug": "cg-asuka-heritage-collab-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "奈良県明日香村×シンデレラガールズのコラボが12月17日から2027年3月4日まで、9企業参加・デジタルスタンプラリー全8か所",
+    "purpose": "新情報",
+    "lead_score": 35,
+    "dedup_key": "cg-asuka-heritage-collab-2026",
+    "candidate_ids": [
+     "202612091835-watch-0",
+     "202612100226-grok-134"
+    ]
+   },
+   {
+    "slug": "cg-starlight-stage-maintenance-update-2026-12-09",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "デレステの緊急メンテナンスは12月9日も再開の見通しなく、続報は12月10日以降に公式アカウントで案内",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "cg-starlight-stage-maintenance-update-2026-12-09",
+    "candidate_ids": [
+     "202612100226-grok-21",
+     "202612090734-explore-3",
+     "202612100226-explore-0",
+     "202612100226-grok-22"
+    ]
+   },
+   {
+    "slug": "cg-rose-tea-parlor-2026-seoul",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Rose Tea Parlorコラボカフェがソウル ホンデ店で本日12月10日開幕、27日まで(テーマ「Rose Tea Parlor」「Crescent Princess」)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-rose-tea-parlor-2026-seoul",
+    "candidate_ids": [
+     "sched-2026-12-10-cg-rose-tea-parlor-2026-seoul-開幕"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-last-order-hub-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラ×HUB「-The Last Order-」は12月13日の最終日まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-last-order-hub-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-cinderella-last-order-hub-2026-締切前"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Apple of my アイ現地チケットのアソビストア一般会員二次先行は12月13日23:59まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "sched-2026-12-10-cg-apple-of-my-ai-2027-presale-締切前",
+     "sched-2026-12-10-cg-apple-of-my-ai-2027-presale-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-anime-free-episodes-2026",
+    "reason": "既報",
+    "note": "12-09号の全25話無料公開と同内容"
+   },
+   {
+    "dedup_key": "cg-anime-free-streaming-15th",
+    "reason": "既報",
+    "note": "12-09号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-girls-anime-free-streaming-2026",
+    "reason": "既報",
+    "note": "12-09号の無料公開記事と同内容(作品紹介のみ)"
+   },
+   {
+    "dedup_key": "cg-15th-party-fan-flowerstands-chiyo-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン投稿。cg面にculture枠なし"
+   },
+   {
+    "dedup_key": "cg-15th-party-fan-flowerstands-hotaru-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン投稿。cg面にculture枠なし"
+   },
+   {
+    "dedup_key": "cg-momoka-debut-anniversary-fan-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "chojun-ready-reaction-2026",
+    "reason": "面違い",
+    "note": "ファン反応。ファン面(general)の話題"
+   },
+   {
+    "dedup_key": "imas-xmas-fanart-2026",
+    "reason": "面違い",
+    "note": "ファン創作。ファン面(general)の話題"
+   },
+   {
+    "dedup_key": "cg-musical-new-work-3-2027",
+    "reason": "既報",
+    "note": "15周年開催記念グッズ受注(12月20日まで)は11-28号で既報、新事実・当日トリガーなし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

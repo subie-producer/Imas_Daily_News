@@ -1,0 +1,125 @@
+{
+ "decisions": {
+  "million-tsubasa-figure-asobi-reservation-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "clash-match-2027-asobistore-2jisenkou",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "実体はCLASH M@TCH!!の一般指定席受付(〜12/13 23:59)の概要で、2次先行と同じ施策"
+  },
+  "tours-christmas-fes-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/3・12/7の記事に期間・景品交換期限・カード全12種まで掲載済み。新事実なし、期限(1/11・1/12)も3日以内でない"
+  },
+  "tours-rhythm-live-festival-qualifier-extension-2027": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027の予選・エントリーは本日12月10日25時59分(11日1時59分)が最終、最終ランキングは12月11日12時頃公開",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切当日。allnet・bandainamco・ranking の3主題を統合"
+  },
+  "tours-allnet-maintenance-remedy-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-qualifier-extension-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予選終了(12/10 25:59)の延長経緯。同じ予選の締切記事へ。ハロウィン施策等は既報で今日の期日なし"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!現地チケットのアソビストア一般会員2次先行(一般指定席)は12月13日23時59分まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。million-tsubasa主題(受付概要)を統合"
+  },
+  "bandainamco-am-co-jp-32": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-qualifier-extension-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ予選・エントリーの最終日。ティザー情報自体は既報"
+  },
+  "tours-festival-2027-preliminary-ranking-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-qualifier-extension-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予選最終日。最終ランキング12/11 12時頃公開の件は締切記事に含める"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-rhythm-live-festival-qualifier-extension-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "RHYTHM LIVE FESTIVAL 2027の予選・エントリーは本日12月10日25時59分(11日1時59分)が最終、最終ランキングは12月11日12時頃公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "tours-rhythm-live-festival-qualifier-extension-2027",
+    "candidate_ids": [
+     "sched-2026-12-10-tours-rhythm-live-festival-qualifier-extension-2027-締切",
+     "sched-2026-12-10-tours-allnet-maintenance-remedy-2026-終了",
+     "sched-2026-12-10-tours-allnet-maintenance-remedy-2026-終了-src1",
+     "sched-2026-12-10-tours-allnet-maintenance-remedy-2026-締切",
+     "sched-2026-12-10-tours-allnet-maintenance-remedy-2026-締切-src1",
+     "sched-2026-12-10-bandainamco-am-co-jp-32-締切",
+     "sched-2026-12-10-tours-festival-2027-preliminary-ranking-2026-終了"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!現地チケットのアソビストア一般会員2次先行(一般指定席)は12月13日23時59分まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "candidate_ids": [
+     "sched-2026-12-10-clash-match-2027-asobistore-2jisenkou-締切前",
+     "202612090734-explore-11",
+     "202612092333-explore-4"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-christmas-fes-campaign-2026",
+    "reason": "既報",
+    "note": "12/3・12/7の記事に期間・景品交換期限・カード全12種まで掲載済み。新事実なし、期限(1/11・1/12)も3日以内でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

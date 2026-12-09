@@ -1,0 +1,51 @@
+{
+ "shiny-283-stage-show-season-1-2026": {
+  "title": "新コンテンツ「283ステージショー」が12月31日23:59までの予定で開催中。3人以上のステージアイドルでオート対戦",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材の二次情報ページは確認できましたが、この記事の根拠に必要な公式・準公式または報道の出典を確認できませんでした。",
+  "candidate_ids": [
+   "202612090734-explore-6"
+  ]
+ },
+ "shiny-twilight-collection-kogane-haruki-2026-12": {
+  "title": "トワイライツコレクションに月岡恋鐘(SSR P)と郁田はるき(SSRサポート)が登場、12月28日11:59まで",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 公式X投稿で確認できたのは月岡恋鐘の登場動画の紹介までで、郁田はるきの登場と開催期間は確認できませんでした。二次情報の記事には該当情報がありますが、公式が告知するゲーム内施策のため、記事の中核を裏付ける公式・準公式または報道の出典が不足して",
+  "candidate_ids": [
+   "202612090734-explore-7",
+   "202612100226-grok-47"
+  ]
+ },
+ "dsva-va-liv-3rd-live-meeting-2026": {
+  "title": "ヴイアライヴ名古屋公演、2次先行は12月15日まで",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 12月2日号で報じた内容の再掲で、12月10日号に載せる新しい事実や当日のトリガーが素材から確認できないため、記事を掲載しません。",
+  "candidate_ids": [
+   "202612100226-grok-79",
+   "202612100226-grok-129"
+  ]
+ },
+ "sidem-costume-museum-life-size-panels-2026": {
+  "title": "SideM衣装展の等身大パネル、3万円で受注",
+  "stage": "校閲ブロック",
+  "why": "R17 ibgs 検品ゲート「どの基準に属するか」に当たる。見出しの催しの名前が公式の表記になっていない。公式の催し名は「THE IDOLM@STER SideM STAGE COSTUME MUSEUM」(ASOBI STORE の商品ページの「",
+  "candidate_ids": [
+   "202612100226-grok-57",
+   "202612100226-grok-123"
+  ]
+ },
+ "million-dreaming-39-live-2026": {
+  "title": "ミリシタ、Dreaming!39人ライブを公開",
+  "stage": "校閲ブロック",
+  "why": "P1 同じ知らせが2本ある。『Dreaming!』39人版の公開(12月9日の公式発表)を、million-ops-roundup が1項目として載せている。本記事もその39人版の公開を主題にしている(39人ライブの選択・映像の一部公開)。落とす",
+  "candidate_ids": [
+   "202612100226-grok-33"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "million-ops-roundup"
+   ]
+  }
+ }
+}

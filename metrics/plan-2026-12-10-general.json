@@ -1,0 +1,80 @@
+{
+ "decisions": {
+  "ready-song-trend-2026": {
+   "action": "article",
+   "angle": "「READY!!」がトレンド入りし、超巡アニメ関連語や奈良コラボの聖地巡礼案内、ニコニコ由来の「じゃねーか」ネタとの交差など界隈の盛り上がりをまとめる",
+   "purpose": "",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。個人の投稿は単体で記事にせず束ねる"
+  },
+  "nara-kariin-pilgrimage-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "ready-song-trend-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "聖地巡礼の案内。ファン面の1本に統合"
+  },
+  "chojun-ready-special-ending-2026": {
+   "action": "article",
+   "angle": "TVアニメ『超巡！超条先輩』のノンクレジット特別EDにくろーばー「READY!!」(作詞yura・作曲神前暁・編曲佐藤厚仁)が公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のため出典は執筆・校閲で確認"
+  },
+  "chojun-imamas-niconico-meme-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "ready-song-trend-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人の投稿のネタ話。ファン面の1本に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-ready-song-trend-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "「READY!!」がトレンド入りし、超巡アニメ関連語や奈良コラボの聖地巡礼案内、ニコニコ由来の「じゃねーか」ネタとの交差など界隈の盛り上がりをまとめる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "ready-song-trend-2026",
+    "candidate_ids": [
+     "202612100226-explore-12",
+     "202612100226-grok-100",
+     "202612100226-grok-110"
+    ]
+   },
+   {
+    "slug": "general-chojun-ready-special-ending-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "TVアニメ『超巡！超条先輩』のノンクレジット特別EDにくろーばー「READY!!」(作詞yura・作曲神前暁・編曲佐藤厚仁)が公開された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "chojun-ready-special-ending-2026",
+    "candidate_ids": [
+     "202612100226-grok-102"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

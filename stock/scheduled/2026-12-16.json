@@ -858,5 +858,30 @@
   "src_candidate_id": "202612010220-grok-145",
   "companion_of": "sched-2026-12-16-shiny-orchestra-concert-2027-radiant-chord-締切",
   "src_dedup_key": "shiny-orchestra-radiant-chord-2027"
+ },
+ {
+  "id": "sched-2026-12-16-gaku-radio-20261216-開始",
+  "dedup_key": "gaku-radio-20261216",
+  "brand": "gaku",
+  "subject": "初星学園放送部 花岩香奈ゲスト回",
+  "kind": "開始",
+  "note": "花岩香奈(葛城リーリヤ役)出演回の放送を視聴できる",
+  "reserved_on": "2026-12-10",
+  "occurs_on": "2026-12-16",
+  "title": "初星学園放送部 12月16日放送回のゲスト発表",
+  "url": "https://x.com/gkmas_official/status/2130646141343772986",
+  "source_type": "公式",
+  "facts": [
+   "12月16日(水)放送回のゲストは花岩香奈（葛城リーリヤ役）。",
+   "おたより投稿フォームが案内された。",
+   "おたより募集は金曜午前までと告知された。",
+   "リンク: https://idolmaster-official.jp/gakuen/gakuenradio/contact/",
+   "エンゲージメント: 低",
+   "言及アイドル: 葛城リーリヤ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-16",
+  "src_candidate_id": "202612100226-grok-67"
  }
 ]

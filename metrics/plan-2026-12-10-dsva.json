@@ -1,0 +1,324 @@
+{
+ "decisions": {
+  "cosmo-cursed-shopping-2026-12-08": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "manaka-short-2026-12-09": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-short-2026-12-09": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "manaka-jsp3-clip-2026-12-08": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09号で同じ切り抜き動画を記事化済み"
+  },
+  "letora-birthday-live-archive-2026": {
+   "action": "article",
+   "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の視聴ページが本日15時に公開、配信・アーカイブ券の販売は12月13日18時まで(あと3日)",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同公演の券・上映会の主題を統合"
+  },
+  "dsva-letra-birthday-online-live-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-birthday-online-live-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-letora-birthday-live-2026-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-birthday-live-watch-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rdlive-tokyo-band-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "題名と違い中身はレトラの同時視聴上映会"
+  },
+  "va-liv-retra-birthday-voice-2026": {
+   "action": "article",
+   "angle": "レトラ バースデー記念ボイス2026(前後編3,300円)の販売は12月13日23:59まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "dsva-situation-voice-2026-11": {
+   "action": "article",
+   "angle": "「なぜか怪異にばっかりモテるのだがボイス」の特設BOOTH販売は12月13日23:59まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "dsva-letora-birthday-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "受注は12月6日に終了済み(12-06号で既報)。予約の「3日前」は誤り"
+  },
+  "kamizuru-basebread-campaign-2026": {
+   "action": "article",
+   "angle": "上水流宇宙×BASE BREADの購入者全員プレゼント。購入と応募フォーム入力で限定ボイス、応募は2027年1月9日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cosmo側の素材を統合"
+  },
+  "cosmo-base-bread-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kamizuru-basebread-campaign-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "3rdLIVE&MEETING名古屋公演(2027年1月30・31日)の日程・会場と、一般会員2次先行は12月15日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "名古屋の日程・会場は12-02号に無い新事実"
+  },
+  "valiv-online-one-on-one-14-survey-2026": {
+   "action": "article",
+   "angle": "第14回オンライン1on1の当選・支払い済みの人へ、URL発行に必要なアンケートをメールで送付",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "3rdLIVE&MEETING名古屋公演(2027年1月30・31日)の日程・会場と、一般会員2次先行は12月15日まで",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "202612100226-grok-79",
+     "202612100226-grok-129"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-online-one-on-one-14-survey-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "第14回オンライン1on1の当選・支払い済みの人へ、URL発行に必要なアンケートをメールで送付",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "valiv-online-one-on-one-14-survey-2026",
+    "candidate_ids": [
+     "202612100226-grok-80"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-live-archive-2026",
+    "brand": "dsva",
+    "rank": "large",
+    "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の視聴ページが本日15時に公開、配信・アーカイブ券の販売は12月13日18時まで(あと3日)",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "letora-birthday-live-archive-2026",
+    "candidate_ids": [
+     "202612100226-grok-83",
+     "sched-2026-12-10-letora-birthday-live-archive-2026-開始",
+     "sched-2026-12-10-letora-birthday-live-archive-2026-開始-src1",
+     "202612091244-explore-6",
+     "sched-2026-12-10-dsva-letra-birthday-online-live-2026-締切前",
+     "sched-2026-12-10-dsva-letra-birthday-online-live-2026-締切前-src1",
+     "sched-2026-12-10-letora-birthday-online-live-2026-締切前",
+     "sched-2026-12-10-letora-birthday-online-live-2026-締切前-src1",
+     "sched-2026-12-10-letora-birthday-online-live-2026-締切前-src2",
+     "sched-2026-12-10-letora-birthday-online-live-archive-2026-締切前",
+     "sched-2026-12-10-valiv-letora-birthday-live-2026-screening-締切前",
+     "sched-2026-12-10-letora-birthday-live-watch-party-2026-締切前",
+     "sched-2026-12-10-letora-birthday-live-watch-party-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "dsva-kamizuru-basebread-campaign-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙×BASE BREADの購入者全員プレゼント。購入と応募フォーム入力で限定ボイス、応募は2027年1月9日まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "kamizuru-basebread-campaign-2026",
+    "candidate_ids": [
+     "202612100226-grok-84",
+     "202612100226-grok-133",
+     "202612100226-explore-10"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-retra-birthday-voice-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラ バースデー記念ボイス2026(前後編3,300円)の販売は12月13日23:59まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "va-liv-retra-birthday-voice-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-va-liv-retra-birthday-voice-2026-締切前",
+     "sched-2026-12-10-va-liv-retra-birthday-voice-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "dsva-situation-voice-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「なぜか怪異にばっかりモテるのだがボイス」の特設BOOTH販売は12月13日23:59まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "dsva-situation-voice-2026-11",
+    "candidate_ids": [
+     "sched-2026-12-10-dsva-situation-voice-2026-11-締切前"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "vα-livメンバーの配信・ショート動画の更新",
+    "lead_score": 0,
+    "dedup_key": "cosmo-cursed-shopping-2026-12-08",
+    "candidate_ids": [
+     "202612090734-explore-10",
+     "202612092333-explore-16",
+     "202612100226-grok-81",
+     "202612100226-grok-130",
+     "202612100226-grok-132",
+     "202612100226-grok-82",
+     "202612100226-grok-131"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "manaka-jsp3-clip-2026-12-08",
+    "reason": "既報",
+    "note": "12-09号で同じ切り抜き動画を記事化済み"
+   },
+   {
+    "dedup_key": "dsva-letora-birthday-goods-2026",
+    "reason": "その他",
+    "note": "受注は12月6日に終了済み(12-06号で既報)。予約の「3日前」は誤り"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "decisions": {
+  "xr-live-revival-resale-2026": {
+   "action": "article",
+   "angle": "一般販売2次(先着)は12月12日の3公演が11日23時、13日の第四公演が12日23時までと迫り、売り切れなかった公演は当日券もある",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "prior は既報だが、締切が3日以内という当日のトリガーがある。他の面の記事とは重複しない。"
+  },
+  "imas-radio-makino-yui-archive-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月9日号が本編・アフタートーク・牧野さんのメッセージまで記事にしており、facts に新しい事実も当日のトリガーも無い。"
+  },
+  "chojun-ready-ending-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "アニメ公式 X の投稿1件だけで未確認。アイマス側の発表や関与を示す出典が無く、アイマス外作品の特別エンディングの話題。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-xr-live-revival-resale-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "一般販売2次(先着)は12月12日の3公演が11日23時、13日の第四公演が12日23時までと迫り、売り切れなかった公演は当日券もある",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "xr-live-revival-resale-2026",
+    "candidate_ids": [
+     "202612090734-explore-2",
+     "202612100226-grok-13",
+     "202612100226-grok-93",
+     "202612100226-grok-115",
+     "202612100226-grok-118",
+     "202612100226-grok-137"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-radio-makino-yui-archive-2026-12",
+    "reason": "既報",
+    "note": "12月9日号が本編・アフタートーク・牧野さんのメッセージまで記事にしており、facts に新しい事実も当日のトリガーも無い。"
+   },
+   {
+    "dedup_key": "chojun-ready-ending-2026",
+    "reason": "出典不足",
+    "note": "アニメ公式 X の投稿1件だけで未確認。アイマス側の発表や関与を示す出典が無く、アイマス外作品の特別エンディングの話題。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "decisions": {
+  "shiny-283-stage-show-season-1-2026": {
+   "action": "article",
+   "angle": "新コンテンツ「283ステージショー」が12月31日23:59までの予定で開催中。3人以上のステージアイドルでオート対戦",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-collection-kogane-haruki-2026-12": {
+   "action": "article",
+   "angle": "トワイライツコレクションに月岡恋鐘(SSR P)と郁田はるき(SSRサポート)が登場、12月28日11:59まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "kogane-3-seconds を統合"
+  },
+  "shiny-sweets-paradise-goods-online-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変化は商品ページ表示のみ。販売は12/9終了済みで読者に関わる変更なし"
+  },
+  "shiny-refrac7ions-still-blue-2026-bakusute-talk": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9号で配信日時・出演者とも掲載済み。新事実・当日トリガーなし"
+  },
+  "shiny-coherent-light-episode-30-part-1": {
+   "action": "roundup",
+   "angle": "公式発信の連載更新(コヒーレントライト・web4コマなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web-4koma-674-machiawase": {
+   "action": "roundup",
+   "angle": "公式発信の連載更新(コヒーレントライト・web4コマなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web4koma-675-an-no-hitotsu": {
+   "action": "roundup",
+   "angle": "公式発信の連載更新(コヒーレントライト・web4コマなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-mono-edge-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7号でモノクロエッジStyleグッズ全8商品を掲載済み。新事実・期日なし"
+  },
+  "shiny-buzzword-award-2026": {
+   "action": "article",
+   "angle": "流行語大賞2026の投票は13日23:59まで、締切まであと3日。#シャニマス流行語大賞でX投稿",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-kogane-3-seconds-smile-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-kogane-haruki-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web4koma-675-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-web4koma-675-an-no-hitotsu",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cold-sky-warm-walk-2026": {
+   "action": "roundup",
+   "angle": "開催中イベントの情報(寒空ぽかぽか散歩旅の報酬アイドルなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "報酬アイドルは大崎甜花"
+  },
+  "shiny-fuyuko-birthday-packs-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "記念パック・特訓パックも同日23:59終了"
+  },
+  "shiny-fuyuko-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-return-pickup-tenka-haruki-2026": {
+   "action": "article",
+   "angle": "2024年の限定★3、大崎甜花と郁田はるきの復刻ピックアップガシャが予告された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-jusshun-2026": {
+   "action": "article",
+   "angle": "シャニソンFumageのアナザーイベント「十瞬」を近日開催、新ストーリーなしで幽谷霧子のSSRサポートが報酬",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-2027-goods-final-order": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-concert-2027-goods-final",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-jr-tokai-serial-code-issue-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9号で不具合を掲載済み。修正完了などの新事実なし"
+  },
+  "shiny-still-blue-2026-banpresto-truck": {
+   "action": "article",
+   "angle": "Still blue会場BANPRESTO TRUCKのちびぐるみクレーン体験プレイ券抽選は本日23:59まで。LivePocketで応募",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "chibi-gurumi-refrac7ions を統合。vol.5・6は12月11日登場予定"
+  },
+  "shinyson-ring-costume-gacha-2026": {
+   "action": "roundup",
+   "angle": "シャニソン開催中のガシャなど運営情報(円環新衣装ガシャ第1弾・第2弾、★3確率1.5倍)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-concert-2027-goods-final": {
+   "action": "article",
+   "angle": "シャニマスオケ2027公式グッズ事前販売ファイナルの受注はASOBI STOREで13日まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "パンフの高山祐介×長尾拓馬の対談掲載予定は新規。orchestra-2027-goods-final-order を統合"
+  },
+  "shiny-song-for-prism-fuyuko-birthday-gasha-2026": {
+   "action": "article",
+   "angle": "シャニソン冬優子誕生日記念ガシャと記念パック・特訓パックは本日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "fuyuko-birthday-gacha/packs を統合"
+  },
+  "shiny-jinrai-tekka-3dmv-x-present-2026": {
+   "action": "article",
+   "angle": "『迅雷鉄火』3DMV記念のXプレゼントは13日23:59まで、締切まであと3日。引用リポストで応募",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "「Still blue」公式リセールは13日9:59まで、締切まであと3日。現地一般発売は12日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-chibi-gurumi-refrac7ions": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-banpresto-truck",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-283-stage-show-season-1-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "新コンテンツ「283ステージショー」が12月31日23:59までの予定で開催中。3人以上のステージアイドルでオート対戦",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-283-stage-show-season-1-2026",
+    "candidate_ids": [
+     "202612090734-explore-6"
+    ]
+   },
+   {
+    "slug": "shiny-twilight-collection-kogane-haruki-2026-12",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "トワイライツコレクションに月岡恋鐘(SSR P)と郁田はるき(SSRサポート)が登場、12月28日11:59まで",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-twilight-collection-kogane-haruki-2026-12",
+    "candidate_ids": [
+     "202612090734-explore-7",
+     "202612100226-grok-47"
+    ]
+   },
+   {
+    "slug": "shiny-buzzword-award-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "流行語大賞2026の投票は13日23:59まで、締切まであと3日。#シャニマス流行語大賞でX投稿",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-buzzword-award-2026",
+    "candidate_ids": [
+     "202612100226-grok-46",
+     "sched-2026-12-10-shiny-buzzword-award-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-return-pickup-tenka-haruki-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "2024年の限定★3、大崎甜花と郁田はるきの復刻ピックアップガシャが予告された",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-return-pickup-tenka-haruki-2026",
+    "candidate_ids": [
+     "202612100226-grok-52"
+    ]
+   },
+   {
+    "slug": "shiny-fumage-jusshun-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンFumageのアナザーイベント「十瞬」を近日開催、新ストーリーなしで幽谷霧子のSSRサポートが報酬",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-fumage-jusshun-2026",
+    "candidate_ids": [
+     "202612100226-grok-53"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-banpresto-truck",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Still blue会場BANPRESTO TRUCKのちびぐるみクレーン体験プレイ券抽選は本日23:59まで。LivePocketで応募",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-still-blue-2026-banpresto-truck",
+    "candidate_ids": [
+     "202612100226-grok-109",
+     "202612100226-grok-140",
+     "sched-2026-12-10-shiny-still-blue-2026-banpresto-truck-締切",
+     "sched-2026-12-10-shiny-still-blue-2026-banpresto-truck-締切-src1",
+     "sched-2026-12-10-shiny-chibi-gurumi-refrac7ions-締切"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-concert-2027-goods-final",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスオケ2027公式グッズ事前販売ファイナルの受注はASOBI STOREで13日まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 35,
+    "dedup_key": "shiny-orchestra-concert-2027-goods-final",
+    "candidate_ids": [
+     "sched-2026-12-10-shiny-orchestra-concert-2027-goods-final-締切前",
+     "sched-2026-12-10-shiny-orchestra-concert-2027-goods-final-締切前-src1",
+     "202612100226-grok-54"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン冬優子誕生日記念ガシャと記念パック・特訓パックは本日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-song-for-prism-fuyuko-birthday-gasha-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切",
+     "sched-2026-12-10-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切-src1",
+     "sched-2026-12-10-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切-src2",
+     "sched-2026-12-10-shiny-song-for-prism-fuyuko-birthday-gasha-2026-締切-src3",
+     "202612100226-grok-50",
+     "202612100226-grok-51"
+    ]
+   },
+   {
+    "slug": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『迅雷鉄火』3DMV記念のXプレゼントは13日23:59まで、締切まであと3日。引用リポストで応募",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-shiny-jinrai-tekka-3dmv-x-present-2026-締切前",
+     "sched-2026-12-10-shiny-jinrai-tekka-3dmv-x-present-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tickets",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」公式リセールは13日9:59まで、締切まであと3日。現地一般発売は12日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "sched-2026-12-10-shiny-still-blue-tickets-締切前",
+     "sched-2026-12-10-shiny-still-blue-tickets-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "公式発信の連載更新(コヒーレントライト・web4コマなど)",
+    "lead_score": 0,
+    "dedup_key": "shiny-coherent-light-episode-30-part-1",
+    "candidate_ids": [
+     "202612091835-explore-10",
+     "202612091835-explore-11",
+     "202612100226-explore-6",
+     "202612100226-grok-49",
+     "202612090217-grok-83",
+     "202612100226-grok-48"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-sweets-paradise-goods-online-2026",
+    "reason": "その他",
+    "note": "出典の変化は商品ページ表示のみ。販売は12/9終了済みで読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-still-blue-2026-bakusute-talk",
+    "reason": "既報",
+    "note": "12/9号で配信日時・出演者とも掲載済み。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "shiny-style-collection-mono-edge-2026",
+    "reason": "既報",
+    "note": "12/7号でモノクロエッジStyleグッズ全8商品を掲載済み。新事実・期日なし"
+   },
+   {
+    "dedup_key": "shiny-jr-tokai-serial-code-issue-2026",
+    "reason": "既報",
+    "note": "12/9号で不具合を掲載済み。修正完了などの新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

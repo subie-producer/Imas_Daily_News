@@ -311,6 +311,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - keio-arena.tokyo      # 合議で追加: 会場サイト。指定管理者は東京都、ネーミングは京王電鉄で、アイマス以外の会場
   - lawson.co.jp          # 合議で追加: 一番くじ学園アイマスPart7の販売店。ライセンス商品の販売元、公式ではない
   - ministop-print.com    # 合議で追加: 学マスのブロマイドを商品一覧で販売。運営者は未確認、フッターは Double C
   - coco-store.jp         # 合議で追加: 運営会社デザインココのEC。ライセンス商品を企画販売、学園アイマス品も扱う
@@ -562,6 +563,8 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - 29F7orvia3Y         # 機械で追加: @KamizuruCosmo「【朝活】限定特典あり！？宇宙と同じ朝ごはん食べませんか？【#」
+    - GXuK3_GFToI         # 機械で追加: @KamizuruCosmo「【呪ショッピング】あやしい通販サイトを見つけてしまいました【」
     - FA1oOg8wpXw         # 機械で追加: @TomoriManaka「【メン限】ほどよいざつだん。」
     - u7dJD6O1ca8         # 機械で追加: @imas-official「【#学マス】 お互い見習いたいところは？#初星学園放送部 #」
     - FTxQ4tIGOaU         # 機械で追加: @KamizuruCosmo「【Big Walk】まだまだ広がる世界を探索＆協力＆謎解き！」
@@ -771,6 +774,16 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - shingosawaiqpqp     # 合議で追加: 個人アカウントによる学園アイマス楽曲の歌ってみた投稿
+    - redswift_rider      # 合議で追加: 個人アカウントによる櫻井桃華デビュー15周年のファン投稿
+    - pi_ka_rin_          # 合議で追加: 個人アカウントによる十王星南の水着ファンアート投稿
+    - VeLuMoS             # 合議で追加: 個人アカウントによるSCP風のファン創作投稿
+    - Mana_komachi        # 合議で追加: 個人アカウントによる超巡アニメとアイマスの交差話題の投稿
+    - Koukashita_         # 合議で追加: 個人アカウントによる五十嵐響子のファンアート投稿
+    - Jarozukidaben93     # 合議で追加: 個人アカウントによる「ムー」コラボ決定の告知
+    - AmagaeruPurple      # 合議で追加: 個人アカウントによる奈良コラボの聖地巡礼案内
+    - 8_Plain_bread_2     # 合議で追加: 個人アカウントによる姫崎莉波のコスプレ投稿
+    - 0808Antony          # 合議で追加: 個人アカウントによる巻緒誕生日の駅構内応援広告の発信
     - yunato1111          # 合議で追加: 個人アカウントによる公演衣装のぬいぐるみ制作投稿
     - pyrosnack           # 合議で追加: 個人らしいアカウントによるグッズ在庫復活の情報共有
     - puritaiko346        # 合議で追加: 個人アカウントによるシンデレラ公演の舞台裏紹介。個人発信
@@ -1316,6 +1329,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - Menbei_official     # 合議で追加: コラボ先の店舗が、コラボ商品の販売再開を自ら告知
     - amiami_a_event      # 合議で追加: ミリオンライブ×月刊ムーのPOP UP SHOPを開く販売・催事側の告知
     - stellaworth         # 合議で追加: 販売元ショップ(stellaworth.co.jp)がCD予約と発売日を告知
     - animega_machida     # 合議で追加: グッズ「くるみたぴぬい」の予約案内を出す販売側
@@ -1481,6 +1495,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  note.com/poteto000129: ファン                   # 合議で追加: 個人のnoteアカウント。個人が日刊ニュースまとめを執筆し、会社情報・運営者情報
   forms.cloud.microsoft/r/xFpFyxG8q1: 公式      # 合議で追加: ブランド公式X(@shinyc_official)が同じノクチル企画の回答先とし
   tiktok.com/@sidem_315production: 公式         # 合議で追加: プロフの【公式】表記と公式サイトのリンク。SideM劇場版の告知投稿
   forms.cloud.microsoft/r/s2LKm1G6RX: 公式      # 合議で追加: 学マス公式X(@gkmas_official)12/1投稿が同じ募集としてこのフ
@@ -1560,6 +1575,16 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=XQSxWPUZdCI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2130592034730004869(公式)。投稿者がレトラのチャンネル。リンク元が紹介する動画そのもの
+  youtube.com/watch?v=AoK8VSV1n0Q: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2130595816976810389(公式)。リンク元が紹介する灯里愛夏の自作ショート動画そのもの
+  asobiticket2.asobistore.jp/receptions/a76e8cbd-8f59-47f7-aaf3-a5df54767b2f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20448(公式)。リンク元の受付URLと同じ、CLASH M@TCH現地チケットの申込ページ
+  youtube.com/watch?v=ykTRa6fU_Tc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2130580713942770078(公式)。告知の初星学園放送部 #117の配信動画
+  x.com/i/status/2130311687438008432: ファン      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/Wakari_ko/status/2130691772863197292(ファン)。元投稿は同番組のED感想の引用。相手の不明は本文未読のため
+  shop.asobistore.jp/products/detail/249852-4sm_c001-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2130603379843870988(公式)。告知の等身大パネル受注の商品ページ
+  shop.asobistore.jp/feature/gakuen_GearbeatConcerto: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2130542962912247958(公式)。告知のポップアップストアのWEB受注ページ
+  lnk.to/LACA-35333_25333: 準公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2120084310506287553(準公式)。告知にあるSweetの販売ページ(CD SHOP)
+  docs.google.com/forms/d/e/1FAIpQLSeyBA2uASiy27EyPLZwRogXT1-5FeglCB5IDZhTNmZGqq9x4A: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2130467882987577621(公式)。告知の購入者プレゼントの応募フォームと同一
+  asobiticket2.asobistore.jp/receptions/e6863455-eff1-4c45-bc71-16fee5e4cd51: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20439(公式)。告知本文に載る同公演の受付URL
   youtube.com/watch?v=znxuVV8d1I8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2130233428050391540(公式)。告知の灯里愛夏JSP3切り抜き動画の本体ページ
   youtube.com/watch?v=qlH97NLVnBc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20386(公式)。IM＠S RADIO 12/8回の本編配信ページで、告知と同じ番組
   youtube.com/watch?v=iWmPO8G70Uc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2130291435295723529(公式)。IM＠S RADIO 12/8回のアフタートークのアーカイブ

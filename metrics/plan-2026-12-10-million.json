@@ -1,0 +1,445 @@
+{
+ "decisions": {
+  "million-247-live-stream-2026": {
+   "action": "article",
+   "angle": "ミリシタ9.5周年の24時間MV配信が本日22時からYouTubeで始まる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始日"
+  },
+  "million-november-jewel-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7生配信は12/7号で記事済み。新事実なし"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8号の詳細記事に既出。サイトオープンのみ"
+  },
+  "million-95th-livestream-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "未確認のトレンド話題。生配信は既報"
+  },
+  "snapshot-memories-gasha-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・新衣装SR(Snapshot Memoriesガシャ開始)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/9に予告から開催へ"
+  },
+  "master-rank-5-cards-2026": {
+   "action": "article",
+   "angle": "一部カードにマスターランク5が追加。ステータス・スキルLv上限が上がりアナザー2衣装を獲得でき、対象6カードのピックアップガシャも登場",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "pickup-step・ssr-pickupを統合"
+  },
+  "pickup-step-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "master-rank-5-cards-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "マスターランク5対象6カードのステップガシャ"
+  },
+  "ssr-pickup-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "master-rank-5-cards-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "マスターランク5対象6カードのSSR確定ガシャ"
+  },
+  "millionlive-collection-2026-12": {
+   "action": "roundup",
+   "angle": "開催中のイベント(ミリコレ！)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/9号で開催記事あり。まとめに入れる"
+  },
+  "kimi-ga-mannaka-song-purchase-2026": {
+   "action": "roundup",
+   "angle": "楽曲追加・購入(「キミが真ん中にいた」楽曲購入・MV)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "MVの主題も同じ括り"
+  },
+  "kimi-ga-mannaka-mv-2026": {
+   "action": "roundup",
+   "angle": "楽曲追加・購入(「キミが真ん中にいた」MV紹介)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "楽曲購入と同じ曲の知らせ"
+  },
+  "dreaming-39-live-2026": {
+   "action": "article",
+   "angle": "メインコミュ165話が公開され、「Dreaming!」39人ライブVer.が歌い分け対応で選べるようになった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/9号は「近日実装」の予告。今回は実装の事実"
+  },
+  "igra-imagetraining-entry-2026": {
+   "action": "roundup",
+   "angle": "アイグラの機能追加(イメージトレーニング入口)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "igra-ending-mark-2026": {
+   "action": "roundup",
+   "angle": "アイグラの機能追加(エンディング表示マーク)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "igra-ending-count-2026": {
+   "action": "roundup",
+   "angle": "アイグラの機能追加(エンディング到達人数の王冠表示)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "igra-priority-medal-2026": {
+   "action": "roundup",
+   "angle": "アイグラの機能追加(優先メダル設定)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "theater-auto-decoration-2026": {
+   "action": "roundup",
+   "angle": "劇場アレンジの機能追加(おまかせ機能)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "theater-panel-locations-2026": {
+   "action": "roundup",
+   "angle": "劇場アレンジの機能追加(いろどりパネル設置場所)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "official-setlists-hotchpotch-2026": {
+   "action": "roundup",
+   "angle": "公式セットリスト追加(HOTCHPOTCH FESTIV@L!!/2)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "parfait-fraise-costume-2026": {
+   "action": "roundup",
+   "angle": "ドロップ報酬の衣装追加(パルフェ・フレーズ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "off-time-voice-series-vol4-portal-2026": {
+   "action": "article",
+   "angle": "アイマスポータルでOff Time Voice Series vol.4が再生可能に。ID Link連携とボイス付きアイドル獲得が条件",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。出典は執筆・校閲が判断"
+  },
+  "mu-collaboration-2026": {
+   "action": "article",
+   "angle": "スーパーミステリー・マガジン「ムー」とのコラボが決定。POP UP SHOPの詳細は続報待ち",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典が未確認扱い。どのブランドの企画かは執筆・校閲で確認"
+  },
+  "cyber-planet-popup-general-order-2026": {
+   "action": "article",
+   "angle": "Cyber Planet POP UP SHOP商品の一般予約をMEDICOS ONLINE SHOPで受付中。受注は12月23日まで、特典なし、一般発売は2月後半",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格・商品の素材が多い"
+  },
+  "milishita-9-5th-asobi-jewel-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9号で記事済み(1月31日まで)。新事実なし"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/9 14:59に終了済み。12/6・7号でも記事化"
+  },
+  "igp-trial-campaign-end-2026": {
+   "action": "article",
+   "angle": "アイドルグランプリのイメージトレーニング・フリーレッスンお試しキャンペーンは本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の終了日。igr主題を統合"
+  },
+  "igr-training-free-lesson-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "igp-trial-campaign-end-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じキャンペーンの終了日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-247-live-stream-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタ9.5周年の24時間MV配信が本日22時からYouTubeで始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-247-live-stream-2026",
+    "candidate_ids": [
+     "202612091244-explore-1",
+     "202612090217-grok-39",
+     "sched-2026-12-10-million-247-live-stream-2026-開始"
+    ]
+   },
+   {
+    "slug": "million-master-rank-5-cards-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "一部カードにマスターランク5が追加。ステータス・スキルLv上限が上がりアナザー2衣装を獲得でき、対象6カードのピックアップガシャも登場",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "master-rank-5-cards-2026",
+    "candidate_ids": [
+     "202612100226-grok-27",
+     "202612100226-grok-28",
+     "202612100226-grok-29"
+    ]
+   },
+   {
+    "slug": "million-dreaming-39-live-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "メインコミュ165話が公開され、「Dreaming!」39人ライブVer.が歌い分け対応で選べるようになった",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "dreaming-39-live-2026",
+    "candidate_ids": [
+     "202612100226-grok-33"
+    ]
+   },
+   {
+    "slug": "million-off-time-voice-series-vol4-portal-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイマスポータルでOff Time Voice Series vol.4が再生可能に。ID Link連携とボイス付きアイドル獲得が条件",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "off-time-voice-series-vol4-portal-2026",
+    "candidate_ids": [
+     "202612100226-grok-42"
+    ]
+   },
+   {
+    "slug": "million-mu-collaboration-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "スーパーミステリー・マガジン「ムー」とのコラボが決定。POP UP SHOPの詳細は続報待ち",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "mu-collaboration-2026",
+    "candidate_ids": [
+     "202612100226-grok-43"
+    ]
+   },
+   {
+    "slug": "million-cyber-planet-popup-general-order-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "Cyber Planet POP UP SHOP商品の一般予約をMEDICOS ONLINE SHOPで受付中。受注は12月23日まで、特典なし、一般発売は2月後半",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cyber-planet-popup-general-order-2026",
+    "candidate_ids": [
+     "202612100226-grok-44"
+    ]
+   },
+   {
+    "slug": "million-igp-trial-campaign-end-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイドルグランプリのイメージトレーニング・フリーレッスンお試しキャンペーンは本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "igp-trial-campaign-end-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-igp-trial-campaign-end-2026-終了",
+     "sched-2026-12-10-igr-training-free-lesson-campaign-2026-締切"
+    ]
+   },
+   {
+    "slug": "million-ops-roundup",
+    "brand": "million",
+    "rank": "roundup",
+    "angle": "開催中のガシャ・新衣装SR(Snapshot Memoriesガシャ開始)",
+    "lead_score": 0,
+    "dedup_key": "snapshot-memories-gasha-2026",
+    "candidate_ids": [
+     "202612100226-grok-26",
+     "202612100226-grok-30",
+     "202612100226-grok-31",
+     "202612100226-grok-32",
+     "202612100226-grok-119",
+     "202612100226-grok-34",
+     "202612100226-grok-35",
+     "202612100226-grok-36",
+     "202612100226-grok-37",
+     "202612100226-grok-38",
+     "202612100226-grok-39",
+     "202612100226-grok-40",
+     "202612100226-grok-41"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-november-jewel-bonus-2026",
+    "reason": "既報",
+    "note": "12/7生配信は12/7号で記事済み。新事実なし"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "12/8号の詳細記事に既出。サイトオープンのみ"
+   },
+   {
+    "dedup_key": "million-95th-livestream-trend-2026",
+    "reason": "既報",
+    "note": "未確認のトレンド話題。生配信は既報"
+   },
+   {
+    "dedup_key": "milishita-9-5th-asobi-jewel-party-2026",
+    "reason": "既報",
+    "note": "12/9号で記事済み(1月31日まで)。新事実なし"
+   },
+   {
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "reason": "その他",
+    "note": "12/9 14:59に終了済み。12/6・7号でも記事化"
+   }
+  ],
+  "cross_brand": []
+ }
+}

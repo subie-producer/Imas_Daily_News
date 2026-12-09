@@ -1,0 +1,437 @@
+{
+ "decisions": {
+  "gaku-year-end-hatsuboshi-quiz-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09の2記事(生配信・年末クイズ)に同じ事実。新情報も当日のトリガーも無い"
+  },
+  "gaku-temari-rinami-shirube-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08「標」ガシャ開始記事が既報。終了は12/15でまだ3日以内ではない"
+  },
+  "asari-produce-seminar-2026-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は第11回(12/8開始)の攻略記事への差し替え。12-08にゼミ開催の記事があり新しい事実なし"
+  },
+  "gaku-lawson-print-16-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後のブロマイド327〜342は12-09の記事に既出。表示の変化のみ"
+  },
+  "gaku-shirube-temari-rinami-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08・12-09の記事に既出(期間12/15 10:59まで)。新しい事実なし"
+  },
+  "gaku-hatsuboshi-broadcast-club-117": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09「ゲスト2人がきょう出演」で既報。未確認の出典"
+  },
+  "gaku-radio-117-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09に放送当日の記事あり。放送後の動きはアーカイブ公開の主題で扱う"
+  },
+  "gaku-radio-117-archive-2026": {
+   "action": "article",
+   "angle": "初星学園放送部#117のアーカイブが公開され、次回も同じ21時から放送と案内された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-03の116回アーカイブ記事と同じ型"
+  },
+  "gaku-radio-20261216": {
+   "action": "article",
+   "angle": "12月16日放送回のゲストは花岩香奈(葛城リーリヤ役)、おたよりは金曜午前まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/9回のおたより募集の記事とは別の回"
+  },
+  "gaku-duet-song-collection-2-2026": {
+   "action": "article",
+   "angle": "Duet Song Collection第2弾の「慟哭のコンチェルト」試聴動画とCD用の新規描き下ろしジャケットが公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-09の記事は「クロスファイア」のみ。慟哭のコンチェルトは新しい事実"
+  },
+  "gaku-gearbeat-concerto-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concertoは12月7日で受注生産が終わり、以降は数量限定販売に。ポップアップ商品のWEB販売の品目と価格",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格・品目が12-04までの記事と重なる可能性あり。執筆で既報の部分は除く"
+  },
+  "gaku-wednesday-jewel-20261209": {
+   "action": "article",
+   "angle": "学マ水曜日のジュエル250個配布は12月16日4時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常運営だが他に束ねる主題が3件に満たないため小さな通常記事"
+  },
+  "gaku-nee-icchau-200man-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09に同じ内容の記事あり"
+  },
+  "gaku-4koma-185-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09「開催中の施策と4コマ第185話」で既報"
+  },
+  "gaku-4koma-184-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上。第184話も12-09の記事に掲載済み"
+  },
+  "gaku-hiwatari-kanae-1st-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江1st Singleのリリース記念イベント、応募は12月20日23時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-05のCD特典記事とは別の施策(イベント応募)"
+  },
+  "gaku-cycle-jersey-final-order-2026": {
+   "action": "article",
+   "angle": "サイクルジャージ第1弾・第2弾の最終受注が12月11日に開始、2027年3月中旬予定分",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "13人ラインナップ。明日開始の最終受注で読者の行動に直結"
+  },
+  "fan-art-sena-juo-swimwear-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture記事の対象"
+  },
+  "fan-cover-sunfaded-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファンの歌ってみた。general面のcultureの素材で、投稿者はアイマス外の個人"
+  },
+  "gaku-machibouke3-stock-update-20261209": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報の在庫速報(新規1店舗)で、読者が取る行動が無い"
+  },
+  "producer-scp-fanfiction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作。general面のculture記事の対象"
+  },
+  "ribi-himesaki-cosplay-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "コスプレ投稿。general面のculture記事の対象"
+  },
+  "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026": {
+   "action": "article",
+   "angle": "colleizeのTシャツ(36℃ U・B・U ver.)とGO MY WAY!!缶バッジの予約は12月13日まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-radio-117-archive-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部#117のアーカイブが公開され、次回も同じ21時から放送と案内された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-radio-117-archive-2026",
+    "candidate_ids": [
+     "202612100226-grok-66"
+    ]
+   },
+   {
+    "slug": "gaku-radio-20261216",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "12月16日放送回のゲストは花岩香奈(葛城リーリヤ役)、おたよりは金曜午前まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-radio-20261216",
+    "candidate_ids": [
+     "202612100226-grok-67"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-2-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Duet Song Collection第2弾の「慟哭のコンチェルト」試聴動画とCD用の新規描き下ろしジャケットが公開された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-duet-song-collection-2-2026",
+    "candidate_ids": [
+     "202612100226-grok-68",
+     "202612100226-grok-128"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concertoは12月7日で受注生産が終わり、以降は数量限定販売に。ポップアップ商品のWEB販売の品目と価格",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-gearbeat-concerto-2026",
+    "candidate_ids": [
+     "202612100226-grok-69",
+     "202612100226-grok-127"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-jewel-20261209",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マ水曜日のジュエル250個配布は12月16日4時59分まで",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-wednesday-jewel-20261209",
+    "candidate_ids": [
+     "202612100226-grok-70"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-1st-release-event-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1st Singleのリリース記念イベント、応募は12月20日23時59分まで",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-hiwatari-kanae-1st-release-event-2026",
+    "candidate_ids": [
+     "202612100226-grok-74"
+    ]
+   },
+   {
+    "slug": "gaku-cycle-jersey-final-order-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "サイクルジャージ第1弾・第2弾の最終受注が12月11日に開始、2027年3月中旬予定分",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gaku-cycle-jersey-final-order-2026",
+    "candidate_ids": [
+     "202612100226-grok-75"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "colleizeのTシャツ(36℃ U・B・U ver.)とGO MY WAY!!缶バッジの予約は12月13日まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "candidate_ids": [
+     "sched-2026-12-10-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-2026",
+    "reason": "既報",
+    "note": "12-09の2記事(生配信・年末クイズ)に同じ事実。新情報も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "gaku-temari-rinami-shirube-gasha-2026",
+    "reason": "既報",
+    "note": "12-08「標」ガシャ開始記事が既報。終了は12/15でまだ3日以内ではない"
+   },
+   {
+    "dedup_key": "asari-produce-seminar-2026-10",
+    "reason": "既報",
+    "note": "出典の変更は第11回(12/8開始)の攻略記事への差し替え。12-08にゼミ開催の記事があり新しい事実なし"
+   },
+   {
+    "dedup_key": "gaku-lawson-print-16-2026",
+    "reason": "既報",
+    "note": "変更後のブロマイド327〜342は12-09の記事に既出。表示の変化のみ"
+   },
+   {
+    "dedup_key": "gaku-shirube-temari-rinami-gasha-2026",
+    "reason": "既報",
+    "note": "12-08・12-09の記事に既出(期間12/15 10:59まで)。新しい事実なし"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-broadcast-club-117",
+    "reason": "既報",
+    "note": "12-09「ゲスト2人がきょう出演」で既報。未確認の出典"
+   },
+   {
+    "dedup_key": "gaku-radio-117-2026",
+    "reason": "既報",
+    "note": "12-09に放送当日の記事あり。放送後の動きはアーカイブ公開の主題で扱う"
+   },
+   {
+    "dedup_key": "gaku-nee-icchau-200man-views-2026",
+    "reason": "既報",
+    "note": "12-09に同じ内容の記事あり"
+   },
+   {
+    "dedup_key": "gaku-4koma-185-2026",
+    "reason": "既報",
+    "note": "12-09「開催中の施策と4コマ第185話」で既報"
+   },
+   {
+    "dedup_key": "gaku-4koma-184-2026",
+    "reason": "既報",
+    "note": "同上。第184話も12-09の記事に掲載済み"
+   },
+   {
+    "dedup_key": "fan-art-sena-juo-swimwear-2026",
+    "reason": "面違い",
+    "note": "ファン創作はgeneral面のculture記事の対象"
+   },
+   {
+    "dedup_key": "fan-cover-sunfaded-2026",
+    "reason": "面違い",
+    "note": "ファンの歌ってみた。general面のcultureの素材で、投稿者はアイマス外の個人"
+   },
+   {
+    "dedup_key": "gaku-machibouke3-stock-update-20261209",
+    "reason": "出典不足",
+    "note": "二次情報の在庫速報(新規1店舗)で、読者が取る行動が無い"
+   },
+   {
+    "dedup_key": "producer-scp-fanfiction-2026",
+    "reason": "面違い",
+    "note": "ファン創作。general面のculture記事の対象"
+   },
+   {
+    "dedup_key": "ribi-himesaki-cosplay-2026-12-09",
+    "reason": "面違い",
+    "note": "コスプレ投稿。general面のculture記事の対象"
+   }
+  ],
+  "cross_brand": []
+ }
+}

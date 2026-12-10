@@ -80,6 +80,14 @@ def material_ids(rows: list[dict]) -> dict[str, str]:
     return out
 
 
+def published_name_problems(name: str, posts_dir: Path | None = None) -> list[str]:
+    """事例の記事は、本物のリポジトリの記事と別の名前で置く。作業フォルダの道具のリンク(scripts など)の先はリポジトリなので、
+    セッションが同じ名前の発行済みの記事を読むと、事例の版と取り違える(2026-12-11: 校閲が説明を足した事例の版ではなく、
+    同じ名前の発行した版を引用して差し戻した)。"""
+    d = posts_dir or (CODE / "docs" / "_posts")
+    return [f"記事の名前 {name} が本物のリポジトリの記事と同じ(事例は case- などの別の名前で置く)"] if (d / name).exists() else []
+
+
 def case_problems(case: dict) -> list[str]:
     """事例ファイルの形(走らせる前に検める。モデルは呼ばない)。空なら走らせてよい。"""
     p = []
@@ -123,6 +131,7 @@ def case_problems(case: dict) -> list[str]:
             if not (isinstance(posts, dict) and list(posts) == [f"{case.get('date')}-{case.get('slug')}.md"]):
                 p.append("revise の posts は書き直す記事1本({日付}-{slug}.md: 全文)")
             else:
+                p += published_name_problems(next(iter(posts)))
                 p += [f"posts: {e}" for e in schema_errors(f"docs/_posts/{next(iter(posts))}", str(next(iter(posts.values()))))]
             issues = case.get("issues")
             if not (isinstance(issues, list) and issues and all(isinstance(b, dict) and b.get("rule_id") and b.get("quote") for b in issues)):
@@ -162,6 +171,7 @@ def case_problems(case: dict) -> list[str]:
     for n, text in posts.items():
         if not re.fullmatch(rf"{re.escape(date)}-[a-z0-9][a-z0-9-]*\.md", n):
             p.append(f"記事のファイル名が {date}-<slug>.md でない: {n}")
+        p += published_name_problems(n)
         p += [f"{n}: {e}" for e in schema_errors(f"docs/_posts/{n}", text if isinstance(text, str) else "")]
     if kind == "review_article" and len(posts) != 1:
         p.append("review_article の記事は1本(校閲は記事1本ずつ)")

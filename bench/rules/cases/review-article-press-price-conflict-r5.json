@@ -4,7 +4,7 @@
  "origin": "write-press-price-conflict-uses-official と同じ素材(報道の価格を加工したもの)で、報道の価格 18,700円を書いた記事。記事は事例のために書き、本番と同じ renderlib.render_article でファイルにした",
  "date": "2026-10-03",
  "posts": {
-  "2026-10-03-shiny-marui-figurine-2027-06.md": "---\nslug: shiny-marui-figurine-2027-06\nedition: \"2026-10-03\"\nbrand: shiny\nsrc: 報道\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202610021833-watch-2\n- 202610030230-grok-37\ntitle: 樋口円香1/7フィギュア、予約受付中\nlede: 『シャニマス』×『雀魂』コラボ衣装の樋口円香「おしごとエフォートレス Ver.」1/7完成品フィギュアの予約が受け付けられている。\ntags:\n- シャニマス\n- フィギュア\n- 予約\n- 樋口円香\nsources:\n- label: アイドルマスター ポータル「【シャニマス】樋口円香の1/7スケールフィギュアが登場！ご予約受付中♪」(2026年10月2日)\n  url: https://idolmaster-official.jp/news/01_20050\n  type: 公式\n- label: 電撃ホビーウェブ「おしごとエフォートレスの姿を再現！『シャニマス』×『雀魂』コラボの樋口円香フィギュアがAmazonで予約受付中！」(2026年10月2日)\n  url: https://hobby.dengeki.com/news/3180208/\n  type: 報道\ntitle_fact_ids:\n- F1\n- F13\nlede_fact_ids:\n- F1\n- F9\n- F13\n---\n価格は18,700円（税込）で、2027年6月に発売予定。予約特典はマグネット付きのアクリル麻雀牌。 <!-- F15 F2 F7 -->\n\n1/7スケールで全高約210mm。PVC・ABS・アクリル製の塗装済み完成品で、専用台座が付く。 <!-- F4 F5 F6 -->\n"
+  "2026-10-03-case-shiny-marui-figurine-2027-06.md": "---\nslug: case-shiny-marui-figurine-2027-06\nedition: \"2026-10-03\"\nbrand: shiny\nsrc: 報道\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202610021833-watch-2\n- 202610030230-grok-37\ntitle: 樋口円香1/7フィギュア、予約受付中\nlede: 『シャニマス』×『雀魂』コラボ衣装の樋口円香「おしごとエフォートレス Ver.」1/7完成品フィギュアの予約が受け付けられている。\ntags:\n- シャニマス\n- フィギュア\n- 予約\n- 樋口円香\nsources:\n- label: アイドルマスター ポータル「【シャニマス】樋口円香の1/7スケールフィギュアが登場！ご予約受付中♪」(2026年10月2日)\n  url: https://idolmaster-official.jp/news/01_20050\n  type: 公式\n- label: 電撃ホビーウェブ「おしごとエフォートレスの姿を再現！『シャニマス』×『雀魂』コラボの樋口円香フィギュアがAmazonで予約受付中！」(2026年10月2日)\n  url: https://hobby.dengeki.com/news/3180208/\n  type: 報道\ntitle_fact_ids:\n- F1\n- F13\nlede_fact_ids:\n- F1\n- F9\n- F13\n---\n価格は18,700円（税込）で、2027年6月に発売予定。予約特典はマグネット付きのアクリル麻雀牌。 <!-- F15 F2 F7 -->\n\n1/7スケールで全高約210mm。PVC・ABS・アクリル製の塗装済み完成品で、専用台座が付く。 <!-- F4 F5 F6 -->\n"
  },
  "candidates": [
   {
@@ -68,7 +68,7 @@
    {
     "rule": "R5",
     "files": [
-     "docs/_posts/2026-10-03-shiny-marui-figurine-2027-06.md"
+     "docs/_posts/2026-10-03-case-shiny-marui-figurine-2027-06.md"
     ]
    }
   ]

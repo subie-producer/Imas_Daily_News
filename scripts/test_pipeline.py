@@ -1822,6 +1822,9 @@ RULE_CASES = {
     "source-update-review-same-round-reward-added-approves": "source_update_review",
     "source-update-millicolle-same-round-extended-is-change": "source_update",
     "source-update-review-millicolle-same-round-extended-approves": "source_update_review",
+    # 前提の飛ばし: 主題の企画・機能・用語の説明と経緯を、本紙の過去の記事の出典で埋める(2026-12-11)
+    "write-premise-explained-from-past-article": "write", "review-article-premise-skipped-r18": "review_article",
+    "review-article-premise-explained-no-r18": "review_article",
 }
 
 
@@ -1838,6 +1841,18 @@ def test_rule_bench_cases():
         check(not probs, f"{n} の形: {probs[:3]}")
     if not all(n in cases for n in RULE_CASES):
         return
+    # 事例の記事は本物のリポジトリの記事と別の名前(同じ名前だと、校閲が発行した版を読んで事例の版と取り違える。2026-12-11)
+    real = sorted((rule_bench.CODE / "docs" / "_posts").glob("*.md"))
+    if real:
+        check(rule_bench.published_name_problems(real[-1].name) != [], "本物の記事と同じ名前の事例の記事を受け付けた")
+    check(rule_bench.published_name_problems("2026-12-11-million-case-image-training-ticket.md") == [], "別の名前の事例の記事を拒んだ")
+    for kind_name in ("review-article-premise-explained-no-r18", "revise-press-price-conflict-uses-official"):
+        bad = copy.deepcopy(cases[kind_name])
+        if real:
+            d, slug = real[-1].name[:10], real[-1].name[11:-3]
+            text = next(iter(bad["posts"].values()))
+            bad.update({"date": d, "slug": slug, "posts": {real[-1].name: text}})
+            check(any("本物のリポジトリ" in x for x in rule_bench.case_problems(bad)), f"{kind_name}: 本物の記事と同じ名前を形の検査が拒まない")
     w = cases["write-partial-mismatch-drops-one"]
     # 期待の欄が読める: 外すべき素材の事実 id は2つ目の素材のもの(本番と同じ通し番号)、外すべき url は2つ目の素材の url
     ids = rule_bench.material_ids(w["materials"])

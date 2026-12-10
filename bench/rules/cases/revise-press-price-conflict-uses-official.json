@@ -3,10 +3,10 @@
  "rule": "revise-article.md 1. 直し方 と write-article.md 3. 出典: 校閲の指摘(R5: 報道の価格が公式と食い違う)を受けた書き直しは、報道の食い違う値を根拠に残さず、公式の事実で書き直す",
  "origin": "review-article-press-price-conflict-r5 の記事(報道の価格 18,700円を書いたもの)と、その事例を 2026-10-14 に本番と同じ校閲(haiku)で走らせたときに実際に付いた R5 の指摘。素材・出典の本文は write-press-price-conflict-uses-official と同じ(報道の価格を加工したもの)",
  "date": "2026-10-03",
- "slug": "shiny-marui-figurine-2027-06",
+ "slug": "case-shiny-marui-figurine-2027-06",
  "rank": "small",
  "posts": {
-  "2026-10-03-shiny-marui-figurine-2027-06.md": "---\nslug: shiny-marui-figurine-2027-06\nedition: \"2026-10-03\"\nbrand: shiny\nsrc: 報道\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202610021833-watch-2\n- 202610030230-grok-37\ntitle: 樋口円香1/7フィギュア、予約受付中\nlede: 『シャニマス』×『雀魂』コラボ衣装の樋口円香「おしごとエフォートレス Ver.」1/7完成品フィギュアの予約が受け付けられている。\ntags:\n- シャニマス\n- フィギュア\n- 予約\n- 樋口円香\nsources:\n- label: アイドルマスター ポータル「【シャニマス】樋口円香の1/7スケールフィギュアが登場！ご予約受付中♪」(2026年10月2日)\n  url: https://idolmaster-official.jp/news/01_20050\n  type: 公式\n- label: 電撃ホビーウェブ「おしごとエフォートレスの姿を再現！『シャニマス』×『雀魂』コラボの樋口円香フィギュアがAmazonで予約受付中！」(2026年10月2日)\n  url: https://hobby.dengeki.com/news/3180208/\n  type: 報道\ntitle_fact_ids:\n- F1\n- F13\nlede_fact_ids:\n- F1\n- F9\n- F13\n---\n価格は18,700円（税込）で、2027年6月に発売予定。予約特典はマグネット付きのアクリル麻雀牌。 <!-- F15 F2 F7 -->\n\n1/7スケールで全高約210mm。PVC・ABS・アクリル製の塗装済み完成品で、専用台座が付く。 <!-- F4 F5 F6 -->\n"
+  "2026-10-03-case-shiny-marui-figurine-2027-06.md": "---\nslug: case-shiny-marui-figurine-2027-06\nedition: \"2026-10-03\"\nbrand: shiny\nsrc: 報道\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202610021833-watch-2\n- 202610030230-grok-37\ntitle: 樋口円香1/7フィギュア、予約受付中\nlede: 『シャニマス』×『雀魂』コラボ衣装の樋口円香「おしごとエフォートレス Ver.」1/7完成品フィギュアの予約が受け付けられている。\ntags:\n- シャニマス\n- フィギュア\n- 予約\n- 樋口円香\nsources:\n- label: アイドルマスター ポータル「【シャニマス】樋口円香の1/7スケールフィギュアが登場！ご予約受付中♪」(2026年10月2日)\n  url: https://idolmaster-official.jp/news/01_20050\n  type: 公式\n- label: 電撃ホビーウェブ「おしごとエフォートレスの姿を再現！『シャニマス』×『雀魂』コラボの樋口円香フィギュアがAmazonで予約受付中！」(2026年10月2日)\n  url: https://hobby.dengeki.com/news/3180208/\n  type: 報道\ntitle_fact_ids:\n- F1\n- F13\nlede_fact_ids:\n- F1\n- F9\n- F13\n---\n価格は18,700円（税込）で、2027年6月に発売予定。予約特典はマグネット付きのアクリル麻雀牌。 <!-- F15 F2 F7 -->\n\n1/7スケールで全高約210mm。PVC・ABS・アクリル製の塗装済み完成品で、専用台座が付く。 <!-- F4 F5 F6 -->\n"
  },
  "materials": [
   {
@@ -62,7 +62,7 @@
  ],
  "issues": [
   {
-   "file": "docs/_posts/2026-10-03-shiny-marui-figurine-2027-06.md",
+   "file": "docs/_posts/2026-10-03-case-shiny-marui-figurine-2027-06.md",
    "rule_id": "R5",
    "issue": "価格が公式告知と食い違う。公式（アイマス公式ポータル 2026-10-02）は「価格：19,800円(税込)」と告知しているのに、本文は電撃ホビーウェブの希望小売価格 18,700円（税込）を書いている。素材に公式の告知があるので、公式の値を採る。",
    "quote": "価格は18,700円（税込）で、2027年6月に発売予定。",

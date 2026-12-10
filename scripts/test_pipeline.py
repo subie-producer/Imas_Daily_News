@@ -9977,6 +9977,42 @@ def test_late_added():
     check(ok({**old, "article_count": 40}, raw + "追記") != "", "号の本文を変えられた")
 
 
+def test_manual_run_needs_date(tmp: Path):
+    """号の日付を既定で決めるのは定時の unit だけ。手の起動(救済の systemd-run を含む)で --date が無ければ、組版も発行も
+    何も触らず・知らせず exit 2 で終える(2026-11-20 に 11/21 号を誤って組み、2026-12-06 に発行済みの 12/6 号を組み直した)。"""
+    import contextlib
+    import io
+    import release
+    timer = "0::/user.slice/user-1000.slice/user@1000.service/imas.slice/imas-compose.service\n"
+    rescue = "0::/user.slice/user-1000.slice/user@1000.service/imas.slice/run-r1234.service\n"
+    shell = "0::/user.slice/user-1000.slice/session-c6.scope\n"
+    check(pipelib.missing_explicit_date("compose", None, timer) == "", "定時の組版の unit で既定の日付を止めた")
+    check(pipelib.missing_explicit_date("compose", None, rescue) != "", "救済の systemd-run で --date 無しを通した")
+    check(pipelib.missing_explicit_date("compose", None, shell) != "", "手の起動で --date 無しを通した")
+    check(pipelib.missing_explicit_date("release", None, timer) != "", "組版の unit で発行の --date 無しを通した")
+    check(pipelib.missing_explicit_date("release", None,
+                                        timer.replace("imas-compose", "imas-release")) == "", "定時の発行の unit で既定の日付を止めた")
+    check(pipelib.missing_explicit_date("compose", "2026-12-10", rescue) == "", "--date 付きの救済を止めた")
+    check(pipelib.missing_explicit_date("compose", None, timer.replace("imas-compose", "imas-compose-x")) != "",
+          "名前が前方一致するだけの unit を定時の組版とみなした")
+    # 入口で実際に止まる(この試験はシェルから走り、定時の unit の中ではない)
+    saved = (compose.notify, compose.job_lock, compose.checkout_edition_branch, release.notify, sys.argv)
+    touched = []
+    try:
+        compose.notify = release.notify = lambda *a, **k: touched.append(("notify", a))
+        compose.job_lock = lambda *a, **k: touched.append(("lock", a))
+        compose.checkout_edition_branch = lambda *a, **k: touched.append(("checkout", a)) or False
+        for mod, argv in ((compose, ["compose.py"]), (compose, ["compose.py", "--reuse-plan"]), (release, ["release.py"])):
+            sys.argv = argv
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                code = mod.main()
+            check(code == 2 and "--date" in out.getvalue(), f"{argv}: --date 無しの手の起動を止めなかった({code})")
+        check(touched == [], f"--date 無しの手の起動で何かを触った: {touched}")
+    finally:
+        compose.notify, compose.job_lock, compose.checkout_edition_branch, release.notify, sys.argv = saved
+
+
 def test_compose_refuses_issued_edition(tmp: Path):
     """発行済みの号(origin/main に号スナップショットがある)に組版を当てると、何も触らず・知らせず exit 2 で終える
     (2026-12-06、発行後の 12/6 号に組版を当て、目次・ランキング・記事数を書き換えて「lint 赤。当番に渡す」の誤報を出した)。"""
@@ -23888,6 +23924,7 @@ def test_x_post_original(tmp: Path):
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="imas-test-"))
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
+    test_manual_run_needs_date(tmp / "needdate")
     test_compose_refuses_issued_edition(tmp / "issued")
     test_x_post_original(tmp / "xpo")
     test_assemble_run_returns_reservations(tmp / "arrr")

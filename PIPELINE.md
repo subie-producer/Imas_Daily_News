@@ -180,6 +180,7 @@ scripts/collect.py                   collect.py        scripts/publish.py
 
 ## 6. compose と校閲
 
+- **号の日付**(2026-12-10): compose と release が号の日付を既定(compose は次の 06:00 の日付、release は今日)で決めるのは、定時の unit(`imas-compose.service`・`imas-release.service`)の中だけ。手の起動(救済の systemd-run を含む)で `--date` が無ければ、何も触らず exit 2 で終える(`pipelib.missing_explicit_date`)。発行済みの号には compose を当てない(`pipelib.issued_on_main`)。2026-11-20 に救済の組版を 06:00 過ぎに `--date` 無しで走らせて 11/21 号を組み、2026-12-06 に発行済みの 12/6 号を組み直した。当番の再実行は前から `--date` を付けている。
 - **compose**(03:00。2026-09-18 から。06:00 の発行までに、止まったら当番(Opus 修正 → Sol 監査)が直して再実行できる時間を残す): `scripts/compose.py` が四段で実行する(執筆時コンタミの構造的排除):
   1. **選定**: compose がまず `metrics/plan-index-<date>.json`(**主題インデックス**)を機械生成する。candidates を dedup_key で束ね、verify=failed と blocklist を除外し、facts を先頭3件×90字に切り詰めて**1主題1行**で書く(281KB/5577行 → 120KB/200行)。1行1主題にするのは、整形 JSON だと Read の既定上限 2000行で後半が編集長の視野から落ちるため。既報(`prior`: 同じ話題・同じ一次情報の過去の記事の本文。本数で切らない)は主題の行に、同じ催し(公式の公演ページの共有)の過去の記事は全部を `metrics/plan-events-<date>-<面>.json`(1催し1行)に書き、主題の `events` が催しを指す(`storylink.PriorIndex`)。
      面ごとの claude セッションは、**主題キーごとに必ず1つの判定**(article / roundup / merge / drop / cross_brand と切り口・rank・lead_score・理由)を返す。この形はその面の主題キーから生成した schema(`scripts/planlib.py`)で求めるので、漏れは構造的に起きない。**候補 id と slug はモデルに書かせない**。candidate_ids は主題の ids からコードが展開し、slug はコードが一意に付け、roundup は面で1本にまとめる(3件未満なら small に戻す)。以前は JSON ファイルを書かせて id を写させ、写し間違いを別セッションで修理し(実測: id 1件の誤記で記事19本と社説が巻き添え)、漏れを別セッションで拾い直していた。compose の機械検証(候補の実在・verify≠failed・blocklist 除外・lead 一意・roundup はブランド1本かつ3件以上)は残す。

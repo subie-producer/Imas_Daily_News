@@ -285,6 +285,11 @@ def main() -> int:
     ap.add_argument("--date", default=None, help="発行日(既定: JST 今日)")
     ap.add_argument("--dry-run", action="store_true", help="push せず手順の検証のみ")
     args = ap.parse_args()
+    from pipelib import missing_explicit_date
+    no_date = "" if args.dry_run else missing_explicit_date("release", args.date)
+    if no_date:
+        print(no_date, flush=True)
+        return 2
     date = args.date or datetime.datetime.now(JST).strftime("%Y-%m-%d")
     nxt = "edition/" + (datetime.date.fromisoformat(date) + datetime.timedelta(days=1)).isoformat()
     branch = f"edition/{date}"

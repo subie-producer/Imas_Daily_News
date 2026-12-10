@@ -4161,6 +4161,10 @@ def main() -> int:
                          "(承認済みの号に、落とした記事を戻す組み直し)")
     args = ap.parse_args()
     t0 = time.time()
+    no_date = "" if args.plan else pipelib.missing_explicit_date("compose", args.date)
+    if no_date:
+        print(no_date, flush=True)
+        return 2
     date = args.date or edition_date()
     branch = f"edition/{date}"
     # 発行済みの号(origin/main に号スナップショットがある)は組み直さない。組み直すと目次・ランキング・記事数を書き換え、append-only の

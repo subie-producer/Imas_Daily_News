@@ -1074,7 +1074,8 @@ def cli_block_text(info: dict, job: str, where: str, n: int, since: str) -> str:
 CLI_RESUME = {   # 戻ったあとに続きをどう拾うか(工程ごと)
     "collect": "次の収集が、読めなかった新着を読み直しの列から先に読む",
     "compose": "組版はここで止めた(書けた記事と計画は残してある)。計画まで済んでいれば ops で "
-               "`python3 scripts/compose.py --reuse-plan` で書けていない記事から組み直す。済んでいなければ `python3 scripts/compose.py`",
+               "`python3 scripts/compose.py --date <号の日付> --reuse-plan` で書けていない記事から組み直す。"
+               "済んでいなければ `python3 scripts/compose.py --date <号の日付>`(手で走らせるときは --date が要る)",
     "oncall": "当番はこの回を試行の回数に数えずに終えた(途中までの修正は次の試行の続きに残す)。次に工程が当番を呼べば続きから直す",
     "update": "翌日 01:30 の道具の更新がもう一度確かめる",
 }
@@ -2494,6 +2495,27 @@ def issued_on_main(date: str) -> bool:
     """その号が発行済みか(origin/main に号スナップショットがある。release が発行済みを見分けるのと同じ印)。
     ROOT は呼び出し時に引く(テストが置き場を差し替えられるように)。"""
     return git("cat-file", "-e", f"origin/main:docs/_editions/{date}.md", check=False).returncode == 0
+
+
+def own_timer_unit(stage: str, cgroup: str | None = None) -> bool:
+    """この走行が、その工程の定時の unit(imas-<stage>.service。タイマーが起こす)の中か。systemd-run の救済(run-*.service)や
+    手の起動は違う。cgroup はテストが差し替える(既定は /proc/self/cgroup)。"""
+    if cgroup is None:
+        try:
+            cgroup = Path("/proc/self/cgroup").read_text(encoding="utf-8")
+        except OSError:
+            cgroup = ""
+    return f"/imas-{stage}.service" in cgroup
+
+
+def missing_explicit_date(stage: str, date_arg: str | None, cgroup: str | None = None) -> str:
+    """号の日付を既定で決めてよいのは定時の unit だけ。手の起動(救済の systemd-run を含む)で --date が無ければ、止める理由を返す。
+    2026-11-20 は救済の組版を 06:00 過ぎに --date 無しで走らせて 11/21 号を組み、2026-12-06 は発行済みの 12/6 号を組み直した
+    (どちらも号の日付の取り違え)。"""
+    if date_arg or own_timer_unit(stage, cgroup):
+        return ""
+    return (f"{stage}: 手で走らせるときは --date YYYY-MM-DD で号の日付を指定する(既定の日付で決めるのは定時の imas-{stage}.service だけ)。"
+            "何もせずに終了")
 
 
 # WSL のホスト側 DNS プロキシ(10.255.255.254)は断続的に名前解決に失敗する。

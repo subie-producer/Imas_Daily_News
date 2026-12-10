@@ -1,0 +1,294 @@
+{
+ "decisions": {
+  "gaku-temari-rinami-shirube-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8の記事と同内容。終了は12/15で3日以内ではない"
+  },
+  "gaku-radio-117-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10にアーカイブ公開の記事あり"
+  },
+  "gaku-4koma-184-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9の記事で第184話に言及済み"
+  },
+  "gaku-dam-song-additions-2026-12": {
+   "action": "article",
+   "angle": "学マスの楽曲「慟哭のコンチェルト」「FANTASTIC GATHERING!」「クロスファイア」「濡羽色の薄明」の4曲が12月9日にカラオケDAMへ追加された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "単体の楽曲追加。roundup は3件未満のため通常記事"
+  },
+  "gaku-radio-118-hana-iwana": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10の記事で16日の花岩香奈出演を報じ済み"
+  },
+  "duet-song-collection-doukokuno-concerto-preview": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10の記事で慟哭のコンチェルト試聴を報じ済み"
+  },
+  "gearbeat-concerto-web-sales": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4・12/10の記事で受注と数量限定販売を報じ済み"
+  },
+  "gakumasu-wednesday-jewels-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10の記事あり。終了は12/16で3日以内ではない"
+  },
+  "gaku-duet-song-collection-2-2026": {
+   "action": "article",
+   "angle": "Duet Song Collection第2弾の「FANTASTIC GATHERING!」の試聴動画が公式Xで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "慟哭・クロスファイアの試聴は既報。FANTASTIC GATHERING!の試聴が新しい事実"
+  },
+  "gaku-chibiguru-face-pouch-vol1-2026": {
+   "action": "article",
+   "angle": "「ちびぐるみフェイスポーチ vol.1」が12月17日からクレーンゲーム景品で順次登場し、花海咲季ら5人がそろう。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-radio-december-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9放送回と12/16ゲストは12/9・12/10の記事で報じ済み"
+  },
+  "gaku-dmm-games-15th-illustration-2026": {
+   "action": "article",
+   "angle": "DMM GAMESが12月13日の15周年に合わせて公開したお祝いイラストギャラリーに、「学園アイドルマスター」のイラストが掲載された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "ichiban-kuji-gakuen-part7-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9ほかの記事に価格・賞品・日程が既出。発売は明日で当日トリガーではなく新事実なし"
+  },
+  "gaku-mao-birthday-message-2027": {
+   "action": "article",
+   "angle": "有村麻央の誕生日お祝いメッセージと「麻央寮長への質問」の募集は12月14日まで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。締切3日前"
+  },
+  "gaku-cycle-jersey-final-order-2026": {
+   "action": "article",
+   "angle": "サイクルジャージ「学園アイドルマスター」第1弾・第2弾の最終受注が本日12月11日に始まり、13モデルを各税込15,000円で注文できる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。受注開始が当日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-dam-song-additions-2026-12",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マスの楽曲「慟哭のコンチェルト」「FANTASTIC GATHERING!」「クロスファイア」「濡羽色の薄明」の4曲が12月9日にカラオケDAMへ追加された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-dam-song-additions-2026-12",
+    "candidate_ids": [
+     "202612101239-explore-13"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-2-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Duet Song Collection第2弾の「FANTASTIC GATHERING!」の試聴動画が公式Xで公開された。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-duet-song-collection-2-2026",
+    "candidate_ids": [
+     "202612110225-grok-43",
+     "202612110225-grok-80"
+    ]
+   },
+   {
+    "slug": "gaku-chibiguru-face-pouch-vol1-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「ちびぐるみフェイスポーチ vol.1」が12月17日からクレーンゲーム景品で順次登場し、花海咲季ら5人がそろう。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-chibiguru-face-pouch-vol1-2026",
+    "candidate_ids": [
+     "202612110225-grok-44"
+    ]
+   },
+   {
+    "slug": "gaku-dmm-games-15th-illustration-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "DMM GAMESが12月13日の15周年に合わせて公開したお祝いイラストギャラリーに、「学園アイドルマスター」のイラストが掲載された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-dmm-games-15th-illustration-2026",
+    "candidate_ids": [
+     "202612110225-grok-47"
+    ]
+   },
+   {
+    "slug": "gaku-mao-birthday-message-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "有村麻央の誕生日お祝いメッセージと「麻央寮長への質問」の募集は12月14日まで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-mao-birthday-message-2027",
+    "candidate_ids": [
+     "sched-2026-12-11-gaku-mao-birthday-message-2027-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-cycle-jersey-final-order-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "サイクルジャージ「学園アイドルマスター」第1弾・第2弾の最終受注が本日12月11日に始まり、13モデルを各税込15,000円で注文できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "gaku-cycle-jersey-final-order-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-gaku-cycle-jersey-final-order-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-temari-rinami-shirube-gasha-2026",
+    "reason": "既報",
+    "note": "12/8の記事と同内容。終了は12/15で3日以内ではない"
+   },
+   {
+    "dedup_key": "gaku-radio-117-archive-2026",
+    "reason": "既報",
+    "note": "12/10にアーカイブ公開の記事あり"
+   },
+   {
+    "dedup_key": "gaku-4koma-184-2026",
+    "reason": "既報",
+    "note": "12/9の記事で第184話に言及済み"
+   },
+   {
+    "dedup_key": "gaku-radio-118-hana-iwana",
+    "reason": "既報",
+    "note": "12/10の記事で16日の花岩香奈出演を報じ済み"
+   },
+   {
+    "dedup_key": "duet-song-collection-doukokuno-concerto-preview",
+    "reason": "既報",
+    "note": "12/10の記事で慟哭のコンチェルト試聴を報じ済み"
+   },
+   {
+    "dedup_key": "gearbeat-concerto-web-sales",
+    "reason": "既報",
+    "note": "12/4・12/10の記事で受注と数量限定販売を報じ済み"
+   },
+   {
+    "dedup_key": "gakumasu-wednesday-jewels-2026-12-09",
+    "reason": "既報",
+    "note": "12/10の記事あり。終了は12/16で3日以内ではない"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-radio-december-2026",
+    "reason": "既報",
+    "note": "12/9放送回と12/16ゲストは12/9・12/10の記事で報じ済み"
+   },
+   {
+    "dedup_key": "ichiban-kuji-gakuen-part7-2026",
+    "reason": "既報",
+    "note": "12/9ほかの記事に価格・賞品・日程が既出。発売は明日で当日トリガーではなく新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

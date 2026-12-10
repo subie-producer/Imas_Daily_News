@@ -1365,5 +1365,29 @@
   "src_candidate_id": "202612100226-grok-100",
   "companion_of": "sched-2026-12-17-nara-kariin-pilgrimage-2026-開始",
   "src_dedup_key": "nara-kariin-pilgrimage-2026"
+ },
+ {
+  "id": "sched-2026-12-17-gaku-chibiguru-face-pouch-vol1-2026-発売",
+  "dedup_key": "gaku-chibiguru-face-pouch-vol1-2026",
+  "brand": "gaku",
+  "subject": "学マス ちびぐるみフェイスポーチvol.1 クレーンゲーム景品登場",
+  "kind": "発売",
+  "note": "クレーンゲームで花海咲季ら5人分のポーチが順次登場し、景品として狙える",
+  "reserved_on": "2026-12-11",
+  "occurs_on": "2026-12-17",
+  "title": "ちびぐるみフェイスポーチ vol.1",
+  "url": "https://x.com/gkmas_official/status/2130893769616789719",
+  "source_type": "公式",
+  "facts": [
+   "『学園アイドルマスター』から、ちびぐるみフェイスポーチが登場すると案内された。",
+   "vol.1のラインナップは花海咲季、月村手毬、藤田ことね、葛城リーリヤ、紫雲清夏。",
+   "12月17日(木)よりクレーンゲーム景品で順次登場。",
+   "エンゲージメント: 中",
+   "言及アイドル: 花海咲季、月村手毬、藤田ことね、葛城リーリヤ、紫雲清夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-17",
+  "src_candidate_id": "202612110225-grok-44"
  }
 ]

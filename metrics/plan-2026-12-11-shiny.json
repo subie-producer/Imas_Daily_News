@@ -1,0 +1,368 @@
+{
+ "decisions": {
+  "shiny-283-stage-show-season-1": {
+   "action": "article",
+   "angle": "283ステージショー シーズン1が12月31日23:59までの予定で開催中。3人以上のステージアイドルで挑む順位入れ替え型の対戦コンテンツ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-resale-2026": {
+   "action": "article",
+   "angle": "「Still blue」公式リセールは12月13日9:59まで、現地一般発売は明日12日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-single-2027-store-benefits": {
+   "action": "article",
+   "angle": "シャニマス ニューシングル(2027年2月24日発売)の店舗別特典が判明",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-jusshun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-toshu-another-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ十瞬。予告は既報、開催中の情報へ統合"
+  },
+  "shiny-next-gacha-teaser-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "アイドル名など中身の事実が無いチラ見せ告知のみ"
+  },
+  "lisani-tokyo-2027": {
+   "action": "article",
+   "angle": "LISANI！TOKYO 2027のチケット3次先着先行が12月11日12時から25日23:59まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: 3次先着先行の日程が追加"
+  },
+  "shiny-refrac7ions-still-blue-2026-bakusute-talk": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9号と同内容。当日のトリガー無し(配信は12/20)"
+  },
+  "shiny-hyakki-yako-goods-2026": {
+   "action": "article",
+   "angle": "「百鬼夜行」テーマの描き下ろし・ミニキャラグッズの一般予約がアニストで開始、発売は2027年3月中旬",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-kaerimizu-preview-2026": {
+   "action": "article",
+   "angle": "彼岸流「還り水-KAERIMIZU-」の試聴動画が公開、次は12月15日0時",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Broken Halo の次の試聴予約(12/11 0時)分を統合"
+  },
+  "shiny-toshu-another-event-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャニソン運営情報(十瞬アナザーイベント、ガシャ、復刻、Web4コマなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-holly-elegant-ware-gasha-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャニソン運営情報(ホリーエレガントワーレ ピックアップ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-snow-flakes-mv-outfits-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャニソン運営情報(SNOW FLAKES MEMORIES MV演出対応衣装)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-present-for-you-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャニソン運営情報(復刻ガシャ「ぷれぜんと ふぉー ゆー」)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hoshifuru-step-up-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャニソン運営情報(「星降る夜に」ステップアップガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web4koma-676-osananajimi-2026": {
+   "action": "roundup",
+   "angle": "定常の連載更新(web4コマ第676話)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-collection-kogane-haruki-2026-12": {
+   "action": "article",
+   "angle": "トワイライツコレクションに月岡恋鐘【３秒後は笑顔で】と郁田はるきが登場、12月28日11:59まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "恋鐘の新SSR主題を統合"
+  },
+  "shiny-kogane-3-seconds-smile-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-kogane-haruki-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ恋鐘SSRの登場"
+  },
+  "shiny-tsutaya-yujo-fumetsu-popup-2026": {
+   "action": "article",
+   "angle": "『友情不滅宣言』POP UP SHOPが京都髙島屋S.C.で本日開幕、2027年1月7日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開幕)"
+  },
+  "shiny-pj-refrac7ions-chibigurumi-2026": {
+   "action": "article",
+   "angle": "ちびぐるみ～PJ: REFRAC7IONS～vol.5(彼岸流)・vol.6が本日ナムコとナムコオンラインクレーンに登場",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)"
+  },
+  "shiny-refrac7ions-broken-halo-preview-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-kaerimizu-preview-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の次の試聴動画は彼岸流「還り水」"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-283-stage-show-season-1",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "283ステージショー シーズン1が12月31日23:59までの予定で開催中。3人以上のステージアイドルで挑む順位入れ替え型の対戦コンテンツ",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-283-stage-show-season-1",
+    "candidate_ids": [
+     "202612100733-explore-0"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-resale-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」公式リセールは12月13日9:59まで、現地一般発売は明日12日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-still-blue-resale-2026",
+    "candidate_ids": [
+     "202612100733-explore-1"
+    ]
+   },
+   {
+    "slug": "shiny-new-single-2027-store-benefits",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニマス ニューシングル(2027年2月24日発売)の店舗別特典が判明",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-new-single-2027-store-benefits",
+    "candidate_ids": [
+     "202612101239-watch-0"
+    ]
+   },
+   {
+    "slug": "shiny-lisani-tokyo-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "LISANI！TOKYO 2027のチケット3次先着先行が12月11日12時から25日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "lisani-tokyo-2027",
+    "candidate_ids": [
+     "update-1a4f950c559c"
+    ]
+   },
+   {
+    "slug": "shiny-hyakki-yako-goods-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「百鬼夜行」テーマの描き下ろし・ミニキャラグッズの一般予約がアニストで開始、発売は2027年3月中旬",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-hyakki-yako-goods-2026",
+    "candidate_ids": [
+     "202612110225-explore-2"
+    ]
+   },
+   {
+    "slug": "shiny-kaerimizu-preview-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "彼岸流「還り水-KAERIMIZU-」の試聴動画が公開、次は12月15日0時",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-kaerimizu-preview-2026",
+    "candidate_ids": [
+     "202612110225-grok-32",
+     "sched-2026-12-11-shiny-refrac7ions-broken-halo-preview-2026-その他"
+    ]
+   },
+   {
+    "slug": "shiny-twilight-collection-kogane-haruki-2026-12",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "トワイライツコレクションに月岡恋鐘【３秒後は笑顔で】と郁田はるきが登場、12月28日11:59まで",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-twilight-collection-kogane-haruki-2026-12",
+    "candidate_ids": [
+     "202612090734-explore-7",
+     "202612100226-grok-47"
+    ]
+   },
+   {
+    "slug": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『友情不滅宣言』POP UP SHOPが京都髙島屋S.C.で本日開幕、2027年1月7日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-tsutaya-yujo-fumetsu-popup-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-shiny-tsutaya-yujo-fumetsu-popup-2026-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-pj-refrac7ions-chibigurumi-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ちびぐるみ～PJ: REFRAC7IONS～vol.5(彼岸流)・vol.6が本日ナムコとナムコオンラインクレーンに登場",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-pj-refrac7ions-chibigurumi-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-shiny-pj-refrac7ions-chibigurumi-2026-開始"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中のシャニソン運営情報(十瞬アナザーイベント、ガシャ、復刻、Web4コマなど)",
+    "lead_score": 0,
+    "dedup_key": "shiny-toshu-another-event-2026",
+    "candidate_ids": [
+     "202612110225-grok-33",
+     "202612110225-grok-34",
+     "202612110225-grok-35",
+     "202612110225-grok-36",
+     "202612110225-grok-37",
+     "202612110225-grok-38",
+     "202612101239-explore-9"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-next-gacha-teaser-2026-12",
+    "reason": "出典不足",
+    "note": "アイドル名など中身の事実が無いチラ見せ告知のみ"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-still-blue-2026-bakusute-talk",
+    "reason": "既報",
+    "note": "12/9号と同内容。当日のトリガー無し(配信は12/20)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

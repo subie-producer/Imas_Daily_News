@@ -148,6 +148,8 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
+  - media.raxus.inc       # 合議で追加: 署名は編集部のみ。公式リセールの告知を言い換えて伝えている
   - getdaytrends.com      # 合議で追加: Twitterのトレンドを集計して転載。運営者の記載なし
   - automaton-media.com   # 合議で追加: Cygamesの発表を言い換えて伝える記事、独自取材の形跡なし
   - xtwittertrends.com    # 合議で追加: X由来の順位を写して掲載。Xと無関係と明記、運営者情報は見つからず
@@ -274,6 +276,7 @@ performer_domains:
 # --- ファン: ファン・サークル活動等の**当事者発信** ---
 # 自分の営みを自分で発信しているもの。他所の発表を写しているものは 二次情報 へ。
 fan_domains:
+  - riringo.com           # 合議で追加: 個人「うさ」運営。公式告知の紹介でも個人発信はファン
   - dere-ken.com          # 合議で追加: トップ下部の運営者欄が個人名。趣味のブログ運営と明記
   - liliuu.livedoor.blog  # 合議で追加: 社名・運営者情報なし。個人ブログでツイートを転載したまとめ記事
   - semuinu.doorblog.jp   # 合議で追加: 記事末尾「by kiokoi」、会社概要なし。個人ブログのまとめ投稿
@@ -563,6 +566,8 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - ozBBqR4M_6Q         # 機械で追加: @KamizuruCosmo「【#ACE8 #9】ネタバレ注意「見習いパイロット卒業試験」」
+    - lRp1mQFsw8I         # 機械で追加: @UtagawaLetora「【SILENT HILL: Townfall】#3 女の言葉」
     - 29F7orvia3Y         # 機械で追加: @KamizuruCosmo「【朝活】限定特典あり！？宇宙と同じ朝ごはん食べませんか？【#」
     - GXuK3_GFToI         # 機械で追加: @KamizuruCosmo「【呪ショッピング】あやしい通販サイトを見つけてしまいました【」
     - FA1oOg8wpXw         # 機械で追加: @TomoriManaka「【メン限】ほどよいざつだん。」
@@ -660,6 +665,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - A0vFI9nPuHw         # 機械で追加: @Lantis「【試聴動画】還り水-KAERIMIZU- / 彼岸流 #シャ」
     - EbPjBxz6vSc         # 機械で追加: @Lantis「【SideM】Mフェス2026 in Winter Wond」
     - lv351338553         # 機械で追加: ch.nicovideo.jp/MillionRADIO「THE IDOLM@STER MillionRADIO - 」
     - 15tTRtSiJoY         # 機械で追加: @Lantis「【SideM】彩「らんまん開花!」2DMV【アイドルマスター」
@@ -774,6 +780,13 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - tansan102           # 合議で追加: コラボ上映会の参加者による応援上映・感想投稿
+    - misaki_haru4106     # 合議で追加: ミリオンライブグッズを使ったファンの展示投稿
+    - io03o               # 合議で追加: ファンが飛鳥藤原コラボの現地マップを共有
+    - fleetofnanko        # 合議で追加: ファンが作ったミリシタのアイドル当てクイズ
+    - Earl_as_R           # 合議で追加: 個人による本町駅の応援広告の目撃報告
+    - Acerepair           # 合議で追加: ファンが制作したキャラソートツールの紹介
+    - "26044617"          # 合議で追加: 個人による24/7配信の視聴者の反応投稿
     - shingosawaiqpqp     # 合議で追加: 個人アカウントによる学園アイマス楽曲の歌ってみた投稿
     - redswift_rider      # 合議で追加: 個人アカウントによる櫻井桃華デビュー15周年のファン投稿
     - pi_ka_rin_          # 合議で追加: 個人アカウントによる十王星南の水着ファンアート投稿
@@ -1575,6 +1588,10 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=l_Ldmw4i9u4: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2130867606034809028(公式)。告知のACE COMBAT ZERO配信の視聴先で、同じACEZERO回
+  fullahead-tradingcard.com/shopdetail/000000034531: 当事者 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/fullaheadtaisen/status/2130852504086757561(当事者)。リンク元と同じくじ商品の購入ページ（アイドルマスターツアーズくじ/1口500円）
+  forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURFFQNVNLUFo4M1M5QjAwSUVVRUJLSVpYNC4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2127689409785160099(公式)。リンク元と同じフォームURL。有村麻央への誕生日メッセージ募集の受付ページ
+  www.cygames.co.jp/news/id-25214/: 二次情報        # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32744(二次情報)。リンク元はスタステのAWS移行・再開告知。リンク先も同件で移行を告知
   youtube.com/watch?v=XQSxWPUZdCI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2130592034730004869(公式)。投稿者がレトラのチャンネル。リンク元が紹介する動画そのもの
   youtube.com/watch?v=AoK8VSV1n0Q: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2130595816976810389(公式)。リンク元が紹介する灯里愛夏の自作ショート動画そのもの
   asobiticket2.asobistore.jp/receptions/a76e8cbd-8f59-47f7-aaf3-a5df54767b2f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20448(公式)。リンク元の受付URLと同じ、CLASH M@TCH現地チケットの申込ページ

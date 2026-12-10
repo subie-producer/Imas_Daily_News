@@ -213,5 +213,51 @@
   "via": "grok",
   "verify": "confirmed",
   "src_candidate_id": "202612100226-grok-68"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection2-previews-2026-発売",
+  "dedup_key": "gaku-duet-song-collection2-previews-2026",
+  "brand": "gaku",
+  "subject": "初星学園 Duet Song Collection第2弾「FANTASTIC GATHERING!」発売",
+  "kind": "発売",
+  "note": "CDが発売され、購入できる(特典はステッカー、なくなり次第終了)",
+  "reserved_on": "2026-12-11",
+  "occurs_on": "2027-03-17",
+  "title": "Duet Song Collection第2弾の試聴動画公開",
+  "url": "https://x.com/gkmas_official/status/2130950672417739218",
+  "source_type": "公式",
+  "facts": [
+   "／",
+   "Duet Song Collection 特装盤",
+   "ASOBI STOREにて予約受付中📢",
+   "＼",
+   "表題曲「FANTASTIC GATHERING!」の試聴動画を公開！",
+   "CDを彩る新規描き下ろしジャケットイラストにも注目！✨",
+   "🛒ご予約はこちら"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612110225-grok-80"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection2-previews-2026-発売-src1",
+  "dedup_key": "gaku-duet-song-collection2-previews-2026",
+  "brand": "gaku",
+  "subject": "初星学園 Duet Song Collection第2弾「FANTASTIC GATHERING!」発売",
+  "kind": "発売",
+  "note": "CDが発売され、購入できる(特典はステッカー、なくなり次第終了)",
+  "reserved_on": "2026-12-11",
+  "occurs_on": "2027-03-17",
+  "title": "学園アイドルマスター（学マス）レーベル公式サイト「【学園アイドルマスター】「初星学園 Duet Song Collection」第2弾 発売決定！」(2026年11月8日)",
+  "url": "https://gakuen-label.idolmaster-official.jp/news/duetsongcollection2",
+  "source_type": "公式",
+  "facts": [
+   "「初星学園 Duet Song Collection」第2弾の「FANTASTIC GATHERING!」は2027年3月17日発売。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612110225-grok-80",
+  "companion_of": "sched-2027-03-17-gaku-duet-song-collection2-previews-2026-発売",
+  "src_dedup_key": "gaku-duet-song-collection2-previews-2026"
  }
 ]

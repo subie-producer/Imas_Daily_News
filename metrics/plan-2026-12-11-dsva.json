@@ -1,0 +1,238 @@
+{
+ "decisions": {
+  "valiv-activity-survey-2026-11": {
+   "action": "article",
+   "angle": "レトラBIRTHDAY ONLINE LIVE 2026の同時視聴上映会は明日12日14時、アーカイブチケット販売は13日18時まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "prior は11月アンケートで無関係。同催しの過去記事(12/7,12/9,12/10)は直近記事にあり、アーカイブ締切(13日)が3日以内のトリガー。"
+  },
+  "kamizuru-basebread-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号で期間・価格・条件を報道済み。新事実なし、締切は1月9日で遠い。"
+  },
+  "dsva-letora-silent-hill-townfall-2026-12-09": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信出演(レトラのSILENT HILL: Townfall配信、上水流宇宙のACE COMBAT ZERO配信とクリア報告)と踊ってみたショート。",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は未確認。素材は少ないが定常運営まとめに束ねる。"
+  },
+  "valiv-online-one-on-one-14-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号の記事と同内容。新事実は案内メール送付完了の主題で扱う。"
+  },
+  "valiv-14th-online-one-on-one-email-2026": {
+   "action": "article",
+   "angle": "第14回オンライン1on1の当選者のうちアンケート回答済みの人への詳細案内メールが送付完了し、届かない場合は迷惑メール確認と問い合わせ先が案内された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アンケート依頼の既報に無い、案内メール送付完了と問い合わせ先が新事実。"
+  },
+  "kamizuru-cosmo-pilot-graduation-test-2026": {
+   "action": "article",
+   "angle": "上水流宇宙が12月16日20時から、ACE COMBAT 8のオンラインモードで視聴者と協力する「見習いパイロット卒業試験」配信を行う。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "新発表の配信企画。素材4件。"
+  },
+  "kamizuru-cosmo-ace-combat-zero-stream-2026-12-10": {
+   "action": "roundup",
+   "angle": "配信出演(上水流宇宙のACE COMBAT ZERO配信)。",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/10開催済みの配信。"
+  },
+  "kamizuru-cosmo-ace-combat-zero-clear-2026-12-10": {
+   "action": "roundup",
+   "angle": "配信出演(上水流宇宙のACE COMBAT ZEROクリア報告)。",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "kamizuru-cosmo-cutie-kyutai-dance-2026-12-10": {
+   "action": "roundup",
+   "angle": "踊ってみたショート動画(上水流宇宙「キュートなきゅーたい」)。",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-short-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号「vα-livの配信・ショート動画更新」で報道済み。"
+  },
+  "manaka-short-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号「vα-livの配信・ショート動画更新」で報道済み。"
+  },
+  "valiv-3rd-live-meeting-onsite-advance-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号の2次先行記事と同内容。締切12/15は4日後でトリガー未満、新事実なし。"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2号に日程・料金・受付期間まで掲載済み。新事実なし、締切12/15は3日以内でない。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-activity-survey-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラBIRTHDAY ONLINE LIVE 2026の同時視聴上映会は明日12日14時、アーカイブチケット販売は13日18時まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 50,
+    "dedup_key": "valiv-activity-survey-2026-11",
+    "candidate_ids": [
+     "202612101239-explore-14"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-14th-online-one-on-one-email-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "第14回オンライン1on1の当選者のうちアンケート回答済みの人への詳細案内メールが送付完了し、届かない場合は迷惑メール確認と問い合わせ先が案内された。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "valiv-14th-online-one-on-one-email-2026",
+    "candidate_ids": [
+     "202612110225-grok-50"
+    ]
+   },
+   {
+    "slug": "dsva-kamizuru-cosmo-pilot-graduation-test-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が12月16日20時から、ACE COMBAT 8のオンラインモードで視聴者と協力する「見習いパイロット卒業試験」配信を行う。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "kamizuru-cosmo-pilot-graduation-test-2026",
+    "candidate_ids": [
+     "202612110225-grok-51",
+     "202612110225-grok-82",
+     "202612110225-grok-83",
+     "202612110225-grok-85"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "vα-livメンバーの配信出演(レトラのSILENT HILL: Townfall配信、上水流宇宙のACE COMBAT ZERO配信とクリア報告)と踊ってみたショート。",
+    "lead_score": 0,
+    "dedup_key": "dsva-letora-silent-hill-townfall-2026-12-09",
+    "candidate_ids": [
+     "202612102333-explore-8",
+     "202612110225-grok-52",
+     "202612110225-grok-53",
+     "202612110225-grok-54",
+     "202612110225-grok-88"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "kamizuru-basebread-campaign-2026",
+    "reason": "既報",
+    "note": "12/10号で期間・価格・条件を報道済み。新事実なし、締切は1月9日で遠い。"
+   },
+   {
+    "dedup_key": "valiv-online-one-on-one-14-survey-2026",
+    "reason": "既報",
+    "note": "12/10号の記事と同内容。新事実は案内メール送付完了の主題で扱う。"
+   },
+   {
+    "dedup_key": "letora-short-2026-12-09",
+    "reason": "既報",
+    "note": "12/10号「vα-livの配信・ショート動画更新」で報道済み。"
+   },
+   {
+    "dedup_key": "manaka-short-2026-12-09",
+    "reason": "既報",
+    "note": "12/10号「vα-livの配信・ショート動画更新」で報道済み。"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-meeting-onsite-advance-2027",
+    "reason": "既報",
+    "note": "12/2号の2次先行記事と同内容。締切12/15は4日後でトリガー未満、新事実なし。"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "reason": "既報",
+    "note": "12/2号に日程・料金・受付期間まで掲載済み。新事実なし、締切12/15は3日以内でない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-11T02:26:41+09:00",
+   "edition": "2026-12-11",
+   "started_at": "2026-12-11T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 357,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 1,
+    "explore:sidem": 0,
+    "explore:gakuen": 4,
+    "explore:dsva": 0,
+    "explore:joint-other": 0,
+    "explore:trend": 1,
+    "grok_week_searches": 471,
+    "grok:765as": 6,
+    "grok:cinderella": 11,
+    "grok:million": 11,
+    "grok:shiny": 7,
+    "grok:sidem": 6,
+    "grok:gakuen": 8,
+    "grok:dsva": 19,
+    "grok:joint-other": 9,
+    "grok:trend": 12,
+    "grok_searches:cg": 8,
+    "grok_searches:sidem": 8,
+    "grok_searches:shiny": 6,
+    "grok_searches:joint": 6,
+    "grok_searches:gaku": 6,
+    "grok_searches:million": 7,
+    "grok_searches:765": 7,
+    "grok_searches:dsva": 7,
+    "grok_searches:general": 10
+   },
+   "normalized": 97,
+   "added": 88,
+   "verify": {
+    "confirmed": 71,
+    "unconfirmed": 24,
+    "failed": 2
+   },
+   "duration_s": 1580
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-11T02:28:40+09:00",
+   "edition": "2026-12-11",
+   "started_at": "2026-12-11T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1100,
+   "elapsed_s": 121
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-11T03:39:57+09:00",
+   "edition": "2026-12-11",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 47,
+   "written": 41,
+   "roundups": 2,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 124,
+    "covered": 124,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "cg-cinderella-orchestra-concert-2027",
+    "dsva-kamizuru-cosmo-pilot-graduation-test-2026"
+   ],
+   "stages_min": {
+    "選定": 1.4426755706469219,
+    "執筆": 9.51557313601176,
+    "出典の判定": 2.061865667502085,
+    "組版": 1.0267996191978455,
+    "校閲": 0.5035805940628052,
+    "校閲1波": 0.5035805940628052
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "shiny-283-stage-show-season-1",
+    "shiny-hyakki-yako-goods-2026",
+    "shiny-twilight-collection-kogane-haruki-2026-12",
+    "gaku-dmm-games-15th-illustration-2026"
+   ],
+   "duration_s": 2376
+  }
+ ]
+}

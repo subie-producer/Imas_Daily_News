@@ -1,0 +1,98 @@
+{
+ "decisions": {
+  "xr-live-revival-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "765面が同じ はんげつ公演の本日23時締切を記事化済み。出典変更は既報本文の内容と同じ"
+  },
+  "imas-fan-character-sort-update-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-support-ad-sighting-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン制作ツールとして、ファン面の1本に束ねる"
+  },
+  "yukiho-support-ad-sighting-2026-12": {
+   "action": "article",
+   "angle": "「はんげつであえたら」開催を前に、大阪で菊地真・萩原雪歩の応援広告が見つかったとの声と、ファン制作の推し8人キャラソート改良版などファン界隈の話題。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "応援広告の目撃4件とファン制作ツールをまとめる。個人を主役にしない"
+  },
+  "makoto-support-ad-sighting-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-support-ad-sighting-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "応援広告の目撃として束ねる"
+  },
+  "hangetsu-support-ad-honmachi-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-support-ad-sighting-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本町駅の応援広告。同じ文化記事へ"
+  },
+  "makoto-support-ad-confirmed-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-support-ad-sighting-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "真の応援広告の確認。同じ文化記事へ"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-yukiho-support-ad-sighting-2026-12",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "「はんげつであえたら」開催を前に、大阪で菊地真・萩原雪歩の応援広告が見つかったとの声と、ファン制作の推し8人キャラソート改良版などファン界隈の話題。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "yukiho-support-ad-sighting-2026-12",
+    "candidate_ids": [
+     "202612110225-grok-10",
+     "202612110225-grok-9",
+     "202612110225-grok-11",
+     "202612110225-grok-12",
+     "202612110225-grok-13"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-resale-2026",
+    "reason": "重複",
+    "note": "765面が同じ はんげつ公演の本日23時締切を記事化済み。出典変更は既報本文の内容と同じ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "decisions": {
+  "sidem-idolish7-joint-screening-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "上映は12月10日に終了済み。アイナナとの上映会で主催も不明"
+  },
+  "imas-radio-makino-yui-archive-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は再生数・表示の変化だけで、読者に関わる変更は無い"
+  },
+  "imas-year-end-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "日時・出演者・開場とも11月7日の記事に既出。配信は12月24日でトリガーは3日以内でない"
+  },
+  "tours-rhythm-live-festival-2027-prelim-final": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-festival-2027-preliminary-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ最終予選ランキング公開"
+  },
+  "tours-christmas-fes-live-photo-tips-2026": {
+   "action": "article",
+   "angle": "クリスマスFESキャンペーン収録の「ホーリーナイトツアラー」を使ったライブフォト4種が公式から紹介された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fullahead-tours-kizu-sale-2026-12": {
+   "action": "article",
+   "angle": "フルアヘッドがツアマスのキズ有りカードセールを12月10日20時から開催し、全商品ポイント10倍、271種1178枚を新入荷とした。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者の告知のみ。期間の終わりが不明なので書ける範囲で"
+  },
+  "fullahead-tours-lottery-2026-12": {
+   "action": "article",
+   "angle": "フルアヘッドが「アイドルマスターツアーズくじ」(1口500円・150口)を12月10日20時から販売し、1人10口まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "在庫は取得時点で残り87個"
+  },
+  "namco-hakata-tours-store-event-2026-12": {
+   "action": "article",
+   "angle": "namco博多バスターミナル店が12月26日(土)にツアマスの店舗イベントを開くと発表した。詳細は後日案内。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-rhythm-live-festival-qualifier-extension-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-festival-2027-preliminary-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ最終予選ランキング公開(続報予約)"
+  },
+  "tours-preliminaries-ranking-update-2026-11-27": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-festival-2027-preliminary-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ最終予選ランキング公開(続報予約)"
+  },
+  "starlit-season-ps4-sale-2026-12": {
+   "action": "article",
+   "angle": "PS4版スターリットシーズン デジタルデラックスエディションの70%オフ(4,125円)は12月14日23時59分まで、終了まで3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-festival-2027-preliminary-ranking-2026": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027の最終予選ランキングが本日12時ごろ公開され、決勝進出の8人と現地観覧権の20人が確認できる。",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "4主題(最終日・延長・11/27更新・本主題)を統合。公開後は予選通過者へマイページで最終参加意思確認が届く"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-christmas-fes-live-photo-tips-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "クリスマスFESキャンペーン収録の「ホーリーナイトツアラー」を使ったライブフォト4種が公式から紹介された。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "tours-christmas-fes-live-photo-tips-2026",
+    "candidate_ids": [
+     "202612110225-grok-60"
+    ]
+   },
+   {
+    "slug": "joint-fullahead-tours-kizu-sale-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "フルアヘッドがツアマスのキズ有りカードセールを12月10日20時から開催し、全商品ポイント10倍、271種1178枚を新入荷とした。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "fullahead-tours-kizu-sale-2026-12",
+    "candidate_ids": [
+     "202612110225-grok-61"
+    ]
+   },
+   {
+    "slug": "joint-fullahead-tours-lottery-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "フルアヘッドが「アイドルマスターツアーズくじ」(1口500円・150口)を12月10日20時から販売し、1人10口まで。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "fullahead-tours-lottery-2026-12",
+    "candidate_ids": [
+     "202612110225-grok-62"
+    ]
+   },
+   {
+    "slug": "joint-namco-hakata-tours-store-event-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "namco博多バスターミナル店が12月26日(土)にツアマスの店舗イベントを開くと発表した。詳細は後日案内。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "namco-hakata-tours-store-event-2026-12",
+    "candidate_ids": [
+     "202612110225-grok-63"
+    ]
+   },
+   {
+    "slug": "joint-starlit-season-ps4-sale-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "PS4版スターリットシーズン デジタルデラックスエディションの70%オフ(4,125円)は12月14日23時59分まで、終了まで3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "starlit-season-ps4-sale-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-11-starlit-season-ps4-sale-2026-12-締切前",
+     "sched-2026-12-11-starlit-season-ps4-sale-2026-12-締切前-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-festival-2027-preliminary-ranking-2026",
+    "brand": "joint",
+    "rank": "large",
+    "angle": "RHYTHM LIVE FESTIVAL 2027の最終予選ランキングが本日12時ごろ公開され、決勝進出の8人と現地観覧権の20人が確認できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 80,
+    "dedup_key": "tours-festival-2027-preliminary-ranking-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-tours-festival-2027-preliminary-ranking-2026-結果",
+     "202612110225-grok-59",
+     "sched-2026-12-11-tours-rhythm-live-festival-qualifier-extension-2027-結果",
+     "sched-2026-12-11-tours-rhythm-live-festival-qualifier-extension-2027-結果-src1",
+     "sched-2026-12-11-tours-preliminaries-ranking-update-2026-11-27-結果"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-idolish7-joint-screening-2026",
+    "reason": "その他",
+    "note": "上映は12月10日に終了済み。アイナナとの上映会で主催も不明"
+   },
+   {
+    "dedup_key": "imas-radio-makino-yui-archive-2026-12",
+    "reason": "既報",
+    "note": "出典の変化は再生数・表示の変化だけで、読者に関わる変更は無い"
+   },
+   {
+    "dedup_key": "imas-year-end-survey-2026",
+    "reason": "既報",
+    "note": "日時・出演者・開場とも11月7日の記事に既出。配信は12月24日でトリガーは3日以内でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

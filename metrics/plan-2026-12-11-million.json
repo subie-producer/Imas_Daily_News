@@ -1,0 +1,293 @@
+{
+ "decisions": {
+  "million-247-live-stream-2026": {
+   "action": "article",
+   "angle": "9.5周年24時間MV配信は12月10日22時開始で、本日22時ごろまで視聴できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "配信終了が本日(開始から24時間)というトリガー"
+  },
+  "million-platinum-trust-13-outside-isotope-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "見出しと中身が不一致。中身はSnapshot Memoriesガシャで12/10の運営情報まとめに掲載済み。二次情報"
+  },
+  "million-stream-hashtag-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/7の生配信は12/7号で記事化済み。ファンのトレンド話題で新事実なし"
+  },
+  "million-snapshot-memories-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10の運営情報まとめに同内容。終了は12/16で3日以内ではない"
+  },
+  "million-idol-grand-prix-free-lesson-pause-2026": {
+   "action": "article",
+   "angle": "アイドルグランプリでフリーレッスンの不具合が確認され、利用を一時停止し、本日販売予定だったフリーレッスンチケットの販売も延期された。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式発表、本日付の新情報"
+  },
+  "million-image-training-ticket-2026": {
+   "action": "article",
+   "angle": "アイドルグランプリのショップで、無料分を使い切った後に追加で使えるイメージトレーニングチケットが販売されている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式。既報の運営まとめにチケット販売の記載なし"
+  },
+  "million-flash-gp-medal-return-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "igp-flash-gp-refund-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じキャンペーン。本日0時から開催中の公式告知として統合"
+  },
+  "million-snapshot-memories-gasha-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10の運営情報まとめに掲載済み。終了12/16で3日以内ではない"
+  },
+  "million-snapshot-memories-comics-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "4コマ公開は12/10の運営情報まとめに掲載済み"
+  },
+  "master-rank-5-cards-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10に記事化済み。新事実なし"
+  },
+  "millionlive-collection-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9号の記事と12/10の運営情報まとめに掲載済み"
+  },
+  "fan-made-million-idol-quiz-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンメイドのクイズと個人の結果投稿"
+  },
+  "million-247-livestream-fan-reactions-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿単体"
+  },
+  "million-fan-mu-collab-display-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の飾り付け投稿。ムーコラボは12/10に記事化済み"
+  },
+  "million-dance-dance-dance-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月9日14時59分に終了済み。終了告知も12/6〜7号で済み"
+  },
+  "igp-flash-gp-refund-2026": {
+   "action": "article",
+   "angle": "アイドルグランプリのフラッシュGPメダル還元キャンペーンが本日0時から始まり、LUCKY CHANCEが強化され、メダルが1プレイ分必ず還元される。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。medal-returnを統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-247-live-stream-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "9.5周年24時間MV配信は12月10日22時開始で、本日22時ごろまで視聴できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "million-247-live-stream-2026",
+    "candidate_ids": [
+     "202612101239-explore-4",
+     "202612110225-grok-22",
+     "202612110225-grok-78"
+    ]
+   },
+   {
+    "slug": "million-idol-grand-prix-free-lesson-pause-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "アイドルグランプリでフリーレッスンの不具合が確認され、利用を一時停止し、本日販売予定だったフリーレッスンチケットの販売も延期された。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "million-idol-grand-prix-free-lesson-pause-2026",
+    "candidate_ids": [
+     "202612110225-grok-19"
+    ]
+   },
+   {
+    "slug": "million-image-training-ticket-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイドルグランプリのショップで、無料分を使い切った後に追加で使えるイメージトレーニングチケットが販売されている。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-image-training-ticket-2026",
+    "candidate_ids": [
+     "202612110225-grok-20"
+    ]
+   },
+   {
+    "slug": "million-igp-flash-gp-refund-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイドルグランプリのフラッシュGPメダル還元キャンペーンが本日0時から始まり、LUCKY CHANCEが強化され、メダルが1プレイ分必ず還元される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "igp-flash-gp-refund-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-igp-flash-gp-refund-2026-開始",
+     "202612110225-grok-21"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-platinum-trust-13-outside-isotope-2026",
+    "reason": "既報",
+    "note": "見出しと中身が不一致。中身はSnapshot Memoriesガシャで12/10の運営情報まとめに掲載済み。二次情報"
+   },
+   {
+    "dedup_key": "million-stream-hashtag-trend-2026",
+    "reason": "既報",
+    "note": "12/7の生配信は12/7号で記事化済み。ファンのトレンド話題で新事実なし"
+   },
+   {
+    "dedup_key": "million-snapshot-memories-2026-12",
+    "reason": "既報",
+    "note": "12/10の運営情報まとめに同内容。終了は12/16で3日以内ではない"
+   },
+   {
+    "dedup_key": "million-snapshot-memories-gasha-2026-12",
+    "reason": "既報",
+    "note": "12/10の運営情報まとめに掲載済み。終了12/16で3日以内ではない"
+   },
+   {
+    "dedup_key": "million-snapshot-memories-comics-2026-12",
+    "reason": "既報",
+    "note": "4コマ公開は12/10の運営情報まとめに掲載済み"
+   },
+   {
+    "dedup_key": "master-rank-5-cards-2026",
+    "reason": "既報",
+    "note": "12/10に記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "millionlive-collection-2026-12",
+    "reason": "既報",
+    "note": "12/9号の記事と12/10の運営情報まとめに掲載済み"
+   },
+   {
+    "dedup_key": "fan-made-million-idol-quiz-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファンメイドのクイズと個人の結果投稿"
+   },
+   {
+    "dedup_key": "million-247-livestream-fan-reactions-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿単体"
+   },
+   {
+    "dedup_key": "million-fan-mu-collab-display-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の飾り付け投稿。ムーコラボは12/10に記事化済み"
+   },
+   {
+    "dedup_key": "million-dance-dance-dance-gacha-2026",
+    "reason": "その他",
+    "note": "12月9日14時59分に終了済み。終了告知も12/6〜7号で済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

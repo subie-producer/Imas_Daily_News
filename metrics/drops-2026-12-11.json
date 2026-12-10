@@ -1,0 +1,59 @@
+{
+ "shiny-283-stage-show-season-1": {
+  "title": "283ステージショー シーズン1が12月31日23:59までの予定で開催中。3人以上のステージアイドルで挑む順位入れ替え型の対戦コンテンツ",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材のページは二次情報で、283ステージショーの開催期間や参加条件を確認できる公式・準公式の出典、または公式発表を報じた報道の出典を確認できませんでした。",
+  "candidate_ids": [
+   "202612100733-explore-0"
+  ]
+ },
+ "shiny-hyakki-yako-goods-2026": {
+  "title": "「百鬼夜行」テーマの描き下ろし・ミニキャラグッズの一般予約がアニストで開始、発売は2027年3月中旬",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材の出典ページは読めましたが、二次情報でした。告知元または販売元の一次情報を確認できなかったため、記事を見送ります。",
+  "candidate_ids": [
+   "202612110225-explore-2"
+  ]
+ },
+ "shiny-twilight-collection-kogane-haruki-2026-12": {
+  "title": "トワイライツコレクションに月岡恋鐘【３秒後は笑顔で】と郁田はるきが登場、12月28日11:59まで",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 公式X投稿で確認できたのは月岡恋鐘の登場時動画の紹介までで、トワイライツコレクションの開催期限と郁田はるきの登場は確認できませんでした。該当事実を載せた二次情報ページは未確認素材のため、記事の軸となる期日を確かめられる公式・準公式または報道",
+  "candidate_ids": [
+   "202612090734-explore-7",
+   "202612100226-grok-47"
+  ]
+ },
+ "gaku-dmm-games-15th-illustration-2026": {
+  "title": "学園アイドルマスター、DMM GAMES15周年ギャラリーに掲載",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE R5を満たす公式・準公式または報道の出典を確認できませんでした。学園アイドルマスター公式サイト（https://gakuen.idolmaster-official.jp/）を fetch_page.py で読みましたが、作品情報と配信プラットフォームの記載にとどまり、DMM GAM",
+  "candidate_ids": [
+   "202612110225-grok-47"
+  ]
+ },
+ "cg-cinderella-orchestra-concert-2027": {
+  "title": "シンデレラガールズ15周年記念オーケストラコンサート先行、当落は13時",
+  "stage": "校閲ブロック",
+  "why": "R17 検品ゲート「何を知っているか」: 申し込みは終了している(受付期間は11/29 23:59で終了)のに、終わった申し込みの手続きを現在形の要件・行動として並べ、いまもできるように読める。読者が06:00以降に行えない「申し込み前の登録情報の",
+  "candidate_ids": [
+   "sched-2026-12-11-cinderella-orchestra-concert-2027-結果",
+   "sched-2026-12-11-cinderella-orchestra-concert-2027-結果-src1",
+   "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果",
+   "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果-src1",
+   "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果",
+   "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果-src1"
+  ]
+ },
+ "dsva-kamizuru-cosmo-pilot-graduation-test-2026": {
+  "title": "ACE COMBAT 8で上水流宇宙と卒業試験",
+  "stage": "校閲ブロック",
+  "why": "R17 ibgs の「どの基準に属するか」（催しは公式の表記で書く）に当たる。見出しの「卒業試験」は、公式の催し名『見習いパイロット卒業試験』（X 公式投稿・YouTube 題名・リードで確認）の略称で、読者が公式の催し名として探せない。",
+  "candidate_ids": [
+   "202612110225-grok-51",
+   "202612110225-grok-82",
+   "202612110225-grok-83",
+   "202612110225-grok-85"
+  ]
+ }
+}

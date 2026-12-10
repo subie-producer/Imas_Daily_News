@@ -583,13 +583,25 @@
   subject: シャニソン Fumageアナザーイベント「十瞬」
   watch: 「近日開催」とされた開催日・期間(判明次第 triggers へ)
   added_on: '2026-12-10'
+  removed_on: '2026-12-11'
 - dedup_key: shiny-return-pickup-tenka-haruki-2026
   brand: shiny
   subject: シャニソン 甜花・はるき限定★3復刻ピックアップガシャ
   watch: 復刻の開催日・開催期間(判明次第 triggers へ)
   added_on: '2026-12-10'
+  removed_on: '2026-12-11'
 - dedup_key: cg-starlight-stage-maintenance-update-2026-12-09
   brand: cg
   subject: デレステ緊急メンテナンスの再開日時
   watch: サービス再開日時・終了時刻、続報(12月10日以降に公式アカウントで案内。判明次第 triggers へ)
   added_on: '2026-12-10'
+- dedup_key: namco-hakata-tours-store-event-2026-12
+  brand: joint
+  subject: namco博多バスターミナル店 ツアマス店舗イベントの詳細
+  watch: 12月26日開催イベントの内容・参加方法(リプライで案内予定。判明次第 triggers へ)
+  added_on: '2026-12-11'
+- dedup_key: million-idol-grand-prix-free-lesson-pause-2026
+  brand: million
+  subject: アイグラ フリーレッスン停止・チケット販売延期
+  watch: フリーレッスンの再開時期とフリーレッスンチケットの新しい販売日(アプリ内お知らせで案内予定)
+  added_on: '2026-12-11'

@@ -1,0 +1,64 @@
+{
+ "decisions": {
+  "chojun-ready-special-ending-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号で同内容(特別ED「READY!!」、作詞・作曲・編曲)を記事化済み。新事実・当日のトリガーなし。"
+  },
+  "xr-live-revival-hangetsu-2026-12": {
+   "action": "article",
+   "angle": "「はんげつであえたら」12月12日3公演の現地チケット一般販売2次(先着)は、本日12月11日23:00が申込の最終締切。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日締切のトリガー。売り切れ分以外は当日券(各公演当日0時〜開演1時間後、WEB、10,300円)に回る点を添える。"
+  },
+  "765-hangetsu-revival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-hangetsu-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演・同じ施策(一般販売2次の締切)。申込ページの受付期間表記は12/12 23:00だが、各公演前日23:00が正(12日3公演は11日23:00)。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-xr-live-revival-hangetsu-2026-12",
+    "brand": "765",
+    "rank": "small",
+    "angle": "「はんげつであえたら」12月12日3公演の現地チケット一般販売2次(先着)は、本日12月11日23:00が申込の最終締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "xr-live-revival-hangetsu-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-11-xr-live-revival-hangetsu-2026-12-締切",
+     "sched-2026-12-11-xr-live-revival-hangetsu-2026-12-締切-src1",
+     "sched-2026-12-11-765-hangetsu-revival-2026-締切",
+     "sched-2026-12-11-765-hangetsu-revival-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "chojun-ready-special-ending-2026",
+    "reason": "既報",
+    "note": "12/10号で同内容(特別ED「READY!!」、作詞・作曲・編曲)を記事化済み。新事実・当日のトリガーなし。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

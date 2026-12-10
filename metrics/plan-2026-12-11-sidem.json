@@ -1,0 +1,350 @@
+{
+ "decisions": {
+  "sidem-connect-with-music-horoni-ga-shiren-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9・12/10号で第3話公開・一部無料閲覧を報じ済み。新事実なし"
+  },
+  "sidem-pylonport-2dmv-frame-hxj-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "変更後はPYLON PORT一覧の他作品記事の表示で、読者に関わる変更なし"
+  },
+  "sidem-monthly-theme-16-high-joker": {
+   "action": "article",
+   "angle": "MONTHLY THEME SONG 16 High×Joker(2027年2月24日発売、2,310円)の店舗別特典が判明した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-monthly-theme-15-aya": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-passion-challenge-monthly-15-aya",
+   "reason": "",
+   "claimed_slug": "",
+   "note": "同じCD。特典は11/11号で既報のため収録曲の更新と統合"
+  },
+  "shiny-kawaii-season-chibiguru-2027": {
+   "action": "article",
+   "angle": "SideM全アイドルのほわぬいが12月12日からクレーンゲームに順次登場し、vol.8 High×Joker、vol.9 彩、Legendersが並ぶ。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-2dmv-goods-4": {
+   "action": "article",
+   "angle": "2DMVグッズ第4弾の受注は12月13日23時59分までで、Café Parade「Chocolate Special」・Legenders「リフレインアトリウム」の制作コメントも公開された。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内"
+  },
+  "sidem-passion-challenge-monthly-15-aya": {
+   "action": "article",
+   "angle": "MONTHLY THEME SONG 15 彩(1月27日発売)のリリース情報が更新され、新曲「感嘆の夢」と猫柳キリオのソロVer.など収録内容が確認できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "theme-15の特典デザイン決定も統合"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトMフェスの対象商品欄に牙崎漣のミニアクリルスタンドと神速一魂のアクリルブロックが載り、ぱしゃこれクリアVer.全24種は外れた。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶、アニメイト札幌・山形・川越・広島の販売期間が12月28日までと表示され、従来の24日から変わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "前回記事は12/24まで。川西は変更後の表示に無く要確認"
+  },
+  "sidem-fanfes-wsi-nagano-stories-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号で連動ストーリー8本の公開・販売を報じ済み"
+  },
+  "sidem-stage-costume-museum-panels-2026": {
+   "action": "article",
+   "angle": "SideM STAGE COSTUME MUSEUMの公式等身大パネル(30,000円)の受注が始まり、全アイドルから選べて2027年7月下旬以降に届く。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-who-goes-first-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "コラボ上映会は12/10に終了。12/10号で応援上映を報じ済み"
+  },
+  "sidem-movinana-screening-fan-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人SNS投稿のみで未確認"
+  },
+  "sidem-producer-meeting-ajewelholic-2027-premium-advance-2": {
+   "action": "article",
+   "angle": "SideMプロミ2次先行の当選者の入金期限は12月14日23時59分で、あと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "article",
+   "angle": "長野公演12月26日朝枠(10:00)の物販整理券の申込が本日13時に始まり、12月16日23時59分まで受け付ける。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "申込期間は11/28号の既報"
+  },
+  "sidem-mfes-nakamura-menbei-restock-2026": {
+   "action": "article",
+   "angle": "Mフェス×中村麺兵衛のコラボ販売が特典入荷に合わせて本日から再開する。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "遠方店舗は開始が遅れる場合あり"
+  },
+  "sidem-pm2027-premium-member-second-advance": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-producer-meeting-ajewelholic-2027-premium-advance-2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行入金締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-monthly-theme-16-high-joker",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "MONTHLY THEME SONG 16 High×Joker(2027年2月24日発売、2,310円)の店舗別特典が判明した。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-monthly-theme-16-high-joker",
+    "candidate_ids": [
+     "202612101239-watch-1"
+    ]
+   },
+   {
+    "slug": "sidem-shiny-kawaii-season-chibiguru-2027",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM全アイドルのほわぬいが12月12日からクレーンゲームに順次登場し、vol.8 High×Joker、vol.9 彩、Legendersが並ぶ。",
+    "purpose": "新情報",
+    "lead_score": 55,
+    "dedup_key": "shiny-kawaii-season-chibiguru-2027",
+    "candidate_ids": [
+     "202612101833-watch-0",
+     "202612110225-grok-94"
+    ]
+   },
+   {
+    "slug": "sidem-2dmv-goods-4",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "2DMVグッズ第4弾の受注は12月13日23時59分までで、Café Parade「Chocolate Special」・Legenders「リフレインアトリウム」の制作コメントも公開された。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-2dmv-goods-4",
+    "candidate_ids": [
+     "202612101833-explore-6"
+    ]
+   },
+   {
+    "slug": "sidem-passion-challenge-monthly-15-aya",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "MONTHLY THEME SONG 15 彩(1月27日発売)のリリース情報が更新され、新曲「感嘆の夢」と猫柳キリオのソロVer.など収録内容が確認できる。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-passion-challenge-monthly-15-aya",
+    "candidate_ids": [
+     "update-95253d9c1a2d",
+     "202612101239-watch-2"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトMフェスの対象商品欄に牙崎漣のミニアクリルスタンドと神速一魂のアクリルブロックが載り、ぱしゃこれクリアVer.全24種は外れた。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-b51c6c3eb857"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶、アニメイト札幌・山形・川越・広島の販売期間が12月28日までと表示され、従来の24日から変わった。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "update-0b30a2414734",
+     "update-875d814ea7a0"
+    ]
+   },
+   {
+    "slug": "sidem-stage-costume-museum-panels-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM STAGE COSTUME MUSEUMの公式等身大パネル(30,000円)の受注が始まり、全アイドルから選べて2027年7月下旬以降に届く。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-stage-costume-museum-panels-2026",
+    "candidate_ids": [
+     "202612110225-grok-40",
+     "202612110225-grok-79"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-2027-premium-advance-2",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMプロミ2次先行の当選者の入金期限は12月14日23時59分で、あと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-2027-premium-advance-2",
+    "candidate_ids": [
+     "sched-2026-12-11-sidem-producer-meeting-ajewelholic-2027-premium-advance-2-締切前",
+     "sched-2026-12-11-sidem-producer-meeting-ajewelholic-2027-premium-advance-2-締切前-src1",
+     "sched-2026-12-11-sidem-pm2027-premium-member-second-advance-締切前",
+     "sched-2026-12-11-sidem-pm2027-premium-member-second-advance-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演12月26日朝枠(10:00)の物販整理券の申込が本日13時に始まり、12月16日23時59分まで受け付ける。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "candidate_ids": [
+     "sched-2026-12-11-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-開始"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-nakamura-menbei-restock-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス×中村麺兵衛のコラボ販売が特典入荷に合わせて本日から再開する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-nakamura-menbei-restock-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-sidem-mfes-nakamura-menbei-restock-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-connect-with-music-horoni-ga-shiren-2026",
+    "reason": "既報",
+    "note": "12/9・12/10号で第3話公開・一部無料閲覧を報じ済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-pylonport-2dmv-frame-hxj-2026",
+    "reason": "出典不足",
+    "note": "変更後はPYLON PORT一覧の他作品記事の表示で、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-fanfes-wsi-nagano-stories-2026",
+    "reason": "既報",
+    "note": "12/10号で連動ストーリー8本の公開・販売を報じ済み"
+   },
+   {
+    "dedup_key": "sidem-who-goes-first-setlist-2026",
+    "reason": "既報",
+    "note": "コラボ上映会は12/10に終了。12/10号で応援上映を報じ済み"
+   },
+   {
+    "dedup_key": "sidem-movinana-screening-fan-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人SNS投稿のみで未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

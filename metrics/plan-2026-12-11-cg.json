@@ -1,0 +1,372 @@
+{
+ "decisions": {
+  "cg-anime-free-streaming-15th": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09記事と同内容(期間・英語字幕)。新事実なし"
+  },
+  "cg-asuka-heritage-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10記事に期間・参加施設・休業日・販売開始日すべて既出。開始は12/17で当日トリガー無し"
+  },
+  "deresute-emergency-maintenance-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "starlight-stage-aws-migration-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ緊急メンテの経過。再開方針の記事に統合"
+  },
+  "apple-of-my-ai-radio-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」開催記念ラジオのおたより募集は、12月13日23時59分の締切まであと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内"
+  },
+  "cinderella-girls-anime-free-release-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09記事と同内容"
+  },
+  "cinderella-15th-anniversary-hourglass-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更はお知らせの追記(アニメ配信情報)で、配信は既報。読者に関わる変更なし"
+  },
+  "starlight-stage-aws-migration-2026": {
+   "action": "article",
+   "angle": "デレステなど5タイトルがAWSへ移行して再開を目指す方針を公式が案内。一部データの漏えい確認、個人情報は影響なし、再開日は未定で、12月23日のLIVE Carnivalは再開後に延期、補填を検討している。",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開方針⑥・AWS移行・LIVE Carnival延期・補填検討を1記事に統合"
+  },
+  "cinderella-anime-free-streaming-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-09記事と同内容"
+  },
+  "cg-anime-free-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10記事に条件・締切(12/18)すべて既出。締切は3日超先で新事実なし"
+  },
+  "cinderella-marine-symphony-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更はステージ終了時刻の注記の言い回しのみ"
+  },
+  "deresute-aws-migration-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "starlight-stage-aws-migration-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じAWS移行の発表"
+  },
+  "deresute-live-carnival-2026-winter-delay": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "starlight-stage-aws-migration-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ復旧対応の一部(延期・補填検討)"
+  },
+  "deresute-maintenance-resumption-plan-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "starlight-stage-aws-migration-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開方針の案内(お知らせ⑥)"
+  },
+  "cg-starlight-stage-maintenance-update-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10記事で報じ済み(進展なしの謝罪)"
+  },
+  "cg-starlight-stage-aws-migration-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "starlight-stage-aws-migration-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じAWS移行の報道"
+  },
+  "cg-asuka-fujiwara-fan-map-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン作成の地図"
+  },
+  "cinderella-orchestra-concert-2027": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートのアソビストア一般会員先行の当落が13時から確認でき、当選者は12月15日23時59分まで入金できる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同公演の先行3主題を1記事に統合"
+  },
+  "cg-parfait-coquette-celebration-animo-2026": {
+   "action": "article",
+   "angle": "POPUP「Parfait Coquette Celebration」のAnimo事後通販は、今日17時が受付最終日(特典なし)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日締切"
+  },
+  "cinderella-15th-orchestra-general-member-lottery-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-concert-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の当落発表"
+  },
+  "cg-15th-orchestra-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-concert-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の当落発表"
+  },
+  "cg-pure-botanical-goods-2026": {
+   "action": "article",
+   "angle": "「ピュア・ボタニカル ver.」グッズが今日からオフィシャルショップ5店舗で発売。税込1,000円ごとのランダムステッカー配布が始まり、1会計ごとの購入制限もある。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売当日。購入特典・購入制限の主題を統合"
+  },
+  "cg-pure-botanical-shop-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-pure-botanical-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発売の購入特典・購入制限"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-apple-of-my-ai-radio-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」開催記念ラジオのおたより募集は、12月13日23時59分の締切まであと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "apple-of-my-ai-radio-2026",
+    "candidate_ids": [
+     "202612101239-explore-15",
+     "202612110225-grok-75"
+    ]
+   },
+   {
+    "slug": "cg-starlight-stage-aws-migration-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "デレステなど5タイトルがAWSへ移行して再開を目指す方針を公式が案内。一部データの漏えい確認、個人情報は影響なし、再開日は未定で、12月23日のLIVE Carnivalは再開後に延期、補填を検討している。",
+    "purpose": "新情報",
+    "lead_score": 80,
+    "dedup_key": "starlight-stage-aws-migration-2026",
+    "candidate_ids": [
+     "202612101833-watch-1",
+     "202612101239-explore-3",
+     "202612102333-explore-0",
+     "202612110225-explore-0",
+     "202612110225-explore-7",
+     "202612110225-grok-76",
+     "202612110225-grok-68"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-orchestra-concert-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年オーケストラコンサートのアソビストア一般会員先行の当落が13時から確認でき、当選者は12月15日23時59分まで入金できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-orchestra-concert-2027",
+    "candidate_ids": [
+     "sched-2026-12-11-cinderella-orchestra-concert-2027-結果",
+     "sched-2026-12-11-cinderella-orchestra-concert-2027-結果-src1",
+     "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果",
+     "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果-src1",
+     "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果",
+     "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果-src1"
+    ]
+   },
+   {
+    "slug": "cg-parfait-coquette-celebration-animo-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "POPUP「Parfait Coquette Celebration」のAnimo事後通販は、今日17時が受付最終日(特典なし)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-parfait-coquette-celebration-animo-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-cg-parfait-coquette-celebration-animo-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-pure-botanical-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「ピュア・ボタニカル ver.」グッズが今日からオフィシャルショップ5店舗で発売。税込1,000円ごとのランダムステッカー配布が始まり、1会計ごとの購入制限もある。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-pure-botanical-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-cg-pure-botanical-goods-2026-発売",
+     "sched-2026-12-11-cg-pure-botanical-goods-2026-発売-src1",
+     "sched-2026-12-11-cg-pure-botanical-shop-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-anime-free-streaming-15th",
+    "reason": "既報",
+    "note": "12-09記事と同内容(期間・英語字幕)。新事実なし"
+   },
+   {
+    "dedup_key": "cg-asuka-heritage-collab-2026",
+    "reason": "既報",
+    "note": "12-10記事に期間・参加施設・休業日・販売開始日すべて既出。開始は12/17で当日トリガー無し"
+   },
+   {
+    "dedup_key": "cinderella-girls-anime-free-release-2026",
+    "reason": "既報",
+    "note": "12-09記事と同内容"
+   },
+   {
+    "dedup_key": "cinderella-15th-anniversary-hourglass-cd-2026",
+    "reason": "既報",
+    "note": "出典の変更はお知らせの追記(アニメ配信情報)で、配信は既報。読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "cinderella-anime-free-streaming-2026",
+    "reason": "既報",
+    "note": "12-09記事と同内容"
+   },
+   {
+    "dedup_key": "cg-anime-free-stream-2026",
+    "reason": "既報",
+    "note": "12-10記事に条件・締切(12/18)すべて既出。締切は3日超先で新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-marine-symphony-2027",
+    "reason": "その他",
+    "note": "出典の変更はステージ終了時刻の注記の言い回しのみ"
+   },
+   {
+    "dedup_key": "cg-starlight-stage-maintenance-update-2026-12-09",
+    "reason": "既報",
+    "note": "12-10記事で報じ済み(進展なしの謝罪)"
+   },
+   {
+    "dedup_key": "cg-asuka-fujiwara-fan-map-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン作成の地図"
+   }
+  ],
+  "cross_brand": []
+ }
+}

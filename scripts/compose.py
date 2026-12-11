@@ -3039,10 +3039,23 @@ def revise_check(ans: dict, issues: list[dict], old_fm: dict | None, old_body: s
                 cursor = j + 1
             n_allowed = sum(hit)
             n_new = sum(1 for c in consumed if not c)
-            # R18(前提の飛ばし)は、主題の説明・経緯を足すのが直し方。足す段落の数は縛らない(指摘の外の段落の字面・根拠・順序は
-            # 上の照合のとおり変えさせない)。縛ると、説明を別の段落で足した正しい稿を戻し、記事が落ちる(Sol 監査 2026-12-11)
-            premise = any(re.match(r"\s*R18(?!\d)", str(b.get("rule_id") or "")) for b in issues)
-            if n_new > n_allowed and not premise:
+            # R18(前提の飛ばし)は、主題の説明・経緯を段落で足すのが直し方。足してよい段落は R18 の指摘1件につき2つ(説明・経緯)まで、
+            # どれもこの稿で読んで確かめた事実(new_facts のうち現在の稿の verified_facts に無いもの)を根拠に指すこと(依頼文 revise-article)。
+            # 縛らないと説明を別の段落で足した正しい稿を戻して記事が落ち、縛り方が数だけだと他の指摘と一緒に無関係な段落を足した稿を通す
+            n_premise = sum(1 for b in issues if re.match(r"\s*R18(?!\d)", str(b.get("rule_id") or "")))
+            old_nf = {(str(f.get("text")), str(f.get("url"))) for f in (old_fm.get("verified_facts") or []) if isinstance(f, dict)}
+            fresh = {str(f.get("id")) for f in (ans.get("new_facts") or [])
+                     if isinstance(f, dict) and (str(f.get("text")), str(f.get("url"))) not in old_nf}
+            new_ids = [[str(i) for i in (b.get("fact_ids") or [])] for b in blocks
+                       for _ in units(b.get("markdown"), b.get("fact_ids") or [])]
+            extra = [k for k, c in enumerate(consumed) if not c]
+            n_extra = n_new - n_allowed
+            if n_extra > 0 and n_premise:
+                backed = [k for k in extra if fresh & set(new_ids[k])]
+                if n_extra > 2 * n_premise or len(backed) < n_extra:
+                    problems.append(f"前提(R18)の補足の外で段落を足した(足した段落 {n_extra} / R18 で足せるのは {2 * n_premise} まで、"
+                                    f"この稿で確かめた事実を根拠に指す段落 {len(backed)})")
+            elif n_extra > 0:
                 problems.append(f"指摘に無い段落を足した(新しい段落 {n_new} / 指摘の段落 {n_allowed})")
         old_urls = {s.get("url") for s in (old_fm.get("sources") or []) if isinstance(s, dict)}
         new_urls = {s.get("url") for s in (ans.get("sources") or [])}

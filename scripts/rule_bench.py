@@ -445,10 +445,10 @@ def run_review(name: str, case: dict, label: str, work: Path) -> dict:
     (work / "metrics").mkdir()
     (work / "metrics" / f"stories-before-{date}.yml").write_text(
         yaml.safe_dump(case.get("stories_before") or [], allow_unicode=True, sort_keys=False), encoding="utf-8")
-    # 校閲が使う道具(fetch_page.py)・出典の判定表・名鑑は、コードと同じ版を指す(作業フォルダからは書き換えない)
+    # 校閲が使う道具(fetch_page.py)・出典の判定表・名鑑は、コードと同じ版の写し(リンクにすると本体の Git や後の記事に届く)
     # 校閲の claude は作業フォルダの .claude/skills からスキル(ibgs)を読む。本番の ops と同じものを見せる
-    for rel in ("scripts", "source_types.yml", "docs/_data", ".agents", ".claude"):
-        (work / rel).symlink_to(CODE / rel)
+    for rel in ("scripts", "source_types.yml", "docs/_data", ".agents", ".claude/skills"):
+        copy_in(CODE / rel, work / rel)
     saved = (compose.ROOT, pipelib.ROOT)
     compose.ROOT = pipelib.ROOT = work
     try:
@@ -474,28 +474,33 @@ def isolated_work(label: str, name: str, base: Path | None = None) -> Path:
     return d
 
 
-VIEW_SKIP = {".git", ".env", ".venv", ".jekyll-cache", ".claude", "metrics", "docs", "ibgs.zip"}
-VIEW_COPY = {".agents"}     # codex の sandbox はこのフォルダがリンクだと起動できない(読めずに見送る)ので、中身を写す
+# 執筆の作業フォルダに置かないもの: Git・秘密・手元の環境、記録(metrics)、事例と答え(bench)、事例の日付の後の素材を含む
+# 候補・在庫(candidates・stock)。docs は下で選んで置く
+VIEW_SKIP = {".git", ".env", ".venv", ".jekyll-cache", ".claude", "metrics", "docs", "bench", "candidates", "stock", "ibgs.zip"}
+
+
+def copy_in(src: Path, dst: Path) -> None:
+    """作業フォルダへ写す(リンクにしない: セッションがリンクを辿ると本体の Git・後の日付の記事・.env に届く。Sol 監査 2026-12-11)。"""
+    if src.is_dir():
+        shutil.copytree(src, dst, symlinks=False, ignore=shutil.ignore_patterns("__pycache__"))
+    else:
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dst)
 
 
 def writer_view(label: str, name: str, date: str, base: Path | None = None) -> Path:
-    """執筆・書き直しの作業フォルダ: リポジトリの外に、コードと同じ版へのリンクを並べ、本紙の記事(docs/_posts)は事例の日付より前の
-    ものだけを見せる(本番の組版は 03:00 に走るので、その号と後の号の記事はまだ無い)。秘密(.env)と Git は置かない。
+    """執筆・書き直しの作業フォルダ: リポジトリの外に、コードと同じ版の写しを置き、本紙の記事(docs/_posts)は事例の日付より前の
+    ものだけを写す(本番の組版は 03:00 に走るので、その号と後の号の記事はまだ無い)。秘密(.env)と Git は置かない。
     2026-12-11: 書き手が過去の記事を新しい順に読み、本番にはまだ無い同じ日の記事に当たって、前日の経緯の記事を読まなかった"""
     v = isolated_work(label, name, base)
     for p in CODE.iterdir():
-        if p.name in VIEW_COPY:
-            shutil.copytree(p, v / p.name)
-        elif p.name not in VIEW_SKIP:
-            (v / p.name).symlink_to(p)
-    (v / "docs").mkdir()
-    for p in (CODE / "docs").iterdir():
-        if p.name != "_posts":
-            (v / "docs" / p.name).symlink_to(p)
+        if p.name not in VIEW_SKIP:
+            copy_in(p, v / p.name)
+    copy_in(CODE / "docs" / "_data", v / "docs" / "_data")
     (v / "docs" / "_posts").mkdir()
     for p in (CODE / "docs" / "_posts").glob("*.md"):
         if p.name[:10] < date:
-            (v / "docs" / "_posts" / p.name).symlink_to(p)
+            shutil.copy2(p, v / "docs" / "_posts" / p.name)
     (v / "metrics" / "work").mkdir(parents=True)
     return v
 

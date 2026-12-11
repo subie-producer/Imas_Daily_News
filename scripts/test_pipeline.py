@@ -47,6 +47,8 @@ WRITE_PASSTHROUGH = {
     ("rewrite_past.py", "replace_and_review"): "校閲を通らなかった差し替えを、元の文面に戻す",
     ("pipelib.py", "_restore"): "失敗した取引(出典の判定・付け直し・lint)のファイルを、開始時の中身へバイト単位で戻す",
     ("compose.py", "restore_files"): "記事を落としたあとの組み直しが失敗したとき、記事・号・台帳・予約を組み直しの前の中身へバイト単位で戻す",
+    ("rule_bench.py", "writer_view"): "bench の作業フォルダへ、発行済みの記事を事例の日付で選んでバイト単位で写す(リポジトリの外。本紙は書かない)",
+    ("rule_bench.py", "copy_in"): "bench の作業フォルダへ、コード・名鑑をバイト単位で写す(リポジトリの外。本紙は書かない)",
 }
 
 
@@ -646,6 +648,19 @@ def test_revise_check():
     check(any("足した" in p for p in R(dict(a18, addressed_issue_ids=["I1"]), iss)), "R18 でない指摘で段落を足した稿が通った")
     a18x = dict(a18, blocks=a18["blocks"][:3] + [{"markdown": "別の段落を書き換えた。", "fact_ids": ["F3"]}])
     check(any("段落" in p for p in R(a18x, iss18)), "R18 の書き直しで指摘に無い段落の改変が通った")
+    # R18 で足せるのは、この稿で確かめた事実(new_facts)を指す段落を R18 の指摘1件につき2つまで。他の指摘と一緒に付いた R18 を
+    # 口実に、素材の事実だけで書いた無関係な段落を足した稿は通さない(Sol 監査 r2 2026-12-11)
+    iss_mix = [dict(iss[0], issue_id="I2"), iss18[0]]
+    a18m = dict(a18, addressed_issue_ids=["I1", "I2"], blocks=[a18["blocks"][0], *a18["blocks"][2:], {"markdown": "別の商品は1月に発売。", "fact_ids": ["F4"]}])
+    check(any("R18" in p for p in R(a18m, iss_mix)), "R1 と R18 の書き直しで、素材の事実だけの無関係な段落の追加が通った")
+    check(R(dict(a18, addressed_issue_ids=["I1", "I2"]), iss_mix) == [], f"R1 と R18 の書き直しで説明の段落を足した稿が落ちた: {R(dict(a18, addressed_issue_ids=['I1', 'I2']), iss_mix)}")
+    a18n = dict(a18, new_facts=a18["new_facts"] + [{"id": "N3", "text": "別の話", "url": "https://a.example/3"}],
+                blocks=a18["blocks"][:2] + [{"markdown": "別の話。", "fact_ids": ["N3"]}] + a18["blocks"][2:])
+    check(any("R18" in p for p in R(a18n, iss18)), "R18 の指摘1件で3つの段落を足した稿が通った")
+    old18 = dict(old_fm, verified_facts=[{"id": "N1", "text": "甲は練習の機能", "url": "https://a.example/1"}])
+    a18o = dict(a18, blocks=[a18["blocks"][0], *a18["blocks"][2:]])
+    check(any("R18" in p for p in compose.revise_check(a18o, iss18, old18, old_body)),
+          "現在の稿に既にある事実(N1)だけを指す段落を R18 の補足として通した")
     # 中見出し(根拠の控えが無い)と本文を1 block に束ねて返した稿も、検算が分けたあとは未指摘段落が同じと見なされる
     # (2026-10-08 のくじ在庫記事: 書き直し2巡目が「1 block に複数段落」で戻され、校閲ブロックで落ちた)
     hb_body = "## 店A\n\n- 在庫あり <!-- F3 -->\n\n価格は三千円である。 <!-- F1 -->"
@@ -1876,6 +1891,10 @@ def test_rule_bench_cases():
         check(shown and all(n[:10] < cut for n in shown) and len(shown) == sum(1 for p in real if p.name[:10] < cut),
               f"執筆の作業フォルダの記事が事例の日付より前のものだけでない: {len(shown)}")
         check(not (v / ".env").exists() and not (v / ".git").exists(), "執筆の作業フォルダに .env か .git がある")
+        # リンクを辿ると本体の Git・後の日付の記事・.env に届くので、リンクは1つも置かない。事例と答え(bench)も置かない(Sol 監査 r2)
+        links = [p for p in v.rglob("*") if p.is_symlink()]
+        check(not links and not (v / "bench").exists() and not (v / "candidates").exists(),
+              f"執筆の作業フォルダにリンクか事例・候補がある: {links[:3]}")
         check((v / "scripts" / "fetch_page.py").exists() and (v / "schema").exists() and (v / "metrics" / "work").is_dir(),
               "執筆の作業フォルダに道具・schema・作業の置き場が無い")
     shutil.rmtree(rule_bench.CODE / "metrics" / "work" / "iso-test", ignore_errors=True)

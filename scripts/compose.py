@@ -3039,23 +3039,18 @@ def revise_check(ans: dict, issues: list[dict], old_fm: dict | None, old_body: s
                 cursor = j + 1
             n_allowed = sum(hit)
             n_new = sum(1 for c in consumed if not c)
-            # R18(前提の飛ばし)は、主題の説明・経緯を段落で足すのが直し方。足してよい段落は R18 の指摘1件につき2つ(説明・経緯)まで、
-            # どれもこの稿で読んで確かめた事実(new_facts のうち現在の稿の verified_facts に無いもの)を根拠に指すこと(依頼文 revise-article)。
-            # 縛らないと説明を別の段落で足した正しい稿を戻して記事が落ち、縛り方が数だけだと他の指摘と一緒に無関係な段落を足した稿を通す
+            # R18(前提の飛ばし)は、主題の説明・経緯を段落で足すのが直し方。足してよいのは R18 の指摘1件につき2段落(説明・経緯)まで。
+            # 数えるのは書き手の段落(block。箇条書きは1つ)で、照合の単位(箇条書きの項目)ではない。縛るのは数(形)だけで、
+            # 足した段落が前提の説明か・記事に要るかは内容の判断なので、次の巡の校閲(モデル)が記事全体を読んで決める(編集長の方針:
+            # 校閲の判断はモデル、コードは形だけ)。縛らないと説明を別の段落で足した正しい稿を戻して記事が落ちる(Sol 監査 2026-12-11)
             n_premise = sum(1 for b in issues if re.match(r"\s*R18(?!\d)", str(b.get("rule_id") or "")))
-            old_nf = {(str(f.get("text")), str(f.get("url"))) for f in (old_fm.get("verified_facts") or []) if isinstance(f, dict)}
-            fresh = {str(f.get("id")) for f in (ans.get("new_facts") or [])
-                     if isinstance(f, dict) and (str(f.get("text")), str(f.get("url"))) not in old_nf}
-            new_ids = [[str(i) for i in (b.get("fact_ids") or [])] for b in blocks
-                       for _ in units(b.get("markdown"), b.get("fact_ids") or [])]
-            extra = [k for k, c in enumerate(consumed) if not c]
-            n_extra = n_new - n_allowed
-            if n_extra > 0 and n_premise:
-                backed = [k for k in extra if fresh & set(new_ids[k])]
-                if n_extra > 2 * n_premise or len(backed) < n_extra:
-                    problems.append(f"前提(R18)の補足の外で段落を足した(足した段落 {n_extra} / R18 で足せるのは {2 * n_premise} まで、"
-                                    f"この稿で確かめた事実を根拠に指す段落 {len(backed)})")
-            elif n_extra > 0:
+            if n_new > n_allowed and n_premise:
+                block_of = [bi for bi, b in enumerate(blocks) for _ in units(b.get("markdown"), b.get("fact_ids") or [])]
+                changed = {block_of[k] for k, c in enumerate(consumed) if not c}
+                if len(changed) > n_allowed + 2 * n_premise:
+                    problems.append(f"前提(R18)の補足より多く段落を足した(変えた・足した段落 {len(changed)} / "
+                                    f"指摘の段落 {n_allowed} + R18 で足せる {2 * n_premise})")
+            elif n_new > n_allowed:
                 problems.append(f"指摘に無い段落を足した(新しい段落 {n_new} / 指摘の段落 {n_allowed})")
         old_urls = {s.get("url") for s in (old_fm.get("sources") or []) if isinstance(s, dict)}
         new_urls = {s.get("url") for s in (ans.get("sources") or [])}

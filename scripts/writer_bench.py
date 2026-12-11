@@ -90,9 +90,11 @@ def write_one(name: str, short: str, label: str, model: str, cwd: Path | None = 
     rec_dir.mkdir(parents=True, exist_ok=True)
     rfd, rec = tempfile.mkstemp(prefix=f"{label}-{name}-", suffix=".jsonl", dir=rec_dir)
     os.close(rfd)
+    # 作業フォルダで書かせるときは、そのフォルダの schema の写しを渡す(本体の絶対パスを子に見せない)
+    schema = cwd / "schema" / SCHEMA_OUT.name if cwd and (cwd / "schema" / SCHEMA_OUT.name).exists() else SCHEMA_OUT
     cmd = ["codex", "exec", "-m", model, "-s", "workspace-write", "-c", "sandbox_workspace_write.network_access=true",
            *(["--skip-git-repo-check"] if cwd else []),
-           "--output-last-message", out_name, "--output-schema", str(SCHEMA_OUT), short]
+           "--output-last-message", out_name, "--output-schema", str(schema), short]
     try:
         # 自前のグループで起動し、時間切れ・中断では道具ごと止める(手で回して時間切れになった後も子孫が書き続けた。監査指摘 2026-10-14)。
         # fetch_page.py の記録の置き場は環境で渡す

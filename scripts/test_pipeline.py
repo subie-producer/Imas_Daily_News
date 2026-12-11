@@ -648,19 +648,18 @@ def test_revise_check():
     check(any("足した" in p for p in R(dict(a18, addressed_issue_ids=["I1"]), iss)), "R18 でない指摘で段落を足した稿が通った")
     a18x = dict(a18, blocks=a18["blocks"][:3] + [{"markdown": "別の段落を書き換えた。", "fact_ids": ["F3"]}])
     check(any("段落" in p for p in R(a18x, iss18)), "R18 の書き直しで指摘に無い段落の改変が通った")
-    # R18 で足せるのは、この稿で確かめた事実(new_facts)を指す段落を R18 の指摘1件につき2つまで。他の指摘と一緒に付いた R18 を
-    # 口実に、素材の事実だけで書いた無関係な段落を足した稿は通さない(Sol 監査 r2 2026-12-11)
+    # R18 で足せるのは指摘1件につき2段落まで(形)。数えるのは書き手の段落(block)で、箇条書きの項目ではない。足した段落が前提の説明か
+    # どうか・根拠が素材か現在の稿の事実か新しく確かめた事実かは見ない(内容は次の巡の校閲。Sol 監査 r3 2026-12-11)
     iss_mix = [dict(iss[0], issue_id="I2"), iss18[0]]
-    a18m = dict(a18, addressed_issue_ids=["I1", "I2"], blocks=[a18["blocks"][0], *a18["blocks"][2:], {"markdown": "別の商品は1月に発売。", "fact_ids": ["F4"]}])
-    check(any("R18" in p for p in R(a18m, iss_mix)), "R1 と R18 の書き直しで、素材の事実だけの無関係な段落の追加が通った")
     check(R(dict(a18, addressed_issue_ids=["I1", "I2"]), iss_mix) == [], f"R1 と R18 の書き直しで説明の段落を足した稿が落ちた: {R(dict(a18, addressed_issue_ids=['I1', 'I2']), iss_mix)}")
     a18n = dict(a18, new_facts=a18["new_facts"] + [{"id": "N3", "text": "別の話", "url": "https://a.example/3"}],
                 blocks=a18["blocks"][:2] + [{"markdown": "別の話。", "fact_ids": ["N3"]}] + a18["blocks"][2:])
     check(any("R18" in p for p in R(a18n, iss18)), "R18 の指摘1件で3つの段落を足した稿が通った")
+    check(any("R18" in p for p in R(dict(a18n, addressed_issue_ids=["I1", "I2"]), iss_mix)), "R1 と R18 の書き直しで、R18 の枠を超えて段落を足した稿が通った")
     old18 = dict(old_fm, verified_facts=[{"id": "N1", "text": "甲は練習の機能", "url": "https://a.example/1"}])
-    a18o = dict(a18, blocks=[a18["blocks"][0], *a18["blocks"][2:]])
-    check(any("R18" in p for p in compose.revise_check(a18o, iss18, old18, old_body)),
-          "現在の稿に既にある事実(N1)だけを指す段落を R18 の補足として通した")
+    check(compose.revise_check(a18, iss18, old18, old_body) == [], "現在の稿に既にある事実(N1)で説明を足した稿が落ちた")
+    a18l = dict(a18, blocks=[{"markdown": "甲の機能:\n\n- 練習ができる\n- 消費しない\n- 何度でも", "fact_ids": ["N1"]}, *a18["blocks"][1:]])
+    check(R(a18l, iss18) == [], f"R18 で説明を3項目の箇条書き1段落で足した稿が落ちた: {R(a18l, iss18)}")
     # 中見出し(根拠の控えが無い)と本文を1 block に束ねて返した稿も、検算が分けたあとは未指摘段落が同じと見なされる
     # (2026-10-08 のくじ在庫記事: 書き直し2巡目が「1 block に複数段落」で戻され、校閲ブロックで落ちた)
     hb_body = "## 店A\n\n- 在庫あり <!-- F3 -->\n\n価格は三千円である。 <!-- F1 -->"
@@ -2058,6 +2057,8 @@ def test_rule_bench_judges_shape(tmp: Path):
         check(wc is not None and rule_bench.ISOLATED in Path(wc).parents and str(Path(wc)) in short,
               f"執筆がリポジトリの外の作業フォルダで動かない・依頼文がそこに無い: {wc}")
         check(pages and json.loads(Path(pages).read_text(encoding="utf-8")) == w["pages"], "執筆に事例の出典の本文が渡らない")
+        # 固定ページの置き場は作業フォルダの中(記録の置き場=リポジトリの中の絶対パスを子に渡すと、本体に届く。Sol 監査 r3)
+        check(wc is not None and Path(pages).parent == Path(wc), f"執筆に渡した固定ページの置き場が作業フォルダの外: {pages}")
         writer_bench.write_one = lambda name, short, label, model, **k: {"case": name, "answer": dict(decl), "exit": 0}
         r = rule_bench.run_one("write-partial-mismatch-drops-one", "t2")
         check(not r["pass"] and (rule_bench.OUT / "t2" / "write-partial-mismatch-drops-one.json").exists(), "見送った偽の答えを合格にした・結果が残らない")
@@ -2130,6 +2131,7 @@ def test_rule_bench_judges_shape(tmp: Path):
               f"校閲が事例の記事だけを置いた作業フォルダで動かない: {c0.get('cwd')} {c0.get('posts')}")
         check("--json-schema" in c0.get("argv", []) and pipelib.REVIEW_MODEL in c0.get("argv", []) and c0.get("pages"),
               "校閲の呼び出しが本番と違う(判定 schema・モデル)か、出典の本文が渡らない")
+        check(c0.get("pages") and Path(c0["pages"]).parent == c0.get("cwd"), f"校閲に渡した固定ページの置き場が作業フォルダの外: {c0.get('pages')}")
         check(pipelib.ROOT == compose.ROOT == tmp / "root", "校閲のあとに ROOT が戻らない")
         calls.clear()
         said[:] = [blk("P1", k1)]

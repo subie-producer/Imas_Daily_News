@@ -422,6 +422,8 @@ def run_revise(name: str, case: dict, label: str, work: Path) -> dict:
             if a.get("status") != "decline" and old_fm and not compose.event_date_targeted(issues, old_fm):
                 ev = old_fm.get("event_date")
                 a["event_date"] = ev.isoformat() if hasattr(ev, "isoformat") else (str(ev) if ev else None)
+            if a.get("status") != "decline" and old_fm:
+                a = compose.carry_verified_facts(a, old_fm)     # 本番の revise_apply と同じ(現在の稿の N の引き継ぎ)
             # 根拠にできるページは本番の revise_apply と同じ(素材・このセッションで読めたページ・現在の稿の根拠のページ)
             check = renderlib.check_output(a, fact_by_id, case["materials"], rank=case["rank"], edition=date,
                                            fetched=set(fetched) | compose.draft_urls(old_fm))
@@ -514,9 +516,8 @@ def run_one(name: str, label: str) -> dict:
     work = OUT / label / name
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
-    pages = work / "pages.json"
-    pages.write_text(json.dumps(case["pages"], ensure_ascii=False), encoding="utf-8")
-    os.environ[FIXED_PAGES_ENV] = str(pages)      # 子(codex・claude とその道具)が引き継ぐ
+    pages_json = json.dumps(case["pages"], ensure_ascii=False)
+    (work / "pages.json").write_text(pages_json, encoding="utf-8")      # 記録
     writes = case["kind"] in ("write", "revise")
     su = case["kind"] in ("source_update", "source_update_review")
     # 作業フォルダを ROOT にするセッション(校閲・出典の変化)は、リポジトリの外のフォルダで走らせる。リポジトリの中に置くと、
@@ -527,6 +528,11 @@ def run_one(name: str, label: str) -> dict:
     sess = writer_view(label, name, case["date"]) if writes else work if su else isolated_work(label, name)
     if sess != work:
         (work / "session").symlink_to(sess)
+    # 固定ページは作業フォルダの中に置いて、その場所を子(codex・claude とその道具)へ渡す。記録の置き場(リポジトリの中)を渡すと、
+    # セッションがその絶対パスから本体の Git・後の日付の記事・.env に届く(Sol 監査 r3 2026-12-11)
+    pages = sess / "bench-pages.json"
+    pages.write_text(pages_json, encoding="utf-8")
+    os.environ[FIXED_PAGES_ENV] = str(pages)
     res = {"write": run_write, "revise": run_revise, "source_update": run_source_update,
            "source_update_review": run_source_update}.get(case["kind"], run_review)(name, case, label, sess)
     res.update({"case": name, "kind": case["kind"], "rule": case["rule"],

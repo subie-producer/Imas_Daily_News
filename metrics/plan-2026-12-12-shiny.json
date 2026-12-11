@@ -1,0 +1,429 @@
+{
+ "decisions": {
+  "shiny-hyakki-yako-goods-2026": {
+   "action": "article",
+   "angle": "百鬼夜行POP UP SHOP先行グッズの一般販売予約が始まり、2027年3月中旬発売のタペストリー・アクリル各種の価格が判明した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tsutaya-yuujou-fumetsu-popup-kyoto-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-11号「友情不滅宣言」京都会場開幕と同じ施策で、新しい事実なし"
+  },
+  "shiny-new-single-2027-store-benefits": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-11号の店舗特典5種と同内容"
+  },
+  "shiny-another-event-jisshun-2026": {
+   "action": "roundup",
+   "angle": "シャニソン・シャニマスで開催中のイベント・ガシャ・ラジオ切り抜き(十瞬、SNOW FLAKES MEMORIES、キャスコレ、テクニカルチャレンジ杯など)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-kaerimizu-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-11号に同内容の記事あり"
+  },
+  "shiny-cascolle-stepup-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・パッケージ(キャスコレ確定ステップアップ72時間)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cascolle-hazuki-package-2026": {
+   "action": "roundup",
+   "angle": "販売中のパッケージ(キャスコレ特訓はづきさん)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hbtk-clip-2026-12-11": {
+   "action": "roundup",
+   "angle": "配信・動画の更新(まったりHBTK切り抜き)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-2027-goods-final": {
+   "action": "article",
+   "angle": "Radiant Chord公式グッズ事前販売ファイナルの受注は12月13日まで。パンフレットの撮り下ろしと高山祐介×長尾拓馬の対談も案内された。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日に迫る"
+  },
+  "shiny-jr-tokai-tabimas-code-fix-2026": {
+   "action": "article",
+   "angle": "JR東海旅マスの真乃SSRコード不具合が修正され、12月8日6時〜10日23時59分に入手した人全員に新コードが再付与された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-09号は不具合の告知のみ"
+  },
+  "shiny-style-collection-memorial-goods-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTIONのメモリアルグッズとして、ポストカードブック2,500円など3種の価格と内容が判明した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-still-blue-free-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演。冒頭無料配信の決定を現地チケット記事に統合"
+  },
+  "shiny-technical-challenge-cup-19-2026": {
+   "action": "roundup",
+   "angle": "本日開幕の第19回テクニカルチャレンジ杯(課題曲Heads or Tails？)など開催中の企画",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-another-event-jusshun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-another-event-jisshun-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「十瞬」"
+  },
+  "shiny-snow-flakes-memories-pickup-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ(SNOW FLAKES MEMORIES)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-holy-night-cape-package-2026": {
+   "action": "roundup",
+   "angle": "販売中のパッケージ(復刻ホーリーナイトケープ衣装チケット付き)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-283-stage-show-season-1": {
+   "action": "roundup",
+   "angle": "開催中のコンテンツ(283ステージショー シーズン1、12月31日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-collection-kogane-haruki-2026-12": {
+   "action": "roundup",
+   "angle": "開催中のガシャ(トワイライツコレクションの月岡恋鐘・郁田はるき、12月28日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-kogane-3-seconds-smile-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-kogane-haruki-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ月岡恋鐘SSRの登場"
+  },
+  "shiny-noctchill-asobi-general-2027": {
+   "action": "article",
+   "angle": "ノクチル単独ライブ(ゼビオアリーナ仙台)のアソビストア一般会員先行の当落が13時に発表され、当選者は12月16日23時59分まで入金できる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。同じ当落発表の4主題を統合"
+  },
+  "shiny-orchestra-concert-2027-radiant-chord": {
+   "action": "article",
+   "angle": "「Radiant Chord」ゲーム先行の当落が13時に発表され、当選者は12月16日23時59分まで入金できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)"
+  },
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "「Still blue」現地チケット一般発売(先着)は本日23時59分まで、公式リセールは13日9時59分まで。冒頭無料配信も決まった。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。リセール・無料配信を統合"
+  },
+  "shiny-noctchill-live-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般会員先行の当落発表"
+  },
+  "noctchill-sendai-live-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般会員先行の当落発表"
+  },
+  "shiny-noctchill-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-asobi-general-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般会員先行の当落発表"
+  },
+  "shiny-still-blue-resale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演のチケット受付締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-hyakki-yako-goods-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "百鬼夜行POP UP SHOP先行グッズの一般販売予約が始まり、2027年3月中旬発売のタペストリー・アクリル各種の価格が判明した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-hyakki-yako-goods-2026",
+    "candidate_ids": [
+     "202612111237-explore-7"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-2027-goods-final",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Radiant Chord公式グッズ事前販売ファイナルの受注は12月13日まで。パンフレットの撮り下ろしと高山祐介×長尾拓馬の対談も案内された。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-orchestra-2027-goods-final",
+    "candidate_ids": [
+     "202612120227-grok-35"
+    ]
+   },
+   {
+    "slug": "shiny-jr-tokai-tabimas-code-fix-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "JR東海旅マスの真乃SSRコード不具合が修正され、12月8日6時〜10日23時59分に入手した人全員に新コードが再付与された。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+    "candidate_ids": [
+     "202612120227-grok-36"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-memorial-goods-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "SHINY Style COLLECTIONのメモリアルグッズとして、ポストカードブック2,500円など3種の価格と内容が判明した。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-style-collection-memorial-goods-2026",
+    "candidate_ids": [
+     "202612120227-grok-37",
+     "202612120227-grok-104",
+     "202612120227-grok-105"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-asobi-general-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "ノクチル単独ライブ(ゼビオアリーナ仙台)のアソビストア一般会員先行の当落が13時に発表され、当選者は12月16日23時59分まで入金できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-noctchill-asobi-general-2027",
+    "candidate_ids": [
+     "sched-2026-12-12-shiny-noctchill-asobi-general-2027-結果",
+     "sched-2026-12-12-shiny-noctchill-asobi-general-2027-結果-src1",
+     "sched-2026-12-12-shiny-noctchill-asobi-general-2027-結果-src2",
+     "sched-2026-12-12-shiny-noctchill-live-2027-結果",
+     "sched-2026-12-12-shiny-noctchill-live-2027-結果-src1",
+     "sched-2026-12-12-noctchill-sendai-live-2027-結果",
+     "sched-2026-12-12-shiny-noctchill-ticket-2027-結果"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-concert-2027-radiant-chord",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Radiant Chord」ゲーム先行の当落が13時に発表され、当選者は12月16日23時59分まで入金できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-orchestra-concert-2027-radiant-chord",
+    "candidate_ids": [
+     "sched-2026-12-12-shiny-orchestra-concert-2027-radiant-chord-結果",
+     "sched-2026-12-12-shiny-orchestra-concert-2027-radiant-chord-結果-src1"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tickets",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」現地チケット一般発売(先着)は本日23時59分まで、公式リセールは13日9時59分まで。冒頭無料配信も決まった。",
+    "purpose": "期日の知らせ",
+    "lead_score": 35,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "sched-2026-12-12-shiny-still-blue-tickets-締切",
+     "sched-2026-12-12-shiny-still-blue-tickets-締切-src1",
+     "202612120227-grok-38",
+     "sched-2026-12-12-shiny-still-blue-resale-2026-締切"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソン・シャニマスで開催中のイベント・ガシャ・ラジオ切り抜き(十瞬、SNOW FLAKES MEMORIES、キャスコレ、テクニカルチャレンジ杯など)",
+    "lead_score": 0,
+    "dedup_key": "shiny-another-event-jisshun-2026",
+    "candidate_ids": [
+     "202612112334-explore-4",
+     "202612120227-grok-32",
+     "202612120227-grok-33",
+     "202612120227-grok-34",
+     "202612120227-grok-39",
+     "202612120227-grok-42",
+     "202612120227-grok-43",
+     "202612100733-explore-0",
+     "202612090734-explore-7",
+     "202612120227-grok-40",
+     "202612100226-grok-47"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-tsutaya-yuujou-fumetsu-popup-kyoto-2026",
+    "reason": "既報",
+    "note": "12-11号「友情不滅宣言」京都会場開幕と同じ施策で、新しい事実なし"
+   },
+   {
+    "dedup_key": "shiny-new-single-2027-store-benefits",
+    "reason": "既報",
+    "note": "12-11号の店舗特典5種と同内容"
+   },
+   {
+    "dedup_key": "shiny-kaerimizu-preview-2026",
+    "reason": "既報",
+    "note": "12-11号に同内容の記事あり"
+   }
+  ],
+  "cross_brand": []
+ }
+}

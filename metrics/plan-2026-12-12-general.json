@@ -1,0 +1,127 @@
+{
+ "decisions": {
+  "refrac7ions-still-blue-kamisabi-2026": {
+   "action": "article",
+   "angle": "「Still blue」会場の協賛社ブースで、バンダイナムコミュージックライブがイントロクイズ×かるたのKAMISABI体験会(無料、12月19日11〜18時・20日11〜17時)を行う。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケット・無料配信とは別の施策。既報に体験会の記載なし"
+  },
+  "starlit-season-steam-sale-2026-12": {
+   "action": "article",
+   "angle": "スターリットシーズンのSteam版がセール中で、本編70%OFFなど、期間は2027年1月5日3時まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "直近の記事はPS4版セール。Steam版は別の知らせ"
+  },
+  "shiny-refrac7ions-still-blue-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "shiny面が shiny-still-blue-tickets で冒頭無料配信まで記事にしている"
+  },
+  "hangetsu-revival-fan-pv-2026": {
+   "action": "article",
+   "angle": "「はんげつであえたら」再演を祝い、ファンが真と雪歩のダンスMAD『一人じゃないから』をニコニコ動画に投稿した。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン創作。塩見周子・卯月巻緒の誕生日祝福を同じ記事に束ねる"
+  },
+  "imas-birthdays-shuuko-makio-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hangetsu-revival-fan-pv-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "記念日の話題。ファン面の1本に統合"
+  },
+  "xr-live-revival-twin-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "合同面が12日の開幕と会場物販を記事にしている"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-refrac7ions-still-blue-kamisabi-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "「Still blue」会場の協賛社ブースで、バンダイナムコミュージックライブがイントロクイズ×かるたのKAMISABI体験会(無料、12月19日11〜18時・20日11〜17時)を行う。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "refrac7ions-still-blue-kamisabi-2026",
+    "candidate_ids": [
+     "202612111237-watch-1",
+     "202612120227-grok-106"
+    ]
+   },
+   {
+    "slug": "general-starlit-season-steam-sale-2026-12",
+    "brand": "general",
+    "rank": "small",
+    "angle": "スターリットシーズンのSteam版がセール中で、本編70%OFFなど、期間は2027年1月5日3時まで。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "starlit-season-steam-sale-2026-12",
+    "candidate_ids": [
+     "202612111237-watch-2",
+     "202612120227-grok-138"
+    ]
+   },
+   {
+    "slug": "general-hangetsu-revival-fan-pv-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "「はんげつであえたら」再演を祝い、ファンが真と雪歩のダンスMAD『一人じゃないから』をニコニコ動画に投稿した。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "hangetsu-revival-fan-pv-2026",
+    "candidate_ids": [
+     "202612120227-grok-77",
+     "202612120227-grok-80"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-refrac7ions-still-blue-2026",
+    "reason": "重複",
+    "note": "shiny面が shiny-still-blue-tickets で冒頭無料配信まで記事にしている"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "xr-live-revival-twin-2026",
+    "note": "合同面が12日の開幕と会場物販を記事にしている"
+   }
+  ]
+ }
+}

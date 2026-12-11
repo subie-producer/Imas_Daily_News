@@ -1,0 +1,211 @@
+{
+ "decisions": {
+  "chojun-ready-cover-2026": {
+   "action": "article",
+   "angle": "TVアニメ『超巡！超条先輩』第10話で、アニメ『THE IDOLM@STER』OPの「READY!!」をカバーしたED映像が放送され、ノンクレジット版とリリックビデオも公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は二次情報1件のみ。校閲で要確認"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "はんげつ第2弾CDの会場販売は合同面の開幕・物販1日目の記事に含まれる"
+  },
+  "xr-live-revival-resale-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-hangetsu-revival-ticket-sales-2026",
+   "reason": "",
+   "note": "受付期限12日23時の一般販売2次は合同面の第四公演締切記事と同じ施策"
+  },
+  "xr-live-revival-goods-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "会場物販1日目は合同面の開幕記事に含まれる"
+  },
+  "hangetsu-revival-fan-ads-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン発の応援広告を来場者が撮影した投稿"
+  },
+  "hangetsu-revival-fan-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人のニコニコ動画投稿"
+  },
+  "765-hangetsu-xr-revival-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "オリックス劇場の開幕日。合同面が3公演の時刻まで記事にしている"
+  },
+  "hangetsu-deaetara-revival-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "素材は11月の締切告知。公演日の知らせは合同面の開幕記事が扱う"
+  },
+  "765-hangetsu-revival-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "素材の一般先着販売は12月5日に終了済み。公演日の知らせは合同面の開幕記事が扱う"
+  },
+  "xr-live-revival-hangetsu-2026-12": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "第一〜第三公演の公演日。合同面の開幕記事に含まれる"
+  },
+  "765-hangetsu-revival-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-hangetsu-revival-ticket-sales-2026",
+   "reason": "",
+   "note": "13日の第四公演の一般販売2次は23時締切。合同面の締切記事と同じ"
+  },
+  "xr-live-revival-hangetsu-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "開催初日と当日券のWEB販売。合同面の開幕記事に含まれる"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-chojun-ready-cover-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "TVアニメ『超巡！超条先輩』第10話で、アニメ『THE IDOLM@STER』OPの「READY!!」をカバーしたED映像が放送され、ノンクレジット版とリリックビデオも公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "chojun-ready-cover-2026",
+    "candidate_ids": [
+     "202612111237-explore-11"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "hangetsu-revival-fan-ads-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン発の応援広告を来場者が撮影した投稿"
+   },
+   {
+    "dedup_key": "hangetsu-revival-fan-video-2026",
+    "reason": "同人・ファン主催",
+    "note": "個人のニコニコ動画投稿"
+   },
+   {
+    "dedup_key": "hangetsu-deaetara-revival-ticket-2026",
+    "reason": "重複",
+    "note": "素材は11月の締切告知。公演日の知らせは合同面の開幕記事が扱う"
+   },
+   {
+    "dedup_key": "765-hangetsu-revival-ticket-2026",
+    "reason": "重複",
+    "note": "素材の一般先着販売は12月5日に終了済み。公演日の知らせは合同面の開幕記事が扱う"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "note": "はんげつ第2弾CDの会場販売は合同面の開幕・物販1日目の記事に含まれる"
+   },
+   {
+    "slug": "joint-hangetsu-revival-ticket-sales-2026",
+    "dedup_key": "xr-live-revival-resale-2026",
+    "note": "受付期限12日23時の一般販売2次は合同面の第四公演締切記事と同じ施策"
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "xr-live-revival-goods-2026",
+    "note": "会場物販1日目は合同面の開幕記事に含まれる"
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "765-hangetsu-xr-revival-2026",
+    "note": "オリックス劇場の開幕日。合同面が3公演の時刻まで記事にしている"
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "xr-live-revival-hangetsu-2026-12",
+    "note": "第一〜第三公演の公演日。合同面の開幕記事に含まれる"
+   },
+   {
+    "slug": "joint-hangetsu-revival-ticket-sales-2026",
+    "dedup_key": "765-hangetsu-revival-2026",
+    "note": "13日の第四公演の一般販売2次は23時締切。合同面の締切記事と同じ"
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "xr-live-revival-hangetsu-2026",
+    "note": "開催初日と当日券のWEB販売。合同面の開幕記事に含まれる"
+   }
+  ]
+ }
+}

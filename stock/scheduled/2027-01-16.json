@@ -406,5 +406,98 @@
   "src_candidate_id": "202612080220-explore-14",
   "companion_of": "sched-2027-01-16-million-10th-anniversary-live-2027-結果",
   "src_dedup_key": "million-live-10th-anniversary-site-2026"
+ },
+ {
+  "id": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕",
+  "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+  "brand": "joint",
+  "subject": "RHYTHM LIVE FESTIVAL 2027 決勝大会",
+  "kind": "開幕",
+  "note": "バンダイナムコエクスペリエンス本社で決勝大会が開かれる",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-01-16",
+  "title": "RHYTHM LIVE FESTIVAL 2027最終予選ランキングを更新",
+  "url": "https://x.com/TOURS_imas/status/2131222454047522954",
+  "source_type": "公式",
+  "facts": [
+   "RHYTHM LIVE FESTIVAL 2027の最終予選ランキングを更新した。",
+   "本戦出場者と観覧枠獲得者へ、マイページで決勝大会の参加意思確認を個別連絡した。",
+   "回答期限: 12月13日(日)23:59。",
+   "現地観覧枠を若干名追加した。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-13",
+  "src_candidate_id": "202612120227-grok-73"
+ },
+ {
+  "id": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕-src1",
+  "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+  "brand": "joint",
+  "subject": "RHYTHM LIVE FESTIVAL 2027 決勝大会",
+  "kind": "開幕",
+  "note": "バンダイナムコエクスペリエンス本社で決勝大会が開かれる",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-01-16",
+  "title": "『アイドルマスター TOURS』公式大会ランキング更新",
+  "url": "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/ranking/preliminaries/",
+  "source_type": "公式",
+  "facts": [
+   "更新日: 2026/12/11（2026/12/10時点のランキング）。",
+   "マスター部門の対象楽曲は「お願い！シンデレラ」。",
+   "チャレンジ部門の対象楽曲は「なんどでも笑おう」。",
+   "エンゲージメント: 低"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "deadline": "2026-12-10",
+  "src_candidate_id": "202612112334-explore-12",
+  "companion_of": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕",
+  "src_dedup_key": "tours-rhythm-live-festival-2027-ranking-update"
+ },
+ {
+  "id": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕-src2",
+  "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+  "brand": "joint",
+  "subject": "RHYTHM LIVE FESTIVAL 2027 決勝大会",
+  "kind": "開幕",
+  "note": "バンダイナムコエクスペリエンス本社で決勝大会が開かれる",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-01-16",
+  "title": "ツアマス決勝大会参加意思確認の連絡遅延を案内",
+  "url": "https://x.com/TOURS_imas/status/2131269535940624801",
+  "source_type": "公式",
+  "facts": [
+   "観覧枠を獲得した一部の人への連絡が遅れていた。",
+   "対象者にはマイページで連絡済みで、再確認を求めている。",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612120227-grok-74",
+  "companion_of": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕",
+  "src_dedup_key": "tours-rhythm-live-festival-notification-correction-2027"
+ },
+ {
+  "id": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕-src3",
+  "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+  "brand": "joint",
+  "subject": "RHYTHM LIVE FESTIVAL 2027 決勝大会",
+  "kind": "開幕",
+  "note": "バンダイナムコエクスペリエンス本社で決勝大会が開かれる",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-01-16",
+  "title": "【ツアマス】アイドルマスター ツアーズ 公式サイト【アケマス】「公式大会 RHYTHM LIVE FESTIVAL 2027 ｜【ツアマス】アイドルマスター ツアーズ 公式サイト【アケマス】」",
+  "url": "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/rhythmlivefestival2027/",
+  "source_type": "公式",
+  "facts": [
+   "決勝大会は2027年1月16日（土）、バンダイナムコエクスペリエンス本社で開催される。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612120227-grok-73",
+  "companion_of": "sched-2027-01-16-tours-rhythm-live-festival-final-qualifier-2027-開幕",
+  "src_dedup_key": "tours-rhythm-live-festival-final-qualifier-2027"
  }
 ]

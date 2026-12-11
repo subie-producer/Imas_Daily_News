@@ -1,0 +1,310 @@
+{
+ "decisions": {
+  "gaku-radio-117-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10号でアーカイブ公開を記事化済み、新事実なし"
+  },
+  "gaku-cycle-jersey-restock-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は店頭表示(予約/販売前、ボーナス表記)のみで読者に関わる変更なし"
+  },
+  "shinosawa-hiro-happy-millefeuille-figure-delay-2026": {
+   "action": "article",
+   "angle": "ネオンマックスが「篠澤広 ハッピーミルフィーユVer.」の発売を2026年12月から2027年1月へ延期すると発表した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "metamorphose-mv-8m-2026": {
+   "action": "article",
+   "angle": "氷渡香名江『メタモルフォーゼ』のMVが800万再生を突破した(12-08の700万から更新)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-mao-birthday-message-2027": {
+   "action": "article",
+   "angle": "有村麻央の誕生日配信向けメッセージと「麻央寮長への質問」の募集は12月14日(月)まで(締切3日以内)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-chibiguru-face-pouch-vol1-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-11号で全内容を記事化済み、17日開始はまだ3日以内でない"
+  },
+  "hatsuboshi-store-antique-doll-poster-2026": {
+   "action": "article",
+   "angle": "アンティークドールテーマ担当・篠澤広のポスターが12月18日からハツボシストア店内で展示される。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-tomari-ichitai-itsukara-live-video-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作のライブ動画"
+  },
+  "gaku-duet-song-collection-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10・12-11号で試聴公開と特装盤予約を記事化済み、新事実なし"
+  },
+  "gaku-dmm-games-15th-illustration-2026": {
+   "action": "article",
+   "angle": "DMM GAMES 15周年(12月13日)のお祝いイラストギャラリーに『学園アイドルマスター』が掲載された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "ichiban-kuji-part7-2026": {
+   "action": "article",
+   "angle": "「一番くじ 学園アイドルマスター Part7」がきょう12日から店頭で順次発売(1回850円、オンラインは14日17時)。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 35,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一番くじの3主題を統合"
+  },
+  "gaku-ichibankuji-part7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "ichiban-kuji-part7-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発売の別出典"
+  },
+  "ichiban-kuji-gakuen-part7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "ichiban-kuji-part7-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発売の別出典"
+  },
+  "gaku-asari-produce-seminar-2026": {
+   "action": "article",
+   "angle": "「あさり先生のプロデュースゼミ」は12月15日10:59までで、終了まで3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-temari-rinami-shirube-gacha-2026": {
+   "action": "article",
+   "angle": "手毬・莉波の「標」ガシャは12月15日10:59までで、終了まで3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-shinosawa-hiro-happy-millefeuille-figure-delay-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ネオンマックスが「篠澤広 ハッピーミルフィーユVer.」の発売を2026年12月から2027年1月へ延期すると発表した。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shinosawa-hiro-happy-millefeuille-figure-delay-2026",
+    "candidate_ids": [
+     "202612120227-explore-11"
+    ]
+   },
+   {
+    "slug": "gaku-metamorphose-mv-8m-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江『メタモルフォーゼ』のMVが800万再生を突破した(12-08の700万から更新)。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "metamorphose-mv-8m-2026",
+    "candidate_ids": [
+     "202612120227-grok-51"
+    ]
+   },
+   {
+    "slug": "gaku-mao-birthday-message-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "有村麻央の誕生日配信向けメッセージと「麻央寮長への質問」の募集は12月14日(月)まで(締切3日以内)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-mao-birthday-message-2027",
+    "candidate_ids": [
+     "202612120227-grok-52"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-store-antique-doll-poster-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "アンティークドールテーマ担当・篠澤広のポスターが12月18日からハツボシストア店内で展示される。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "hatsuboshi-store-antique-doll-poster-2026",
+    "candidate_ids": [
+     "202612120227-grok-56"
+    ]
+   },
+   {
+    "slug": "gaku-dmm-games-15th-illustration-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "DMM GAMES 15周年(12月13日)のお祝いイラストギャラリーに『学園アイドルマスター』が掲載された。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-dmm-games-15th-illustration-2026",
+    "candidate_ids": [
+     "202612110225-grok-47"
+    ]
+   },
+   {
+    "slug": "gaku-ichiban-kuji-part7-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "「一番くじ 学園アイドルマスター Part7」がきょう12日から店頭で順次発売(1回850円、オンラインは14日17時)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 35,
+    "dedup_key": "ichiban-kuji-part7-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-ichiban-kuji-part7-2026-発売",
+     "sched-2026-12-12-gaku-ichibankuji-part7-2026-発売",
+     "sched-2026-12-12-gaku-ichibankuji-part7-2026-発売-src1",
+     "sched-2026-12-12-ichiban-kuji-gakuen-part7-2026-発売"
+    ]
+   },
+   {
+    "slug": "gaku-asari-produce-seminar-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「あさり先生のプロデュースゼミ」は12月15日10:59までで、終了まで3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-asari-produce-seminar-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前",
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前-src1",
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前-src2",
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前-src3",
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前-src4",
+     "sched-2026-12-12-gaku-asari-produce-seminar-2026-締切前-src5"
+    ]
+   },
+   {
+    "slug": "gaku-temari-rinami-shirube-gacha-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "手毬・莉波の「標」ガシャは12月15日10:59までで、終了まで3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-temari-rinami-shirube-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前",
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前-src1",
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前-src2",
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前-src3",
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前-src4",
+     "sched-2026-12-12-gaku-temari-rinami-shirube-gacha-2026-締切前-src5"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-radio-117-archive-2026",
+    "reason": "既報",
+    "note": "12-10号でアーカイブ公開を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "gaku-cycle-jersey-restock-2026",
+    "reason": "既報",
+    "note": "出典の変化は店頭表示(予約/販売前、ボーナス表記)のみで読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "gaku-chibiguru-face-pouch-vol1-2026",
+    "reason": "既報",
+    "note": "12-11号で全内容を記事化済み、17日開始はまだ3日以内でない"
+   },
+   {
+    "dedup_key": "fan-tomari-ichitai-itsukara-live-video-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作のライブ動画"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-2-2026",
+    "reason": "既報",
+    "note": "12-10・12-11号で試聴公開と特装盤予約を記事化済み、新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

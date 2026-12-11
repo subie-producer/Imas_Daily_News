@@ -1,0 +1,530 @@
+{
+ "decisions": {
+  "sidem-nagamasu-collab-2026": {
+   "action": "article",
+   "angle": "長野出身のWが長野市内を盛り上げる「ながます」コラボが12月18日から始まり、デジタルスタンプラリー・グッズ販売・パネル設置を行う。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "nagano-nagamasu-sidem-2026(参加方法2,500円・12/15受付開始)とsidem-nagamasu-nagano-2026を統合"
+  },
+  "nagano-nagamasu-sidem-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-nagamasu-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "参加方法・価格・受付開始日を本記事へ"
+  },
+  "sidem-nagamasu-nagano-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-nagamasu-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公式告知のX投稿"
+  },
+  "sidem-mfes2026-winter-wonderland-goods": {
+   "action": "article",
+   "angle": "「Mフェス2026 × 315!!!SHOP」オリジナルグッズのASOBI STORE受注が12月11日から2027年1月11日まで始まった(お届けは2027年3月以降)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "店頭ではなく通販の受注開始という別の行動"
+  },
+  "sidem-mfes-winter-wonderland-315shop-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes2026-winter-wonderland-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注販売。お届け年の誤記(2025)は採らない"
+  },
+  "sidem-passion-challenge-monthly-theme-song-15-aya-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・収録曲・特典は12/11と11/11の記事に掲載済み"
+  },
+  "sidem-passion-challenge-monthly-15-aya": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11の記事と同内容"
+  },
+  "sidem-birthday-celebration-bouquet-2026-feb": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "受注は11/15に終了済み。出典の変化はページ全体の更新で読者に関わる変更なし"
+  },
+  "sidem-high-joker-monthly-theme-song-16-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11「High×Joker CDの店舗特典決定」で記事化済み"
+  },
+  "sidem-mfes2026-shakashaka-pouch": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "裏地の素材変更は12/10までの記事本文に既出。締切は13日だが当日の知らせではない"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "article",
+   "angle": "「アイドルたちの1コマ」に12月12日0時、握野英雄・木村龍・信玄誠司が登場する新ストーリー「最高の1年ってカンジ」が追加された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "キー名はJubilanTだが中身はSideMの1コマ更新。JubilanTの話題ではない"
+  },
+  "sidem-315-night-public-recording-2026": {
+   "action": "article",
+   "angle": "MフェステーマソングCD発売記念「315プロNight!出張版」公開録音が本日、アニメイト池袋本店 animate hall BLACKで13:30と17:00開演の2回行われる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録の別キーを統合。当選者は当選画面と写真付き本人確認書類が必要"
+  },
+  "sidem-315-pronight-public-recording-2026-12-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-night-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録(入場時の本人確認の記載を使う)"
+  },
+  "sidem-315pronight-public-recording-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-night-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録"
+  },
+  "sidem-mfes-315pronight-public-recording-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-night-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録(お便り締切は12/9で既報)"
+  },
+  "sidem-315pro-night-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-night-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録。グッズ先行受注は11/1に終了済み、店頭販売は12月上旬開始"
+  },
+  "sidem-m-fes-2026-theme-cd": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-night-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "CD発売(12/2)は既報。続報予約の中身は公録"
+  },
+  "sidem-315-pronight-december-2026": {
+   "action": "article",
+   "angle": "毎週金曜21時配信の「315プロNight!」12月のパーソナリティは神原大地・永野由祐・高塚智人で、お便り・イラストの投稿期限は12月12日中。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "期限は告知の「明日中」からの推定。12/9締切の既報とは別の募集"
+  },
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "article",
+   "angle": "3月生まれ5人の「315 Celebration Bouquet」記念グッズの受注は12月13日23時59分まで、あと2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内。価格は12/10・12/4の記事に既出"
+  },
+  "sidem-mfes-christmas-cruise-2026": {
+   "action": "article",
+   "angle": "F-LAGSが招く「Mフェス2026・クリスマスクルーズ」神戸便が本日19:00〜21:00に行われ、横浜12月25日便の申込は12月13日23時59分まで。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "willer-cruiseを統合。神戸便は集合18:30、かもめりあ"
+  },
+  "sidem-mfes-2026-willer-cruise": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-christmas-cruise-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じクルーズの主催者ページ"
+  },
+  "sidem-m-fes-2026-winter-wonderland-shop": {
+   "action": "article",
+   "angle": "315!!!SHOPのMフェス2026でカエールグリーティング撮影会が12月12日・13日に行われる(12月25日まで開催中、物販は商品ごとに各柄2個まで)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "撮影会の参加条件・人数上限は出典で確認すること"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "卯月巻緒のブロマイド配布開始は、素材のfactsに書かれていない。Gratteの開催は12/1に既報"
+  },
+  "sidem-joypolis3-after-sales-2026": {
+   "action": "article",
+   "angle": "「SideM in JOYPOLIS 3」オリジナルグッズの事後通販が本日12時にアニメイト通販で始まる(3,000円ごとに名札風カードを1枚)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "各商品はなくなり次第終了"
+  },
+  "sidem-joypolis3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-joypolis3-after-sales-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ事後通販。開催は12/6に終了済み"
+  },
+  "sidem-touma-curry-bread-nagano-2026": {
+   "action": "article",
+   "angle": "長野公演の「冬馬のバターチキンカレーパン出張販売所」の事前整理券が、本日21時からLivePocketで先着受付になる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "整理券の受付は12/16までの記事が既出。販売所は12/26・27にホクト文化ホール横"
+  },
+  "sidem-houwanui-crane-2026": {
+   "action": "article",
+   "angle": "SideMほわぬいvol.8(High×Joker)・vol.9(彩・Legenders)が本日から全国のクレーンゲームに順次登場する。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shiny-kawaii-season-chibiguru-2027を統合"
+  },
+  "shiny-kawaii-season-chibiguru-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-houwanui-crane-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じほわぬいの告知(キー名と中身が一致しない)"
+  },
+  "sidem-connect-with-stage-stories-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10「長野連動ストーリー8本、公開・販売」で記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-nagamasu-collab-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "長野出身のWが長野市内を盛り上げる「ながます」コラボが12月18日から始まり、デジタルスタンプラリー・グッズ販売・パネル設置を行う。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "candidate_ids": [
+     "202612111237-watch-0",
+     "202612120227-grok-146",
+     "202612112334-watch-1",
+     "202612120227-grok-117"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-winter-wonderland-goods",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「Mフェス2026 × 315!!!SHOP」オリジナルグッズのASOBI STORE受注が12月11日から2027年1月11日まで始まった(お届けは2027年3月以降)。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes2026-winter-wonderland-goods",
+    "candidate_ids": [
+     "202612111237-watch-4",
+     "202612112334-explore-13"
+    ]
+   },
+   {
+    "slug": "sidem-joint-jubilant-visiblive-fes-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「アイドルたちの1コマ」に12月12日0時、握野英雄・木村龍・信玄誠司が登場する新ストーリー「最高の1年ってカンジ」が追加された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "candidate_ids": [
+     "202612120227-grok-45",
+     "202612120227-grok-107",
+     "202612120227-grok-115",
+     "202612120227-grok-116",
+     "202612120227-grok-118"
+    ]
+   },
+   {
+    "slug": "sidem-315-pronight-december-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "毎週金曜21時配信の「315プロNight!」12月のパーソナリティは神原大地・永野由祐・高塚智人で、お便り・イラストの投稿期限は12月12日中。",
+    "purpose": "期日の知らせ",
+    "lead_score": 5,
+    "dedup_key": "sidem-315-pronight-december-2026",
+    "candidate_ids": [
+     "202612120227-grok-47",
+     "202612120227-grok-109"
+    ]
+   },
+   {
+    "slug": "sidem-315-celebration-bouquet-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "3月生まれ5人の「315 Celebration Bouquet」記念グッズの受注は12月13日23時59分まで、あと2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "candidate_ids": [
+     "202612120227-grok-48",
+     "202612120227-grok-110",
+     "202612120227-grok-111",
+     "202612120227-grok-112",
+     "202612120227-grok-113",
+     "202612120227-grok-114"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-christmas-cruise-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "F-LAGSが招く「Mフェス2026・クリスマスクルーズ」神戸便が本日19:00〜21:00に行われ、横浜12月25日便の申込は12月13日23時59分まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "sidem-mfes-christmas-cruise-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-mfes-christmas-cruise-2026-開幕",
+     "sched-2026-12-12-sidem-mfes-2026-willer-cruise-開幕"
+    ]
+   },
+   {
+    "slug": "sidem-315-night-public-recording-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "MフェステーマソングCD発売記念「315プロNight!出張版」公開録音が本日、アニメイト池袋本店 animate hall BLACKで13:30と17:00開演の2回行われる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-315-night-public-recording-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-315-night-public-recording-2026-開幕",
+     "sched-2026-12-12-sidem-315-night-public-recording-2026-開始",
+     "sched-2026-12-12-sidem-315-night-public-recording-2026-開始-src1",
+     "sched-2026-12-12-sidem-315-night-public-recording-2026-開始-src2",
+     "sched-2026-12-12-sidem-315-night-public-recording-2026-開始-src3",
+     "202612120227-grok-46",
+     "202612120227-grok-108",
+     "sched-2026-12-12-sidem-m-fes-2026-theme-cd-その他",
+     "sched-2026-12-12-sidem-m-fes-2026-theme-cd-その他-src1",
+     "sched-2026-12-12-sidem-315pronight-public-recording-2026-開始",
+     "sched-2026-12-12-sidem-315pro-night-goods-2026-開幕",
+     "sched-2026-12-12-sidem-mfes-315pronight-public-recording-2026-開幕",
+     "sched-2026-12-12-sidem-mfes-315pronight-public-recording-2026-開幕-src1"
+    ]
+   },
+   {
+    "slug": "sidem-m-fes-2026-winter-wonderland-shop",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315!!!SHOPのMフェス2026でカエールグリーティング撮影会が12月12日・13日に行われる(12月25日まで開催中、物販は商品ごとに各柄2個まで)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-m-fes-2026-winter-wonderland-shop",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-m-fes-2026-winter-wonderland-shop-その他"
+    ]
+   },
+   {
+    "slug": "sidem-joypolis3-after-sales-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「SideM in JOYPOLIS 3」オリジナルグッズの事後通販が本日12時にアニメイト通販で始まる(3,000円ごとに名札風カードを1枚)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-joypolis3-after-sales-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-joypolis3-after-sales-2026-発売",
+     "sched-2026-12-12-sidem-joypolis3-2026-開始",
+     "sched-2026-12-12-sidem-joypolis3-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "sidem-touma-curry-bread-nagano-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演の「冬馬のバターチキンカレーパン出張販売所」の事前整理券が、本日21時からLivePocketで先着受付になる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-touma-curry-bread-nagano-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-touma-curry-bread-nagano-2026-開始",
+     "sched-2026-12-12-sidem-touma-curry-bread-nagano-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "sidem-houwanui-crane-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMほわぬいvol.8(High×Joker)・vol.9(彩・Legenders)が本日から全国のクレーンゲームに順次登場する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-houwanui-crane-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-houwanui-crane-2026-開始",
+     "sched-2026-12-12-sidem-houwanui-crane-2026-開始-src1",
+     "202612120227-grok-92",
+     "202612120227-grok-147"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-passion-challenge-monthly-theme-song-15-aya-2026",
+    "reason": "既報",
+    "note": "価格・収録曲・特典は12/11と11/11の記事に掲載済み"
+   },
+   {
+    "dedup_key": "sidem-birthday-celebration-bouquet-2026-feb",
+    "reason": "その他",
+    "note": "受注は11/15に終了済み。出典の変化はページ全体の更新で読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-passion-challenge-monthly-15-aya",
+    "reason": "既報",
+    "note": "12/11の記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-high-joker-monthly-theme-song-16-bonus-2026",
+    "reason": "既報",
+    "note": "12/11「High×Joker CDの店舗特典決定」で記事化済み"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-shakashaka-pouch",
+    "reason": "既報",
+    "note": "裏地の素材変更は12/10までの記事本文に既出。締切は13日だが当日の知らせではない"
+   },
+   {
+    "dedup_key": "sidem-connect-with-stage-stories-2026-12",
+    "reason": "既報",
+    "note": "12/10「長野連動ストーリー8本、公開・販売」で記事化済み"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-gratte",
+    "reason": "出典不足",
+    "note": "卯月巻緒のブロマイド配布開始は、素材のfactsに書かれていない。Gratteの開催は12/1に既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

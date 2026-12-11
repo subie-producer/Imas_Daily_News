@@ -254,5 +254,53 @@
   "src_candidate_id": "202612050226-grok-132",
   "companion_of": "sched-2027-04-07-gaku-kaihou-1st-single-unbalance-special-edition-発売",
   "src_dedup_key": "gaku-kaihou-1st-single-unbalance-special-edition"
+ },
+ {
+  "id": "sched-2027-04-07-shiny-jr-tokai-tabimas-code-fix-2026-締切",
+  "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+  "brand": "shiny",
+  "subject": "旅マスシリアルコード有効期限",
+  "kind": "締切",
+  "note": "23:59までシリアルコードを入力できる最終日",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-04-07",
+  "title": "JR東海旅マス特典コード不具合の修正と再付与",
+  "url": "https://x.com/imassc_official/status/2131329872824045611",
+  "source_type": "公式",
+  "facts": [
+   "シャニマス×JR東海旅マスキャンペーンで『【ロマンの都へご案内！】櫻木 真乃』用シリアルコードの不具合が発生。",
+   "不具合発生期間: 12月8日(火) 6:00～10日(木) 23:59。",
+   "上記期間にコードを入手した全員にキャンペーンサイト上で新しいコードを付与。",
+   "対象者はサイトを再確認し、新しいコードをゲーム内で入力するとカードを入手できる。",
+   "12/11（金）以降に乗車した利用者は正常にコードを使用できる。",
+   "コード入力後もカードを入手できない場合は、表示されたシリアルコードを添えてリンク先窓口に連絡する。",
+   "リンク: https://t.co/JL0N47qhhB",
+   "エンゲージメント: 高",
+   "言及アイドル: 櫻木真乃"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612120227-grok-36"
+ },
+ {
+  "id": "sched-2027-04-07-shiny-jr-tokai-tabimas-code-fix-2026-締切-src1",
+  "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+  "brand": "shiny",
+  "subject": "旅マスシリアルコード有効期限",
+  "kind": "締切",
+  "note": "23:59までシリアルコードを入力できる最終日",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2027-04-07",
+  "title": "推し旅公式サイト「ロマンあふれる京都にご案内しちゃいマス！」",
+  "url": "https://recommend.jr-central.co.jp/oshi-tabi/idolmaster_shinycolors/",
+  "source_type": "公式",
+  "facts": [
+   "キャンペーンサイトの現行案内では、シリアルコードはスマートフォンブラウザ版またはPCブラウザ版「アイドルマスター シャイニーカラーズ」で利用し、enzaへのメンバー登録が必要。有効期限は2027年4月7日23時59分。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612120227-grok-36",
+  "companion_of": "sched-2027-04-07-shiny-jr-tokai-tabimas-code-fix-2026-締切",
+  "src_dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026"
  }
 ]

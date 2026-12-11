@@ -1,0 +1,323 @@
+{
+ "decisions": {
+  "dsva-letora-silent-hill-townfall-2026-12-09": {
+   "action": "article",
+   "angle": "上水流宇宙が12月16日20時から、ナゲッツ先輩の特別ミッション『見習いパイロット卒業試験』をACE8のオンラインモードでプロデューサーと共闘する配信で行う。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報はACE COMBAT ZERO配信とクリア報告。12/16配信予定は新事実"
+  },
+  "dsva-online-one-on-one-14-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号・12/11号で案内済み。新事実・当日トリガーなし"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING現地チケット一般会員2次先行の締切(12月15日23時59分)まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。onsite-advanceの素材も統合"
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "article",
+   "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の同時視聴上映会が本日14時からASOBI STAGEで始まる(ゲスト灯里愛夏・上水流宇宙、SPゲストのジュリア、券販売は13日18時まで)。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ上映会の4主題を1記事に統合"
+  },
+  "cosmo-night-chat-2026-12-11": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新(夜雑談配信、踊ってみたショート2本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cosmo-night-chat-ended-2026-12-11": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cosmo-night-chat-2026-12-11",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信の終了報告"
+  },
+  "snack-letora-letter-call-2026-12": {
+   "action": "article",
+   "angle": "12月20日の『スナックレトラ』配信で紹介するお便りを、12月15日23時59分まで募集している。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切まで3日"
+  },
+  "valiv-otsukare-summer-short-2026-12": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新(夜雑談配信、踊ってみたショート2本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-manaka-tamagawa-short-2026-12": {
+   "action": "roundup",
+   "angle": "vα-livメンバーの配信・ショート動画の更新(夜雑談配信、踊ってみたショート2本)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-nagoya-open-meeting-space-2026-12-14": {
+   "action": "article",
+   "angle": "ヴイアライヴ公式Xスペースで12月14日18時30分から、3rdLIVE＆MEETING名古屋公演の構成会議を公開する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-14th-online-one-on-one-email-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11号で案内メール送付完了を報じ済み"
+  },
+  "kamizuru-cosmo-cutie-kyutai-dance-2026-12-10": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11号で掲載済み"
+  },
+  "valiv-3rd-live-meeting-onsite-advance-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ現地チケット2次先行の締切"
+  },
+  "valiv-letora-birthday-live-2026-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ同時視聴上映会"
+  },
+  "letora-birthday-live-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ同時視聴上映会"
+  },
+  "manaka-bonno-year-end-stream-2026": {
+   "action": "article",
+   "angle": "灯里愛夏の煩悩募集は12月15日23時59分まで、締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。12/9号で既報の手続きを伝え直す"
+  },
+  "letora-birthday-live-watchalong-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ同時視聴上映会"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-letora-silent-hill-townfall-2026-12-09",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が12月16日20時から、ナゲッツ先輩の特別ミッション『見習いパイロット卒業試験』をACE8のオンラインモードでプロデューサーと共闘する配信で行う。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "dsva-letora-silent-hill-townfall-2026-12-09",
+    "candidate_ids": [
+     "202612111237-explore-10",
+     "202612120227-grok-62",
+     "202612110225-grok-82",
+     "202612110225-grok-83",
+     "202612110225-grok-85"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING現地チケット一般会員2次先行の締切(12月15日23時59分)まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "202612120227-grok-58",
+     "202612120227-grok-122",
+     "202612120227-grok-124",
+     "202612120227-grok-125",
+     "sched-2026-12-12-va-liv-3rd-live-meeting-2026-締切前",
+     "sched-2026-12-12-va-liv-3rd-live-meeting-2026-締切前-src1",
+     "202612110225-grok-84"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-online-live-archive-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の同時視聴上映会が本日14時からASOBI STAGEで始まる(ゲスト灯里愛夏・上水流宇宙、SPゲストのジュリア、券販売は13日18時まで)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "letora-birthday-online-live-archive-2026",
+    "candidate_ids": [
+     "202612120227-grok-59",
+     "202612120227-grok-123",
+     "sched-2026-12-12-valiv-letora-birthday-live-2026-screening-開始",
+     "sched-2026-12-12-letora-birthday-live-archive-2026-開始",
+     "sched-2026-12-12-letora-birthday-live-archive-2026-開始-src1",
+     "sched-2026-12-12-letora-birthday-live-watchalong-2026-開始"
+    ]
+   },
+   {
+    "slug": "dsva-snack-letora-letter-call-2026-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "12月20日の『スナックレトラ』配信で紹介するお便りを、12月15日23時59分まで募集している。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "snack-letora-letter-call-2026-12",
+    "candidate_ids": [
+     "202612120227-grok-63",
+     "202612120227-grok-128"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-nagoya-open-meeting-space-2026-12-14",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴ公式Xスペースで12月14日18時30分から、3rdLIVE＆MEETING名古屋公演の構成会議を公開する。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "valiv-nagoya-open-meeting-space-2026-12-14",
+    "candidate_ids": [
+     "202612120227-grok-66"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-bonno-year-end-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏の煩悩募集は12月15日23時59分まで、締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "manaka-bonno-year-end-stream-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-manaka-bonno-year-end-stream-2026-締切前"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "vα-livメンバーの配信・ショート動画の更新(夜雑談配信、踊ってみたショート2本)",
+    "lead_score": 0,
+    "dedup_key": "cosmo-night-chat-2026-12-11",
+    "candidate_ids": [
+     "202612120227-grok-60",
+     "202612120227-grok-121",
+     "202612120227-grok-126",
+     "202612120227-grok-127",
+     "202612120227-grok-64",
+     "202612120227-grok-129",
+     "202612120227-grok-131",
+     "202612120227-grok-133",
+     "202612120227-grok-65",
+     "202612120227-grok-130",
+     "202612120227-grok-132",
+     "202612120227-grok-61"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dsva-online-one-on-one-14-survey",
+    "reason": "既報",
+    "note": "12/10号・12/11号で案内済み。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "valiv-14th-online-one-on-one-email-2026",
+    "reason": "既報",
+    "note": "12/11号で案内メール送付完了を報じ済み"
+   },
+   {
+    "dedup_key": "kamizuru-cosmo-cutie-kyutai-dance-2026-12-10",
+    "reason": "既報",
+    "note": "12/11号で掲載済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

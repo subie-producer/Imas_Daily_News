@@ -148,6 +148,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - itmedia.co.jp         # 合議で追加: Cygamesの発表とXの告知を言い換えた記事。取材の形跡はない
   - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
   - media.raxus.inc       # 合議で追加: 署名は編集部のみ。公式リセールの告知を言い換えて伝えている
   - getdaytrends.com      # 合議で追加: Twitterのトレンドを集計して転載。運営者の記載なし
@@ -531,6 +532,7 @@ party_domains:
 # **公式・準公式の判断は人がここで済ませている**ので、ID の追加は合議に掛けない。
 video_channels:
   当事者:
+    - GoodsmileJP         # 合議で追加: チャンネル概要はGood Smile Companyの日本語版。自社発信
     - aikatsu-academy     # 合議で追加: 他作品アイカツ!の公式CH。アイマス公演出演はコラボ先。相手の公式は誤り
     - whatsupmcdonalds    # 合議で追加: アイマスコラボの販売元・主催者として公式YouTubeで直接発信
   ファン:
@@ -553,6 +555,8 @@ video_channels:
 
 video_ids:
   当事者:
+    - uE8Eiu1p6XM         # 機械で追加: @GoodsmileJP「【超巡！超条先輩】「READY!!」リリックビデオ」
+    - AUMtL0I6_44         # 機械で追加: @GoodsmileJP「【第10話ノンクレジットエンディング】TVアニメ『超巡！超条」
     - lv351750611         # 機械で追加: ch.nicovideo.jp/asami-niconicossg「【桃鉄2／ゲスト釘宮理恵、沼倉愛美、長谷川明子】今井麻美のニ」
     - FmY_wkaA_AM         # 機械で追加: @aikatsu-academy「【アイカツ！のどじまん】アイカツ！シリーズの楽曲を中心に、楽」
     - YUWiY_qt3jM         # 機械で追加: @whatsupmcdonalds「今度いつきみに会えるのかな covered by 如月千早」
@@ -566,6 +570,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - Th5Sx4FU28c         # 機械で追加: @imas-official「ゲーム【ミリシタ】望月 杏奈 スペシャル動画【アイドルマスタ」
     - ozBBqR4M_6Q         # 機械で追加: @KamizuruCosmo「【#ACE8 #9】ネタバレ注意「見習いパイロット卒業試験」」
     - lRp1mQFsw8I         # 機械で追加: @UtagawaLetora「【SILENT HILL: Townfall】#3 女の言葉」
     - 29F7orvia3Y         # 機械で追加: @KamizuruCosmo「【朝活】限定特典あり！？宇宙と同じ朝ごはん食べませんか？【#」
@@ -665,6 +670,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - 3VrM6LpVkRA         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～P」
     - A0vFI9nPuHw         # 機械で追加: @Lantis「【試聴動画】還り水-KAERIMIZU- / 彼岸流 #シャ」
     - EbPjBxz6vSc         # 機械で追加: @Lantis「【SideM】Mフェス2026 in Winter Wond」
     - lv351338553         # 機械で追加: ch.nicovideo.jp/MillionRADIO「THE IDOLM@STER MillionRADIO - 」
@@ -768,6 +774,7 @@ x_accounts:
     - famitsu
     - GamerNeJp
   二次情報:
+    - appbank             # 合議で追加: メディアとして公式発表の受注情報を言い換えて伝達。販売元はアソビストア
     - imassc_gameo        # 合議で追加: 公式の試聴動画公開を伝える。自主取材の形跡なし
     - vtuberwire          # 合議で追加: VTuber配信を紹介する媒体。自ら取材の形跡は読み取れず
     - gacha_radar         # 合議で追加: 他所発表の設置店舗情報を伝える媒体。自ら取材の形跡なし
@@ -780,6 +787,11 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - kato8000            # 合議で追加: 個人が公演に合わせて出す応援広告
+    - jacks_room_ttv      # 合議で追加: 個人によるファンライブ動画の公開
+    - ayunu_829           # 合議で追加: 個人によるファン制作PVの投稿
+    - Shibaten_ko         # 合議で追加: 有志が作った非公式の全曲プレイリスト
+    - 777_cheese          # 合議で追加: 個人アカウントによる再演祝いの動画投稿
     - tansan102           # 合議で追加: コラボ上映会の参加者による応援上映・感想投稿
     - misaki_haru4106     # 合議で追加: ミリオンライブグッズを使ったファンの展示投稿
     - io03o               # 合議で追加: ファンが飛鳥藤原コラボの現地マップを共有
@@ -1342,6 +1354,8 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - storeinfo_TEAM      # 合議で追加: ポップアップストアの開催を告知する主催・販売側
+    - nicolive_PR         # 合議で追加: 一般の配信サービスのPRで、視聴案内を発信
     - Menbei_official     # 合議で追加: コラボ先の店舗が、コラボ商品の販売再開を自ら告知
     - amiami_a_event      # 合議で追加: ミリオンライブ×月刊ムーのPOP UP SHOPを開く販売・催事側の告知
     - stellaworth         # 合議で追加: 販売元ショップ(stellaworth.co.jp)がCD予約と発売日を告知
@@ -1588,6 +1602,15 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=iugIGDZvz14: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2131229990150930573(公式)。上水流宇宙の寝落ち雑談配信。告知と同じ配信
+  youtube.com/watch?v=gVBKOyvtcPc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2131316811589108188(公式)。レトラと灯里愛夏の2人ダンス動画。告知と同じ
+  youtube.com/watch?v=a-m9KZDzZA0: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/ayunu_829/status/2131360437371633726(ファン)。はんげつであえたらのコラボPV。告知と同じ動画
+  youtube.com/watch?v=U94AefGMsLU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2131320587981074619(公式)。灯里愛夏と上水流宇宙の3人ダンス動画。告知と同じ
+  youtube.com/watch?v=SZ4Wi3Ohzss: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TOURS_imas/status/2131313902931882195(公式)。ツアマスS2弾Ex情報の生配信。告知と同じ配信
+  shop.asobistore.jp/category/imas_cardfolio_cg04_06: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20603(公式)。カードフォリオvol.4～6の販売ページ。告知と同じ
+  shop.asobistore.jp/category/cgmr_ptb_1more_memorial: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20516(公式)。開催記念グッズの特設ページ。告知と同じ販売
+  shop.asobistore.jp/category/cg_xr_apple_ec: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2131318616671039669(公式)。告知の『Apple of my アイ』公式グッズ販売の商品ページ(ASOBI S
+  docs.google.com/forms/d/e/1FAIpQLSe_-behWIiiPPg_6Y3NeRZNuQyDpuiTT2HmotdRj-UFNTjIeQ: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2131366464393543811(公式)。告知と同じ「スナックレトラ」お便り募集のフォームで、テーマ・締切も一致する
   youtube.com/watch?v=l_Ldmw4i9u4: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2130867606034809028(公式)。告知のACE COMBAT ZERO配信の視聴先で、同じACEZERO回
   fullahead-tradingcard.com/shopdetail/000000034531: 当事者 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/fullaheadtaisen/status/2130852504086757561(当事者)。リンク元と同じくじ商品の購入ページ（アイドルマスターツアーズくじ/1口500円）
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURFFQNVNLUFo4M1M5QjAwSUVVRUJLSVpYNC4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2127689409785160099(公式)。リンク元と同じフォームURL。有村麻央への誕生日メッセージ募集の受付ページ

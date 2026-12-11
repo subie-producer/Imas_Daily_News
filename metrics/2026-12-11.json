@@ -106,6 +106,359 @@
     "failed": 2
    },
    "duration_s": 1580
+  },
+  {
+   "at": "2026-12-11T07:36:58+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T07:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 357,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 0,
+    "explore:shiny": 0,
+    "explore:sidem": 0,
+    "explore_failed:sidem": 1,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 0,
+    "explore:trend": 0
+   },
+   "normalized": 2,
+   "added": 2,
+   "verify": {
+    "confirmed": 1,
+    "unconfirmed": 1,
+    "failed": 0
+   },
+   "duration_s": 398
+  },
+  {
+   "at": "2026-12-11T12:39:19+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T12:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 24,
+      "pages": 2,
+      "new": 5,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 357,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 5,
+    "facted": 5,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 1,
+    "explore:sidem": 1,
+    "explore:gakuen": 1,
+    "explore:dsva": 1,
+    "explore:joint-other": 0,
+    "explore:trend": 1
+   },
+   "normalized": 12,
+   "added": 10,
+   "verify": {
+    "confirmed": 8,
+    "unconfirmed": 4,
+    "failed": 0
+   },
+   "duration_s": 538
+  },
+  {
+   "at": "2026-12-11T18:42:59+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T18:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 24,
+      "pages": 2,
+      "new": 7,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 358,
+      "pages": 1,
+      "new": 1,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 8,
+    "facted": 17,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 1,
+    "explore:cinderella": 2,
+    "explore:million": 2,
+    "explore:shiny": 1,
+    "explore:sidem": 2,
+    "explore:gakuen": 1,
+    "explore:dsva": 1,
+    "explore:joint-other": 0,
+    "explore:trend": 1
+   },
+   "normalized": 28,
+   "added": 14,
+   "verify": {
+    "confirmed": 23,
+    "unconfirmed": 4,
+    "failed": 1
+   },
+   "duration_s": 758
+  },
+  {
+   "at": "2026-12-11T23:35:00+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T23:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 358,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 1,
+      "deferred": 0
+     }
+    },
+    "new": 1,
+    "facted": 2,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 4,
+    "explore:sidem": 3,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 2,
+    "explore:trend": 0
+   },
+   "normalized": 14,
+   "added": 4,
+   "verify": {
+    "confirmed": 8,
+    "unconfirmed": 6,
+    "failed": 0
+   },
+   "duration_s": 279
   }
  ],
  "collect_required": [
@@ -117,6 +470,42 @@
    "reserve_s": 420,
    "left_s": 1100,
    "elapsed_s": 121
+  },
+  {
+   "at": "2026-12-11T07:37:00+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T07:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 16687,
+   "elapsed_s": 8
+  },
+  {
+   "at": "2026-12-11T12:39:55+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T12:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 20142,
+   "elapsed_s": 37
+  },
+  {
+   "at": "2026-12-11T18:45:08+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T18:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 16321,
+   "elapsed_s": 130
+  },
+  {
+   "at": "2026-12-11T23:35:01+09:00",
+   "edition": "2026-12-12",
+   "started_at": "2026-12-11T23:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 6000,
+   "elapsed_s": 1
   }
  ],
  "compose": [
@@ -157,6 +546,68 @@
     "gaku-dmm-games-15th-illustration-2026"
    ],
    "duration_s": 2376
+  }
+ ],
+ "recheck": [
+  {
+   "at": "2026-12-11T07:39:51+09:00",
+   "cap": 67,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 2.0,
+   "oldest_age_h": 864.0,
+   "targets": 535,
+   "chosen": 67,
+   "tried": 67,
+   "checked": 65,
+   "changed": 46,
+   "elapsed_s": 151,
+   "cycle_days_actual": 2.06
+  },
+  {
+   "at": "2026-12-11T12:42:35+09:00",
+   "cap": 67,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 2.0,
+   "oldest_age_h": 869.1,
+   "targets": 535,
+   "chosen": 67,
+   "tried": 67,
+   "checked": 65,
+   "changed": 45,
+   "elapsed_s": 148,
+   "cycle_days_actual": 2.06
+  },
+  {
+   "at": "2026-12-11T18:47:34+09:00",
+   "cap": 67,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 2.0,
+   "oldest_age_h": 875.2,
+   "targets": 535,
+   "chosen": 67,
+   "tried": 67,
+   "checked": 65,
+   "changed": 53,
+   "elapsed_s": 133,
+   "cycle_days_actual": 2.06
+  },
+  {
+   "at": "2026-12-11T23:37:31+09:00",
+   "cap": 67,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 2.0,
+   "oldest_age_h": 880.0,
+   "targets": 535,
+   "chosen": 67,
+   "tried": 67,
+   "checked": 65,
+   "changed": 45,
+   "elapsed_s": 138,
+   "cycle_days_actual": 2.06
   }
  ]
 }

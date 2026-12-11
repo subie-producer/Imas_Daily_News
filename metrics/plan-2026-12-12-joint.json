@@ -1,0 +1,268 @@
+{
+ "decisions": {
+  "imas-year-end-survey-2026": {
+   "action": "article",
+   "angle": "年末感謝祭の公式ページが更新され、配信ページの案内、WW特別アンケート企画の開始、学マス12月21日の生配信予定が加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更(12/10追記)。既報は配信日時・事前アンケート締切のみ"
+  },
+  "tours-rhythm-live-festival-2027-ranking-update": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-final-qualifier-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ大会の最終予選まわり"
+  },
+  "tours-rhythm-live-festival-final-qualifier-2027": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027の最終予選ランキングが更新され、決勝大会の参加意思確認は12月13日23時59分まで、現地観覧枠も若干名追加された(一部への連絡遅延と再確認も含む)。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ランキング更新・連絡遅延の訂正案内を統合"
+  },
+  "tours-rhythm-live-festival-notification-correction-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-final-qualifier-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "参加意思確認の連絡遅延は同じ手続き"
+  },
+  "tours-s2-ex-stream-2026": {
+   "action": "article",
+   "angle": "ツアマスがS2弾Ex情報と今後の話を取り上げる生配信の実施を告知した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "配信日時は素材に無く、執筆で出典を確認"
+  },
+  "xr-live-revival-2026": {
+   "action": "article",
+   "angle": "「xR LIVE REVIVAL」がきょうオリックス劇場で開幕し、「はんげつであえたら」3公演(12:00/15:30/19:00)と会場物販1日目(10〜19時、会場限定CD・公式ノベル)が行われる。",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同公演の開幕・物販を1記事に。関連の主題を統合"
+  },
+  "xr-live-revival-2026-presale-extension": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "先行の延長は過去の話。当日は開幕で統合"
+  },
+  "sidem-shiny-sparkle-showdown-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "追加出演者は11/13に既報。当日は2次先行の当落"
+  },
+  "xr-live-revival-asobistore-general-advance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同公演の開幕"
+  },
+  "xr-live-revival-2026-general-sale": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "一般先着は12/5締切済み。開幕に統合"
+  },
+  "sidem-shiny-sparkle-showdown": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の当落発表"
+  },
+  "sidem-shinycolors-sparkle-showdown-2027-ticket": {
+   "action": "article",
+   "angle": "SideM×SHINY COLORS「SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行の当落がきょう13時に発表され、当選者の入金は12月16日23時59分まで。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日のトリガー(当落発表・入金開始)。追加出演者・MVは既報"
+  },
+  "xr-live-revival-ticket-sales-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "一般先着・リセールは終了済み。開催日の記事に統合"
+  },
+  "hangetsu-revival-ticket-sales-2026": {
+   "action": "article",
+   "angle": "12月13日の第四公演「Pop'n ToyBox!! もういっかい！」の現地チケット一般販売2次(先着)は、きょう12日23時が受付の締切。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日締切のトリガー。素材では第四公演の枠を執筆時に確認すること。第一〜第三公演は11日に受付終了"
+  },
+  "xr-live-revival-ticket-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hangetsu-revival-ticket-sales-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "一般販売2次・当日券は同じ購入の行動"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-imas-year-end-survey-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "年末感謝祭の公式ページが更新され、配信ページの案内、WW特別アンケート企画の開始、学マス12月21日の生配信予定が加わった。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "imas-year-end-survey-2026",
+    "candidate_ids": [
+     "update-1b8769566005",
+     "update-d7c281bab1d5"
+    ]
+   },
+   {
+    "slug": "joint-tours-rhythm-live-festival-final-qualifier-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "RHYTHM LIVE FESTIVAL 2027の最終予選ランキングが更新され、決勝大会の参加意思確認は12月13日23時59分まで、現地観覧枠も若干名追加された(一部への連絡遅延と再確認も含む)。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+    "candidate_ids": [
+     "202612120227-grok-73",
+     "202612112334-explore-12",
+     "202612120227-grok-74"
+    ]
+   },
+   {
+    "slug": "joint-tours-s2-ex-stream-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスがS2弾Ex情報と今後の話を取り上げる生配信の実施を告知した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-s2-ex-stream-2026",
+    "candidate_ids": [
+     "202612120227-grok-76"
+    ]
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "brand": "joint",
+    "rank": "large",
+    "angle": "「xR LIVE REVIVAL」がきょうオリックス劇場で開幕し、「はんげつであえたら」3公演(12:00/15:30/19:00)と会場物販1日目(10〜19時、会場限定CD・公式ノベル)が行われる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 80,
+    "dedup_key": "xr-live-revival-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-xr-live-revival-2026-開幕",
+     "sched-2026-12-12-xr-live-revival-2026-発売",
+     "sched-2026-12-12-xr-live-revival-2026-presale-extension-開幕",
+     "sched-2026-12-12-xr-live-revival-2026-presale-extension-開幕-src1",
+     "sched-2026-12-12-xr-live-revival-asobistore-general-advance-2026-開幕",
+     "sched-2026-12-12-xr-live-revival-asobistore-general-advance-2026-開幕-src1",
+     "sched-2026-12-12-xr-live-revival-asobistore-general-advance-2026-開幕-src2",
+     "sched-2026-12-12-xr-live-revival-2026-general-sale-開幕",
+     "sched-2026-12-12-xr-live-revival-2026-general-sale-開幕-src1",
+     "sched-2026-12-12-xr-live-revival-ticket-sales-2026-開幕",
+     "sched-2026-12-12-xr-live-revival-ticket-sales-2026-開幕-src1",
+     "sched-2026-12-12-xr-live-revival-ticket-sales-2026-開幕-src2"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "SideM×SHINY COLORS「SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行の当落がきょう13時に発表され、当選者の入金は12月16日23時59分まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "candidate_ids": [
+     "sched-2026-12-12-sidem-shinycolors-sparkle-showdown-2027-ticket-結果",
+     "sched-2026-12-12-sidem-shinycolors-sparkle-showdown-2027-ticket-結果-src1",
+     "sched-2026-12-12-sidem-shiny-sparkle-showdown-2027-結果",
+     "sched-2026-12-12-sidem-shiny-sparkle-showdown-結果",
+     "sched-2026-12-12-sidem-shiny-sparkle-showdown-結果-src1"
+    ]
+   },
+   {
+    "slug": "joint-hangetsu-revival-ticket-sales-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "12月13日の第四公演「Pop'n ToyBox!! もういっかい！」の現地チケット一般販売2次(先着)は、きょう12日23時が受付の締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "hangetsu-revival-ticket-sales-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-hangetsu-revival-ticket-sales-2026-締切",
+     "sched-2026-12-12-hangetsu-revival-ticket-sales-2026-締切-src1",
+     "sched-2026-12-12-xr-live-revival-ticket-sale-2026-開幕",
+     "sched-2026-12-12-xr-live-revival-ticket-sale-2026-開幕-src1"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

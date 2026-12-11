@@ -1,0 +1,377 @@
+{
+ "decisions": {
+  "starlight-stage-aws-migration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11号の記事に補填・LIVE Carnival延期が全て既出"
+  },
+  "ready-song-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変化はニュース一覧の更新で、明日香村コラボの読者に関わる変更なし(他面の配信予定は別面)"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "article",
+   "angle": "『Pop'n ToyBox!!もういっかい！』開催記念グッズがアソビストアで1月3日まで販売、再販品・公演スナップのアクリルキーホルダーも",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ノベル書籍化は既報(10/30)。会場物販は合同面"
+  },
+  "athome-xr-live-apple-of-my-ai-goods-2027": {
+   "action": "article",
+   "angle": "ATHOME xR LIVE Apple of my アイ、アソビストア一般会員二次先行は12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ数量限定販売の話は cg-apple-of-my-ai-goods-2026 の記事に任せる"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "article",
+   "angle": "カードフォリオ シンデレラガールズver. vol.4・5・6が数量限定で特別販売、1月17日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "article",
+   "angle": "POP UP STORE「Diva of Flores」が2027年1月15日からボークス秋葉原、2月6日からボークス大阪で開催、9名の新規描き下ろしグッズ",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cg-diva-of-flores-pop-up-2026 を統合"
+  },
+  "deresute-cygames-outage-aws-migration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "AWS移行・デレステ再開日未発表は12/11号で既報。新しい事実なし"
+  },
+  "deresute-emergency-maintenance-aws-migration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "補填検討・LIVE Carnival延期とも12/11号の本文にある"
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」公式グッズ(パンフ2,800円・んごライト2,900円ほか全16点)の数量限定販売が12月11日に始まり、2027年1月17日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "過去の記事は受注まで。数量限定販売の開始は新事実"
+  },
+  "cg-popn-toybox-one-more-ticket-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-hangetsu-revival-ticket-sales-2026",
+   "reason": "",
+   "note": "現地一般販売2次の23時締切は合同面が記事化済み"
+  },
+  "cg-10th-memorial-live-bluray-kanagawa-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・予約期限12/20は既報、締切は3日以内でない"
+  },
+  "apple-of-my-ai-radio-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」開催記念ラジオのおたより締切は12月13日23時59分、#UNICUS回とスウィート・ソアー回のテーマ",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日に迫る。既報(12/10,12/11)と同内容なので簡潔に"
+  },
+  "cg-diva-of-flores-pop-up-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-diva-of-flores-popup-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じPOP UPの開催決定"
+  },
+  "cg-asuka-heritage-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10号で期間・商品・スタンプラリー既報。開始は12/17で3日以内でない"
+  },
+  "cinderella-orchestra-concert-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の入金締切"
+  },
+  "cinderella-15th-orchestra-general-member-lottery-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行の当落・入金"
+  },
+  "cg-15th-orchestra-ticket-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートのアソビストア一般会員先行は12月11日に当落発表済み、当選者の入金は12月15日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3主題を統合(素材10件)。入金締切まで3日"
+  },
+  "cg-toybox-novel-book-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-2026",
+   "reason": "",
+   "note": "オリックス劇場の開幕と公式ノベル先行販売は合同面が記事化済み"
+  },
+  "cg-master-artist-cover-request-2026": {
+   "action": "article",
+   "angle": "MASTER ARTISTのカバー曲リクエスト募集は12月15日23時59分まで、対象は佐久間まゆ・神谷奈緒ら7人",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切まで3日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "『Pop'n ToyBox!!もういっかい！』開催記念グッズがアソビストアで1月3日まで販売、再販品・公演スナップのアクリルキーホルダーも",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "candidate_ids": [
+     "202612111838-watch-1",
+     "202612120227-grok-99",
+     "202612120227-grok-135"
+    ]
+   },
+   {
+    "slug": "cg-athome-xr-live-apple-of-my-ai-goods-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "ATHOME xR LIVE Apple of my アイ、アソビストア一般会員二次先行は12月13日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "athome-xr-live-apple-of-my-ai-goods-2027",
+    "candidate_ids": [
+     "202612111838-watch-2",
+     "202612120227-grok-140"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-cardfolio-vol4-6-limited-sale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "カードフォリオ シンデレラガールズver. vol.4・5・6が数量限定で特別販売、1月17日まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "candidate_ids": [
+     "202612111838-watch-6",
+     "202612120227-grok-98",
+     "202612120227-grok-141"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-diva-of-flores-popup-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "POP UP STORE「Diva of Flores」が2027年1月15日からボークス秋葉原、2月6日からボークス大阪で開催、9名の新規描き下ろしグッズ",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "candidate_ids": [
+     "202612111838-watch-7",
+     "202612120227-grok-144",
+     "202612120227-grok-23"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」公式グッズ(パンフ2,800円・んごライト2,900円ほか全16点)の数量限定販売が12月11日に始まり、2027年1月17日まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "candidate_ids": [
+     "202612120227-grok-17",
+     "202612120227-grok-97"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-radio-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」開催記念ラジオのおたより締切は12月13日23時59分、#UNICUS回とスウィート・ソアー回のテーマ",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "apple-of-my-ai-radio-2026",
+    "candidate_ids": [
+     "202612120227-grok-22",
+     "202612120227-grok-100",
+     "202612120227-grok-102"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "15周年オーケストラコンサートのアソビストア一般会員先行は12月11日に当落発表済み、当選者の入金は12月15日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-15th-orchestra-ticket-2026",
+    "candidate_ids": [
+     "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果",
+     "sched-2026-12-11-cg-15th-orchestra-ticket-2026-結果-src1",
+     "sched-2026-12-12-cg-15th-orchestra-ticket-2026-締切前",
+     "sched-2026-12-12-cg-15th-orchestra-ticket-2026-締切前-src1",
+     "sched-2026-12-11-cinderella-orchestra-concert-2027-結果",
+     "sched-2026-12-11-cinderella-orchestra-concert-2027-結果-src1",
+     "sched-2026-12-12-cinderella-orchestra-concert-2027-締切前",
+     "sched-2026-12-12-cinderella-orchestra-concert-2027-締切前-src1",
+     "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果",
+     "sched-2026-12-11-cinderella-15th-orchestra-general-member-lottery-2026-結果-src1"
+    ]
+   },
+   {
+    "slug": "cg-master-artist-cover-request-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "MASTER ARTISTのカバー曲リクエスト募集は12月15日23時59分まで、対象は佐久間まゆ・神谷奈緒ら7人",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-master-artist-cover-request-2026",
+    "candidate_ids": [
+     "sched-2026-12-12-cg-master-artist-cover-request-2026-締切前",
+     "sched-2026-12-12-cg-master-artist-cover-request-2026-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "starlight-stage-aws-migration-2026",
+    "reason": "既報",
+    "note": "12/11号の記事に補填・LIVE Carnival延期が全て既出"
+   },
+   {
+    "dedup_key": "ready-song-trend-2026",
+    "reason": "その他",
+    "note": "出典の変化はニュース一覧の更新で、明日香村コラボの読者に関わる変更なし(他面の配信予定は別面)"
+   },
+   {
+    "dedup_key": "deresute-cygames-outage-aws-migration-2026",
+    "reason": "既報",
+    "note": "AWS移行・デレステ再開日未発表は12/11号で既報。新しい事実なし"
+   },
+   {
+    "dedup_key": "deresute-emergency-maintenance-aws-migration-2026",
+    "reason": "既報",
+    "note": "補填検討・LIVE Carnival延期とも12/11号の本文にある"
+   },
+   {
+    "dedup_key": "cg-10th-memorial-live-bluray-kanagawa-2026",
+    "reason": "既報",
+    "note": "価格・予約期限12/20は既報、締切は3日以内でない"
+   },
+   {
+    "dedup_key": "cg-asuka-heritage-collab-2026",
+    "reason": "既報",
+    "note": "12/10号で期間・商品・スタンプラリー既報。開始は12/17で3日以内でない"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-hangetsu-revival-ticket-sales-2026",
+    "dedup_key": "cg-popn-toybox-one-more-ticket-2026",
+    "note": "現地一般販売2次の23時締切は合同面が記事化済み"
+   },
+   {
+    "slug": "joint-xr-live-revival-2026",
+    "dedup_key": "cg-toybox-novel-book-2026",
+    "note": "オリックス劇場の開幕と公式ノベル先行販売は合同面が記事化済み"
+   }
+  ]
+ }
+}

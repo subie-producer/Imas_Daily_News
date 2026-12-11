@@ -963,5 +963,28 @@
   "src_candidate_id": "202612100226-grok-135",
   "companion_of": "sched-2026-12-18-cinderella-anime-streaming-giveaway-2026-締切",
   "src_dedup_key": "cg-anime-free-stream-giveaway-2026"
+ },
+ {
+  "id": "sched-2026-12-18-hatsuboshi-store-antique-doll-poster-2026-開始",
+  "dedup_key": "hatsuboshi-store-antique-doll-poster-2026",
+  "brand": "gaku",
+  "subject": "ハツボシストア 篠澤広ポスター店内展示開始",
+  "kind": "開始",
+  "note": "ハツボシストア店内で篠澤広のアンティークドールポスターを見に行ける",
+  "reserved_on": "2026-12-12",
+  "occurs_on": "2026-12-18",
+  "title": "篠澤広のアンティークドールテーマポスターを店内展示",
+  "url": "https://x.com/gkmas_official/status/2131223038981263649",
+  "source_type": "公式",
+  "facts": [
+   "アンティークドールテーマの担当である篠澤広のポスターを公開した。",
+   "ポスターは12月18日(金)よりハツボシストア店内で展示予定。",
+   "エンゲージメント: 低",
+   "言及アイドル: 篠澤広"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-18",
+  "src_candidate_id": "202612120227-grok-56"
  }
 ]

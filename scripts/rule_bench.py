@@ -507,6 +507,18 @@ def writer_view(label: str, name: str, date: str, base: Path | None = None) -> P
     return v
 
 
+def scrub_env() -> None:
+    """子(codex・claude とその道具)が引き継ぐ環境から、本体のリポジトリの場所を含む値を外す(PATH は本体を指す要素だけ落とす)。
+    残すと、作業フォルダの外へ移っても OLDPWD・PWD などから本体の Git・後の日付の記事・.env に届く(Sol 監査 r4 2026-12-11)。
+    このプロセスの中だけを変える(--run は事例ごとに別のプロセスで呼ぶ)"""
+    code = str(CODE)
+    for k, v in list(os.environ.items()):
+        if k == "PATH":
+            os.environ[k] = os.pathsep.join(p for p in v.split(os.pathsep) if code not in p)
+        elif code in v:
+            del os.environ[k]
+
+
 def run_one(name: str, label: str) -> dict:
     """事例1つを1回走らせて、答えと照らした結果を OUT/<label>/<name>.json に残す(--run が事例ごとに別のプロセスで呼ぶ)。"""
     case = load_cases([name])[name]
@@ -533,6 +545,7 @@ def run_one(name: str, label: str) -> dict:
     pages = sess / "bench-pages.json"
     pages.write_text(pages_json, encoding="utf-8")
     os.environ[FIXED_PAGES_ENV] = str(pages)
+    scrub_env()
     res = {"write": run_write, "revise": run_revise, "source_update": run_source_update,
            "source_update_review": run_source_update}.get(case["kind"], run_review)(name, case, label, sess)
     res.update({"case": name, "kind": case["kind"], "rule": case["rule"],

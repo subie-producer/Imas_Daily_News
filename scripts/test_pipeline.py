@@ -658,8 +658,20 @@ def test_revise_check():
     check(any("R18" in p for p in R(dict(a18n, addressed_issue_ids=["I1", "I2"]), iss_mix)), "R1 と R18 の書き直しで、R18 の枠を超えて段落を足した稿が通った")
     old18 = dict(old_fm, verified_facts=[{"id": "N1", "text": "甲は練習の機能", "url": "https://a.example/1"}])
     check(compose.revise_check(a18, iss18, old18, old_body) == [], "現在の稿に既にある事実(N1)で説明を足した稿が落ちた")
-    a18l = dict(a18, blocks=[{"markdown": "甲の機能:\n\n- 練習ができる\n- 消費しない\n- 何度でも", "fact_ids": ["N1"]}, *a18["blocks"][1:]])
-    check(R(a18l, iss18) == [], f"R18 で説明を3項目の箇条書き1段落で足した稿が落ちた: {R(a18l, iss18)}")
+    # 箇条書きは本番の前処理(check_output の split_heading_blocks)を通した後も1段落のまま、上限は書き手の段落で数える
+    a18l = json.loads(json.dumps(dict(a18, blocks=[{"markdown": "- 練習ができる\n- 消費しない\n- 何度でも", "fact_ids": ["N1"]}, *a18["blocks"][1:]]), ensure_ascii=False))
+    renderlib.split_heading_blocks(a18l)
+    check(len(a18l["blocks"]) == 4 and R(a18l, iss18) == [], f"R18 で説明を3項目の箇条書き1段落で足した稿が落ちた: {R(a18l, iss18)}")
+    # 旧稿の箇条書き(3項目の1段落)に R18 が付いたときも、指摘の段落は1つと数える(項目で数えると上限が緩む。Sol 監査 r4)
+    li = "- 甲の券は店で買える\n- 乙の券は一回だけ使える\n- 丙の券は無料分の後に使える"
+    old_li = li + " <!-- F1 -->\n\n別の段落。 <!-- F3 -->"
+    iss_li = [dict(iss18[0], quote="甲の券は店で買える 乙の券は一回だけ使える 丙の券は無料分の後に使える")]
+    a_li = dict(a18, blocks=[{"markdown": li, "fact_ids": ["F1"]},
+                             *[{"markdown": f"足した段落{k}。", "fact_ids": ["N1"]} for k in range(3)],
+                             {"markdown": "別の段落。", "fact_ids": ["F3"]}])
+    check(any("R18" in p for p in R(a_li, iss_li, old_li)), "旧稿の箇条書きに付いた R18 で3段落を足した稿が通った")
+    a_li2 = dict(a_li, blocks=[a_li["blocks"][0], *a_li["blocks"][2:]])
+    check(R(a_li2, iss_li, old_li) == [], f"旧稿の箇条書きに付いた R18 で2段落を足した稿が落ちた: {R(a_li2, iss_li, old_li)}")
     # 中見出し(根拠の控えが無い)と本文を1 block に束ねて返した稿も、検算が分けたあとは未指摘段落が同じと見なされる
     # (2026-10-08 のくじ在庫記事: 書き直し2巡目が「1 block に複数段落」で戻され、校閲ブロックで落ちた)
     hb_body = "## 店A\n\n- 在庫あり <!-- F3 -->\n\n価格は三千円である。 <!-- F1 -->"
@@ -2036,14 +2048,19 @@ def test_rule_bench_judges_shape(tmp: Path):
              rule_bench.ISOLATED)
     saved_stage = dict(compose.STAGE_MIN)      # 校閲は巡の実測を残す(ほかのテストの見積もりに混ぜない)
     seen = {}
+    saved_environ = dict(os.environ)     # scrub_env がこのプロセスの環境を変えるので丸ごと戻す
     try:
         rule_bench.OUT = tmp / "out"
         rule_bench.ISOLATED = tmp / "iso"
         pipelib.ROOT = compose.ROOT = tmp / "root"
+        os.environ["OLDPWD"] = str(rule_bench.CODE)      # 本体から別のフォルダへ移って起動した形(Sol 監査 r4)
+        os.environ["PATH"] = os.pathsep.join([str(rule_bench.CODE / ".venv" / "bin"), saved_environ.get("PATH", "")])
 
         def fake_write(name, short, label, model, cwd=None):
             seen["write"] = (short, os.environ.get(rule_bench.FIXED_PAGES_ENV), model)
             seen["write_cwd"] = cwd
+            seen["write_env"] = [k for k, v in os.environ.items() if str(rule_bench.CODE) in v]
+            seen["write_path_ok"] = bool(os.environ.get("PATH"))
             return {"case": name, "answer": copy.deepcopy(good), "exit": 0}
         writer_bench.write_one = fake_write
         r = rule_bench.run_one("write-partial-mismatch-drops-one", "t1")
@@ -2059,6 +2076,7 @@ def test_rule_bench_judges_shape(tmp: Path):
         check(pages and json.loads(Path(pages).read_text(encoding="utf-8")) == w["pages"], "執筆に事例の出典の本文が渡らない")
         # 固定ページの置き場は作業フォルダの中(記録の置き場=リポジトリの中の絶対パスを子に渡すと、本体に届く。Sol 監査 r3)
         check(wc is not None and Path(pages).parent == Path(wc), f"執筆に渡した固定ページの置き場が作業フォルダの外: {pages}")
+        check(seen.get("write_env") == [] and seen.get("write_path_ok"), f"執筆に渡る環境に本体の場所が残る: {seen.get('write_env')}")
         writer_bench.write_one = lambda name, short, label, model, **k: {"case": name, "answer": dict(decl), "exit": 0}
         r = rule_bench.run_one("write-partial-mismatch-drops-one", "t2")
         check(not r["pass"] and (rule_bench.OUT / "t2" / "write-partial-mismatch-drops-one.json").exists(), "見送った偽の答えを合格にした・結果が残らない")
@@ -2143,6 +2161,8 @@ def test_rule_bench_judges_shape(tmp: Path):
         check(r["pass"] and r["answer"]["verdict"] == "approve", f"事例の記事を指さない指摘で不合格にした: {r.get('problems')}")
     finally:
         (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, compose.subprocess.Popen, env, rule_bench.ISOLATED) = saved
+        os.environ.clear()
+        os.environ.update(saved_environ)
         compose.STAGE_MIN.clear()
         compose.STAGE_MIN.update(saved_stage)
         if env is None:
@@ -2371,6 +2391,7 @@ def test_rule_bench_checks_read_pages(tmp: Path):
             "sources": [{"url": off, "label": "アイドルマスター ポータル「秋のしおり集めログインボーナス」(2026年10月12日)"}]}
     saved = (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, os.environ.get(rule_bench.FIXED_PAGES_ENV),
              rule_bench.ISOLATED)
+    saved_environ = dict(os.environ)     # scrub_env がこのプロセスの環境を変えるので丸ごと戻す
     try:
         rule_bench.OUT = tmp / "out"
         rule_bench.ISOLATED = tmp / "iso"
@@ -2440,6 +2461,8 @@ def test_rule_bench_checks_read_pages(tmp: Path):
               f"write_one が子に記録の置き場を渡さない・読めたページを返さない・記録を残す: {seen} {got.get('fetched')}")
     finally:
         (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, env, rule_bench.ISOLATED) = saved
+        os.environ.clear()
+        os.environ.update(saved_environ)
         if env is None:
             os.environ.pop(rule_bench.FIXED_PAGES_ENV, None)
         else:

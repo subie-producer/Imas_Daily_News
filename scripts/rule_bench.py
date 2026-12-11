@@ -510,9 +510,12 @@ def writer_view(label: str, name: str, date: str, base: Path | None = None) -> P
 def scrub_env() -> None:
     """子(codex・claude とその道具)が引き継ぐ環境から、本体のリポジトリの場所を含む値を外す(PATH は本体を指す要素だけ落とす)。
     残すと、作業フォルダの外へ移っても OLDPWD・PWD などから本体の Git・後の日付の記事・.env に届く(Sol 監査 r4 2026-12-11)。
-    このプロセスの中だけを変える(--run は事例ごとに別のプロセスで呼ぶ)"""
+    このプロセスの中だけを変える(--run は事例ごとに別のプロセスで呼ぶ)。固定ページの指定は残す(出典の変化の事例は作業フォルダが
+    リポジトリの中なので、その置き場も本体の場所を含む。消すと fetch_page.py が実ページを取りに行く。Sol 監査 r5)"""
     code = str(CODE)
     for k, v in list(os.environ.items()):
+        if k == FIXED_PAGES_ENV:
+            continue
         if k == "PATH":
             os.environ[k] = os.pathsep.join(p for p in v.split(os.pathsep) if code not in p)
         elif code in v:

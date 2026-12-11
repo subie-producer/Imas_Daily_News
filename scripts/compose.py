@@ -3044,17 +3044,29 @@ def revise_check(ans: dict, issues: list[dict], old_fm: dict | None, old_body: s
             # 足した段落が前提の説明か・記事に要るかは内容の判断なので、次の巡の校閲(モデル)が記事全体を読んで決める(編集長の方針:
             # 校閲の判断はモデル、コードは形だけ)。縛らないと説明を別の段落で足した正しい稿を戻して記事が落ちる(Sol 監査 2026-12-11)
             n_premise = sum(1 for b in issues if re.match(r"\s*R18(?!\d)", str(b.get("rule_id") or "")))
-            if n_new > n_allowed and n_premise:
-                # 旧稿も新稿も、書き手の段落(旧稿は空行で分けた段落、新稿は block)の単位で数える。片方だけ項目で数えると、
-                # 箇条書きの段落に付いた指摘で上限が項目の数だけ緩む(Sol 監査 r4)
-                old_block_of = [pi for pi, p in enumerate(q for q in re.split(r"\n\s*\n", old_body or "") if q.strip())
-                                for _ in units(p)]
-                hit_blocks = {old_block_of[i] for i, h in enumerate(hit) if h}
-                block_of = [bi for bi, b in enumerate(blocks) for _ in units(b.get("markdown"), b.get("fact_ids") or [])]
-                changed = {block_of[k] for k, c in enumerate(consumed) if not c}
-                if len(changed) > len(hit_blocks) + 2 * n_premise:
+            if n_premise:
+                # R18 があるときは、項目の数ではなく段落の数で上限を見る。段落は照合の単位を順に並べ、続いて並ぶ箇条書きの項目を
+                # (block をまたいでも)1つにまとめたもの。旧稿と新稿を同じ数え方にし、書き手が箇条書きを1 block で返しても項目ごとの
+                # block で返しても同じ数になる。片方だけ項目で数えると、上限が項目の数だけ緩むか、正しい稿が落ちる(Sol 監査 r4・r5)
+                def item_flags(text):
+                    fixed = renderlib.unescape_text(renderlib.strip_fact_notes(text or ""))
+                    return [bool(renderlib._LIST_ITEM.match(md)) for blk in renderlib.split_list_blocks(fixed)
+                            for md in renderlib.split_list_items(blk)]
+
+                def paragraph_of(flags):
+                    out, idx = [], -1
+                    for k, item in enumerate(flags):
+                        if not (item and k > 0 and flags[k - 1]):
+                            idx += 1
+                        out.append(idx)
+                    return out
+                old_par = paragraph_of([f for p in re.split(r"\n\s*\n", old_body or "") if p.strip() for f in item_flags(p)])
+                new_par = paragraph_of([f for b in blocks for f in item_flags(b.get("markdown"))])
+                hit_par = {old_par[i] for i, h in enumerate(hit) if h}
+                changed = {new_par[k] for k, c in enumerate(consumed) if not c}
+                if len(changed) > len(hit_par) + 2 * n_premise:
                     problems.append(f"前提(R18)の補足より多く段落を足した(変えた・足した段落 {len(changed)} / "
-                                    f"指摘の段落 {len(hit_blocks)} + R18 で足せる {2 * n_premise})")
+                                    f"指摘の段落 {len(hit_par)} + R18 で足せる {2 * n_premise})")
             elif n_new > n_allowed:
                 problems.append(f"指摘に無い段落を足した(新しい段落 {n_new} / 指摘の段落 {n_allowed})")
         old_urls = {s.get("url") for s in (old_fm.get("sources") or []) if isinstance(s, dict)}

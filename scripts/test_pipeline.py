@@ -672,6 +672,17 @@ def test_revise_check():
     check(any("R18" in p for p in R(a_li, iss_li, old_li)), "旧稿の箇条書きに付いた R18 で3段落を足した稿が通った")
     a_li2 = dict(a_li, blocks=[a_li["blocks"][0], *a_li["blocks"][2:]])
     check(R(a_li2, iss_li, old_li) == [], f"旧稿の箇条書きに付いた R18 で2段落を足した稿が落ちた: {R(a_li2, iss_li, old_li)}")
+    # 同じ箇条書きを項目ごとの block で返しても、続いて並ぶ項目は1段落と数える(Sol 監査 r5 must_fix 1)
+    a_li3 = dict(a_li2, blocks=[*({"markdown": x, "fact_ids": ["F1"]} for x in li.split("\n")), *a_li2["blocks"][1:]])
+    check(R(a_li3, iss_li, old_li) == [], f"箇条書きを項目ごとの block で返した R18 の正しい稿が落ちた: {R(a_li3, iss_li, old_li)}")
+    # 項目の多い箇条書きに付いた R18 で、地の文1段落と3段落に書き換えた稿は、項目の数で上限の検査を素通りしない(Sol 監査 r5 must_fix 2)
+    li6 = "\n".join(f"- 項目{k}の券は店で買える" for k in range(6))
+    old_li6 = li6 + " <!-- F1 -->\n\n別の段落。 <!-- F3 -->"
+    iss_li6 = [dict(iss18[0], quote=" ".join(f"項目{k}の券は店で買える" for k in range(6)))]
+    a_li6 = dict(a18, blocks=[{"markdown": "券は店で買える。", "fact_ids": ["F1"]},
+                              *[{"markdown": f"足した段落{k}。", "fact_ids": ["N1"]} for k in range(3)],
+                              {"markdown": "別の段落。", "fact_ids": ["F3"]}])
+    check(any("R18" in p for p in R(a_li6, iss_li6, old_li6)), "6項目の箇条書きに付いた R18 で、1段落+3段落に書き換えた稿が通った")
     # 中見出し(根拠の控えが無い)と本文を1 block に束ねて返した稿も、検算が分けたあとは未指摘段落が同じと見なされる
     # (2026-10-08 のくじ在庫記事: 書き直し2巡目が「1 block に複数段落」で戻され、校閲ブロックで落ちた)
     hb_body = "## 店A\n\n- 在庫あり <!-- F3 -->\n\n価格は三千円である。 <!-- F1 -->"
@@ -1910,6 +1921,17 @@ def test_rule_bench_cases():
               "執筆の作業フォルダに道具・schema・作業の置き場が無い")
     shutil.rmtree(rule_bench.CODE / "metrics" / "work" / "iso-test", ignore_errors=True)
     shutil.rmtree(outside, ignore_errors=True)
+    # 子に渡す環境から本体の場所を外す。固定ページの指定は(出典の変化の事例で本体の中を指していても)残す(Sol 監査 r5)
+    keep_env = dict(os.environ)
+    try:
+        os.environ["OLDPWD"] = str(rule_bench.CODE)
+        os.environ[rule_bench.FIXED_PAGES_ENV] = str(rule_bench.CODE / "metrics" / "work" / "x" / "bench-pages.json")
+        rule_bench.scrub_env()
+        check("OLDPWD" not in os.environ and os.environ.get(rule_bench.FIXED_PAGES_ENV, "").endswith("bench-pages.json"),
+              "scrub_env が本体の場所を残したか、固定ページの指定を消した")
+    finally:
+        os.environ.clear()
+        os.environ.update(keep_env)
     for kind_name in ("review-article-premise-explained-no-r18", "revise-press-price-conflict-uses-official"):
         bad = copy.deepcopy(cases[kind_name])
         if real:

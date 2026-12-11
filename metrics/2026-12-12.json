@@ -253,5 +253,22 @@
    ],
    "duration_s": 4048
   }
+ ],
+ "recheck": [
+  {
+   "at": "2026-12-12T07:42:59+09:00",
+   "cap": 70,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 2.0,
+   "oldest_age_h": 888.1,
+   "targets": 560,
+   "chosen": 70,
+   "tried": 70,
+   "checked": 67,
+   "changed": 52,
+   "elapsed_s": 148,
+   "cycle_days_actual": 2.09
+  }
  ]
 }

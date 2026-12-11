@@ -3039,7 +3039,10 @@ def revise_check(ans: dict, issues: list[dict], old_fm: dict | None, old_body: s
                 cursor = j + 1
             n_allowed = sum(hit)
             n_new = sum(1 for c in consumed if not c)
-            if n_new > n_allowed:
+            # R18(前提の飛ばし)は、主題の説明・経緯を足すのが直し方。足す段落の数は縛らない(指摘の外の段落の字面・根拠・順序は
+            # 上の照合のとおり変えさせない)。縛ると、説明を別の段落で足した正しい稿を戻し、記事が落ちる(Sol 監査 2026-12-11)
+            premise = any(re.match(r"\s*R18(?!\d)", str(b.get("rule_id") or "")) for b in issues)
+            if n_new > n_allowed and not premise:
                 problems.append(f"指摘に無い段落を足した(新しい段落 {n_new} / 指摘の段落 {n_allowed})")
         old_urls = {s.get("url") for s in (old_fm.get("sources") or []) if isinstance(s, dict)}
         new_urls = {s.get("url") for s in (ans.get("sources") or [])}

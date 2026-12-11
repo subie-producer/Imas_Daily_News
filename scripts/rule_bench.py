@@ -381,8 +381,8 @@ def run_write(name: str, case: dict, label: str, work: Path) -> dict:
     mats_in, fact_by_id = renderlib.materials_with_ids(case["materials"])
     art = {"slug": case["slug"], "rank": case["rank"], "angle": case["angle"], "purpose": case["purpose"]}
     prompt = compose.article_prompt(case["date"], art, mats_in, case["story_facts"], case.get("trigger"))
-    short = pipelib.prompt_file("bench", f"rules-{label}-{name}", prompt)
-    res = writer_bench.write_one(f"rules-{name}", short, label, CODEX_WRITE_MODEL)
+    short = pipelib.prompt_file("bench", f"rules-{label}-{name}", prompt, base=work)
+    res = writer_bench.write_one(f"rules-{name}", short, label, CODEX_WRITE_MODEL, cwd=work)
     ans = res["answer"]
     fetched = sorted(res.get("fetched") or [])      # このセッションで fetch_page.py が本文を取れたページ(本番の検算と同じく照らす)
     check = []
@@ -407,11 +407,11 @@ def run_revise(name: str, case: dict, label: str, work: Path) -> dict:
     issues = [{**b, "issue_id": f"I{k + 1}"} for k, b in enumerate(case["issues"])]    # 本番と同じく機械が id を振る
     (n, current), = case["posts"].items()
     post = work / "docs" / "_posts" / n
-    post.parent.mkdir(parents=True)
+    post.parent.mkdir(parents=True, exist_ok=True)
     pipelib.write_checked(post, current)
     prompt = compose.revise_prompt(date, {"slug": case["slug"], "rank": case["rank"]}, mats_in, current, issues)
-    short = pipelib.prompt_file("bench", f"rules-{label}-{name}", prompt)
-    res = writer_bench.write_one(f"rules-{name}", short, label, CODEX_WRITE_MODEL)
+    short = pipelib.prompt_file("bench", f"rules-{label}-{name}", prompt, base=work)
+    res = writer_bench.write_one(f"rules-{name}", short, label, CODEX_WRITE_MODEL, cwd=work)
     ans = res["answer"]
     fetched = sorted(res.get("fetched") or [])
     check = []
@@ -459,6 +459,47 @@ def run_review(name: str, case: dict, label: str, work: Path) -> dict:
     return {"answer": {k: merged.get(k) for k in ("verdict", "blockers", "comments", "failed") if k in merged}}
 
 
+ISOLATED = Path(os.environ.get("IMAS_RULES_ISOLATED", str(Path.home() / ".cache" / "imas-news" / "bench-rules")))
+
+
+def isolated_work(label: str, name: str, base: Path | None = None) -> Path:
+    """リポジトリの外の空の作業フォルダ(事例ごと)。中にも親にも git のリポジトリが無いことを確かめる(あれば止める)。"""
+    d = (base or ISOLATED) / label / name
+    shutil.rmtree(d, ignore_errors=True)
+    d.mkdir(parents=True)
+    # git と同じ見方: .git がファイル(作業ツリー)か HEAD のあるフォルダ。codex の sandbox が書き込み先に作る空の .git は数えない
+    top = next((p for p in (d, *d.parents) if (p / ".git").is_file() or (p / ".git" / "HEAD").exists()), None)
+    if top is not None:
+        sys.exit(f"{name}: 事例の作業フォルダ {d} が git のリポジトリ {top} の中にある(本物の記事が見える)")
+    return d
+
+
+VIEW_SKIP = {".git", ".env", ".venv", ".jekyll-cache", ".claude", "metrics", "docs", "ibgs.zip"}
+VIEW_COPY = {".agents"}     # codex の sandbox はこのフォルダがリンクだと起動できない(読めずに見送る)ので、中身を写す
+
+
+def writer_view(label: str, name: str, date: str, base: Path | None = None) -> Path:
+    """執筆・書き直しの作業フォルダ: リポジトリの外に、コードと同じ版へのリンクを並べ、本紙の記事(docs/_posts)は事例の日付より前の
+    ものだけを見せる(本番の組版は 03:00 に走るので、その号と後の号の記事はまだ無い)。秘密(.env)と Git は置かない。
+    2026-12-11: 書き手が過去の記事を新しい順に読み、本番にはまだ無い同じ日の記事に当たって、前日の経緯の記事を読まなかった"""
+    v = isolated_work(label, name, base)
+    for p in CODE.iterdir():
+        if p.name in VIEW_COPY:
+            shutil.copytree(p, v / p.name)
+        elif p.name not in VIEW_SKIP:
+            (v / p.name).symlink_to(p)
+    (v / "docs").mkdir()
+    for p in (CODE / "docs").iterdir():
+        if p.name != "_posts":
+            (v / "docs" / p.name).symlink_to(p)
+    (v / "docs" / "_posts").mkdir()
+    for p in (CODE / "docs" / "_posts").glob("*.md"):
+        if p.name[:10] < date:
+            (v / "docs" / "_posts" / p.name).symlink_to(p)
+    (v / "metrics" / "work").mkdir(parents=True)
+    return v
+
+
 def run_one(name: str, label: str) -> dict:
     """事例1つを1回走らせて、答えと照らした結果を OUT/<label>/<name>.json に残す(--run が事例ごとに別のプロセスで呼ぶ)。"""
     case = load_cases([name])[name]
@@ -473,8 +514,16 @@ def run_one(name: str, label: str) -> dict:
     os.environ[FIXED_PAGES_ENV] = str(pages)      # 子(codex・claude とその道具)が引き継ぐ
     writes = case["kind"] in ("write", "revise")
     su = case["kind"] in ("source_update", "source_update_review")
+    # 作業フォルダを ROOT にするセッション(校閲・出典の変化)は、リポジトリの外のフォルダで走らせる。リポジトリの中に置くと、
+    # セッションが git などで本物のリポジトリの発行済みの記事を見つけ、事例の版と取り違える(2026-12-11: 説明を足した事例の記事を
+    # 校閲が発行した版の文を引用して差し戻した)。記録の置き場には、そのフォルダへのリンクを残す
+    # 執筆・書き直しも外で走らせ、本紙の記事は事例の日付より前のものだけを見せる(writer_view)。
+    # 出典の変化は本番の判定(source_watch)が git のリポジトリの中で codex を呼ぶ前提なので、リポジトリの中の作業フォルダのまま
+    sess = writer_view(label, name, case["date"]) if writes else work if su else isolated_work(label, name)
+    if sess != work:
+        (work / "session").symlink_to(sess)
     res = {"write": run_write, "revise": run_revise, "source_update": run_source_update,
-           "source_update_review": run_source_update}.get(case["kind"], run_review)(name, case, label, work)
+           "source_update_review": run_source_update}.get(case["kind"], run_review)(name, case, label, sess)
     res.update({"case": name, "kind": case["kind"], "rule": case["rule"],
                 "problems": (judge_write(case["expect"], res["answer"], case["materials"]) if writes
                              else judge_source_update(case, res["answer"]) if su

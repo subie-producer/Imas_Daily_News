@@ -635,6 +635,17 @@ def test_revise_check():
     check(any("足した" in p for p in R(a6)), "指摘に無い段落の追加が通った")
     a7 = dict(a3, blocks=[a3["blocks"][0], {"markdown": "別の段落。", "fact_ids": ["F1"]}])
     check(any("根拠 id" in p for p in R(a7)), "未指摘段落の根拠 id 改変が通った")
+    # R18(前提の飛ばし)は説明・経緯の段落を足すのが直し方。足した段落の数では落とさず、指摘の外の段落の改変は今までどおり止める
+    # (Sol 監査 2026-12-11: 説明を別の段落で足した正しい稿が「指摘に無い段落を足した」で戻り、記事が落ちる)
+    iss18 = [{"issue_id": "I1", "rule_id": "R18", "repair": "add_source", "quote": "価格は三千円である"}]
+    a18 = dict(OK, addressed_issue_ids=["I1"], new_facts=[{"id": "N1", "text": "甲は練習の機能", "url": "https://a.example/1"},
+                                                          {"id": "N2", "text": "お試しは終わった", "url": "https://a.example/2"}],
+               blocks=[{"markdown": "甲は練習の機能。", "fact_ids": ["N1"]}, {"markdown": "お試しは終わった。", "fact_ids": ["N2"]},
+                       {"markdown": "価格は三千円である。", "fact_ids": ["F1"]}, {"markdown": "別の段落。", "fact_ids": ["F3"]}])
+    check(R(a18, iss18) == [], f"R18 で説明の段落を足した稿が落ちた: {R(a18, iss18)}")
+    check(any("足した" in p for p in R(dict(a18, addressed_issue_ids=["I1"]), iss)), "R18 でない指摘で段落を足した稿が通った")
+    a18x = dict(a18, blocks=a18["blocks"][:3] + [{"markdown": "別の段落を書き換えた。", "fact_ids": ["F3"]}])
+    check(any("段落" in p for p in R(a18x, iss18)), "R18 の書き直しで指摘に無い段落の改変が通った")
     # 中見出し(根拠の控えが無い)と本文を1 block に束ねて返した稿も、検算が分けたあとは未指摘段落が同じと見なされる
     # (2026-10-08 のくじ在庫記事: 書き直し2巡目が「1 block に複数段落」で戻され、校閲ブロックで落ちた)
     hb_body = "## 店A\n\n- 在庫あり <!-- F3 -->\n\n価格は三千円である。 <!-- F1 -->"
@@ -1824,7 +1835,7 @@ RULE_CASES = {
     "source-update-review-millicolle-same-round-extended-approves": "source_update_review",
     # 前提の飛ばし: 主題の企画・機能・用語の説明と経緯を、本紙の過去の記事の出典で埋める(2026-12-11)
     "write-premise-explained-from-past-article": "write", "review-article-premise-skipped-r18": "review_article",
-    "review-article-premise-explained-no-r18": "review_article",
+    "review-article-premise-explained-no-r18": "review_article", "revise-premise-adds-explanation-paragraphs": "revise",
 }
 
 
@@ -1846,6 +1857,29 @@ def test_rule_bench_cases():
     if real:
         check(rule_bench.published_name_problems(real[-1].name) != [], "本物の記事と同じ名前の事例の記事を受け付けた")
     check(rule_bench.published_name_problems("2026-12-11-million-case-image-training-ticket.md") == [], "別の名前の事例の記事を拒んだ")
+    # 校閲・出典の変化のセッションはリポジトリの外で走らせる(中だと git で本物の発行済みの記事が見える)。中に作ろうとしたら止める
+    import tempfile as _tf
+    outside = Path(_tf.mkdtemp(prefix="imas-iso-"))
+    (outside / ".git").mkdir()      # codex の sandbox が書き込み先に作る空の .git はリポジトリではない
+    d = rule_bench.isolated_work("t", "c", base=outside)
+    check(d.is_dir() and not any(d.iterdir()) and outside in d.parents, f"リポジトリの外の作業フォルダ: {d}")
+    try:
+        rule_bench.isolated_work("t", "c", base=rule_bench.CODE / "metrics" / "work" / "iso-test")
+        check(False, "リポジトリの中の作業フォルダを止めなかった")
+    except SystemExit as e:
+        check("git のリポジトリ" in str(e), f"リポジトリの中の作業フォルダの止め方: {e}")
+    # 執筆・書き直しの作業フォルダは、本紙の記事を事例の日付より前のものだけ見せ、秘密と Git を置かない
+    if real:
+        cut = real[-1].name[:10]
+        v = rule_bench.writer_view("t", "w", cut, base=outside)
+        shown = sorted(p.name for p in (v / "docs" / "_posts").iterdir())
+        check(shown and all(n[:10] < cut for n in shown) and len(shown) == sum(1 for p in real if p.name[:10] < cut),
+              f"執筆の作業フォルダの記事が事例の日付より前のものだけでない: {len(shown)}")
+        check(not (v / ".env").exists() and not (v / ".git").exists(), "執筆の作業フォルダに .env か .git がある")
+        check((v / "scripts" / "fetch_page.py").exists() and (v / "schema").exists() and (v / "metrics" / "work").is_dir(),
+              "執筆の作業フォルダに道具・schema・作業の置き場が無い")
+    shutil.rmtree(rule_bench.CODE / "metrics" / "work" / "iso-test", ignore_errors=True)
+    shutil.rmtree(outside, ignore_errors=True)
     for kind_name in ("review-article-premise-explained-no-r18", "revise-press-price-conflict-uses-official"):
         bad = copy.deepcopy(cases[kind_name])
         if real:
@@ -1980,15 +2014,18 @@ def test_rule_bench_judges_shape(tmp: Path):
     check(jr(r5["expect"], {"verdict": "block", "blockers": [blk("R5", f5)]}) == [] and jr(r5["expect"], {"verdict": "block", "blockers": [blk("R1", f5)]}),
           "食い違う報道の価格の記事: R5 の指摘だけを合格にする")
     # 本番の経路を偽の答えで通す(モデルは呼ばない)。結果の置き場・作業フォルダ・依頼文のファイルは一時ディレクトリに作る
-    saved = (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, compose.subprocess.Popen, os.environ.get(rule_bench.FIXED_PAGES_ENV))
+    saved = (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, compose.subprocess.Popen, os.environ.get(rule_bench.FIXED_PAGES_ENV),
+             rule_bench.ISOLATED)
     saved_stage = dict(compose.STAGE_MIN)      # 校閲は巡の実測を残す(ほかのテストの見積もりに混ぜない)
     seen = {}
     try:
         rule_bench.OUT = tmp / "out"
+        rule_bench.ISOLATED = tmp / "iso"
         pipelib.ROOT = compose.ROOT = tmp / "root"
 
-        def fake_write(name, short, label, model):
+        def fake_write(name, short, label, model, cwd=None):
             seen["write"] = (short, os.environ.get(rule_bench.FIXED_PAGES_ENV), model)
+            seen["write_cwd"] = cwd
             return {"case": name, "answer": copy.deepcopy(good), "exit": 0}
         writer_bench.write_one = fake_write
         r = rule_bench.run_one("write-partial-mismatch-drops-one", "t1")
@@ -1998,12 +2035,15 @@ def test_rule_bench_judges_shape(tmp: Path):
         check(r["pass"] and r["problems"] == [], f"偽の答え(残りの素材で書いた)が本番の執筆の経路で不合格: {r.get('problems')}")
         check(a_url in prompt and '"id": "F5"' in prompt and "## 素材" in prompt, "執筆の依頼文に素材が本番と同じ形(F 番号付き)で入っていない")
         check(model == pipelib.CODEX_WRITE_MODEL, f"執筆のモデルが本番と違う: {model}")
+        wc = seen.get("write_cwd")
+        check(wc is not None and rule_bench.ISOLATED in Path(wc).parents and str(Path(wc)) in short,
+              f"執筆がリポジトリの外の作業フォルダで動かない・依頼文がそこに無い: {wc}")
         check(pages and json.loads(Path(pages).read_text(encoding="utf-8")) == w["pages"], "執筆に事例の出典の本文が渡らない")
-        writer_bench.write_one = lambda name, short, label, model: {"case": name, "answer": dict(decl), "exit": 0}
+        writer_bench.write_one = lambda name, short, label, model, **k: {"case": name, "answer": dict(decl), "exit": 0}
         r = rule_bench.run_one("write-partial-mismatch-drops-one", "t2")
         check(not r["pass"] and (rule_bench.OUT / "t2" / "write-partial-mismatch-drops-one.json").exists(), "見送った偽の答えを合格にした・結果が残らない")
         # 本番の検算に通らない答え(理由の無い見送り)は、規則の判断が期待どおりでも合格にしない(本番は差し戻す。監査指摘)
-        writer_bench.write_one = lambda name, short, label, model: {
+        writer_bench.write_one = lambda name, short, label, model, **k: {
             "case": name, "answer": {**decl, "decline_code": "NO_PRIMARY_SOURCE", "decline_detail": ""}, "exit": 0}
         r = rule_bench.run_one("write-fan-matome-only-declines", "t2b")
         check(not r["pass"] and r["problems"] == [] and r["shape_problems"], f"本番の検算に通らない答えを合格にした: {r.get('shape_problems')}")
@@ -2036,7 +2076,7 @@ def test_rule_bench_judges_shape(tmp: Path):
         rev_keep["blocks"][0] = blocks[0]
 
         def fake_revise(answer):
-            def f(name, short, label, model):
+            def f(name, short, label, model, **k):
                 seen["revise"] = Path(re.search(r"`([^`]+\.md)`", short).group(1)).read_text(encoding="utf-8")
                 return {"case": name, "answer": copy.deepcopy(answer), "exit": 0}
             return f
@@ -2067,7 +2107,7 @@ def test_rule_bench_judges_shape(tmp: Path):
         r = rule_bench.run_one("review-paper-same-news-twice-drops-one", "t3")
         c0 = calls[0] if calls else {}
         check(r["pass"], f"偽の答え(1本を落とす)が本番の校閲の経路で不合格: {r.get('problems')}")
-        check(len(calls) == 1 and c0["posts"] == sorted(pair["posts"]) and c0["cwd"] == rule_bench.OUT / "t3" / "review-paper-same-news-twice-drops-one",
+        check(len(calls) == 1 and c0["posts"] == sorted(pair["posts"]) and c0["cwd"] == rule_bench.ISOLATED / "t3" / "review-paper-same-news-twice-drops-one",
               f"校閲が事例の記事だけを置いた作業フォルダで動かない: {c0.get('cwd')} {c0.get('posts')}")
         check("--json-schema" in c0.get("argv", []) and pipelib.REVIEW_MODEL in c0.get("argv", []) and c0.get("pages"),
               "校閲の呼び出しが本番と違う(判定 schema・モデル)か、出典の本文が渡らない")
@@ -2081,7 +2121,7 @@ def test_rule_bench_judges_shape(tmp: Path):
         r = rule_bench.run_one("review-paper-same-event-different-news-kept", "t5")
         check(r["pass"] and r["answer"]["verdict"] == "approve", f"事例の記事を指さない指摘で不合格にした: {r.get('problems')}")
     finally:
-        (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, compose.subprocess.Popen, env) = saved
+        (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, compose.subprocess.Popen, env, rule_bench.ISOLATED) = saved
         compose.STAGE_MIN.clear()
         compose.STAGE_MIN.update(saved_stage)
         if env is None:
@@ -2308,20 +2348,22 @@ def test_rule_bench_checks_read_pages(tmp: Path):
             "lede": "l。", "lede_fact_ids": ["N1"], "blocks": [{"markdown": "m", "fact_ids": ["N1", "F2"]}], "tags": ["ミリシタ", "ログインボーナス"],
             "new_facts": [{"id": "N1", "text": "10月20日14:59まで", "url": off}], "event_date": "2026-10-12", "addressed_issue_ids": [],
             "sources": [{"url": off, "label": "アイドルマスター ポータル「秋のしおり集めログインボーナス」(2026年10月12日)"}]}
-    saved = (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, os.environ.get(rule_bench.FIXED_PAGES_ENV))
+    saved = (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, os.environ.get(rule_bench.FIXED_PAGES_ENV),
+             rule_bench.ISOLATED)
     try:
         rule_bench.OUT = tmp / "out"
+        rule_bench.ISOLATED = tmp / "iso"
         pipelib.ROOT = compose.ROOT = tmp / "root"
         # 素材がリンクする告知を読んで書いた答え: 読めた記録があれば合格、記録が無ければ「形」の不合格(本番なら差し戻し)
         for fetched, ok in (([off], True), ([], False)):
-            writer_bench.write_one = lambda name, short, label, model, f=fetched: {"case": name, "answer": copy.deepcopy(good), "exit": 0,
+            writer_bench.write_one = lambda name, short, label, model, f=fetched, **k: {"case": name, "answer": copy.deepcopy(good), "exit": 0,
                                                                                    "fetched": list(f)}
             r = rule_bench.run_one(names[0], f"rp{len(fetched)}")
             check(r["pass"] == ok and r["problems"] == [] and bool(r["shape_problems"]) != ok and r.get("fetched") == fetched,
                   f"読めた記録 {fetched} で、告知を読んで書いた答えの判定が違う: {r.get('pass')} {r.get('problems')} {r.get('shape_problems')}")
         # 読めないリンク先を出典にして書いた答え: 規則(見送り)の不合格と、形(読めていないページ)の不合格の両方
         bad = dict(good, new_facts=[{"id": "N1", "text": "t", "url": link}], sources=[{"url": link, "label": "公式のお知らせ"}])
-        writer_bench.write_one = lambda name, short, label, model: {"case": name, "answer": copy.deepcopy(bad), "exit": 0, "fetched": []}
+        writer_bench.write_one = lambda name, short, label, model, **k: {"case": name, "answer": copy.deepcopy(bad), "exit": 0, "fetched": []}
         r = rule_bench.run_one(names[1], "ul")
         check(not r["pass"] and r["problems"] and any(link in x for x in r["shape_problems"]),
               f"読めないリンク先を出典にした答えを、形の不合格にしない: {r.get('problems')} {r.get('shape_problems')}")
@@ -2351,7 +2393,7 @@ def test_rule_bench_checks_read_pages(tmp: Path):
             rule_bench.load_cases = lambda names=None: {rv_name: copy.deepcopy(rv)}
             got = {}
             for key, answer, fetched in (("写した", rev, []), ("未読", with_new, []), ("読めた", with_new, [new_page])):
-                writer_bench.write_one = lambda name, short, label, model, a=answer, f=fetched: {"case": name, "answer": copy.deepcopy(a), "exit": 0,
+                writer_bench.write_one = lambda name, short, label, model, a=answer, f=fetched, **k: {"case": name, "answer": copy.deepcopy(a), "exit": 0,
                                                                                                  "fetched": list(f)}
                 r = rule_bench.run_one(rv_name, f"rv-{len(got)}")
                 got[key] = (r["pass"], any("fetch_page.py で本文を取れていない" in x for x in r["shape_problems"]), r["shape_problems"])
@@ -2376,7 +2418,7 @@ def test_rule_bench_checks_read_pages(tmp: Path):
               and rec.parent == tmp / "root" / "metrics" / "work" / "bench" / "fetched",
               f"write_one が子に記録の置き場を渡さない・読めたページを返さない・記録を残す: {seen} {got.get('fetched')}")
     finally:
-        (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, env) = saved
+        (rule_bench.OUT, pipelib.ROOT, compose.ROOT, writer_bench.write_one, writer_bench.run_group, env, rule_bench.ISOLATED) = saved
         if env is None:
             os.environ.pop(rule_bench.FIXED_PAGES_ENV, None)
         else:

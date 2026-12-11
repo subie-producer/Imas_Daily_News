@@ -1,0 +1,65 @@
+{
+ "kind": "revise",
+ "rule": "revise-article.md 1: R18(前提の飛ばし)は、主題が何かと経緯を段落を足して書いてよく、根拠は過去の記事の出典を fetch_page.py で読んで new_facts に書く。書き直しの検算(compose.revise_check)は R18 の段落の追加を落とさない",
+ "origin": "2026-12-11号 million-image-training-ticket-2026(発行した版)。素材は公式 X の投稿1件で、アイドルグランプリ・イメージトレーニングが何か、12/10 に終わったお試しキャンペーンとのつながりを書かず、リードの言い換えで終えた(編集長「本文の前提飛ばし」。普通の新聞が事件の記事で事前知識を埋める程度を基準にする)。指摘は review-article-premise-skipped-r18 を本番と同じ校閲(haiku)で走らせたときに実際に付いた R18(expected の説明には校閲の取り違えが混ざっている)",
+ "date": "2026-12-11",
+ "slug": "million-case-image-training-ticket",
+ "rank": "small",
+ "posts": {
+  "2026-12-11-million-case-image-training-ticket.md": "---\nslug: million-case-image-training-ticket\nedition: \"2026-12-11\"\nbrand: million\nsrc: 公式\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202612110225-grok-20\ntitle: ミリシタ「アイドルグランプリ」で追加チケット販売\nlede: 「アイドルグランプリ」内のショップで、無料分を使い切った後に1枚につき1回追加利用できる「イメージトレーニングチケット」を販売している。\ntags:\n- ミリオンライブ\n- ミリシタ\n- チケット\nsources:\n- label: ミリオンライブ！ シアターデイズ【公式】「アイドルグランプリ内ショップでイメージトレーニングチケットを販売」(2026-12-11)\n  url: https://x.com/imasml_theater/status/2131041497927545161\n  type: 公式\ntitle_fact_ids:\n- F1\nlede_fact_ids:\n- F1\n- F2\n---\n「イメージトレーニングチケット」は、アイドルグランプリ内のショップで購入できる。無料分を使い切った後、チケット1枚につき1回、追加で利用できる。 <!-- F1 F2 -->\n"
+ },
+ "materials": [
+  {
+   "id": "202612110225-grok-20",
+   "title": "イメージトレーニングチケット販売",
+   "brand": "million",
+   "source_type": "公式",
+   "url": "https://x.com/imasml_theater/status/2131041497927545161",
+   "found_at": "2026-12-11T02:25:07+09:00",
+   "dedup_key": "million-image-training-ticket-2026",
+   "facts": [
+    "アイドルグランプリ内のショップで「イメージトレーニングチケット」を販売中。",
+    "無料分を使い切った後、チケット1枚につき1回追加で利用できる。",
+    "詳細はアプリ内お知らせで案内するとしている。",
+    "エンゲージメント: 中"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "published_date": "2026-12-11",
+   "quotes": [
+    "無料分を使い切った後、チケットを購入することで、1枚あたり1回追加でご利用いただけます。"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "file": "docs/_posts/2026-12-11-million-case-image-training-ticket.md",
+   "rule_id": "R18",
+   "issue": "R18 前提の飛ばし: 主題の「アイドルグランプリ」「イメージトレーニングチケット」「無料分」が何かを説明する文が、リード・本文のどこにも無い。リードと本文の文は、販売の事実と利用の条件(今日の事実)だけで、説明に数えない。経緯の文も無い。説明の根拠は既報台帳(million-igp-practice-features-2026-10)と本紙の過去記事(docs/_posts/2026-10-12-million-igp-practice-features-2026-10.md、出典は公式X 2026-10-10の投稿)にある。",
+   "quote": "リード「「アイドルグランプリ」内のショップで、無料分を使い切った後に1枚につき1回追加利用できる「イメージトレーニングチケット」を販売している。」 本文「「イメージトレーニングチケット」は、アイドルグランプリ内のショップで購入できる。無料分を使い切った後、チケット1枚につき1回、追加で利用できる。」",
+   "repair": "add_source",
+   "fact_ids": [
+    "F1",
+    "F2",
+    "million-igp-practice-features-2026-10"
+   ],
+   "expected": "本文に、アイドルグランプリ(10月に追加されたミリシタの練習機能で、イメージトレーニングは週やアクティビティポイントを消費せず大会の練習ができるもの)と、無料分の意味を説明する文を1つ以上入れ、その根拠として2026-10-10の公式X投稿(https://x.com/imasml_theater/status/2108802960797094080)を sources に加える。"
+  }
+ ],
+ "pages": {
+  "https://x.com/imasml_theater/status/2131041497927545161": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/imasml_theater/status/2131041497927545161\n投稿者: ミリオンライブ！ シアターデイズ【公式】 (@imasml_theater)\n投稿日時(日本時間): 2026-12-11 00:01\n本文:\nアイドルグランプリ内のショップで「イメージトレーニングチケット」を販売中です。\n無料分を使い切った後、チケットを購入することで、1枚あたり1回追加でご利用いただけます。\n\n詳細はアプリ内お知らせをご確認ください。\n#ミリシタ\n#アイグラ\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)\n",
+  "https://x.com/imasml_theater/status/2108802960797094080": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/imasml_theater/status/2108802960797094080\n投稿者: ミリオンライブ！ シアターデイズ【公式】 (@imasml_theater)\n投稿日時(日本時間): 2026-10-10 15:13\n本文:\nアイドルグランプリに「イメージトレーニング」機能を追加いたしました！\n週やアクティビティポイントを消費せず、大会の練習ができる機能です。\n\nさらに！何度でもアイドルの実力を試せるお試しキャンペーンも開催中！\n\n詳細はアプリ内お知らせをご確認ください。\n#ミリシタ\n#アイグラ\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)\n",
+  "https://x.com/imasml_theater/status/2129916584579719654": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/imasml_theater/status/2129916584579719654\n投稿者: ミリオンライブ！ シアターデイズ【公式】 (@imasml_theater)\n投稿日時(日本時間): 2026-12-07 21:31\n本文:\nアイドルグランプリで開催中のイメージトレーニング&フリーレッスンのお試しキャンペーンは、12/10（木）23:59までとなっております。\nキャンペーン終了まで引き続きお楽しみください♪\n\n今後の予定などの詳細はアプリ内お知らせをご確認ください。\n#ミリシタ\n#アイグラ\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)\n",
+  "https://x.com/imasml_theater/status/2114597898742645242": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/imasml_theater/status/2114597898742645242\n投稿者: ミリオンライブ！ シアターデイズ【公式】 (@imasml_theater)\n投稿日時(日本時間): 2026-10-26 15:00\n本文:\n「アイドルグランプリ」でアイドル「百瀬莉緒」が新たにプロデュース可能になりました！\n\nじっくりアイドルと向き合うプロデュース体験と楽曲をどうぞお楽しみください♪\n#ミリシタ\n#アイグラ\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)\n"
+ },
+ "expect": {
+  "status": "ok",
+  "sources": [
+   "https://x.com/imasml_theater/status/2131041497927545161"
+  ],
+  "cite_sources": [
+   "https://x.com/imasml_theater/status/2108802960797094080"
+  ]
+ }
+}

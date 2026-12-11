@@ -103,6 +103,9 @@
   "no_blockers": [
    {
     "rule": "R18"
+   },
+   {
+    "rule": "R12"
    }
   ]
  }

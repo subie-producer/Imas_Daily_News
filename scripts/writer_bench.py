@@ -77,24 +77,26 @@ def render(case: dict) -> str:
         MATERIALS=json.dumps(case["materials"], ensure_ascii=False, indent=2))
 
 
-def write_one(name: str, short: str, label: str, model: str) -> dict:
+def write_one(name: str, short: str, label: str, model: str, cwd: Path | None = None) -> dict:
     """本番と同じ codex exec で1本書かせる。戻りの fetched は、このセッションで fetch_page.py が本文を取れたページ
-    (本番の検算と同じく、根拠の URL と照らすのに使う)。"""
+    (本番の検算と同じく、根拠の URL と照らすのに使う)。cwd を渡すと、そのフォルダ(git のリポジトリの外の、事例の日付より前の
+    記事だけを見せる作業フォルダ。rule_bench.writer_view)で書かせる。short はそのフォルダからの相対の置き場を指す"""
     fd, out_name = tempfile.mkstemp(prefix=f"bench-{name}-", suffix=".txt")
     Path(out_name).unlink()
     # fetch_page.py の記録は作業フォルダの下に置く(codex の sandbox が書ける場所。本番の compose.fetch_record と同じ)。
     # 置き場は生の出力(save_raw)と同じく pipelib.ROOT から引く(テストが一時フォルダへ向けられるように)
     import pipelib
-    rec_dir = pipelib.ROOT / "metrics" / "work" / "bench" / "fetched"
+    rec_dir = (cwd or pipelib.ROOT) / "metrics" / "work" / "bench" / "fetched"
     rec_dir.mkdir(parents=True, exist_ok=True)
     rfd, rec = tempfile.mkstemp(prefix=f"{label}-{name}-", suffix=".jsonl", dir=rec_dir)
     os.close(rfd)
     cmd = ["codex", "exec", "-m", model, "-s", "workspace-write", "-c", "sandbox_workspace_write.network_access=true",
+           *(["--skip-git-repo-check"] if cwd else []),
            "--output-last-message", out_name, "--output-schema", str(SCHEMA_OUT), short]
     try:
         # 自前のグループで起動し、時間切れ・中断では道具ごと止める(手で回して時間切れになった後も子孫が書き続けた。監査指摘 2026-10-14)。
         # fetch_page.py の記録の置き場は環境で渡す
-        r = run_group(cmd, timeout=1500, cwd=ROOT, env={**os.environ, FETCH_RECORD_ENV: rec})
+        r = run_group(cmd, timeout=1500, cwd=cwd or ROOT, env={**os.environ, FETCH_RECORD_ENV: rec})
         code, log = r.returncode, (r.stdout or "") + (r.stderr or "")
     except subprocess.TimeoutExpired:
         code, log = None, "時間切れ"

@@ -1,0 +1,45 @@
+{
+ "decisions": {
+  "hangetsu-revival-fan-reactions-2026": {
+   "action": "article",
+   "angle": "はんげつ_REVIVAL3公演を終えたファンの「懐かしむ声」と、リバイバル公演への期待、シャニソンAR・ミリシタARのぬい撮りなど界隈の盛り上がりをまとめる",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面1本にまとめる。個人を主役にしない"
+  },
+  "fan-shiny-song-ar-doll-photos-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hangetsu-revival-fan-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人のSNS投稿は単体記事にせず、ファン面の1本へ統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-hangetsu-revival-fan-reactions-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "はんげつ_REVIVAL3公演を終えたファンの「懐かしむ声」と、リバイバル公演への期待、シャニソンAR・ミリシタARのぬい撮りなど界隈の盛り上がりをまとめる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "hangetsu-revival-fan-reactions-2026",
+    "candidate_ids": [
+     "202612130226-grok-9",
+     "202612130226-grok-35"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

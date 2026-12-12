@@ -1,0 +1,94 @@
+{
+ "decisions": {
+  "xr-live-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第2弾CD・会場物販は12/5・12/7・12/12の記事に既出。13日の物販は合同面のosaka記事が扱う"
+  },
+  "xr-live-revival-bd-2026": {
+   "action": "article",
+   "angle": "「はんげつであえたら」全3公演のLIVE Blu-rayが受注開始。6枚組2万7500円、受注は2027年3月14日まで、発送は2027年6月中旬以降、特典は絵本・イラストカード2種・サントラCD",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Blu-ray関連3主題を統合"
+  },
+  "xr-live-revival-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "曲目は添付メディア側にあり本文から確認できない。公演は終了済み"
+  },
+  "hangetsu-live-blu-ray-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-rayの報道。価格・発送時期を統合"
+  },
+  "765-hangetsu-revival-bluray-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-rayのアソビストア商品ページ。ディスク構成を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-xr-live-revival-bd-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "「はんげつであえたら」全3公演のLIVE Blu-rayが受注開始。6枚組2万7500円、受注は2027年3月14日まで、発送は2027年6月中旬以降、特典は絵本・イラストカード2種・サントラCD",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "xr-live-revival-bd-2026",
+    "candidate_ids": [
+     "202612122335-watch-0",
+     "202612130226-grok-77",
+     "202612130226-explore-5",
+     "202612130226-grok-7",
+     "202612130226-grok-78",
+     "202612130226-grok-79",
+     "202612130226-grok-80"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-2026",
+    "reason": "既報",
+    "note": "第2弾CD・会場物販は12/5・12/7・12/12の記事に既出。13日の物販は合同面のosaka記事が扱う"
+   },
+   {
+    "dedup_key": "xr-live-revival-setlist-2026",
+    "reason": "出典不足",
+    "note": "曲目は添付メディア側にあり本文から確認できない。公演は終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

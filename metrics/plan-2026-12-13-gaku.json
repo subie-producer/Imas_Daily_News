@@ -1,0 +1,151 @@
+{
+ "decisions": {
+  "shinosawa-hiro-happy-millefeuille-figure-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日号で同内容を記事化済み。新事実・トリガーなし"
+  },
+  "gaku-osaka-nipponbashi-lottery-stock-2026-12-11": {
+   "action": "article",
+   "angle": "大阪日本橋店の学マス抽選くじ在庫が12月11日に更新。A賞2種・C賞9種が在庫なしで、通販・取り置きは無し",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "準公式。在庫は更新時期で実際と異なる旨を添える"
+  },
+  "ichiban-kuji-gakuen-idolmaster-part7-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月9日号・12日号で発売を記事化済み。新事実なし"
+  },
+  "gakuen-hr-2026-december-live": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月9日号と同内容。配信は21日でトリガー(3日以内)にも当たらない"
+  },
+  "gaku-hiwatari-kanae-1st-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江1stシングル「メタモルフォーゼ」の試聴動画が公開され、ジャケットは完全新規描き下ろしと告知された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報はイベント応募のみ。試聴動画・ジャケットが新事実。応募締切12/20は添える程度"
+  },
+  "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026": {
+   "action": "article",
+   "angle": "colleizeのTシャツ・GO MY WAY!!缶バッジの予約は本日12月13日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。当日のトリガー"
+  },
+  "gaku-wednesday-jewel-20261209": {
+   "action": "article",
+   "angle": "学マ水曜日のジュエル250個は12月16日4時59分まで。締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。締切3日以内でトリガーに該当"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-osaka-nipponbashi-lottery-stock-2026-12-11",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "大阪日本橋店の学マス抽選くじ在庫が12月11日に更新。A賞2種・C賞9種が在庫なしで、通販・取り置きは無し",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-osaka-nipponbashi-lottery-stock-2026-12-11",
+    "candidate_ids": [
+     "202612121234-explore-6"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-1st-release-event-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1stシングル「メタモルフォーゼ」の試聴動画が公開され、ジャケットは完全新規描き下ろしと告知された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-hiwatari-kanae-1st-release-event-2026",
+    "candidate_ids": [
+     "202612130226-grok-56"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "colleizeのTシャツ・GO MY WAY!!缶バッジの予約は本日12月13日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026-締切"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-jewel-20261209",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マ水曜日のジュエル250個は12月16日4時59分まで。締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-wednesday-jewel-20261209",
+    "candidate_ids": [
+     "sched-2026-12-13-gaku-wednesday-jewel-20261209-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shinosawa-hiro-happy-millefeuille-figure-delay-2026",
+    "reason": "既報",
+    "note": "12月12日号で同内容を記事化済み。新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "ichiban-kuji-gakuen-idolmaster-part7-2026",
+    "reason": "既報",
+    "note": "12月9日号・12日号で発売を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "reason": "既報",
+    "note": "12月9日号と同内容。配信は21日でトリガー(3日以内)にも当たらない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

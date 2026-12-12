@@ -787,6 +787,9 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - paypitin            # 合議で追加: 個人アカウントのシャニソンAR聖地巡礼の投稿。ファン
+    - Issace0411          # 合議で追加: 個人アカウントのシャニソンARとぬい撮りの投稿。ファン
+    - 884mas              # 合議で追加: 個人アカウントのシャニソンAR体験投稿。個人に紐づくためファン
     - kato8000            # 合議で追加: 個人が公演に合わせて出す応援広告
     - jacks_room_ttv      # 合議で追加: 個人によるファンライブ動画の公開
     - ayunu_829           # 合議で追加: 個人によるファン制作PVの投稿
@@ -1602,6 +1605,9 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=Q3fWy8cu4SQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20423(公式)。告知と同じ生配信番組「初星学園HR」のYouTube配信ページ
+  shop.asobistore.jp/products/detail/255703-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2131718710511665408(公式)。告知と同じ twin live Blu-ray の商品(受注)ページ
+  asobistory.asobistore.jp/connectwithstage/detail/81r4zjdvvvzn23k/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2131630124961574994(公式)。同じ長野公演連動ストーリー(もふもふえんの話)の閲覧・購入ページ
   youtube.com/watch?v=iugIGDZvz14: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2131229990150930573(公式)。上水流宇宙の寝落ち雑談配信。告知と同じ配信
   youtube.com/watch?v=gVBKOyvtcPc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2131316811589108188(公式)。レトラと灯里愛夏の2人ダンス動画。告知と同じ
   youtube.com/watch?v=a-m9KZDzZA0: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/ayunu_829/status/2131360437371633726(ファン)。はんげつであえたらのコラボPV。告知と同じ動画

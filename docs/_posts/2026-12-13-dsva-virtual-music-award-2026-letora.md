@@ -8,7 +8,7 @@ corrected: false
 corrections: []
 candidate_ids:
 - sched-2026-12-13-virtual-music-award-2026-letora-開幕
-title: ブイアワ第三公演、本日19時30分にレトラ出演
+title: Virtual Music Award 2026第三公演、本日19時30分開演でレトラ出演
 lede: Virtual Music Award 2026の第三公演が本日19時30分にオンラインで開演し、レトラら8組が出演する。配信チケットはZ-aNのイベントページで購入できる。
 tags:
 - vα-liv
@@ -19,17 +19,25 @@ sources:
 - label: 当事者「Virtual Music Award 2026」(2026-11-17)
   url: https://www.zan-live.com/ja/live/detail/11054
   type: 当事者
+- label: レトラ公式X「ブイアワ2026出演決定」(2026-11-18)
+  url: https://x.com/UtagawaLetora/status/2123038501683998856
+  type: 公式
 event_date: "2026-12-13"
 title_fact_ids:
 - F1
 - F2
+- N7
 lede_fact_ids:
 - F1
 - F2
 - F3
 - N1
 - N2
+- N7
 verified_facts:
+- id: N7
+  text: レトラ公式Xが、ハッシュタグ「#ブイアワ2026」とともに「出演が決定しました」と投稿した。
+  url: https://x.com/UtagawaLetora/status/2123038501683998856
 - id: N1
   text: 第三公演の出演者はアイデス、朝ノ瑠璃、稀羽すう、XIDEN、ザスター（MaiR／FKBC）、七海うらら、まりなす（鈴鳴すばる／燈舞りん）、レトラ。
   url: https://www.zan-live.com/ja/live/detail/11054

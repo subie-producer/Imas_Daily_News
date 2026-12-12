@@ -17,7 +17,7 @@ tags:
 - 予約
 - 締切
 sources:
-- label: プレミアムバンダイ「THE IDOLM@STER SideM Mフェス 2026 in Winter Wonderland シャカシャカポーチ(全16種)【2027年1月発送】」
+- label: THE IDOLM@STER SideM Mフェス 2026 in Winter Wonderland シャカシャカポーチ(全16種)【2027年1月発送】
   url: https://p-bandai.jp/item/item-1000262170/
   type: 準公式
 event_date: "2026-12-13"
@@ -28,6 +28,9 @@ lede_fact_ids:
 - F3
 - F5
 verified_facts:
+- id: N2
+  text: 商品ページの現行版では、裏地はポリエステル。2026年12月10日に、裏地をナイロンからポリエステルに変更したと記載されている。
+  url: https://p-bandai.jp/item/item-1000262170/
 - id: N1
   text: 予定数に達した時点で注文受付を終了する場合がある。再度受注する場合があり、条件を変更して受注する可能性がある。
   url: https://p-bandai.jp/item/item-1000262170/
@@ -55,4 +58,4 @@ verified_facts:
 - Legenders
 - C.FIRST <!-- F5 -->
 
-本体サイズは約W195×H120×D70mm。内側パーツは約W29～42×H31～43mm。表地はポリエステル・PVC、裏地はナイロンで、内側パーツはアクリル。日本製で、対象年齢は15才以上。 <!-- F7 F8 F9 -->
+本体サイズは約W195×H120×D70mm。内側パーツは約W29～42×H31～43mm。表地はポリエステル・PVC、裏地と内側パーツはポリエステルとアクリル。日本製で、対象年齢は15才以上。 <!-- F7 N2 F9 -->

@@ -8,7 +8,7 @@ corrected: false
 corrections: []
 candidate_ids:
 - 202612130226-grok-65
-title: レトラ『スナック』お便り、15日締切
+title: 「スナックレトラ」お便り、15日締切
 lede: レトラがライブレッスン期間中にお酒を飲みながら話を聞く「スナックレトラ」のお便りを、12月15日23時59分まで専用フォームで募集中。
 tags:
 - vα-liv
@@ -23,8 +23,8 @@ sources:
   type: 公式
 event_date: "2026-12-15"
 title_fact_ids:
+- N1
 - F1
-- F2
 lede_fact_ids:
 - F1
 - F2

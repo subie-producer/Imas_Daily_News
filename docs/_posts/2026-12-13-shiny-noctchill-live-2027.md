@@ -14,7 +14,7 @@ candidate_ids:
 - sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src2
 - sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src3
 - sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src4
-title: ノクチル単独ライブ、入金は12月16日まで
+title: 283 Production LIVE Performance noctchill、入金は
 lede: 「283 Production LIVE Performance noctchill」のアソビストア一般会員先行は当落発表済みで、当選者は12月16日23時59分までに入金できる。
 tags:
 - シャニマス

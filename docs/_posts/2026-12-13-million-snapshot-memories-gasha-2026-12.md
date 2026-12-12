@@ -11,7 +11,7 @@ candidate_ids:
 - sched-2026-12-13-million-snapshot-memories-gasha-2026-12-締切前-src1
 - 202612130226-grok-18
 title: ミリシタ「Snapshot Memories」ガシャは12月16日まで
-lede: ミリシタの「Snapshot Memoriesガシャ」は12月16日14時59分に終了し、横山奈緒と望月杏奈の限定SSRが登場している。
+lede: ミリシタの「Snapshot Memoriesガシャ」は12月16日14時59分まで開催中で、横山奈緒と望月杏奈の限定SSRが登場している。
 tags:
 - ミリオンライブ
 - ミリシタ

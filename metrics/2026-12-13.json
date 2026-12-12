@@ -117,5 +117,41 @@
    "left_s": 937,
    "elapsed_s": 93
   }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-13T03:44:40+09:00",
+   "edition": "2026-12-13",
+   "rounds": 4,
+   "approved": true,
+   "lint_green": true,
+   "planned": 48,
+   "written": 45,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 132,
+    "covered": 132,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [],
+   "stages_min": {
+    "選定": 1.963297140598297,
+    "執筆": 17.845436004797616,
+    "出典の判定": 0.6136997063954671,
+    "組版": 1.0344510555267334,
+    "校閲": 0.9642022927602132,
+    "校閲1波": 0.9642022927602132
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "joint-arcade-tours-s2-live-2026",
+    "shiny-hyakki-yako-goods-2026",
+    "dsva-letora-birthday-goods-2026"
+   ],
+   "duration_s": 2659
+  }
  ]
 }

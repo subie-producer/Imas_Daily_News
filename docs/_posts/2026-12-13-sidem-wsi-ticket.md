@@ -3,7 +3,7 @@ slug: sidem-wsi-ticket
 edition: "2026-12-13"
 brand: sidem
 src: 当事者
-rank: medium
+rank: large
 corrected: false
 corrections: []
 candidate_ids:

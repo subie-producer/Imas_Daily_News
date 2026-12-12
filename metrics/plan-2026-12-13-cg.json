@@ -1,0 +1,358 @@
+{
+ "decisions": {
+  "deresute-maintenance-aws-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11号の記事に再開方針・補てん検討・LIVE Carnival延期まで記載済み。新事実なし"
+  },
+  "starlight-stage-aws-migration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11号の記事と同内容(補てん7項目)。新事実なし"
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号で会場・日程を記事化済み。新事実・当日のトリガーなし"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号で1月17日までの限定販売を記事化済み"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "article",
+   "angle": "公演当日、記念グッズに加え、連載ノベル『池袋晶葉とウサちゃんロボはオモチャ箱の夢を見る』の書籍化決定と400ページ超の分量を伝える",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ本体は既報。書籍化決定・ページ数が新事実。novel-lengthを統合"
+  },
+  "athome-xr-live-apple-of-my-ai-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-apple-of-my-ai-2027-presale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次先行の最終日として同じ申込行動。グッズ販売は12/12号で既報"
+  },
+  "cg-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号で記事化済みのDiva of Flores"
+  },
+  "hangetsu-revival-ticket-sales-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "現地券の締切は12/12 23時で終了済み。12/12号で記事化済み"
+  },
+  "cg-popn-toybox-novel-length-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-pop-n-toybox-revival-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公式ノベルの話題"
+  },
+  "cg-10th-memorial-live-bluray-kanagawa-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Blu-ray予約は11月に記事化済み。受注締切は来週末で3日以内ではなく、新事実も無い"
+  },
+  "concept-xr-live-pop-n-toybox-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-osaka-2026",
+   "reason": "",
+   "note": "本日の大阪公演は合同面が記事化"
+  },
+  "cinderella-last-order-hub-2026": {
+   "action": "article",
+   "angle": "シンデレラ×HUB「-The Last Order-」は本日12月13日が最終日。秋葉原・西武新宿駅前・名古屋栄錦通りなど対象店舗で楽しめる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(千秋楽・終了)。cg-hubを統合"
+  },
+  "cg-hub-the-last-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-last-order-hub-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じHUBコラボ最終日"
+  },
+  "cg-popn-toybox-revival-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-osaka-2026",
+   "reason": "",
+   "note": "本日16時開演の公演は合同面が記事化"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "「ATHOME xR LIVE Apple of my アイ」アソビストア一般会員二次先行は本日12月13日23時59分が最終日(2027年2月13・14日、やまぎん県民ホール)",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "athome-xr-live goodsを統合。当日締切"
+  },
+  "cg-toybox-revival-ticket-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-osaka-2026",
+   "reason": "",
+   "note": "本日夕方公演は合同面が記事化"
+  },
+  "cg-popn-toybox-mou-ikkai-general-sale-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-xr-live-revival-osaka-2026",
+   "reason": "",
+   "note": "本日夕方公演は合同面が記事化"
+  },
+  "apple-of-my-ai-radio-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」開催記念ラジオ(第1回#UNICUS、第2回スウィート・ソアー)のおたより募集は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。他2キーを統合"
+  },
+  "athome-xr-apple-of-my-ai-radio-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "apple-of-my-ai-radio-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じおたより締切"
+  },
+  "cg-apple-of-my-ai-radio-letters-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "apple-of-my-ai-radio-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じおたより締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "公演当日、記念グッズに加え、連載ノベル『池袋晶葉とウサちゃんロボはオモチャ箱の夢を見る』の書籍化決定と400ページ超の分量を伝える",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "candidate_ids": [
+     "202612121833-explore-3",
+     "202612122335-explore-12",
+     "202612130226-grok-89",
+     "202612130226-grok-120",
+     "sched-2026-12-13-cinderella-pop-n-toybox-revival-goods-2026-開幕",
+     "sched-2026-12-13-cinderella-pop-n-toybox-revival-goods-2026-開幕-src1",
+     "202612130226-grok-13",
+     "202612130226-grok-86"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-last-order-hub-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラ×HUB「-The Last Order-」は本日12月13日が最終日。秋葉原・西武新宿駅前・名古屋栄錦通りなど対象店舗で楽しめる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-last-order-hub-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-cinderella-last-order-hub-2026-千秋楽",
+     "sched-2026-12-13-cinderella-last-order-hub-2026-終了",
+     "sched-2026-12-13-cinderella-last-order-hub-2026-終了-src1",
+     "sched-2026-12-13-cg-hub-the-last-order-2026-千秋楽",
+     "sched-2026-12-13-cg-hub-the-last-order-2026-千秋楽-src1"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "「ATHOME xR LIVE Apple of my アイ」アソビストア一般会員二次先行は本日12月13日23時59分が最終日(2027年2月13・14日、やまぎん県民ホール)",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "sched-2026-12-13-cg-apple-of-my-ai-2027-presale-締切",
+     "sched-2026-12-13-cg-apple-of-my-ai-2027-presale-締切-src1",
+     "202612121833-explore-4",
+     "202612122335-explore-9",
+     "202612130226-grok-16",
+     "202612130226-grok-87",
+     "202612130226-grok-118",
+     "sched-2026-12-13-athome-xr-live-apple-of-my-ai-goods-2027-締切"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-radio-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」開催記念ラジオ(第1回#UNICUS、第2回スウィート・ソアー)のおたより募集は本日12月13日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "apple-of-my-ai-radio-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-apple-of-my-ai-radio-2026-締切",
+     "sched-2026-12-13-apple-of-my-ai-radio-2026-締切-src1",
+     "sched-2026-12-13-athome-xr-apple-of-my-ai-radio-2026-締切",
+     "sched-2026-12-13-athome-xr-apple-of-my-ai-radio-2026-締切-src1",
+     "sched-2026-12-13-cg-apple-of-my-ai-radio-letters-2026-締切",
+     "sched-2026-12-13-cg-apple-of-my-ai-radio-letters-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deresute-maintenance-aws-2026",
+    "reason": "既報",
+    "note": "12/11号の記事に再開方針・補てん検討・LIVE Carnival延期まで記載済み。新事実なし"
+   },
+   {
+    "dedup_key": "starlight-stage-aws-migration-2026",
+    "reason": "既報",
+    "note": "12/11号の記事と同内容(補てん7項目)。新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/12号で会場・日程を記事化済み。新事実・当日のトリガーなし"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12号で1月17日までの限定販売を記事化済み"
+   },
+   {
+    "dedup_key": "cg-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/12号で記事化済みのDiva of Flores"
+   },
+   {
+    "dedup_key": "hangetsu-revival-ticket-sales-2026",
+    "reason": "既報",
+    "note": "現地券の締切は12/12 23時で終了済み。12/12号で記事化済み"
+   },
+   {
+    "dedup_key": "cg-10th-memorial-live-bluray-kanagawa-2026",
+    "reason": "既報",
+    "note": "Blu-ray予約は11月に記事化済み。受注締切は来週末で3日以内ではなく、新事実も無い"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-xr-live-revival-osaka-2026",
+    "dedup_key": "concept-xr-live-pop-n-toybox-2026",
+    "note": "本日の大阪公演は合同面が記事化"
+   },
+   {
+    "slug": "joint-xr-live-revival-osaka-2026",
+    "dedup_key": "cg-popn-toybox-revival-2026",
+    "note": "本日16時開演の公演は合同面が記事化"
+   },
+   {
+    "slug": "joint-xr-live-revival-osaka-2026",
+    "dedup_key": "cg-toybox-revival-ticket-2026",
+    "note": "本日夕方公演は合同面が記事化"
+   },
+   {
+    "slug": "joint-xr-live-revival-osaka-2026",
+    "dedup_key": "cg-popn-toybox-mou-ikkai-general-sale-2026",
+    "note": "本日夕方公演は合同面が記事化"
+   }
+  ]
+ }
+}

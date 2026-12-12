@@ -1,0 +1,519 @@
+{
+ "decisions": {
+  "sidem-houwanui-crane-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/11・12/12に同内容を記事化済み。新事実なし"
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12に開催概要を記事化済み。申込開始12/15・開幕12/18は3日超先でトリガー無し"
+  },
+  "sidem-mfes2026-winter-wonderland-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12にASOBI STORE受注を記事化済み"
+  },
+  "sidem-birthday-bouquet-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315-celebration-bouquet-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ3月生まれ受注の締切"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェス2026対象商品欄に葛之葉雨彦のプロデューサーカード(1,800円)と天峰秀のミニアクリルスタンドが加わり、牙崎漣のスタンド等が外れた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。商品の追加・入れ替えで読者に関わる変更"
+  },
+  "sidem-wsi-ticket": {
+   "action": "article",
+   "angle": "長野公演12月27日夜公演の一般先着販売が案内された。S席12,800円・A席9,800円、ストーリーセットは各15,000円・12,000円",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は幕張先行のみ。長野一般先着は未報"
+  },
+  "sidem-315-pronight-december-2026": {
+   "action": "article",
+   "angle": "「315プロNight!」2027年2月のパーソナリティは渡辺紘・中田祐矢・中島ヨシキ。イラストやお便りも募集",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 8,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "verify未確認。出典は校閲で判断"
+  },
+  "315pronight-public-recording-2026": {
+   "action": "article",
+   "angle": "「315プロNight! 出張版 公開録音」が12月12日に開催され、出演5人が登壇。模様は2027年1月に放送、1月1日は休みで8日から放送",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 12,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公録の開催報告と1月放送の予定を1本に。verify未確認"
+  },
+  "315pronight-public-recording-broadcast-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "315pronight-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録の1月放送予告"
+  },
+  "315pronight-january-broadcast-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "315pronight-public-recording-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公録の1月放送・休止日の案内"
+  },
+  "m-fes-2026-theme-song-cd": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "「好評発売中」の再告知のみ。新事実・トリガー無し"
+  },
+  "uzuki-makio-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "公式SNSの誕生日投稿のみで単体記事にしない"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "長野連動ストーリー8本の公開は12/10に記事化済み。dedup_keyは名前違いでSideM単独の話題"
+  },
+  "sidem-2dmv-goods-vol4-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-2dmv-goods-vol4-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第4弾受注の締切"
+  },
+  "sidem-2dmv-goods-4": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-2dmv-goods-vol4-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第4弾の受注(アニメイト通販分)"
+  },
+  "sidem-fes-food-sellouts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿のみ、エンゲージメント低"
+  },
+  "sidem-one-frame-2026-12-13": {
+   "action": "article",
+   "angle": "「アイドルたちの1コマ」に猫柳キリオ・華村翔真・清澄九郎の新作「正月事始め」が12月13日0時に追加された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "閲覧にはアソビストア会員登録(無料)が必要"
+  },
+  "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte": {
+   "action": "article",
+   "angle": "長野公演連動ストーリー、もふもふえんの『走って、休んで、また走って』が公開された。シリアルコード入力で閲覧できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "もふもふえん分は既報の8本に含まれていないため単独記事"
+  },
+  "sidem-agatsuma-collab-2026": {
+   "action": "article",
+   "angle": "吾妻6町村コラボ「あがつまニンニン！忍びの里めぐり」は本日12月13日が最終日。18か所のデジタルスタンプラリーで特典を受け取れる最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "千秋楽・終了の予約と3主題を統合。11/6の一部配布終了も踏まえる"
+  },
+  "sidem-agatsuma-nin-nin-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-agatsuma-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ吾妻コラボの最終日"
+  },
+  "sidem-agatsuma-nin-nin-ambassadors-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-agatsuma-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ吾妻コラボの最終日"
+  },
+  "sidem-2dmv-goods-vol4-2026": {
+   "action": "article",
+   "angle": "2DMV公開記念グッズ第4弾の受注は本日12月13日23時59分まで。FRAME・High×Joker・Café Parade・Legendersの缶バッジ等、2027年2月発送",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材6件(vol4-order・goods-4・pylonport・cafe-legendersを統合)。アニメイト通販の予約も含む"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "article",
+   "angle": "長野公演12月26日10時枠の物販整理券の申込は12月16日23時59分まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガー。当落発表は12/22 13時"
+  },
+  "sidem-cho-retro-rose-party-campaign-2026": {
+   "action": "article",
+   "angle": "超!!レトローズパーティのキャストサイン入りブロマイドセット抽選(計6名)の応募は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式Xのフォローと引用リポストで応募する形式"
+  },
+  "sidem-mfes2026-shakashaka-pouch": {
+   "action": "article",
+   "angle": "Mフェス2026のシャカシャカポーチ(全16種・2,860円)の予約は本日12月13日23時まで。2027年1月発送",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予約受付の最終日"
+  },
+  "sidem-pylonport-2dmv-frame-hxj-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-2dmv-goods-vol4-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第4弾の制作コメント紹介記事"
+  },
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "article",
+   "angle": "「315 Celebration Bouquet」3月生まれ5人の記念グッズ受注は本日12月13日23時59分まで。ASOBI STOREで注文できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "対象は天ヶ瀬冬馬・握野英雄・渡辺みのり・岡村直央・若里春名。birthday-bouquetを統合"
+  },
+  "sidem-2dmv-goods-vol-4-cafe-legenders": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-2dmv-goods-vol4-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第4弾の受注締切(Café Parade・Legenders分)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのMフェス2026対象商品欄に葛之葉雨彦のプロデューサーカード(1,800円)と天峰秀のミニアクリルスタンドが加わり、牙崎漣のスタンド等が外れた",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-7432f5088bbc"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-ticket",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "長野公演12月27日夜公演の一般先着販売が案内された。S席12,800円・A席9,800円、ストーリーセットは各15,000円・12,000円",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-wsi-ticket",
+    "candidate_ids": [
+     "202612130226-grok-39",
+     "202612130226-grok-94"
+    ]
+   },
+   {
+    "slug": "sidem-315-pronight-december-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」2027年2月のパーソナリティは渡辺紘・中田祐矢・中島ヨシキ。イラストやお便りも募集",
+    "purpose": "新情報",
+    "lead_score": 8,
+    "dedup_key": "sidem-315-pronight-december-2026",
+    "candidate_ids": [
+     "202612130226-grok-40",
+     "202612130226-grok-97"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-public-recording-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight! 出張版 公開録音」が12月12日に開催され、出演5人が登壇。模様は2027年1月に放送、1月1日は休みで8日から放送",
+    "purpose": "新情報",
+    "lead_score": 12,
+    "dedup_key": "315pronight-public-recording-2026",
+    "candidate_ids": [
+     "202612130226-grok-41",
+     "202612130226-grok-42",
+     "202612130226-grok-43"
+    ]
+   },
+   {
+    "slug": "sidem-one-frame-2026-12-13",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「アイドルたちの1コマ」に猫柳キリオ・華村翔真・清澄九郎の新作「正月事始め」が12月13日0時に追加された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-one-frame-2026-12-13",
+    "candidate_ids": [
+     "202612130226-grok-54"
+    ]
+   },
+   {
+    "slug": "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演連動ストーリー、もふもふえんの『走って、休んで、また走って』が公開された。シリアルコード入力で閲覧できる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte",
+    "candidate_ids": [
+     "202612130226-grok-96"
+    ]
+   },
+   {
+    "slug": "sidem-agatsuma-collab-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "吾妻6町村コラボ「あがつまニンニン！忍びの里めぐり」は本日12月13日が最終日。18か所のデジタルスタンプラリーで特典を受け取れる最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-agatsuma-collab-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-agatsuma-collab-2026-千秋楽",
+     "sched-2026-12-13-sidem-agatsuma-collab-2026-終了",
+     "sched-2026-12-13-sidem-agatsuma-collab-2026-終了-src1",
+     "sched-2026-12-13-sidem-agatsuma-nin-nin-2026-千秋楽",
+     "sched-2026-12-13-sidem-agatsuma-nin-nin-2026-終了",
+     "sched-2026-12-13-sidem-agatsuma-nin-nin-ambassadors-2026-終了"
+    ]
+   },
+   {
+    "slug": "sidem-2dmv-goods-vol4-2026",
+    "brand": "sidem",
+    "rank": "large",
+    "angle": "2DMV公開記念グッズ第4弾の受注は本日12月13日23時59分まで。FRAME・High×Joker・Café Parade・Legendersの缶バッジ等、2027年2月発送",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-2dmv-goods-vol4-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-2dmv-goods-vol4-2026-締切",
+     "sched-2026-12-13-sidem-2dmv-goods-vol4-2026-締切-src1",
+     "202612130226-grok-51",
+     "202612130226-grok-52",
+     "sched-2026-12-13-sidem-2dmv-goods-4-締切",
+     "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切",
+     "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切-src1",
+     "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切-src2",
+     "sched-2026-12-13-sidem-2dmv-goods-vol-4-cafe-legenders-締切"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演12月26日10時枠の物販整理券の申込は12月16日23時59分まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-cho-retro-rose-party-campaign-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "超!!レトローズパーティのキャストサイン入りブロマイドセット抽選(計6名)の応募は本日12月13日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-cho-retro-rose-party-campaign-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-cho-retro-rose-party-campaign-2026-締切",
+     "sched-2026-12-13-sidem-cho-retro-rose-party-campaign-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-shakashaka-pouch",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026のシャカシャカポーチ(全16種・2,860円)の予約は本日12月13日23時まで。2027年1月発送",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes2026-shakashaka-pouch",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-mfes2026-shakashaka-pouch-締切",
+     "sched-2026-12-13-sidem-mfes2026-shakashaka-pouch-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-315-celebration-bouquet-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315 Celebration Bouquet」3月生まれ5人の記念グッズ受注は本日12月13日23時59分まで。ASOBI STOREで注文できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-315-celebration-bouquet-2026-締切",
+     "202612122335-watch-6",
+     "202612130226-grok-100"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-houwanui-crane-2026",
+    "reason": "既報",
+    "note": "12/11・12/12に同内容を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "reason": "既報",
+    "note": "12/12に開催概要を記事化済み。申込開始12/15・開幕12/18は3日超先でトリガー無し"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-winter-wonderland-goods",
+    "reason": "既報",
+    "note": "12/12にASOBI STORE受注を記事化済み"
+   },
+   {
+    "dedup_key": "m-fes-2026-theme-song-cd",
+    "reason": "既報",
+    "note": "「好評発売中」の再告知のみ。新事実・トリガー無し"
+   },
+   {
+    "dedup_key": "uzuki-makio-birthday-2026",
+    "reason": "個人の話題",
+    "note": "公式SNSの誕生日投稿のみで単体記事にしない"
+   },
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "長野連動ストーリー8本の公開は12/10に記事化済み。dedup_keyは名前違いでSideM単独の話題"
+   },
+   {
+    "dedup_key": "sidem-fes-food-sellouts-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人の投稿のみ、エンゲージメント低"
+   }
+  ],
+  "cross_brand": []
+ }
+}

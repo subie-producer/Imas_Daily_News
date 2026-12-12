@@ -1,0 +1,907 @@
+{
+ "articles": [
+  {
+   "slug": "joint-shiny-still-blue-tickets",
+   "brand": "joint",
+   "rank": "large",
+   "angle": "「Still blue」公式リセールは本日12月13日9時59分で終了。19・20日公演の冒頭無料配信と、開演約10分前からの会場内映像配信も案内する",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-still-blue-tickets",
+   "candidate_ids": [
+    "202612121833-explore-12",
+    "202612130226-grok-32",
+    "sched-2026-12-13-shiny-still-blue-tickets-締切",
+    "sched-2026-12-13-shiny-still-blue-tickets-締切-src1",
+    "sched-2026-12-13-shiny-still-blue-resale-2026-締切"
+   ]
+  },
+  {
+   "slug": "joint-arcade-tours-s2-live-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマスS2弾生配信(10月15日)のアーカイブ視聴は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "arcade-tours-s2-live-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-arcade-tours-s2-live-2026-終了"
+   ]
+  },
+  {
+   "slug": "joint-xr-live-revival-osaka-2026",
+   "brand": "joint",
+   "rank": "lead",
+   "angle": "xR LIVE REVIVAL最終日、オリックス劇場で第四公演「Pop'n ToyBox!! もういっかい！」が本日15時開場・16時開演。当日券の扱いと会場物販2日目(12〜16時)も案内する",
+   "purpose": "期日の知らせ",
+   "lead_score": 65,
+   "dedup_key": "xr-live-revival-osaka-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-xr-live-revival-osaka-2026-開幕",
+    "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽",
+    "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽-src1",
+    "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽-src2",
+    "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽",
+    "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽-src1",
+    "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽-src2",
+    "sched-2026-12-13-xr-live-revival-ticket-sale-2026-千秋楽",
+    "sched-2026-12-13-xr-live-revival-ticket-sale-2026-千秋楽-src1",
+    "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他",
+    "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他-src1",
+    "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他-src2",
+    "sched-2026-12-13-concept-xr-live-pop-n-toybox-2026-開幕",
+    "sched-2026-12-13-cg-popn-toybox-revival-2026-開幕",
+    "sched-2026-12-13-cg-toybox-revival-ticket-2026-開幕",
+    "sched-2026-12-13-cg-toybox-revival-ticket-2026-開幕-src1",
+    "sched-2026-12-13-cg-popn-toybox-mou-ikkai-general-sale-2026-開幕",
+    "sched-2026-12-13-cg-popn-toybox-mou-ikkai-general-sale-2026-開幕-src1"
+   ]
+  },
+  {
+   "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+   "brand": "joint",
+   "rank": "medium",
+   "angle": "デレミリ合同ライブ「CLASH M@TCH!!」のアソビストア一般会員2次先行は本日12月13日23時59分まで。一般指定席1万5000円、当落は12月26日13時",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+   "candidate_ids": [
+    "sched-2026-12-13-clash-match-2027-asobistore-2jisenkou-締切"
+   ]
+  },
+  {
+   "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "brand": "joint",
+   "rank": "medium",
+   "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」2次先行の当選者の入金締切は12月16日23時59分で、あと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-shinycolors-sparkle-showdown-2027-ticket-締切前",
+    "sched-2026-12-13-sidem-shinycolors-sparkle-showdown-2027-ticket-締切前-src1"
+   ]
+  },
+  {
+   "slug": "joint-tours-prime-match-fes-match-2-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマス「プライムマッチフェス」第3マッチングは本日25時59分(14日1時59分)まで。ツアーモードでプラフェスPtを稼いで昇格圏を目指せる最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "tours-prime-match-fes-match-2-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-tours-prime-match-fes-match-2-2026-終了",
+    "sched-2026-12-13-tours-prime-match-fes-match-2-2026-終了-src1",
+    "202612130226-grok-68"
+   ]
+  },
+  {
+   "slug": "joint-tours-rhythm-live-festival-final-qualifier-2027",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマス「RHYTHM LIVE FESTIVAL 2027」決勝大会の参加意思確認は本日12月13日23時59分まで。本戦出場者と観覧枠獲得者はマイページで回答する",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+   "candidate_ids": [
+    "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切",
+    "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切-src1",
+    "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切-src2"
+   ]
+  },
+  {
+   "slug": "shiny-still-blue-ar-sticker-campaign",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「Still blue」19・20日公演のフォトスポットでシャニソンのAR撮影をし、#シャニソンARを付けてX投稿すると、オリジナルステッカー(全35種)を1枚もらえる",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+   "candidate_ids": [
+    "202612121234-watch-0",
+    "202612130226-grok-91",
+    "202612130226-grok-93"
+   ]
+  },
+  {
+   "slug": "shiny-orchestra-2027-goods-final",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "シャニマスオケ「Radiant Chord」公式グッズ事前販売ファイナルは本日12月13日が受注最終日。パンフレット、アクリルスタンド、アクリルパネルもASOBI STOREで注文できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "shiny-orchestra-2027-goods-final",
+   "candidate_ids": [
+    "202612130226-grok-20",
+    "sched-2026-12-13-shiny-orchestra-2027-goods-final-締切",
+    "202612130226-grok-21",
+    "202612130226-grok-22",
+    "sched-2026-12-13-shiny-orchestra-concert-2027-goods-final-締切",
+    "sched-2026-12-13-shiny-orchestra-concert-2027-goods-final-締切-src1"
+   ]
+  },
+  {
+   "slug": "shiny-hyakki-yako-goods-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「百鬼夜行POP UP SHOP」先行販売グッズの一般販売予約が始まり、発売は2027年3月中旬予定。特大タペストリー8,800円など",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "shiny-hyakki-yako-goods-2026",
+   "candidate_ids": [
+    "202612111237-explore-7"
+   ]
+  },
+  {
+   "slug": "shiny-noctchill-live-2027",
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "noctchill単独ライブ(3月27・28日、ゼビオアリーナ仙台)一般会員先行の当選者は、入金締切12月16日23時59分まであと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "shiny-noctchill-live-2027",
+   "candidate_ids": [
+    "sched-2026-12-13-shiny-noctchill-live-2027-締切前",
+    "sched-2026-12-13-shiny-noctchill-live-2027-締切前-src1",
+    "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前",
+    "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src1",
+    "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src2",
+    "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src3",
+    "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src4"
+   ]
+  },
+  {
+   "slug": "shiny-283-production-pop-up-shop-2026",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "「283PRODUCTION POP UP SHOP」秋葉原本店は本日12月13日が最終日。描き下ろしグッズを買える最後の日",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-283-production-pop-up-shop-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-終了",
+    "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-終了-src1",
+    "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽",
+    "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽-src1",
+    "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽-src2",
+    "sched-2026-12-13-shiny-283-pop-up-egai-eikou-2026-千秋楽"
+   ]
+  },
+  {
+   "slug": "shiny-orchestra-concert-2027-radiant-chord",
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "「Radiant Chord」ゲーム先行の当選者は、入金期限12月16日23時59分まであと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "shiny-orchestra-concert-2027-radiant-chord",
+   "candidate_ids": [
+    "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前",
+    "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前-src1",
+    "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前-src2"
+   ]
+  },
+  {
+   "slug": "shiny-buzzword-award-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シャニマス流行語大賞2026の投票は本日12月13日23時59分まで。「#シャニマス流行語大賞」付きXで、10語のノミネートに投票できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-buzzword-award-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-shiny-buzzword-award-2026-締切",
+    "202612130226-grok-30"
+   ]
+  },
+  {
+   "slug": "shiny-jinrai-tekka-3dmv-x-present-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "『迅雷鉄火』3DMV実装記念キャンペーンの応募は本日12月13日23時59分まで。3層アクリルパネルが30名に当たる",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-jinrai-tekka-3dmv-x-present-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-shiny-jinrai-tekka-3dmv-x-present-2026-締切",
+    "sched-2026-12-13-shiny-jinrai-tekka-3dmv-x-present-2026-締切-src1"
+   ]
+  },
+  {
+   "slug": "shiny-ops-roundup",
+   "brand": "shiny",
+   "rank": "roundup",
+   "angle": "シャニソンの開催中のテクニカルチャレンジ杯(課題曲『Heads or Tails？』)",
+   "lead_score": 0,
+   "dedup_key": "shiny-song-technical-challenge-cup-19",
+   "candidate_ids": [
+    "202612130226-grok-26",
+    "202612130226-grok-27",
+    "202612130226-grok-28",
+    "202612130226-grok-31",
+    "202612130226-grok-37",
+    "202612130226-grok-38"
+   ]
+  },
+  {
+   "slug": "sidem-mfes-animate-winter-wonderland-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "アニメイトのMフェス2026対象商品欄に葛之葉雨彦のプロデューサーカード(1,800円)と天峰秀のミニアクリルスタンドが加わり、牙崎漣のスタンド等が外れた",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+   "candidate_ids": [
+    "update-7432f5088bbc"
+   ]
+  },
+  {
+   "slug": "sidem-wsi-ticket",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "長野公演12月27日夜公演の一般先着販売が案内された。S席12,800円・A席9,800円、ストーリーセットは各15,000円・12,000円",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "sidem-wsi-ticket",
+   "candidate_ids": [
+    "202612130226-grok-39",
+    "202612130226-grok-94"
+   ]
+  },
+  {
+   "slug": "sidem-315-pronight-december-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "「315プロNight!」2027年2月のパーソナリティは渡辺紘・中田祐矢・中島ヨシキ。イラストやお便りも募集",
+   "purpose": "新情報",
+   "lead_score": 8,
+   "dedup_key": "sidem-315-pronight-december-2026",
+   "candidate_ids": [
+    "202612130226-grok-40",
+    "202612130226-grok-97"
+   ]
+  },
+  {
+   "slug": "sidem-315pronight-public-recording-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "「315プロNight! 出張版 公開録音」が12月12日に開催され、出演5人が登壇。模様は2027年1月に放送、1月1日は休みで8日から放送",
+   "purpose": "新情報",
+   "lead_score": 12,
+   "dedup_key": "315pronight-public-recording-2026",
+   "candidate_ids": [
+    "202612130226-grok-41",
+    "202612130226-grok-42",
+    "202612130226-grok-43"
+   ]
+  },
+  {
+   "slug": "sidem-one-frame-2026-12-13",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "「アイドルたちの1コマ」に猫柳キリオ・華村翔真・清澄九郎の新作「正月事始め」が12月13日0時に追加された",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-one-frame-2026-12-13",
+   "candidate_ids": [
+    "202612130226-grok-54"
+   ]
+  },
+  {
+   "slug": "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "長野公演連動ストーリー、もふもふえんの『走って、休んで、また走って』が公開された。シリアルコード入力で閲覧できる",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte",
+   "candidate_ids": [
+    "202612130226-grok-96"
+   ]
+  },
+  {
+   "slug": "sidem-agatsuma-collab-2026",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "吾妻6町村コラボ「あがつまニンニン！忍びの里めぐり」は本日12月13日が最終日。18か所のデジタルスタンプラリーで特典を受け取れる最後の日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-agatsuma-collab-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-agatsuma-collab-2026-千秋楽",
+    "sched-2026-12-13-sidem-agatsuma-collab-2026-終了",
+    "sched-2026-12-13-sidem-agatsuma-collab-2026-終了-src1",
+    "sched-2026-12-13-sidem-agatsuma-nin-nin-2026-千秋楽",
+    "sched-2026-12-13-sidem-agatsuma-nin-nin-2026-終了",
+    "sched-2026-12-13-sidem-agatsuma-nin-nin-ambassadors-2026-終了"
+   ]
+  },
+  {
+   "slug": "sidem-2dmv-goods-vol4-2026",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "2DMV公開記念グッズ第4弾の受注は本日12月13日23時59分まで。FRAME・High×Joker・Café Parade・Legendersの缶バッジ等、2027年2月発送",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-2dmv-goods-vol4-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-2dmv-goods-vol4-2026-締切",
+    "sched-2026-12-13-sidem-2dmv-goods-vol4-2026-締切-src1",
+    "202612130226-grok-51",
+    "202612130226-grok-52",
+    "sched-2026-12-13-sidem-2dmv-goods-4-締切",
+    "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切",
+    "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切-src1",
+    "sched-2026-12-13-sidem-pylonport-2dmv-frame-hxj-2026-締切-src2",
+    "sched-2026-12-13-sidem-2dmv-goods-vol-4-cafe-legenders-締切"
+   ]
+  },
+  {
+   "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "長野公演12月26日10時枠の物販整理券の申込は12月16日23時59分まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-締切前"
+   ]
+  },
+  {
+   "slug": "sidem-cho-retro-rose-party-campaign-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "超!!レトローズパーティのキャストサイン入りブロマイドセット抽選(計6名)の応募は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "sidem-cho-retro-rose-party-campaign-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-cho-retro-rose-party-campaign-2026-締切",
+    "sched-2026-12-13-sidem-cho-retro-rose-party-campaign-2026-締切-src1"
+   ]
+  },
+  {
+   "slug": "sidem-mfes2026-shakashaka-pouch",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "Mフェス2026のシャカシャカポーチ(全16種・2,860円)の予約は本日12月13日23時まで。2027年1月発送",
+   "purpose": "期日の知らせ",
+   "lead_score": 10,
+   "dedup_key": "sidem-mfes2026-shakashaka-pouch",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-mfes2026-shakashaka-pouch-締切",
+    "sched-2026-12-13-sidem-mfes2026-shakashaka-pouch-締切-src1"
+   ]
+  },
+  {
+   "slug": "sidem-315-celebration-bouquet-2026",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "「315 Celebration Bouquet」3月生まれ5人の記念グッズ受注は本日12月13日23時59分まで。ASOBI STOREで注文できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "sidem-315-celebration-bouquet-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-sidem-315-celebration-bouquet-2026-締切",
+    "202612122335-watch-6",
+    "202612130226-grok-100"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "公演当日、記念グッズに加え、連載ノベル『池袋晶葉とウサちゃんロボはオモチャ箱の夢を見る』の書籍化決定と400ページ超の分量を伝える",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+   "candidate_ids": [
+    "202612121833-explore-3",
+    "202612122335-explore-12",
+    "202612130226-grok-89",
+    "202612130226-grok-120",
+    "sched-2026-12-13-cinderella-pop-n-toybox-revival-goods-2026-開幕",
+    "sched-2026-12-13-cinderella-pop-n-toybox-revival-goods-2026-開幕-src1",
+    "202612130226-grok-13",
+    "202612130226-grok-86"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-last-order-hub-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "シンデレラ×HUB「-The Last Order-」は本日12月13日が最終日。秋葉原・西武新宿駅前・名古屋栄錦通りなど対象店舗で楽しめる",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "cinderella-last-order-hub-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-cinderella-last-order-hub-2026-千秋楽",
+    "sched-2026-12-13-cinderella-last-order-hub-2026-終了",
+    "sched-2026-12-13-cinderella-last-order-hub-2026-終了-src1",
+    "sched-2026-12-13-cg-hub-the-last-order-2026-千秋楽",
+    "sched-2026-12-13-cg-hub-the-last-order-2026-千秋楽-src1"
+   ]
+  },
+  {
+   "slug": "cg-apple-of-my-ai-2027-presale",
+   "brand": "cg",
+   "rank": "large",
+   "angle": "「ATHOME xR LIVE Apple of my アイ」アソビストア一般会員二次先行は本日12月13日23時59分が最終日(2027年2月13・14日、やまぎん県民ホール)",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "cg-apple-of-my-ai-2027-presale",
+   "candidate_ids": [
+    "sched-2026-12-13-cg-apple-of-my-ai-2027-presale-締切",
+    "sched-2026-12-13-cg-apple-of-my-ai-2027-presale-締切-src1",
+    "202612121833-explore-4",
+    "202612122335-explore-9",
+    "202612130226-grok-16",
+    "202612130226-grok-87",
+    "202612130226-grok-118",
+    "sched-2026-12-13-athome-xr-live-apple-of-my-ai-goods-2027-締切"
+   ]
+  },
+  {
+   "slug": "cg-apple-of-my-ai-radio-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "「Apple of my アイ」開催記念ラジオ(第1回#UNICUS、第2回スウィート・ソアー)のおたより募集は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "apple-of-my-ai-radio-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-apple-of-my-ai-radio-2026-締切",
+    "sched-2026-12-13-apple-of-my-ai-radio-2026-締切-src1",
+    "sched-2026-12-13-athome-xr-apple-of-my-ai-radio-2026-締切",
+    "sched-2026-12-13-athome-xr-apple-of-my-ai-radio-2026-締切-src1",
+    "sched-2026-12-13-cg-apple-of-my-ai-radio-letters-2026-締切",
+    "sched-2026-12-13-cg-apple-of-my-ai-radio-letters-2026-締切-src1"
+   ]
+  },
+  {
+   "slug": "dsva-va-liv-3rd-live-meeting-2026",
+   "brand": "dsva",
+   "rank": "large",
+   "angle": "vα-liv 3rdLIVE＆MEETINGの現地チケット2次先行は12月15日23時59分まで。当落は12月25日、入金は25〜31日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "va-liv-3rd-live-meeting-2026",
+   "candidate_ids": [
+    "202612130226-grok-57",
+    "202612130226-grok-67",
+    "202612130226-grok-104",
+    "202612130226-grok-117",
+    "202612130226-grok-121",
+    "202612130226-grok-66",
+    "202612130226-grok-106"
+   ]
+  },
+  {
+   "slug": "dsva-manaka-onimusha-stream-2026-12-12",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "灯里愛夏が12月12日21時から『鬼武者 Way of the Sword』をプレイ配信した",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "manaka-onimusha-stream-2026-12-12",
+   "candidate_ids": [
+    "202612130226-grok-63",
+    "202612130226-grok-101"
+   ]
+  },
+  {
+   "slug": "dsva-snack-letora-letter-call-2026-12",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラ『スナック』のお便り募集は12月15日23時59分締切で、あと2日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "snack-letora-letter-call-2026-12",
+   "candidate_ids": [
+    "202612130226-grok-65"
+   ]
+  },
+  {
+   "slug": "dsva-va-liv-retra-birthday-voice-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラのバースデー記念ボイス2026(前後編セット3,300円)は本日23時59分で販売終了",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "va-liv-retra-birthday-voice-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-va-liv-retra-birthday-voice-2026-終了",
+    "sched-2026-12-13-va-liv-retra-birthday-voice-2026-終了-src1",
+    "sched-2026-12-13-va-liv-retra-birthday-voice-2026-締切",
+    "sched-2026-12-13-va-liv-retra-birthday-voice-2026-締切-src1"
+   ]
+  },
+  {
+   "slug": "dsva-letora-birthday-online-live-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の配信チケットは本日18時までで、コメント付きアーカイブの視聴は23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 85,
+   "dedup_key": "letora-birthday-online-live-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-letora-birthday-online-live-2026-締切",
+    "sched-2026-12-13-letora-birthday-online-live-2026-締切-src1",
+    "sched-2026-12-13-letora-birthday-online-live-2026-締切-src2",
+    "sched-2026-12-13-letora-birthday-online-live-2026-終了",
+    "sched-2026-12-13-letora-birthday-online-live-2026-終了-src1",
+    "sched-2026-12-13-letora-birthday-online-live-2026-終了-src2",
+    "update-e76ea73aece4",
+    "202612130226-grok-102",
+    "202612130226-grok-105",
+    "202612130226-grok-110",
+    "sched-2026-12-13-letora-birthday-online-live-archive-2026-締切",
+    "sched-2026-12-13-dsva-letra-birthday-online-live-2026-締切",
+    "sched-2026-12-13-dsva-letra-birthday-online-live-2026-締切-src1",
+    "sched-2026-12-13-valiv-letora-birthday-live-2026-screening-締切",
+    "sched-2026-12-13-letora-birthday-live-watch-party-2026-締切",
+    "sched-2026-12-13-letora-birthday-live-watch-party-2026-締切-src1",
+    "sched-2026-12-13-letora-birthday-live-watchalong-2026-締切"
+   ]
+  },
+  {
+   "slug": "dsva-virtual-music-award-2026-letora",
+   "brand": "dsva",
+   "rank": "large",
+   "angle": "Virtual Music Award 2026の第三公演が本日19時開場・19時30分開演のオンラインで開かれ、レトラが出演する",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "virtual-music-award-2026-letora",
+   "candidate_ids": [
+    "sched-2026-12-13-virtual-music-award-2026-letora-開幕"
+   ]
+  },
+  {
+   "slug": "dsva-situation-voice-2026-11",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "vα-livの『なぜか怪異にばっかりモテるのだがボイス』は本日23時59分まで特設BOOTHで販売",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "dsva-situation-voice-2026-11",
+   "candidate_ids": [
+    "sched-2026-12-13-dsva-situation-voice-2026-11-締切",
+    "202612130226-grok-59",
+    "202612130226-grok-103"
+   ]
+  },
+  {
+   "slug": "dsva-letora-birthday-goods-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "レトラバースデー記念グッズセット2026(11,000円)の受注は、ASOBI STOREで本日が締切",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "dsva-letora-birthday-goods-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-dsva-letora-birthday-goods-2026-締切"
+   ]
+  },
+  {
+   "slug": "gaku-osaka-nipponbashi-lottery-stock-2026-12-11",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "大阪日本橋店の学マス抽選くじ在庫が12月11日に更新。A賞2種・C賞9種が在庫なしで、通販・取り置きは無し",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "gaku-osaka-nipponbashi-lottery-stock-2026-12-11",
+   "candidate_ids": [
+    "202612121234-explore-6"
+   ]
+  },
+  {
+   "slug": "gaku-hiwatari-kanae-1st-release-event-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "氷渡香名江1stシングル「メタモルフォーゼ」の試聴動画が公開され、ジャケットは完全新規描き下ろしと告知された",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "gaku-hiwatari-kanae-1st-release-event-2026",
+   "candidate_ids": [
+    "202612130226-grok-56"
+   ]
+  },
+  {
+   "slug": "gaku-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "colleizeのTシャツ・GO MY WAY!!缶バッジの予約は本日12月13日が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "gakumas-colleize-ubu-tshirt-go-my-way-badges-2026",
+   "candidate_ids": [
+    "sched-2026-12-13-gakumas-colleize-ubu-tshirt-go-my-way-badges-2026-締切"
+   ]
+  },
+  {
+   "slug": "gaku-wednesday-jewel-20261209",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "学マ水曜日のジュエル250個は12月16日4時59分まで。締切まであと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "gaku-wednesday-jewel-20261209",
+   "candidate_ids": [
+    "sched-2026-12-13-gaku-wednesday-jewel-20261209-締切前"
+   ]
+  },
+  {
+   "slug": "million-flash-gp-medal-return-2026",
+   "brand": "million",
+   "rank": "small",
+   "angle": "アイドルグランプリのフラッシュGPメダル還元キャンペーンは本日12月13日23時59分で終了する",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "million-flash-gp-medal-return-2026",
+   "candidate_ids": [
+    "202612130226-grok-17"
+   ]
+  },
+  {
+   "slug": "million-snapshot-memories-gasha-2026-12",
+   "brand": "million",
+   "rank": "small",
+   "angle": "Snapshot Memoriesガシャは12月16日14時59分まで、あと3日。横山奈緒・望月杏奈の限定SSRを引ける",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "million-snapshot-memories-gasha-2026-12",
+   "candidate_ids": [
+    "sched-2026-12-13-million-snapshot-memories-gasha-2026-12-締切前",
+    "sched-2026-12-13-million-snapshot-memories-gasha-2026-12-締切前-src1",
+    "202612130226-grok-18"
+   ]
+  },
+  {
+   "slug": "765-xr-live-revival-bd-2026",
+   "brand": "765",
+   "rank": "medium",
+   "angle": "「はんげつであえたら」全3公演のLIVE Blu-rayが受注開始。6枚組2万7500円、受注は2027年3月14日まで、発送は2027年6月中旬以降、特典は絵本・イラストカード2種・サントラCD",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "xr-live-revival-bd-2026",
+   "candidate_ids": [
+    "202612122335-watch-0",
+    "202612130226-grok-77",
+    "202612130226-explore-5",
+    "202612130226-grok-7",
+    "202612130226-grok-78",
+    "202612130226-grok-79",
+    "202612130226-grok-80"
+   ]
+  },
+  {
+   "slug": "general-hangetsu-revival-fan-reactions-2026",
+   "brand": "general",
+   "rank": "culture",
+   "angle": "はんげつ_REVIVAL3公演を終えたファンの「懐かしむ声」と、リバイバル公演への期待、シャニソンAR・ミリシタARのぬい撮りなど界隈の盛り上がりをまとめる",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "hangetsu-revival-fan-reactions-2026",
+   "candidate_ids": [
+    "202612130226-grok-9",
+    "202612130226-grok-35"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "starlight-dining-chinese-maid-plush-2027",
+   "reason": "その他",
+   "note": "出典の変更は共通メニューなどの表示のみ。受注は11月9日に終了済みで、読者に関わる変更は無い"
+  },
+  {
+   "dedup_key": "tours-s2-ex-stream-2026",
+   "reason": "既報",
+   "note": "12月15日20時の配信は12日号で既報。新しいのはMCの個人投稿だけで単体では記事にしない。配信は15日で、今日は期日のトリガーにならない"
+  },
+  {
+   "dedup_key": "fullahead-tours-lottery-2026-12",
+   "reason": "既報",
+   "note": "くじの価格・口数・購入制限は11日号で既報。新しいのは残口数だけで、出典も当事者の投稿。"
+  },
+  {
+   "dedup_key": "shiny-new-single-store-bonus-2026",
+   "reason": "既報",
+   "note": "12月11日付「新シングル、店舗特典5種」と同じ商品・施策"
+  },
+  {
+   "dedup_key": "shiny-kaerimizu-preview-2026",
+   "reason": "既報",
+   "note": "12月11日付の記事に試聴動画と次回12月15日公開まで既出"
+  },
+  {
+   "dedup_key": "shiny-shiny-party-2026-november",
+   "reason": "その他",
+   "note": "出典の変化は動画再生数・最新回の表示のみで読者に関わる変更なし"
+  },
+  {
+   "dedup_key": "shiny-style-collection-memorial-postcard-book-2026",
+   "reason": "既報",
+   "note": "受注期限は12月20日で3日以内ではなく、新しい事実も無い"
+  },
+  {
+   "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+   "reason": "既報",
+   "note": "12月12日付「真乃コード再付与」と同内容"
+  },
+  {
+   "dedup_key": "fan-shiny-song-ar-nagai-teamlab-2026-12",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  {
+   "dedup_key": "fan-shiny-song-ar-ikaruga-shrine-2026-12",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  {
+   "dedup_key": "fan-shiny-song-ar-kyoto-museum-2026-12",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  {
+   "dedup_key": "shiny-style-collection-memorial-goods-2026",
+   "reason": "既報",
+   "note": "受注12月20日まで。新事実・当日のトリガー無し"
+  },
+  {
+   "dedup_key": "sidem-houwanui-crane-2026",
+   "reason": "既報",
+   "note": "12/11・12/12に同内容を記事化済み。新事実なし"
+  },
+  {
+   "dedup_key": "sidem-nagamasu-collab-2026",
+   "reason": "既報",
+   "note": "12/12に開催概要を記事化済み。申込開始12/15・開幕12/18は3日超先でトリガー無し"
+  },
+  {
+   "dedup_key": "sidem-mfes2026-winter-wonderland-goods",
+   "reason": "既報",
+   "note": "12/12にASOBI STORE受注を記事化済み"
+  },
+  {
+   "dedup_key": "m-fes-2026-theme-song-cd",
+   "reason": "既報",
+   "note": "「好評発売中」の再告知のみ。新事実・トリガー無し"
+  },
+  {
+   "dedup_key": "uzuki-makio-birthday-2026",
+   "reason": "個人の話題",
+   "note": "公式SNSの誕生日投稿のみで単体記事にしない"
+  },
+  {
+   "dedup_key": "joint-jubilant-visiblive-fes-2027",
+   "reason": "既報",
+   "note": "長野連動ストーリー8本の公開は12/10に記事化済み。dedup_keyは名前違いでSideM単独の話題"
+  },
+  {
+   "dedup_key": "sidem-fes-food-sellouts-2026",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿のみ、エンゲージメント低"
+  },
+  {
+   "dedup_key": "deresute-maintenance-aws-2026",
+   "reason": "既報",
+   "note": "12/11号の記事に再開方針・補てん検討・LIVE Carnival延期まで記載済み。新事実なし"
+  },
+  {
+   "dedup_key": "starlight-stage-aws-migration-2026",
+   "reason": "既報",
+   "note": "12/11号の記事と同内容(補てん7項目)。新事実なし"
+  },
+  {
+   "dedup_key": "cinderella-diva-of-flores-popup-2027",
+   "reason": "既報",
+   "note": "12/12号で会場・日程を記事化済み。新事実・当日のトリガーなし"
+  },
+  {
+   "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+   "reason": "既報",
+   "note": "12/12号で1月17日までの限定販売を記事化済み"
+  },
+  {
+   "dedup_key": "cg-diva-of-flores-popup-2027",
+   "reason": "既報",
+   "note": "12/12号で記事化済みのDiva of Flores"
+  },
+  {
+   "dedup_key": "hangetsu-revival-ticket-sales-2026",
+   "reason": "既報",
+   "note": "現地券の締切は12/12 23時で終了済み。12/12号で記事化済み"
+  },
+  {
+   "dedup_key": "cg-10th-memorial-live-bluray-kanagawa-2026",
+   "reason": "既報",
+   "note": "Blu-ray予約は11月に記事化済み。受注締切は来週末で3日以内ではなく、新事実も無い"
+  },
+  {
+   "dedup_key": "dsva-letora-silent-hill-townfall-2026-12-09",
+   "reason": "既報",
+   "note": "12月11日号の配信まとめにACE COMBAT ZEROの配信とクリア報告まで掲載済み。新事実なし"
+  },
+  {
+   "dedup_key": "cosmo-night-chat-2026-12-11",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  },
+  {
+   "dedup_key": "valiv-otsukare-summer-short-2026-12",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  },
+  {
+   "dedup_key": "letora-manaka-tamagawa-short-2026-12",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  },
+  {
+   "dedup_key": "shinosawa-hiro-happy-millefeuille-figure-delay-2026",
+   "reason": "既報",
+   "note": "12月12日号で同内容を記事化済み。新事実・トリガーなし"
+  },
+  {
+   "dedup_key": "ichiban-kuji-gakuen-idolmaster-part7-2026",
+   "reason": "既報",
+   "note": "12月9日号・12日号で発売を記事化済み。新事実なし"
+  },
+  {
+   "dedup_key": "gakuen-hr-2026-december-live",
+   "reason": "既報",
+   "note": "12月9日号と同内容。配信は21日でトリガー(3日以内)にも当たらない"
+  },
+  {
+   "dedup_key": "million-247-live-stream-2026",
+   "reason": "既報",
+   "note": "12月10日22時開始の24時間配信は11日22時ごろに終了済み。既報と同内容で新事実なし"
+  },
+  {
+   "dedup_key": "shizuka-personal-pub-mirror-2026",
+   "reason": "既報",
+   "note": "12月12日号『最上静香ミラー、1月4日まで受注』と同じ商品・同じ施策。新事実も当日のトリガー(締切は1月4日)も無い"
+  },
+  {
+   "dedup_key": "million-matsuri-kanji-day-2026",
+   "reason": "その他",
+   "note": "漢字の日(12月12日)の公式SNSの呼びかけで、すでに過ぎている。読者が取れる手続きも新情報も無い"
+  },
+  {
+   "dedup_key": "xr-live-revival-2026",
+   "reason": "既報",
+   "note": "第2弾CD・会場物販は12/5・12/7・12/12の記事に既出。13日の物販は合同面のosaka記事が扱う"
+  },
+  {
+   "dedup_key": "xr-live-revival-setlist-2026",
+   "reason": "出典不足",
+   "note": "曲目は添付メディア側にあり本文から確認できない。公演は終了済み"
+  }
+ ],
+ "editorial_slug": "joint-xr-live-revival-osaka-2026",
+ "editorial_brand": "joint"
+}

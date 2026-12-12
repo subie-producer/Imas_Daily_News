@@ -1,0 +1,294 @@
+{
+ "decisions": {
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "「Still blue」公式リセールは本日12月13日9時59分で終了。19・20日公演の冒頭無料配信と、開演約10分前からの会場内映像配信も案内する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "リセール締切が当日。一般発売は昨日締切済みなので扱わない"
+  },
+  "starlight-dining-chinese-maid-plush-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更は共通メニューなどの表示のみ。受注は11月9日に終了済みで、読者に関わる変更は無い"
+  },
+  "tours-prime-match-fes-matchmaking-round-3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-prime-match-fes-match-2-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第3マッチングの終了告知なので1記事にまとめる"
+  },
+  "tours-s2-ex-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月15日20時の配信は12日号で既報。新しいのはMCの個人投稿だけで単体では記事にしない。配信は15日で、今日は期日のトリガーにならない"
+  },
+  "fullahead-tours-lottery-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "くじの価格・口数・購入制限は11日号で既報。新しいのは残口数だけで、出典も当事者の投稿。"
+  },
+  "arcade-tours-s2-live-2026": {
+   "action": "article",
+   "angle": "ツアマスS2弾生配信(10月15日)のアーカイブ視聴は本日12月13日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。アーカイブ最終日が当日"
+  },
+  "xr-live-revival-osaka-2026": {
+   "action": "article",
+   "angle": "xR LIVE REVIVAL最終日、オリックス劇場で第四公演「Pop'n ToyBox!! もういっかい！」が本日15時開場・16時開演。当日券の扱いと会場物販2日目(12〜16時)も案内する",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 65,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第四公演の4主題を統合。千秋楽の当日が開催のトリガー"
+  },
+  "xr-live-revival-asobistore-general-advance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-osaka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第四公演の千秋楽。先行の延長は既に終わった話で新しい事実は無い"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "article",
+   "angle": "デレミリ合同ライブ「CLASH M@TCH!!」のアソビストア一般会員2次先行は本日12月13日23時59分まで。一般指定席1万5000円、当落は12月26日13時",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "申込締切が当日。CGとミリオンの共同主催で他の面の記事は無い"
+  },
+  "sidem-shinycolors-sparkle-showdown-2027-ticket": {
+   "action": "article",
+   "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」2次先行の当選者の入金締切は12月16日23時59分で、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。入金締切が3日以内。当落発表は12日号で既報"
+  },
+  "xr-live-revival-ticket-sales-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-osaka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ最終日公演の千秋楽の予約。先着販売・リセールの受付は終了済み"
+  },
+  "tours-prime-match-fes-match-2-2026": {
+   "action": "article",
+   "angle": "ツアマス「プライムマッチフェス」第3マッチングは本日25時59分(14日1時59分)まで。ツアーモードでプラフェスPtを稼いで昇格圏を目指せる最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "round-3の主題を統合。終了が当日"
+  },
+  "xr-live-revival-ticket-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-osaka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第四公演の千秋楽。一般販売2次は12日23時で終了済み"
+  },
+  "cg-popn-toybox-one-more-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "xr-live-revival-osaka-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第四公演。一般販売二次は12日23時で締切済みなので、本日は公演当日の案内に統合"
+  },
+  "tours-rhythm-live-festival-final-qualifier-2027": {
+   "action": "article",
+   "angle": "ツアマス「RHYTHM LIVE FESTIVAL 2027」決勝大会の参加意思確認は本日12月13日23時59分まで。本戦出場者と観覧枠獲得者はマイページで回答する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。回答期限が当日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-shiny-still-blue-tickets",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "「Still blue」公式リセールは本日12月13日9時59分で終了。19・20日公演の冒頭無料配信と、開演約10分前からの会場内映像配信も案内する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "202612121833-explore-12",
+     "202612130226-grok-32",
+     "sched-2026-12-13-shiny-still-blue-tickets-締切",
+     "sched-2026-12-13-shiny-still-blue-tickets-締切-src1"
+    ]
+   },
+   {
+    "slug": "joint-arcade-tours-s2-live-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスS2弾生配信(10月15日)のアーカイブ視聴は本日12月13日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "arcade-tours-s2-live-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-arcade-tours-s2-live-2026-終了"
+    ]
+   },
+   {
+    "slug": "joint-xr-live-revival-osaka-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "xR LIVE REVIVAL最終日、オリックス劇場で第四公演「Pop'n ToyBox!! もういっかい！」が本日15時開場・16時開演。当日券の扱いと会場物販2日目(12〜16時)も案内する",
+    "purpose": "期日の知らせ",
+    "lead_score": 65,
+    "dedup_key": "xr-live-revival-osaka-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-xr-live-revival-osaka-2026-開幕",
+     "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽",
+     "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽-src1",
+     "sched-2026-12-13-xr-live-revival-asobistore-general-advance-2026-千秋楽-src2",
+     "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽",
+     "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽-src1",
+     "sched-2026-12-13-xr-live-revival-ticket-sales-2026-千秋楽-src2",
+     "sched-2026-12-13-xr-live-revival-ticket-sale-2026-千秋楽",
+     "sched-2026-12-13-xr-live-revival-ticket-sale-2026-千秋楽-src1",
+     "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他",
+     "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他-src1",
+     "sched-2026-12-13-cg-popn-toybox-one-more-ticket-2026-その他-src2"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "デレミリ合同ライブ「CLASH M@TCH!!」のアソビストア一般会員2次先行は本日12月13日23時59分まで。一般指定席1万5000円、当落は12月26日13時",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "candidate_ids": [
+     "sched-2026-12-13-clash-match-2027-asobistore-2jisenkou-締切"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」2次先行の当選者の入金締切は12月16日23時59分で、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "candidate_ids": [
+     "sched-2026-12-13-sidem-shinycolors-sparkle-showdown-2027-ticket-締切前",
+     "sched-2026-12-13-sidem-shinycolors-sparkle-showdown-2027-ticket-締切前-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-match-2-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス「プライムマッチフェス」第3マッチングは本日25時59分(14日1時59分)まで。ツアーモードでプラフェスPtを稼いで昇格圏を目指せる最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "tours-prime-match-fes-match-2-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-tours-prime-match-fes-match-2-2026-終了",
+     "sched-2026-12-13-tours-prime-match-fes-match-2-2026-終了-src1",
+     "202612130226-grok-68"
+    ]
+   },
+   {
+    "slug": "joint-tours-rhythm-live-festival-final-qualifier-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス「RHYTHM LIVE FESTIVAL 2027」決勝大会の参加意思確認は本日12月13日23時59分まで。本戦出場者と観覧枠獲得者はマイページで回答する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-rhythm-live-festival-final-qualifier-2027",
+    "candidate_ids": [
+     "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切",
+     "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切-src1",
+     "sched-2026-12-13-tours-rhythm-live-festival-final-qualifier-2027-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "starlight-dining-chinese-maid-plush-2027",
+    "reason": "その他",
+    "note": "出典の変更は共通メニューなどの表示のみ。受注は11月9日に終了済みで、読者に関わる変更は無い"
+   },
+   {
+    "dedup_key": "tours-s2-ex-stream-2026",
+    "reason": "既報",
+    "note": "12月15日20時の配信は12日号で既報。新しいのはMCの個人投稿だけで単体では記事にしない。配信は15日で、今日は期日のトリガーにならない"
+   },
+   {
+    "dedup_key": "fullahead-tours-lottery-2026-12",
+    "reason": "既報",
+    "note": "くじの価格・口数・購入制限は11日号で既報。新しいのは残口数だけで、出典も当事者の投稿。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

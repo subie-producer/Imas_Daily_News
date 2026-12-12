@@ -1,0 +1,526 @@
+{
+ "decisions": {
+  "shiny-new-single-store-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月11日付「新シングル、店舗特典5種」と同じ商品・施策"
+  },
+  "shiny-kaerimizu-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月11日付の記事に試聴動画と次回12月15日公開まで既出"
+  },
+  "shiny-shiny-party-2026-november": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変化は動画再生数・最新回の表示のみで読者に関わる変更なし"
+  },
+  "shiny-still-blue-ar-sticker-campaign": {
+   "action": "article",
+   "angle": "「Still blue」19・20日公演のフォトスポットでシャニソンのAR撮影をし、#シャニソンARを付けてX投稿すると、オリジナルステッカー(全35種)を1枚もらえる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケット・配信とは別の施策"
+  },
+  "shiny-orchestra-2027-goods-final": {
+   "action": "article",
+   "angle": "シャニマスオケ「Radiant Chord」公式グッズ事前販売ファイナルは本日12月13日が受注最終日。パンフレット、アクリルスタンド、アクリルパネルもASOBI STOREで注文できる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材4件を統合"
+  },
+  "shiny-orchestra-2027-acrylic-stands": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-2027-goods-final",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-2027-acrylic-panel": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-2027-goods-final",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-concert-2027-goods-final": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-2027-goods-final",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-memorial-postcard-book-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注期限は12月20日で3日以内ではなく、新しい事実も無い"
+  },
+  "shiny-style-collection-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注12月20日まで。新事実・当日のトリガー無し"
+  },
+  "shiny-song-technical-challenge-cup-19": {
+   "action": "roundup",
+   "angle": "シャニソンの開催中のテクニカルチャレンジ杯(課題曲『Heads or Tails？』)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cascolle-stepup-gacha-2026": {
+   "action": "roundup",
+   "angle": "シャニマスの72時間限定キャスコレ確定ステップアップガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cascolle-hazuki-package-2026": {
+   "action": "roundup",
+   "angle": "シャニマスのキャスコレ特訓はづきさんパッケージ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-jr-tokai-tabimas-code-fix-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日付「真乃コード再付与」と同内容"
+  },
+  "shiny-word-of-year-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-buzzword-award-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hbtk-clip-2026-12-11": {
+   "action": "roundup",
+   "angle": "シャニラジHBTK「まったりHBTK」切り抜きの公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-shiny-song-ar-nagai-teamlab-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  "fan-shiny-song-ar-ikaruga-shrine-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  "fan-shiny-song-ar-kyoto-museum-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿。ファン面(general)の対象"
+  },
+  "shiny-holy-night-cape-animation-straylight-noctchill-shhis-cometik-2026": {
+   "action": "roundup",
+   "angle": "復刻ホーリーナイトケープ衣装チケ付きパッケージ販売中と、ストレイ・ノクチル・シーズ・コメティックのアニメーション公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-holy-night-cape-animation-illumination-antica-hokkoros-alstro-2026": {
+   "action": "roundup",
+   "angle": "復刻ホーリーナイトケープ衣装チケ付きパッケージ販売中と、イルミネ・アンティーカ・放クラ・アルストのアニメーション公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hyakki-yako-goods-2026": {
+   "action": "article",
+   "angle": "「百鬼夜行POP UP SHOP」先行販売グッズの一般販売予約が始まり、発売は2027年3月中旬予定。特大タペストリー8,800円など",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の記事なし。一般予約開始は発表にあたる"
+  },
+  "shiny-283-pop-up-egai-eikou-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-283-production-pop-up-shop-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-live-2027": {
+   "action": "article",
+   "angle": "noctchill単独ライブ(3月27・28日、ゼビオアリーナ仙台)一般会員先行の当選者は、入金締切12月16日23時59分まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-283-production-pop-up-shop-2026": {
+   "action": "article",
+   "angle": "「283PRODUCTION POP UP SHOP」秋葉原本店は本日12月13日が最終日。描き下ろしグッズを買える最後の日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-asobi-general-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-live-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-concert-2027-radiant-chord": {
+   "action": "article",
+   "angle": "「Radiant Chord」ゲーム先行の当選者は、入金期限12月16日23時59分まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-buzzword-award-2026": {
+   "action": "article",
+   "angle": "シャニマス流行語大賞2026の投票は本日12月13日23時59分まで。「#シャニマス流行語大賞」付きXで、10語のノミネートに投票できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-jinrai-tekka-3dmv-x-present-2026": {
+   "action": "article",
+   "angle": "『迅雷鉄火』3DMV実装記念キャンペーンの応募は本日12月13日23時59分まで。3層アクリルパネルが30名に当たる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-resale-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-shiny-still-blue-tickets",
+   "reason": "",
+   "note": "合同面が記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-still-blue-ar-sticker-campaign",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Still blue」19・20日公演のフォトスポットでシャニソンのAR撮影をし、#シャニソンARを付けてX投稿すると、オリジナルステッカー(全35種)を1枚もらえる",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+    "candidate_ids": [
+     "202612121234-watch-0",
+     "202612130226-grok-91",
+     "202612130226-grok-93"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-2027-goods-final",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニマスオケ「Radiant Chord」公式グッズ事前販売ファイナルは本日12月13日が受注最終日。パンフレット、アクリルスタンド、アクリルパネルもASOBI STOREで注文できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-orchestra-2027-goods-final",
+    "candidate_ids": [
+     "202612130226-grok-20",
+     "sched-2026-12-13-shiny-orchestra-2027-goods-final-締切",
+     "202612130226-grok-21",
+     "202612130226-grok-22",
+     "sched-2026-12-13-shiny-orchestra-concert-2027-goods-final-締切",
+     "sched-2026-12-13-shiny-orchestra-concert-2027-goods-final-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-hyakki-yako-goods-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「百鬼夜行POP UP SHOP」先行販売グッズの一般販売予約が始まり、発売は2027年3月中旬予定。特大タペストリー8,800円など",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-hyakki-yako-goods-2026",
+    "candidate_ids": [
+     "202612111237-explore-7"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-live-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "noctchill単独ライブ(3月27・28日、ゼビオアリーナ仙台)一般会員先行の当選者は、入金締切12月16日23時59分まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-noctchill-live-2027",
+    "candidate_ids": [
+     "sched-2026-12-13-shiny-noctchill-live-2027-締切前",
+     "sched-2026-12-13-shiny-noctchill-live-2027-締切前-src1",
+     "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前",
+     "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src1",
+     "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src2",
+     "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src3",
+     "sched-2026-12-13-shiny-noctchill-asobi-general-2027-締切前-src4"
+    ]
+   },
+   {
+    "slug": "shiny-283-production-pop-up-shop-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「283PRODUCTION POP UP SHOP」秋葉原本店は本日12月13日が最終日。描き下ろしグッズを買える最後の日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-283-production-pop-up-shop-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-終了",
+     "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-終了-src1",
+     "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽",
+     "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽-src1",
+     "sched-2026-12-13-shiny-283-production-pop-up-shop-2026-千秋楽-src2",
+     "sched-2026-12-13-shiny-283-pop-up-egai-eikou-2026-千秋楽"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-concert-2027-radiant-chord",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Radiant Chord」ゲーム先行の当選者は、入金期限12月16日23時59分まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-orchestra-concert-2027-radiant-chord",
+    "candidate_ids": [
+     "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前",
+     "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前-src1",
+     "sched-2026-12-13-shiny-orchestra-concert-2027-radiant-chord-締切前-src2"
+    ]
+   },
+   {
+    "slug": "shiny-buzzword-award-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス流行語大賞2026の投票は本日12月13日23時59分まで。「#シャニマス流行語大賞」付きXで、10語のノミネートに投票できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-buzzword-award-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-shiny-buzzword-award-2026-締切",
+     "202612130226-grok-30"
+    ]
+   },
+   {
+    "slug": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『迅雷鉄火』3DMV実装記念キャンペーンの応募は本日12月13日23時59分まで。3層アクリルパネルが30名に当たる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-jinrai-tekka-3dmv-x-present-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-shiny-jinrai-tekka-3dmv-x-present-2026-締切",
+     "sched-2026-12-13-shiny-jinrai-tekka-3dmv-x-present-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソンの開催中のテクニカルチャレンジ杯(課題曲『Heads or Tails？』)",
+    "lead_score": 0,
+    "dedup_key": "shiny-song-technical-challenge-cup-19",
+    "candidate_ids": [
+     "202612130226-grok-26",
+     "202612130226-grok-27",
+     "202612130226-grok-28",
+     "202612130226-grok-31",
+     "202612130226-grok-37",
+     "202612130226-grok-38"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-new-single-store-bonus-2026",
+    "reason": "既報",
+    "note": "12月11日付「新シングル、店舗特典5種」と同じ商品・施策"
+   },
+   {
+    "dedup_key": "shiny-kaerimizu-preview-2026",
+    "reason": "既報",
+    "note": "12月11日付の記事に試聴動画と次回12月15日公開まで既出"
+   },
+   {
+    "dedup_key": "shiny-shiny-party-2026-november",
+    "reason": "その他",
+    "note": "出典の変化は動画再生数・最新回の表示のみで読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "shiny-style-collection-memorial-postcard-book-2026",
+    "reason": "既報",
+    "note": "受注期限は12月20日で3日以内ではなく、新しい事実も無い"
+   },
+   {
+    "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+    "reason": "既報",
+    "note": "12月12日付「真乃コード再付与」と同内容"
+   },
+   {
+    "dedup_key": "fan-shiny-song-ar-nagai-teamlab-2026-12",
+    "reason": "面違い",
+    "note": "ファン投稿。ファン面(general)の対象"
+   },
+   {
+    "dedup_key": "fan-shiny-song-ar-ikaruga-shrine-2026-12",
+    "reason": "面違い",
+    "note": "ファン投稿。ファン面(general)の対象"
+   },
+   {
+    "dedup_key": "fan-shiny-song-ar-kyoto-museum-2026-12",
+    "reason": "面違い",
+    "note": "ファン投稿。ファン面(general)の対象"
+   },
+   {
+    "dedup_key": "shiny-style-collection-memorial-goods-2026",
+    "reason": "既報",
+    "note": "受注12月20日まで。新事実・当日のトリガー無し"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-shiny-still-blue-tickets",
+    "dedup_key": "shiny-still-blue-resale-2026",
+    "note": "合同面が記事化済み"
+   }
+  ]
+ }
+}

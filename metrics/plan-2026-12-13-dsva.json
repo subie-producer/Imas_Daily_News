@@ -1,0 +1,364 @@
+{
+ "decisions": {
+  "letora-birthday-online-live-2026": {
+   "action": "article",
+   "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の配信チケットは本日18時までで、コメント付きアーカイブの視聴は23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の販売・アーカイブ・上映会の主題を統合"
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典更新は視聴URL等の表示変化のみ。券販売・アーカイブ最終日は統合記事に含める"
+  },
+  "dsva-letra-birthday-online-live-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の公式案内"
+  },
+  "valiv-letora-birthday-live-2026-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同時視聴上映会は12日に終了済み。券の締切に統合"
+  },
+  "letora-birthday-live-watch-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同上"
+  },
+  "letora-birthday-live-watchalong-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-birthday-online-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同上"
+  },
+  "va-liv-retra-birthday-voice-2026": {
+   "action": "article",
+   "angle": "レトラのバースデー記念ボイス2026(前後編セット3,300円)は本日23時59分で販売終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "BOOTHでの購入が行動で、ライブ券とは別"
+  },
+  "dsva-letora-birthday-goods-2026": {
+   "action": "article",
+   "angle": "レトラバースデー記念グッズセット2026(11,000円)の受注は、ASOBI STOREで本日が締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注は別の行動のため単独。12月6日号は旧締切の記事で、今回は最終日の知らせ"
+  },
+  "dsva-situation-voice-2026-11": {
+   "action": "article",
+   "angle": "vα-livの『なぜか怪異にばっかりモテるのだがボイス』は本日23時59分まで特設BOOTHで販売",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-kaidan-situation-voice-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "dsva-situation-voice-2026-11",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じボイスの別出典"
+  },
+  "virtual-music-award-2026-letora": {
+   "action": "article",
+   "angle": "Virtual Music Award 2026の第三公演が本日19時開場・19時30分開演のオンラインで開かれ、レトラが出演する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開演のトリガー"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE＆MEETINGの現地チケット2次先行は12月15日23時59分まで。当落は12月25日、入金は25〜31日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。RELOADINGフル尺公開の話題も添える"
+  },
+  "valiv-reloading-full-release-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3rdLIVE＆MEETING告知の一環としてフル尺公開を添える"
+  },
+  "snack-letora-letter-call-2026-12": {
+   "action": "article",
+   "angle": "レトラ『スナック』のお便り募集は12月15日23時59分締切で、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内"
+  },
+  "manaka-onimusha-stream-2026-12-12": {
+   "action": "article",
+   "angle": "灯里愛夏が12月12日21時から『鬼武者 Way of the Sword』をプレイ配信した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の配信まとめには入っていない新しい配信"
+  },
+  "dsva-letora-silent-hill-townfall-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月11日号の配信まとめにACE COMBAT ZEROの配信とクリア報告まで掲載済み。新事実なし"
+  },
+  "cosmo-night-chat-2026-12-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  },
+  "valiv-otsukare-summer-short-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  },
+  "letora-manaka-tamagawa-short-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日号に掲載済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE＆MEETINGの現地チケット2次先行は12月15日23時59分まで。当落は12月25日、入金は25〜31日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "202612130226-grok-57",
+     "202612130226-grok-67",
+     "202612130226-grok-104",
+     "202612130226-grok-117",
+     "202612130226-grok-121",
+     "202612130226-grok-66",
+     "202612130226-grok-106"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-onimusha-stream-2026-12-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏が12月12日21時から『鬼武者 Way of the Sword』をプレイ配信した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "manaka-onimusha-stream-2026-12-12",
+    "candidate_ids": [
+     "202612130226-grok-63",
+     "202612130226-grok-101"
+    ]
+   },
+   {
+    "slug": "dsva-snack-letora-letter-call-2026-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラ『スナック』のお便り募集は12月15日23時59分締切で、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "snack-letora-letter-call-2026-12",
+    "candidate_ids": [
+     "202612130226-grok-65"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-retra-birthday-voice-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラのバースデー記念ボイス2026(前後編セット3,300円)は本日23時59分で販売終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "va-liv-retra-birthday-voice-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-va-liv-retra-birthday-voice-2026-終了",
+     "sched-2026-12-13-va-liv-retra-birthday-voice-2026-終了-src1",
+     "sched-2026-12-13-va-liv-retra-birthday-voice-2026-締切",
+     "sched-2026-12-13-va-liv-retra-birthday-voice-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-online-live-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "レトラ BIRTHDAY ONLINE LIVE 2026の配信チケットは本日18時までで、コメント付きアーカイブの視聴は23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "letora-birthday-online-live-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-letora-birthday-online-live-2026-締切",
+     "sched-2026-12-13-letora-birthday-online-live-2026-締切-src1",
+     "sched-2026-12-13-letora-birthday-online-live-2026-締切-src2",
+     "sched-2026-12-13-letora-birthday-online-live-2026-終了",
+     "sched-2026-12-13-letora-birthday-online-live-2026-終了-src1",
+     "sched-2026-12-13-letora-birthday-online-live-2026-終了-src2",
+     "update-e76ea73aece4",
+     "202612130226-grok-102",
+     "202612130226-grok-105",
+     "202612130226-grok-110",
+     "sched-2026-12-13-letora-birthday-online-live-archive-2026-締切",
+     "sched-2026-12-13-dsva-letra-birthday-online-live-2026-締切",
+     "sched-2026-12-13-dsva-letra-birthday-online-live-2026-締切-src1",
+     "sched-2026-12-13-valiv-letora-birthday-live-2026-screening-締切",
+     "sched-2026-12-13-letora-birthday-live-watch-party-2026-締切",
+     "sched-2026-12-13-letora-birthday-live-watch-party-2026-締切-src1",
+     "sched-2026-12-13-letora-birthday-live-watchalong-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-virtual-music-award-2026-letora",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "Virtual Music Award 2026の第三公演が本日19時開場・19時30分開演のオンラインで開かれ、レトラが出演する",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "virtual-music-award-2026-letora",
+    "candidate_ids": [
+     "sched-2026-12-13-virtual-music-award-2026-letora-開幕"
+    ]
+   },
+   {
+    "slug": "dsva-situation-voice-2026-11",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "vα-livの『なぜか怪異にばっかりモテるのだがボイス』は本日23時59分まで特設BOOTHで販売",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "dsva-situation-voice-2026-11",
+    "candidate_ids": [
+     "sched-2026-12-13-dsva-situation-voice-2026-11-締切",
+     "202612130226-grok-59",
+     "202612130226-grok-103"
+    ]
+   },
+   {
+    "slug": "dsva-letora-birthday-goods-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラバースデー記念グッズセット2026(11,000円)の受注は、ASOBI STOREで本日が締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "dsva-letora-birthday-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-13-dsva-letora-birthday-goods-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dsva-letora-silent-hill-townfall-2026-12-09",
+    "reason": "既報",
+    "note": "12月11日号の配信まとめにACE COMBAT ZEROの配信とクリア報告まで掲載済み。新事実なし"
+   },
+   {
+    "dedup_key": "cosmo-night-chat-2026-12-11",
+    "reason": "既報",
+    "note": "12月12日号に掲載済み"
+   },
+   {
+    "dedup_key": "valiv-otsukare-summer-short-2026-12",
+    "reason": "既報",
+    "note": "12月12日号に掲載済み"
+   },
+   {
+    "dedup_key": "letora-manaka-tamagawa-short-2026-12",
+    "reason": "既報",
+    "note": "12月12日号に掲載済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

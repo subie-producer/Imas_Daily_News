@@ -1,0 +1,41 @@
+{
+ "joint-tours-hakata-store-event-2026-12": {
+  "title": "Pステ博多でツアマスの12月店舗イベントが12月26日(土)に開催決定",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 12月26日にPステ博多でツアマスの店舗イベントを開催する事実は、12月11日付の既報と同じです。12月13日の公式投稿もこの開催を案内する内容で、新たな開催情報は確認できませんでした。",
+  "candidate_ids": [
+   "202612140223-grok-47"
+  ]
+ },
+ "shiny-bitter-valentine-cafe-2027": {
+  "title": "シャニマス「Bitter Valentine Cafe」開催へ",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式・準公式の告知と、その告知を報じた報道を確認できませんでした。素材の gameo.jp 記事（https://gameo.jp/imassc/171768）は fetch_page.py で読みましたが、出典の種別は「二次情報」でした。公式サイト・公式アカウントも検索しましたが、",
+  "candidate_ids": [
+   "202612140223-explore-1"
+  ]
+ },
+ "dsva-valiv-nagoya-producer-meeting-guests-2027": {
+  "title": "vα-liv「QONNECT AS ONE in NAGOYA」に土佐兄弟ら5組",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I2の指定により、2次先行の告知を扱う記事は紙面に1本だけとし、この稿を削除します。",
+  "candidate_ids": [
+   "202612140223-grok-40",
+   "202612140223-grok-41"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "dsva-valiv-3rdlive-onsite-advance-2026"
+   ]
+  }
+ },
+ "shiny-technical-challenge-cup-19-2026": {
+  "title": "シャニソン杯、挑戦は15日20時59分まで",
+  "stage": "校閲ブロック",
+  "why": "R17 検品ゲート「作品・アイドル・催し・商品は公式の表記で書く」(ibgs 境界5)に当たる。見出しの催し名「シャニソン杯」は公式の表記ではない。出典(melonpapapapa-n.com の開催情報ページ、公式X投稿2件)と素材 202612",
+  "candidate_ids": [
+   "202612131234-explore-2"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "decisions": {
+  "million-shizuka-personal-pub-mirror-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-12号の記事に価格・サイズ・受注期間・納期すべて掲載済み。新事実なし、締切は1月4日で3日以内でもない"
+  },
+  "million-snapshot-memories-gasha-2026-12": {
+   "action": "article",
+   "angle": "Snapshot Memoriesガシャは12月16日14時59分終了で、期限まで残り3日以内。横山奈緒・望月杏奈の限定SSRを引けるのは期限まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "奈緒の主題を統合。終了が3日以内のトリガー"
+  },
+  "million-snapshot-memories-nao-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-snapshot-memories-gasha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャの別カード(横山奈緒)。1記事にまとめる"
+  },
+  "million-95th-anniversary-livestream-timeshift-2026": {
+   "action": "article",
+   "angle": "ミリシタ9.5周年記念生配信のニコ生タイムシフト視聴は15日0時で終了するため、14日中が最後の視聴日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。当日が最終視聴日で、視聴できる手続きがある"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-snapshot-memories-gasha-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Snapshot Memoriesガシャは12月16日14時59分終了で、期限まで残り3日以内。横山奈緒・望月杏奈の限定SSRを引けるのは期限まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-snapshot-memories-gasha-2026-12",
+    "candidate_ids": [
+     "202612140223-grok-14",
+     "202612140223-grok-15"
+    ]
+   },
+   {
+    "slug": "million-95th-anniversary-livestream-timeshift-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタ9.5周年記念生配信のニコ生タイムシフト視聴は15日0時で終了するため、14日中が最後の視聴日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "million-95th-anniversary-livestream-timeshift-2026",
+    "candidate_ids": [
+     "sched-2026-12-14-million-95th-anniversary-livestream-timeshift-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-shizuka-personal-pub-mirror-2026",
+    "reason": "既報",
+    "note": "12-12号の記事に価格・サイズ・受注期間・納期すべて掲載済み。新事実なし、締切は1月4日で3日以内でもない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "decisions": {
+  "letora-birthday-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "券販売は13日18時、アーカイブは13日23:59で終了済み。既報と同内容"
+  },
+  "valiv-3rdlive-onsite-advance-2026": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE＆MEETING現地チケット2次先行の申込は明日12月15日23時59分まで、東京は生バンド、早期限定おすわりぬいぐるみ付き券あり",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日のトリガー。765-961・va-liv-3rd の重複素材を統合"
+  },
+  "letora-birthday-online-live-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化はログイン画面の表示のみで読者に関わる変更なし。販売も終了済み"
+  },
+  "765-961-idol-ultimate-once-and-for-all-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-onsite-advance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "実際はvα-liv 3rdLIVE 2次先行の知らせで同一施策"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-onsite-advance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切案内(結果発表・入金日程を素材に)"
+  },
+  "virtual-music-award-2026-letora": {
+   "action": "article",
+   "angle": "Virtual Music Award 2026第三公演でレトラが「Glass」「君の一等星」「彗星」を披露、アーカイブ視聴可",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "前号は開演告知のみ。セットリストと結果は新しい事実"
+  },
+  "valiv-nagoya-producer-meeting-guests-2027": {
+   "action": "article",
+   "angle": "名古屋公演のプロデューサーミーティング(2027年1月30日)に土佐兄弟、佐藤貴文、TAMU、Fra、矢野圭将がゲスト出演",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ゲストは既報に無い新事実。31日昼公演のゲストも同記事に統合"
+  },
+  "valiv-nagoya-third-live-day-guests-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagoya-producer-meeting-guests-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ名古屋公演のゲスト発表。1月31日昼公演に電音部3人"
+  },
+  "letora-cosmo-happypizzabread-short-2026-12": {
+   "action": "article",
+   "angle": "レトラと上水流宇宙のコラボ踊ってみたショート動画「HappyPizzaBread」が公開、宇宙のBo Peep Bo Peepも",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3件未満のため roundup にせず small。cosmo-bo-peep を統合"
+  },
+  "cosmo-bo-peep-short-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-cosmo-happypizzabread-short-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ踊ってみたショート動画の更新として1記事に"
+  },
+  "buiawa-2026-third-show-letora-setlist": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "virtual-music-award-2026-letora",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演。『彗星』を初カバーとの本人コメントも素材に"
+  },
+  "dsva-letora-silent-hill-townfall-2026-12-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ACE COMBAT ZERO配信は12月11日号の記事で既報。新事実・当日のトリガー無し"
+  },
+  "valiv-nagoya-open-meeting-space-2026-12-14": {
+   "action": "article",
+   "angle": "ヴイアライヴ名古屋公演の構成会議を公式Xスペースで本日18時30分から公開",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。本日開始のトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-3rdlive-onsite-advance-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE＆MEETING現地チケット2次先行の申込は明日12月15日23時59分まで、東京は生バンド、早期限定おすわりぬいぐるみ付き券あり",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "valiv-3rdlive-onsite-advance-2026",
+    "candidate_ids": [
+     "202612130735-explore-8",
+     "202612131234-explore-6",
+     "202612131833-explore-13",
+     "202612140223-grok-42",
+     "202612140223-grok-76",
+     "202612140223-grok-78"
+    ]
+   },
+   {
+    "slug": "dsva-virtual-music-award-2026-letora",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "Virtual Music Award 2026第三公演でレトラが「Glass」「君の一等星」「彗星」を披露、アーカイブ視聴可",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "virtual-music-award-2026-letora",
+    "candidate_ids": [
+     "202612140223-grok-39",
+     "202612140223-grok-73",
+     "202612140223-grok-74",
+     "202612140223-grok-75",
+     "202612140223-grok-56"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-nagoya-producer-meeting-guests-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "名古屋公演のプロデューサーミーティング(2027年1月30日)に土佐兄弟、佐藤貴文、TAMU、Fra、矢野圭将がゲスト出演",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-nagoya-producer-meeting-guests-2027",
+    "candidate_ids": [
+     "202612140223-grok-40",
+     "202612140223-grok-41"
+    ]
+   },
+   {
+    "slug": "dsva-letora-cosmo-happypizzabread-short-2026-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "レトラと上水流宇宙のコラボ踊ってみたショート動画「HappyPizzaBread」が公開、宇宙のBo Peep Bo Peepも",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "letora-cosmo-happypizzabread-short-2026-12",
+    "candidate_ids": [
+     "202612140223-grok-43",
+     "202612140223-grok-77",
+     "202612140223-grok-44"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-nagoya-open-meeting-space-2026-12-14",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴ名古屋公演の構成会議を公式Xスペースで本日18時30分から公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "valiv-nagoya-open-meeting-space-2026-12-14",
+    "candidate_ids": [
+     "sched-2026-12-14-valiv-nagoya-open-meeting-space-2026-12-14-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "letora-birthday-archive-2026",
+    "reason": "既報",
+    "note": "券販売は13日18時、アーカイブは13日23:59で終了済み。既報と同内容"
+   },
+   {
+    "dedup_key": "letora-birthday-online-live-archive-2026",
+    "reason": "既報",
+    "note": "出典の変化はログイン画面の表示のみで読者に関わる変更なし。販売も終了済み"
+   },
+   {
+    "dedup_key": "dsva-letora-silent-hill-townfall-2026-12-09",
+    "reason": "既報",
+    "note": "ACE COMBAT ZERO配信は12月11日号の記事で既報。新事実・当日のトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

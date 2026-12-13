@@ -1,0 +1,211 @@
+{
+ "decisions": {
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "山梨周遊イベントの物販ワインの品目名・構成が変更され、「オリジナルベーリーA&ブラッククイーン(赤)」などになった(価格は据え置き)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: 品目名・赤白区分の変更を新事実として扱う"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12記事と12/13ノベル記事に同内容。新事実・当日トリガー無し"
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12の記事に会場・日程とも既出"
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "グッズ・日程は12/12記事に既出。ラジオも既報。factsに読者に関わる変更点なし"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12記事に価格・期間とも既出"
+  },
+  "cg-diva-of-flores-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12記事に既出。cinderella-diva-of-flores-popup-2027とも重複"
+  },
+  "popn-toybox-evening-setlist-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!夕方公演のセットリストが公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終演の報(evening-ended)も同記事に統合。facts に曲目の中身が無いため出典の確認が必要"
+  },
+  "popn-toybox-evening-ended-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "popn-toybox-evening-setlist-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の終演報。セットリスト記事へ統合"
+  },
+  "popn-toybox-archive-resale-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!の配信アーカイブ(8/13夕方、8/14昼・夜)の再販売が本日12月14日12時からASOBI STAGEで始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日12時販売開始。この面で最も読者の行動に直結する"
+  },
+  "motomachidoria-momoka-acrylic-soldout-2026": {
+   "action": "article",
+   "angle": "元町ドリアコラボの櫻井桃華オーロラアクリルスタンドが完売、再入荷は未定でオンラインショップは受注販売を受付中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材は少ないが新しい事実。受注の可否は出典で確認"
+  },
+  "popn-toybox-akiba-chant-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで単体記事にしない。ファン面(general)の素材向き"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "山梨周遊イベントの物販ワインの品目名・構成が変更され、「オリジナルベーリーA&ブラッククイーン(赤)」などになった(価格は据え置き)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-31632ac9cd0b"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-evening-setlist-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!夕方公演のセットリストが公開された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "popn-toybox-evening-setlist-2026",
+    "candidate_ids": [
+     "202612140223-grok-7",
+     "202612140223-grok-8"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-archive-resale-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!の配信アーカイブ(8/13夕方、8/14昼・夜)の再販売が本日12月14日12時からASOBI STAGEで始まる",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "popn-toybox-archive-resale-2026",
+    "candidate_ids": [
+     "202612140223-grok-11"
+    ]
+   },
+   {
+    "slug": "cg-motomachidoria-momoka-acrylic-soldout-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "元町ドリアコラボの櫻井桃華オーロラアクリルスタンドが完売、再入荷は未定でオンラインショップは受注販売を受付中",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "motomachidoria-momoka-acrylic-soldout-2026",
+    "candidate_ids": [
+     "202612140223-grok-13"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "reason": "既報",
+    "note": "12/12記事と12/13ノベル記事に同内容。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/12の記事に会場・日程とも既出"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "reason": "既報",
+    "note": "グッズ・日程は12/12記事に既出。ラジオも既報。factsに読者に関わる変更点なし"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12記事に価格・期間とも既出"
+   },
+   {
+    "dedup_key": "cg-diva-of-flores-2027",
+    "reason": "既報",
+    "note": "12/12記事に既出。cinderella-diva-of-flores-popup-2027とも重複"
+   },
+   {
+    "dedup_key": "popn-toybox-akiba-chant-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで単体記事にしない。ファン面(general)の素材向き"
+   }
+  ],
+  "cross_brand": []
+ }
+}

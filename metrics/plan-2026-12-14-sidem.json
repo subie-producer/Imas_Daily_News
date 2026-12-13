@@ -1,0 +1,377 @@
+{
+ "decisions": {
+  "sidem-nagamasu-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-12の記事に開催期間・内容・申込開始12/15まで掲載済み。新事実なし、当日トリガーなし(開幕は18日)"
+  },
+  "sidem-315-celebration-bouquet-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12/13 23:59で終了済み。既報9件"
+  },
+  "sidem-m-fes-315shop-asobi-store-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-12『Mフェス』グッズ1月11日まで受注と同じ施策。新事実なし"
+  },
+  "sidem-monthly-theme-song-15-aya-cd": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-11『彩』の新曲「感嘆の夢」の記事と同じCD。新事実・当日トリガーなし"
+  },
+  "sidem-mfes2026-winter-wonderland-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-12の記事に受注期間(1月11日まで)掲載済み。新事実なし"
+  },
+  "sidem-315-shop-lottery-stock-2026-09-22": {
+   "action": "article",
+   "angle": "315!!!SHOP抽選くじの在庫表が12月13日付で更新され、A賞アクリルボードはJupiterとAltessimoが在庫あり、DRAMATIC STARS・Beit・W・FRAMEなどが在庫なしとなった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/13更新の在庫表。過去の在庫記事より新しい更新。本文との突き合わせは執筆で確認"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケットの内容・価格・販売期間は11-26の記事に掲載済み。素材に新事実なし"
+  },
+  "sidem-wsi-ticket": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-13の記事に12/27夜公演の先着販売(12/19まで)掲載済み。締切まで5日でトリガーなし"
+  },
+  "sidem-connect-with-stage-cfirst-jounetsu-no-truss-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-08のチラ見せ、12-10の連動ストーリー8本公開・販売の記事で既報"
+  },
+  "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-10に連動ストーリー公開・販売、12-13にもふもふえん編を記事化済み。S.E.M編の新事実なし"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Café Paradeの長野連動ストーリーは12-10の記事で公開・販売済み。SideM面の話題で合同ではない"
+  },
+  "sidem-315-pronight-december-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-13『315プロNight!』2月は渡辺紘らで既報"
+  },
+  "315pronight-public-recording-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-13『公録、1月8日から放送』で既報"
+  },
+  "sidem-fan-retro-rose-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "未確認のファン個人のSNS投稿。面違い(culture)は general 面のみ"
+  },
+  "sidem-one-frame-2026-12-13": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-13『正月事始め』で既報。素材の追加は誕生日の投稿のみ"
+  },
+  "sidem-fan-315pronight-public-recording-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の感想投稿"
+  },
+  "sidem-mfes-winter-wonderland-theme-song-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "テーマソングCDは12月2日発売で既報。新事実・トリガーなし"
+  },
+  "sidem-producer-meeting-ajewelholic-2027-premium-second": {
+   "action": "article",
+   "angle": "SideMプロミ「AJewelholIc!!!」アソビストアプレミアム会員2次先行の当選者は、本日12月14日23時59分が入金の最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。同一施策の3主題を統合、素材6件程度"
+  },
+  "sidem-producer-meeting-ajewelholic-2027-premium-advance-2": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-producer-meeting-ajewelholic-2027-premium-second",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の入金締切"
+  },
+  "sidem-mfes-2026-nakamura-menbei": {
+   "action": "article",
+   "angle": "中村麺兵衛 高崎OPA店でMフェス2026コラボが本日12月14日に開始し、コラボフードを購入できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。コラボは12/27まで、ステッカー・ブロマイド特典。restockを統合"
+  },
+  "sidem-mfes-nakamura-menbei-restock-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-2026-nakamura-menbei",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ。高崎OPA店の開始"
+  },
+  "sidem-pm2027-premium-member-second-advance": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-producer-meeting-ajewelholic-2027-premium-second",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の入金期限"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-315-shop-lottery-stock-2026-09-22",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315!!!SHOP抽選くじの在庫表が12月13日付で更新され、A賞アクリルボードはJupiterとAltessimoが在庫あり、DRAMATIC STARS・Beit・W・FRAMEなどが在庫なしとなった",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "sidem-315-shop-lottery-stock-2026-09-22",
+    "candidate_ids": [
+     "202612140223-explore-2"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-ajewelholic-2027-premium-second",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideMプロミ「AJewelholIc!!!」アソビストアプレミアム会員2次先行の当選者は、本日12月14日23時59分が入金の最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "sidem-producer-meeting-ajewelholic-2027-premium-second",
+    "candidate_ids": [
+     "sched-2026-12-14-sidem-producer-meeting-ajewelholic-2027-premium-second-締切",
+     "sched-2026-12-14-sidem-producer-meeting-ajewelholic-2027-premium-second-締切-src1",
+     "sched-2026-12-14-sidem-producer-meeting-ajewelholic-2027-premium-advance-2-締切",
+     "sched-2026-12-14-sidem-producer-meeting-ajewelholic-2027-premium-advance-2-締切-src1",
+     "sched-2026-12-14-sidem-pm2027-premium-member-second-advance-締切",
+     "sched-2026-12-14-sidem-pm2027-premium-member-second-advance-締切-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-nakamura-menbei",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "中村麺兵衛 高崎OPA店でMフェス2026コラボが本日12月14日に開始し、コラボフードを購入できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-mfes-2026-nakamura-menbei",
+    "candidate_ids": [
+     "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始",
+     "sched-2026-12-14-sidem-mfes-2026-nakamura-menbei-開始-src1",
+     "sched-2026-12-14-sidem-mfes-nakamura-menbei-restock-2026-開始",
+     "sched-2026-12-14-sidem-mfes-nakamura-menbei-restock-2026-開始-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "reason": "既報",
+    "note": "12-12の記事に開催期間・内容・申込開始12/15まで掲載済み。新事実なし、当日トリガーなし(開幕は18日)"
+   },
+   {
+    "dedup_key": "sidem-315-celebration-bouquet-2026",
+    "reason": "既報",
+    "note": "受注は12/13 23:59で終了済み。既報9件"
+   },
+   {
+    "dedup_key": "sidem-m-fes-315shop-asobi-store-2026",
+    "reason": "既報",
+    "note": "12-12『Mフェス』グッズ1月11日まで受注と同じ施策。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-monthly-theme-song-15-aya-cd",
+    "reason": "既報",
+    "note": "12-11『彩』の新曲「感嘆の夢」の記事と同じCD。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-winter-wonderland-goods",
+    "reason": "既報",
+    "note": "12-12の記事に受注期間(1月11日まで)掲載済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "reason": "既報",
+    "note": "配信チケットの内容・価格・販売期間は11-26の記事に掲載済み。素材に新事実なし"
+   },
+   {
+    "dedup_key": "sidem-wsi-ticket",
+    "reason": "既報",
+    "note": "12-13の記事に12/27夜公演の先着販売(12/19まで)掲載済み。締切まで5日でトリガーなし"
+   },
+   {
+    "dedup_key": "sidem-connect-with-stage-cfirst-jounetsu-no-truss-2026",
+    "reason": "既報",
+    "note": "12-08のチラ見せ、12-10の連動ストーリー8本公開・販売の記事で既報"
+   },
+   {
+    "dedup_key": "sidem-story-mofumofuen-hashitte-yasunde-mata-hashitte",
+    "reason": "既報",
+    "note": "12-10に連動ストーリー公開・販売、12-13にもふもふえん編を記事化済み。S.E.M編の新事実なし"
+   },
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "Café Paradeの長野連動ストーリーは12-10の記事で公開・販売済み。SideM面の話題で合同ではない"
+   },
+   {
+    "dedup_key": "sidem-315-pronight-december-2026",
+    "reason": "既報",
+    "note": "12-13『315プロNight!』2月は渡辺紘らで既報"
+   },
+   {
+    "dedup_key": "315pronight-public-recording-2026",
+    "reason": "既報",
+    "note": "12-13『公録、1月8日から放送』で既報"
+   },
+   {
+    "dedup_key": "sidem-fan-retro-rose-party-2026",
+    "reason": "個人の話題",
+    "note": "未確認のファン個人のSNS投稿。面違い(culture)は general 面のみ"
+   },
+   {
+    "dedup_key": "sidem-one-frame-2026-12-13",
+    "reason": "既報",
+    "note": "12-13『正月事始め』で既報。素材の追加は誕生日の投稿のみ"
+   },
+   {
+    "dedup_key": "sidem-fan-315pronight-public-recording-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人の感想投稿"
+   },
+   {
+    "dedup_key": "sidem-mfes-winter-wonderland-theme-song-2026",
+    "reason": "既報",
+    "note": "テーマソングCDは12月2日発売で既報。新事実・トリガーなし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

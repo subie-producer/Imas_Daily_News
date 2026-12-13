@@ -1,0 +1,130 @@
+{
+ "decisions": {
+  "xr-live-revival-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-13号の記事に価格・受注期間・6枚組の内容まで載っており、新事実もトリガーも無い"
+  },
+  "xr-live-revival-2026-presale-extension": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "先行受付は終了済み。変更後の行は一覧ページのグッズ受付の見出しだけで、価格・期間が無い"
+  },
+  "fullahead-tours-lottery-2026-12": {
+   "action": "article",
+   "angle": "フルアヘッドのツアマス500円くじが完売し、クリスマスイベントを企画中と告知した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は販売開始と残り87個のみ。完売と企画告知は新しい事実"
+  },
+  "tours-hakata-store-event-2026-12": {
+   "action": "article",
+   "angle": "Pステ博多でツアマスの12月店舗イベントが12月26日(土)に開催決定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式Xでの発表。詳細は未発表で短い記事"
+  },
+  "arcade-tours-s2-live-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "10月15日の配信は終了済みで、10月に記事化済み。アーカイブ期間も12月13日で終了しており、新事実もトリガーも無い"
+  },
+  "starlit-season-ps4-sale-2026-12": {
+   "action": "article",
+   "angle": "PS4版スターリットシーズン デジタルデラックスの70%オフ(4,125円)は本日12月14日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の最終日。facts のUTC 14:59は日本時間23:59"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-fullahead-tours-lottery-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "フルアヘッドのツアマス500円くじが完売し、クリスマスイベントを企画中と告知した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "fullahead-tours-lottery-2026-12",
+    "candidate_ids": [
+     "update-6c4e2684cbc8",
+     "202612140223-grok-49"
+    ]
+   },
+   {
+    "slug": "joint-tours-hakata-store-event-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "Pステ博多でツアマスの12月店舗イベントが12月26日(土)に開催決定",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "tours-hakata-store-event-2026-12",
+    "candidate_ids": [
+     "202612140223-grok-47"
+    ]
+   },
+   {
+    "slug": "joint-starlit-season-ps4-sale-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "PS4版スターリットシーズン デジタルデラックスの70%オフ(4,125円)は本日12月14日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "starlit-season-ps4-sale-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切",
+     "sched-2026-12-14-starlit-season-ps4-sale-2026-12-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-bd-2026",
+    "reason": "既報",
+    "note": "12-13号の記事に価格・受注期間・6枚組の内容まで載っており、新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "xr-live-revival-2026-presale-extension",
+    "reason": "出典不足",
+    "note": "先行受付は終了済み。変更後の行は一覧ページのグッズ受付の見出しだけで、価格・期間が無い"
+   },
+   {
+    "dedup_key": "arcade-tours-s2-live-2026",
+    "reason": "既報",
+    "note": "10月15日の配信は終了済みで、10月に記事化済み。アーカイブ期間も12月13日で終了しており、新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "decisions": {
+  "gaku-ichibankuji-part7-2026": {
+   "action": "article",
+   "angle": "一番くじ 学園アイドルマスター Part7の一番くじONLINEでの販売が本日17時に始まる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売の当日トリガー。ichiban-kuji版の素材も統合"
+  },
+  "gaku-ichiban-kuji-part7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-ichibankuji-part7-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一番くじPart7の発売の話題"
+  },
+  "shinosawa-hiro-happy-millefeuille-figure-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月12日号で延期・価格・仕様を報じ済み。新事実なし"
+  },
+  "gakuen-hr-2026-december-live": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月9日号に日時・内容・出演者あり。配信は21日で当日トリガーなし"
+  },
+  "gaku-mao-birthday-message-2027": {
+   "action": "article",
+   "angle": "有村麻央の誕生日お祝いメッセージと「麻央寮長への質問」の募集が本日12月14日で締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切当日。mao-birthday-message-recruitment-2027の素材も統合"
+  },
+  "mao-birthday-message-recruitment-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-mao-birthday-message-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ有村麻央のメッセージ募集締切"
+  },
+  "gaku-patty3-reservation-extension-2026": {
+   "action": "article",
+   "angle": "「一緒に暮らすぬい」「いつぬいおきがえシリーズ」「Museum Card」の予約締切(12月17日13時)まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガー"
+  },
+  "fan-shinozawa-hiro-fiction-2026-12-14": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人の二次創作投稿。culture は general 面のみ"
+  },
+  "fan-ari-mao-mineral-art-2026-12-14": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの個人投稿。culture は general 面のみ"
+  },
+  "fan-gaku-art-2026-12-14": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンアート投稿。culture は general 面のみ"
+  },
+  "fan-ari-mao-cosplay-2026-12-13": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人のコスプレ投稿。culture は general 面のみ"
+  },
+  "gaku-update-2026-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "2.5周年グッズは11月16日号で既報。受注最終日は13日で終了済み"
+  },
+  "gaku-update-2026-08": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "氷渡香名江アクスタは11月16日号で既報。受注最終日は13日で終了済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-ichibankuji-part7-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "一番くじ 学園アイドルマスター Part7の一番くじONLINEでの販売が本日17時に始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "gaku-ichibankuji-part7-2026",
+    "candidate_ids": [
+     "202612132333-explore-2",
+     "sched-2026-12-14-gaku-ichibankuji-part7-2026-発売",
+     "sched-2026-12-14-gaku-ichibankuji-part7-2026-発売-src1",
+     "202612130735-explore-6"
+    ]
+   },
+   {
+    "slug": "gaku-mao-birthday-message-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "有村麻央の誕生日お祝いメッセージと「麻央寮長への質問」の募集が本日12月14日で締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-mao-birthday-message-2027",
+    "candidate_ids": [
+     "202612140223-grok-34",
+     "202612140223-grok-72",
+     "sched-2026-12-14-gaku-mao-birthday-message-2027-締切",
+     "sched-2026-12-14-mao-birthday-message-recruitment-2027-締切"
+    ]
+   },
+   {
+    "slug": "gaku-patty3-reservation-extension-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「一緒に暮らすぬい」「いつぬいおきがえシリーズ」「Museum Card」の予約締切(12月17日13時)まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-patty3-reservation-extension-2026",
+    "candidate_ids": [
+     "sched-2026-12-14-gaku-patty3-reservation-extension-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shinosawa-hiro-happy-millefeuille-figure-delay-2026",
+    "reason": "既報",
+    "note": "12月12日号で延期・価格・仕様を報じ済み。新事実なし"
+   },
+   {
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "reason": "既報",
+    "note": "12月9日号に日時・内容・出演者あり。配信は21日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "fan-shinozawa-hiro-fiction-2026-12-14",
+    "reason": "同人・ファン主催",
+    "note": "個人の二次創作投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-ari-mao-mineral-art-2026-12-14",
+    "reason": "同人・ファン主催",
+    "note": "ファンの個人投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-gaku-art-2026-12-14",
+    "reason": "同人・ファン主催",
+    "note": "ファンアート投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-ari-mao-cosplay-2026-12-13",
+    "reason": "同人・ファン主催",
+    "note": "個人のコスプレ投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "gaku-update-2026-09",
+    "reason": "既報",
+    "note": "2.5周年グッズは11月16日号で既報。受注最終日は13日で終了済み"
+   },
+   {
+    "dedup_key": "gaku-update-2026-08",
+    "reason": "既報",
+    "note": "氷渡香名江アクスタは11月16日号で既報。受注最終日は13日で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "decisions": {
+  "toybox-akihacall-2026": {
+   "action": "article",
+   "angle": "トイボ終演後の晶葉コール、『はんげつであえたら』群馬の思い出写真、レトラ誕生日ライブのコミュ書き起こし、『HELLO!!』のファンブログなど、12月14日のファンの盛り上がりを1本にまとめる",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。個人を主役にしない"
+  },
+  "fan-blog-dearly-stars-hello-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "toybox-akihacall-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の記事にまとめる"
+  },
+  "fan-records-letora-julia-birthday-live-community-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "toybox-akihacall-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の記事にまとめる"
+  },
+  "hangetsu-fan-gunma-memory-photos-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "toybox-akihacall-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の記事にまとめる。12/12・12/13の既報と重ならない群馬の写真の話に絞る"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-toybox-akihacall-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "トイボ終演後の晶葉コール、『はんげつであえたら』群馬の思い出写真、レトラ誕生日ライブのコミュ書き起こし、『HELLO!!』のファンブログなど、12月14日のファンの盛り上がりを1本にまとめる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "toybox-akihacall-2026",
+    "candidate_ids": [
+     "202612140223-grok-12",
+     "202612140223-grok-45",
+     "202612140223-grok-46",
+     "202612140223-grok-57"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

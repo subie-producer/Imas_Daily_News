@@ -1125,5 +1125,55 @@
   "src_candidate_id": "202612130226-grok-94",
   "companion_of": "sched-2026-12-16-sidem-fanfes-nagano-general-2026-締切前",
   "src_dedup_key": "sidem-fanfes-nagano-general-2026"
+ },
+ {
+  "id": "sched-2026-12-16-million-snapshot-memories-anna-2026-終了",
+  "dedup_key": "million-snapshot-memories-anna-2026",
+  "brand": "million",
+  "subject": "ミリシタ Snapshot Memoriesガシャ終了",
+  "kind": "終了",
+  "note": "14時59分の終了までガシャを引ける最終日",
+  "reserved_on": "2026-12-14",
+  "occurs_on": "2026-12-16",
+  "title": "Snapshot Memoriesガシャ・望月杏奈",
+  "url": "https://x.com/imasml_theater/status/2131690539515003251",
+  "source_type": "公式",
+  "facts": [
+   "ガシャ名: Snapshot Memoriesガシャ",
+   "カード名・アイドル: 楽しい時間の、その先へ　望月杏奈",
+   "12/16(水) 14:59まで",
+   "エンゲージメント: 中",
+   "言及アイドル: 望月杏奈"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-16",
+  "src_candidate_id": "202612140223-grok-14"
+ },
+ {
+  "id": "sched-2026-12-16-million-snapshot-memories-anna-2026-終了-src1",
+  "dedup_key": "million-snapshot-memories-anna-2026",
+  "brand": "million",
+  "subject": "ミリシタ Snapshot Memoriesガシャ終了",
+  "kind": "終了",
+  "note": "14時59分の終了までガシャを引ける最終日",
+  "reserved_on": "2026-12-14",
+  "occurs_on": "2026-12-16",
+  "title": "Snapshot Memoriesガシャ・横山奈緒",
+  "url": "https://x.com/imasml_theater/status/2132052914239631832",
+  "source_type": "公式",
+  "facts": [
+   "ガシャ名: Snapshot Memoriesガシャ",
+   "カード名・アイドル: サプライズはあとから　横山奈緒",
+   "12/16(水) 14:59まで",
+   "エンゲージメント: 中",
+   "言及アイドル: 横山奈緒"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-16",
+  "src_candidate_id": "202612140223-grok-15",
+  "companion_of": "sched-2026-12-16-million-snapshot-memories-anna-2026-終了",
+  "src_dedup_key": "million-snapshot-memories-nao-2026"
  }
 ]

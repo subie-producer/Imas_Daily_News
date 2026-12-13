@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "xr-live-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "会場CD(SACX-1164・3,000円・収録曲)は12/5号と12/12号に掲載済み。販売日の12/12は終了し、新事実もトリガーも無い"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-2026",
+    "reason": "既報",
+    "note": "会場CD(SACX-1164・3,000円・収録曲)は12/5号と12/12号に掲載済み。販売日の12/12は終了し、新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

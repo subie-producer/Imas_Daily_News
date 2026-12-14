@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "xr-live-revival-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/13号の記事に価格・受注期間・収録内容・パッケージが既出。facts に新しい事実も当日のトリガーも無い"
+  },
+  "hangetsu-revival-survey-2026": {
+   "action": "article",
+   "angle": "公式が「#はんげつ_REVIVAL」アンケートを実施中で、回答は12月21日(月)まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アンケートの案内は既報に無い。締切は6日先でトリガー前"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-hangetsu-revival-survey-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "公式が「#はんげつ_REVIVAL」アンケートを実施中で、回答は12月21日(月)まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "hangetsu-revival-survey-2026",
+    "candidate_ids": [
+     "202612150225-grok-3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-bd-2026",
+    "reason": "既報",
+    "note": "12/13号の記事に価格・受注期間・収録内容・パッケージが既出。facts に新しい事実も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

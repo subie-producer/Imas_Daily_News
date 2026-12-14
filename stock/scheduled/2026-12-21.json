@@ -930,5 +930,40 @@
   "event_date": "2026-12-21",
   "deadline": "2026-12-21",
   "src_candidate_id": "202612090217-grok-101"
+ },
+ {
+  "id": "sched-2026-12-21-hangetsu-revival-survey-2026-締切",
+  "dedup_key": "hangetsu-revival-survey-2026",
+  "brand": "765",
+  "subject": "はんげつ_REVIVALアンケート 締切日",
+  "kind": "締切",
+  "note": "アンケートの回答受付の最終日",
+  "reserved_on": "2026-12-15",
+  "occurs_on": "2026-12-21",
+  "title": "はんげつ_REVIVALアンケート実施中",
+  "url": "https://x.com/imas_official/status/2132400213373677571",
+  "source_type": "公式",
+  "facts": [
+   "アイドルマスター公式が「#はんげつ_REVIVAL アンケート」の実施を案内した。",
+   "期間は【12/21(月)】まで。",
+   "アンケートURL: https://survey.bandainamcoent.co.jp/jfe/form/SV_3lzt54g3deNp5dA",
+   "リンク: https://survey.bandainamcoent.co.jp/jfe/form/SV_3lzt54g3deNp5dA",
+   "エンゲージメント: 中",
+   "リンク: https://survey.bandainamcoent.co.jp/jfe/form/SV_2m0wJlH6fN5k4OG",
+   "アイマスxR_REVIVALに関するアンケートを実施中。",
+   "「はんげつ_REVIVAL」アンケートの回答を募集している。",
+   "「トイボ公演_もういっかい」アンケートの回答を募集している。",
+   "期間: 12/21(月)まで。",
+   "「はんげつ_REVIVAL」アンケートURL: https://survey.bandainamcoent.co.jp/jfe/form/SV_3lzt54g3deNp5dA",
+   "「トイボ公演_もういっかい」アンケートURL: https://survey.bandainamcoent.co.jp/jfe/form/SV_2m0wJlH6fN5k4OG",
+   "アンケート実施期間: 2026年12月21日(月)まで",
+   "「はんげつ_REVIVAL」アンケートを実施",
+   "「トイボ公演_もういっかい」アンケートを実施",
+   "回答先としてバンダイナムコエンターテインメントのアンケートフォームを案内"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-21",
+  "src_candidate_id": "202612150225-grok-3"
  }
 ]

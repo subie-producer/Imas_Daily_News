@@ -634,5 +634,31 @@
   "deadline": "2026-12-23",
   "link_from": "https://medicos-e-shop.net/products/list?category_id=2950",
   "src_candidate_id": "202612100226-grok-44"
+ },
+ {
+  "id": "sched-2026-12-23-gaku-sense-produce-select-pickup-gacha-2026-締切前",
+  "dedup_key": "gaku-sense-produce-select-pickup-gacha-2026",
+  "brand": "gaku",
+  "subject": "センスPアイドルセレクトピックアップガシャ 終了3日前",
+  "kind": "締切前",
+  "note": "26日10時59分の終了まで3日。初回10連無料のガシャを引ける最後の週末前。",
+  "reserved_on": "2026-12-15",
+  "occurs_on": "2026-12-26",
+  "title": "センスPアイドルセレクトピックアップガシャ",
+  "url": "https://x.com/gkmas_official/status/2132370004939337996",
+  "source_type": "公式",
+  "facts": [
+   "ガシャ名: センスPアイドルセレクトピックアップガシャ",
+   "TOPSの追加を記念して登場。",
+   "初回10連は無料。",
+   "開催期間: 12/15(水) 11:00より開始。",
+   "開催期間: 12/26(土)10:59まで（予定）",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-15",
+  "deadline": "2026-12-26",
+  "src_candidate_id": "202612150225-grok-36"
  }
 ]

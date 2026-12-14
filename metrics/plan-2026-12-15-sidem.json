@@ -1,0 +1,146 @@
+{
+ "decisions": {
+  "sidem-story-shogatsu-koto-hajime-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月13日号「SideM「アイドルたちの1コマ」に正月事始め」で記事化済み。新事実なし"
+  },
+  "sidem-315-shop-lottery-stock-2026-09-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月13日付在庫表の更新は12月14日号で記事化済み。出典の変更は同じ更新分"
+  },
+  "sidem-315-pronight-december-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "2月のパーソナリティ発表は12月13日号で記事化済み。新事実・当日のトリガー無し"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのSideM Mフェス2026の対象商品欄に伊瀬谷四季のミニアクリルスタンドが加わり、雨彦のプロデューサーカードと天峰秀のスタンドが外れた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。12月12日版→14日版で伊瀬谷四季の商品が新規掲載(12月13日号の記事に無い事実)。フェアは12月25日まで"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケット販売は11月26日号で記事化済み(2027年1月25日まで販売)。新事実・当日のトリガー無し"
+  },
+  "sidem-cfirst-jounetsu-no-torasu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "C.FIRST「情熱のトラス」は12月10日号「長野連動ストーリー8本、12月10日公開・販売」で記事化済み"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実体はS.E.M「届け！情熱のエール」の告知で、12月10日号の長野連動ストーリー8本の記事に掲載済み。JubilanT公演は12月2日号で既報、共同ではなく面は合っている"
+  },
+  "sidem-2dmv-cafeparede-legenders-article-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PYLON PORTの記事紹介(掲載は12月9日)。同じ2DMVグッズ施策は12月10〜13日号で記事化済み、新事実・当日のトリガー無し"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのSideM Mフェス2026の対象商品欄に伊瀬谷四季のミニアクリルスタンドが加わり、雨彦のプロデューサーカードと天峰秀のスタンドが外れた",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-de93439bd76a"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-story-shogatsu-koto-hajime-2026",
+    "reason": "既報",
+    "note": "12月13日号「SideM「アイドルたちの1コマ」に正月事始め」で記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-315-shop-lottery-stock-2026-09-22",
+    "reason": "既報",
+    "note": "12月13日付在庫表の更新は12月14日号で記事化済み。出典の変更は同じ更新分"
+   },
+   {
+    "dedup_key": "sidem-315-pronight-december-2026",
+    "reason": "既報",
+    "note": "2月のパーソナリティ発表は12月13日号で記事化済み。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "reason": "既報",
+    "note": "配信チケット販売は11月26日号で記事化済み(2027年1月25日まで販売)。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "sidem-cfirst-jounetsu-no-torasu-2026",
+    "reason": "既報",
+    "note": "C.FIRST「情熱のトラス」は12月10日号「長野連動ストーリー8本、12月10日公開・販売」で記事化済み"
+   },
+   {
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "reason": "既報",
+    "note": "実体はS.E.M「届け！情熱のエール」の告知で、12月10日号の長野連動ストーリー8本の記事に掲載済み。JubilanT公演は12月2日号で既報、共同ではなく面は合っている"
+   },
+   {
+    "dedup_key": "sidem-2dmv-cafeparede-legenders-article-2026",
+    "reason": "既報",
+    "note": "PYLON PORTの記事紹介(掲載は12月9日)。同じ2DMVグッズ施策は12月10〜13日号で記事化済み、新事実・当日のトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "decisions": {
+  "valiv-radio-egg-launch": {
+   "action": "roundup",
+   "angle": "配信・ラジオ・動画の更新まとめ(ヴイアラジオ(卵)の開始と第2回、踊ってみた動画、公開MTGのアーカイブ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rd-live-ticket-second-presale-deadline-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切"
+  },
+  "valiv-nagoya-open-meeting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14に既報。配信は終了済み"
+  },
+  "valiv-nagoya-open-meeting-archive-2026": {
+   "action": "roundup",
+   "angle": "公開MTGのアーカイブ公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rdlive-meeting-qonnect-as-one-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切"
+  },
+  "valiv-nagoya-guests-2027": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING名古屋公演のゲストに電音部の3人ら、東京ミーティングのゲストも発表",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "東京のゲスト発表も1記事に統合"
+  },
+  "valiv-tokyo-meeting-guests-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagoya-guests-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じゲスト発表"
+  },
+  "valiv-radio-egg-episode-2-2026": {
+   "action": "roundup",
+   "angle": "ヴイアラジオ(卵)第2回の配信",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tomori-manaka-onimusha-stream-2026-12-14": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/14夜の配信で終了済み。第4回は12/13に記事化"
+  },
+  "virtual-music-award-2026-letora": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号で3曲披露とアーカイブを記事化済み"
+  },
+  "kamizuru-cosmo-looks-can-kill-dance-2026": {
+   "action": "roundup",
+   "angle": "上水流宇宙の踊ってみたショート動画",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "letora-cosmo-happypizzabread-short-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号で記事化済み"
+  },
+  "manaka-bonno-year-end-stream-2026": {
+   "action": "article",
+   "angle": "灯里愛夏の煩悩募集は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "valiv-3rdlive-onsite-advance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING現地チケット一般会員2次先行の受付は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。関連4主題を統合"
+  },
+  "snack-letora-letter-call-2026-12": {
+   "action": "article",
+   "angle": "「スナックレトラ」のお便り募集は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切"
+  },
+  "letora-snack-letter-submission-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "snack-letora-letter-call-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じお便り募集"
+  },
+  "valiv-3rdlive-meeting-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-nagoya-guests-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING名古屋公演のゲストに電音部の3人ら、東京ミーティングのゲストも発表",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-nagoya-guests-2027",
+    "candidate_ids": [
+     "202612150225-grok-41",
+     "202612150225-grok-71",
+     "202612150225-grok-42"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-bonno-year-end-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏の煩悩募集は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "manaka-bonno-year-end-stream-2026",
+    "candidate_ids": [
+     "202612150225-grok-49",
+     "202612150225-grok-76",
+     "sched-2026-12-15-manaka-bonno-year-end-stream-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING現地チケット一般会員2次先行の受付は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-va-liv-3rd-live-meeting-2026-締切",
+     "sched-2026-12-15-va-liv-3rd-live-meeting-2026-締切-src1",
+     "202612142334-explore-3",
+     "202612150225-grok-40",
+     "202612150225-grok-69",
+     "202612150225-grok-72",
+     "202612150225-grok-81",
+     "202612150225-grok-82",
+     "202612150225-grok-83",
+     "202612150225-grok-85",
+     "202612150225-grok-57",
+     "202612150225-grok-88",
+     "202612150225-grok-91",
+     "sched-2026-12-15-valiv-3rdlive-meeting-ticket-2027-締切",
+     "sched-2026-12-15-valiv-3rdlive-meeting-ticket-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "dsva-snack-letora-letter-call-2026-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「スナックレトラ」のお便り募集は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "snack-letora-letter-call-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-15-snack-letora-letter-call-2026-12-締切",
+     "sched-2026-12-15-snack-letora-letter-call-2026-12-締切-src1",
+     "sched-2026-12-15-letora-snack-letter-submission-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "配信・ラジオ・動画の更新まとめ(ヴイアラジオ(卵)の開始と第2回、踊ってみた動画、公開MTGのアーカイブ)",
+    "lead_score": 0,
+    "dedup_key": "valiv-radio-egg-launch",
+    "candidate_ids": [
+     "202612141233-explore-2",
+     "202612150225-grok-39",
+     "202612150225-grok-43",
+     "202612150225-grok-78",
+     "202612150225-grok-47",
+     "202612150225-grok-70",
+     "202612150225-grok-80"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-nagoya-open-meeting-2026",
+    "reason": "既報",
+    "note": "12/14に既報。配信は終了済み"
+   },
+   {
+    "dedup_key": "tomori-manaka-onimusha-stream-2026-12-14",
+    "reason": "その他",
+    "note": "12/14夜の配信で終了済み。第4回は12/13に記事化"
+   },
+   {
+    "dedup_key": "virtual-music-award-2026-letora",
+    "reason": "既報",
+    "note": "12/14号で3曲披露とアーカイブを記事化済み"
+   },
+   {
+    "dedup_key": "letora-cosmo-happypizzabread-short-2026-12",
+    "reason": "既報",
+    "note": "12/14号で記事化済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

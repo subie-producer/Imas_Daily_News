@@ -1389,5 +1389,73 @@
   "verify": "confirmed",
   "event_date": "2026-12-17",
   "src_candidate_id": "202612110225-grok-44"
+ },
+ {
+  "id": "sched-2026-12-17-cg-rose-tea-parlor-post-event-sales-2026-発売",
+  "dedup_key": "cg-rose-tea-parlor-post-event-sales-2026",
+  "brand": "cg",
+  "subject": "Rose Tea Parlor コラボカフェ商品 事後通販開始",
+  "kind": "発売",
+  "note": "18:00からSMILE BASE ONLINEで商品を購入できる",
+  "reserved_on": "2026-12-15",
+  "occurs_on": "2026-12-17",
+  "title": "シンデレラガールズ「Rose Tea Parlor」コラボカフェ商品を事後通販",
+  "url": "https://x.com/smilebasecafe/status/2131675434588963158",
+  "source_type": "当事者",
+  "facts": [
+   "「アイドルマスター シンデレラガールズ」Rose Tea Parlorのコラボカフェ販売商品について事後通販を実施",
+   "販売開始日: 2026年12月17日(木)18:00～",
+   "販売先はSMILE BASE ONLINE",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-17",
+  "src_candidate_id": "202612150225-grok-59"
+ },
+ {
+  "id": "sched-2026-12-17-shiny-maintenance-2026-12-17-開始",
+  "dedup_key": "shiny-maintenance-2026-12-17",
+  "brand": "shiny",
+  "subject": "シャニマス メンテナンス",
+  "kind": "開始",
+  "note": "12時〜15時のメンテ。10連無料スタンプガシャはメンテ前まで引ける",
+  "reserved_on": "2026-12-15",
+  "occurs_on": "2026-12-17",
+  "title": "シャニマス メンテナンス実施",
+  "url": "https://x.com/imassc_official/status/2132354907596366161",
+  "source_type": "公式",
+  "facts": [
+   "メンテナンス時間: 2026年12月17日 12:00 ～ 2026年12月17日 15:00（予定）。",
+   "開催中の10連無料スタンプガシャは12月17日のメンテナンス前まで引ける。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-17",
+  "src_candidate_id": "202612150225-grok-20"
+ },
+ {
+  "id": "sched-2026-12-17-shiny-winter-idol-training-2026-開始",
+  "dedup_key": "shiny-winter-idol-training-2026",
+  "brand": "shiny",
+  "subject": "シャニマス 冬のアイドル強化週間 開始",
+  "kind": "開始",
+  "note": "育成イベント「冬のアイドル強化週間」が始まり、アイドル育成に取り組める",
+  "reserved_on": "2026-12-15",
+  "occurs_on": "2026-12-17",
+  "title": "冬のアイドル強化週間 開催",
+  "url": "https://x.com/imassc_official/status/2132355152569114884",
+  "source_type": "公式",
+  "facts": [
+   "育成イベント「冬のアイドル強化週間」を開催。",
+   "開催期間: 2026年12月17日 ～ 2027年1月12日 11:59（予定）。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-17",
+  "deadline": "2027-01-12",
+  "src_candidate_id": "202612150225-grok-19"
  }
 ]

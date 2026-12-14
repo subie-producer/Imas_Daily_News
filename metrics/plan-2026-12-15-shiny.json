@@ -1,0 +1,337 @@
+{
+ "decisions": {
+  "shiny-paracolle-step-up-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "開催期間は12/12〜12/14 23:59で終了済み。キャスコレ確定ガシャの既報と同じで新情報なし"
+  },
+  "shiny-technical-challenge-cup-19-2026": {
+   "action": "article",
+   "angle": "第19回テクニカルチャレンジ杯は本日12月15日20:59に終了し、結果発表・報酬は12月16日12:00から",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-ar-sticker-campaign": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/13号の記事と同内容。開催は12/19・20で3日以内ではなくトリガーなし"
+  },
+  "shiny-bitter-valentine-cafe-2027": {
+   "action": "article",
+   "angle": "シャニマス×and GALLERYの「Bitter Valentine Cafe」が2027年1月14日から3店舗で開催、事前予約は本日12月15日18時開始",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "予約開始が当日"
+  },
+  "shiny-monthly-recommend-playlist-2026-12": {
+   "action": "article",
+   "angle": "シャニマス「MONTHLY RECOMMEND PLAYLIST」12月分が公開、Spotify・Apple Music・YouTube Musicで聴ける",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup成立の3件に満たないため単独small"
+  },
+  "shiny-monthly-recommend-playlist-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-monthly-recommend-playlist-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公開の別出典"
+  },
+  "shiny-refrac7ions-kimikoi-cue-2026": {
+   "action": "article",
+   "angle": "I'm a Cutie Finder新曲「キミ恋Cue世主♡」の試聴動画が公開され、予習S-SSRも登場。次の試聴動画は12月18日0時",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-for-prism-fukumaru-koito-snow-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号のシャニソン運営情報まとめで福丸小糸の新ピックアップガシャ「星降る夜に」を報じ済み。新事実なし"
+  },
+  "shiny-style-collection-refrac7ions-goods-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION「PJ: REFRAC7IONS」の公式グッズ8品目(ポストカードブック2,500円〜)の価格が判明",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材3件・8品目"
+  },
+  "shiny-winter-idol-training-2026": {
+   "action": "article",
+   "angle": "育成イベント「冬のアイドル強化週間」が12月17日から2027年1月12日11:59まで開催",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-maintenance-2026-12-17": {
+   "action": "article",
+   "angle": "シャニマスは12月17日12:00〜15:00にメンテナンス、10連無料スタンプガシャはメンテ前まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-shiny-human-voice-cover-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作の合作動画。ファン面は general 面の扱い"
+  },
+  "fan-shiny-collab-cafe-art-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで未確認。単体では記事にしない"
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "article",
+   "angle": "Still blue会場物販のグッズ整理券の当落が本日12月15日13時から発表、物販は12月19・20日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。CD・映像整理券は別受付"
+  },
+  "shiny-kaerimizu-preview-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-kimikoi-cue-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/15 0時公開の次の試聴動画は「キミ恋Cue世主♡」。彼岸流の記事は既報で、同じ試聴動画シリーズとして統合"
+  },
+  "shiny-cascolle-stepup-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "続報予約だが72時間ガシャは12/12 0:00〜12/14 23:59で終了済み。今日引ける・できる手続きは無い"
+  },
+  "shiny-cast-collection-step-up-gacha-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "続報予約だが開催期間は12/14 23:59に終了済み(paracolle側の期間表記より)。既報と同内容で新事実も無い"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-technical-challenge-cup-19-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "第19回テクニカルチャレンジ杯は本日12月15日20:59に終了し、結果発表・報酬は12月16日12:00から",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-technical-challenge-cup-19-2026",
+    "candidate_ids": [
+     "202612140733-explore-3"
+    ]
+   },
+   {
+    "slug": "shiny-bitter-valentine-cafe-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニマス×and GALLERYの「Bitter Valentine Cafe」が2027年1月14日から3店舗で開催、事前予約は本日12月15日18時開始",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "shiny-bitter-valentine-cafe-2027",
+    "candidate_ids": [
+     "202612141834-watch-0",
+     "202612142334-explore-1",
+     "202612150225-grok-84",
+     "202612140223-explore-1"
+    ]
+   },
+   {
+    "slug": "shiny-monthly-recommend-playlist-2026-12",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス「MONTHLY RECOMMEND PLAYLIST」12月分が公開、Spotify・Apple Music・YouTube Musicで聴ける",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-monthly-recommend-playlist-2026-12",
+    "candidate_ids": [
+     "202612141834-watch-1",
+     "202612150225-explore-1"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-kimikoi-cue-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "I'm a Cutie Finder新曲「キミ恋Cue世主♡」の試聴動画が公開され、予習S-SSRも登場。次の試聴動画は12月18日0時",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-refrac7ions-kimikoi-cue-2026",
+    "candidate_ids": [
+     "202612150225-grok-15",
+     "sched-2026-12-15-shiny-kaerimizu-preview-2026-その他"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-refrac7ions-goods-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "SHINY Style COLLECTION「PJ: REFRAC7IONS」の公式グッズ8品目(ポストカードブック2,500円〜)の価格が判明",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-style-collection-refrac7ions-goods-2026",
+    "candidate_ids": [
+     "202612150225-grok-17",
+     "202612150225-grok-60",
+     "202612150225-grok-63"
+    ]
+   },
+   {
+    "slug": "shiny-winter-idol-training-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "育成イベント「冬のアイドル強化週間」が12月17日から2027年1月12日11:59まで開催",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-winter-idol-training-2026",
+    "candidate_ids": [
+     "202612150225-grok-19"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-17",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスは12月17日12:00〜15:00にメンテナンス、10連無料スタンプガシャはメンテ前まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-maintenance-2026-12-17",
+    "candidate_ids": [
+     "202612150225-grok-20"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-venue-goods",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue会場物販のグッズ整理券の当落が本日12月15日13時から発表、物販は12月19・20日",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "candidate_ids": [
+     "sched-2026-12-15-shiny-still-blue-2026-venue-goods-結果",
+     "sched-2026-12-15-shiny-still-blue-2026-venue-goods-結果-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-paracolle-step-up-2026-12",
+    "reason": "既報",
+    "note": "開催期間は12/12〜12/14 23:59で終了済み。キャスコレ確定ガシャの既報と同じで新情報なし"
+   },
+   {
+    "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+    "reason": "既報",
+    "note": "12/13号の記事と同内容。開催は12/19・20で3日以内ではなくトリガーなし"
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-fukumaru-koito-snow-2026",
+    "reason": "既報",
+    "note": "12/12号のシャニソン運営情報まとめで福丸小糸の新ピックアップガシャ「星降る夜に」を報じ済み。新事実なし"
+   },
+   {
+    "dedup_key": "fan-shiny-human-voice-cover-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作の合作動画。ファン面は general 面の扱い"
+   },
+   {
+    "dedup_key": "fan-shiny-collab-cafe-art-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで未確認。単体では記事にしない"
+   },
+   {
+    "dedup_key": "shiny-cascolle-stepup-gacha-2026",
+    "reason": "その他",
+    "note": "続報予約だが72時間ガシャは12/12 0:00〜12/14 23:59で終了済み。今日引ける・できる手続きは無い"
+   },
+   {
+    "dedup_key": "shiny-cast-collection-step-up-gacha-2026-12",
+    "reason": "その他",
+    "note": "続報予約だが開催期間は12/14 23:59に終了済み(paracolle側の期間表記より)。既報と同内容で新事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

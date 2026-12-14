@@ -1,0 +1,313 @@
+{
+ "decisions": {
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "商品一覧13件→12件(Lサイズ消失)のみ。追加・訂正ではなく掲載の変化で、12/12の記事で既報"
+  },
+  "deresute-maintenance-report-2026-12-14": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "デレステのAWS移行・緊急メンテは12/8〜12/11に記事済みで、新しい事実なし(出典も未確認)"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "デレマス山梨のスタンプ公式ページに「街灯が少ないので、日没後はお気をつけください」の注意書きが加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "参加条件に関わる注意の追記"
+  },
+  "popn-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14に再販売の記事済み"
+  },
+  "popn-toybox-evening-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14に夕方公演セトリの記事済み"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12・12/13に記念グッズ・ノベルの記事済み。新事実・当日のトリガーなし"
+  },
+  "cg-gatamasu-economic-impact-2026": {
+   "action": "article",
+   "angle": "新潟市が市議会で、がたますのスタンプラリー参加者約3,000人・直接の経済効果1,800万円超と明らかにした",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "新潟日報の報道(出典は未確認扱い)。8〜10月の企画の結果"
+  },
+  "fan-cinderella-ar-landmark-tree-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件。cg面にculture枠はない"
+  },
+  "cg-anime-free-streaming-15th": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9にアニメ全25話無料公開の記事済み。新事実なし"
+  },
+  "cg-first-solo-album-cover-song-call-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-master-artist-cover-request-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じカバー曲募集(締切12/15 23:59)"
+  },
+  "cg-rose-tea-parlor-post-event-sales-2026": {
+   "action": "article",
+   "angle": "Rose Tea Parlorのコラボカフェ商品の事後通販が12月17日18時からSMILE BASE ONLINEで始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。販売開始日の発表"
+  },
+  "cg-after20-u149-final-volumes-2026": {
+   "action": "article",
+   "angle": "After20 17〜18巻・U149 17〜19巻の新装版最終巻が今日発売される",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売当日)。素材8件"
+  },
+  "cg-15th-orchestra-ticket-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラのアソビストア一般会員先行、当選者の入金は今日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切当日)。cinderella-orchestra-concert-2027を統合"
+  },
+  "cinderella-orchestra-concert-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の同じ先行・入金締切"
+  },
+  "cg-master-artist-cover-request-2026": {
+   "action": "article",
+   "angle": "MASTER ARTISTのカバー曲リクエスト募集は今日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切当日)。cg-first-solo-album-cover-song-call-2026を統合"
+  },
+  "cinderella-anime-streaming-giveaway-2026": {
+   "action": "article",
+   "angle": "アニメ無料公開記念の米国向けプレゼント企画、応募は12月18日(PT)まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切3日前)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレマス山梨のスタンプ公式ページに「街灯が少ないので、日没後はお気をつけください」の注意書きが加わった",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-97b721921d02"
+    ]
+   },
+   {
+    "slug": "cg-gatamasu-economic-impact-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "新潟市が市議会で、がたますのスタンプラリー参加者約3,000人・直接の経済効果1,800万円超と明らかにした",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cg-gatamasu-economic-impact-2026",
+    "candidate_ids": [
+     "202612150225-grok-9"
+    ]
+   },
+   {
+    "slug": "cg-rose-tea-parlor-post-event-sales-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Rose Tea Parlorのコラボカフェ商品の事後通販が12月17日18時からSMILE BASE ONLINEで始まる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-rose-tea-parlor-post-event-sales-2026",
+    "candidate_ids": [
+     "202612150225-grok-59"
+    ]
+   },
+   {
+    "slug": "cg-after20-u149-final-volumes-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "After20 17〜18巻・U149 17〜19巻の新装版最終巻が今日発売される",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-after20-u149-final-volumes-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-cg-after20-u149-final-volumes-2026-発売"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年オーケストラのアソビストア一般会員先行、当選者の入金は今日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-15th-orchestra-ticket-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-cg-15th-orchestra-ticket-2026-締切",
+     "sched-2026-12-15-cg-15th-orchestra-ticket-2026-締切-src1",
+     "sched-2026-12-15-cinderella-orchestra-concert-2027-締切",
+     "sched-2026-12-15-cinderella-orchestra-concert-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "cg-master-artist-cover-request-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "MASTER ARTISTのカバー曲リクエスト募集は今日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-master-artist-cover-request-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-cg-master-artist-cover-request-2026-締切",
+     "sched-2026-12-15-cg-master-artist-cover-request-2026-締切-src1",
+     "202612150225-grok-58"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-anime-streaming-giveaway-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アニメ無料公開記念の米国向けプレゼント企画、応募は12月18日(PT)まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "cinderella-anime-streaming-giveaway-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-cinderella-anime-streaming-giveaway-2026-締切前",
+     "sched-2026-12-15-cinderella-anime-streaming-giveaway-2026-締切前-src1",
+     "sched-2026-12-15-cinderella-anime-streaming-giveaway-2026-締切前-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "reason": "既報",
+    "note": "商品一覧13件→12件(Lサイズ消失)のみ。追加・訂正ではなく掲載の変化で、12/12の記事で既報"
+   },
+   {
+    "dedup_key": "deresute-maintenance-report-2026-12-14",
+    "reason": "既報",
+    "note": "デレステのAWS移行・緊急メンテは12/8〜12/11に記事済みで、新しい事実なし(出典も未確認)"
+   },
+   {
+    "dedup_key": "popn-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "12/14に再販売の記事済み"
+   },
+   {
+    "dedup_key": "popn-toybox-evening-setlist-2026",
+    "reason": "既報",
+    "note": "12/14に夕方公演セトリの記事済み"
+   },
+   {
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "reason": "既報",
+    "note": "12/12・12/13に記念グッズ・ノベルの記事済み。新事実・当日のトリガーなし"
+   },
+   {
+    "dedup_key": "fan-cinderella-ar-landmark-tree-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿1件。cg面にculture枠はない"
+   },
+   {
+    "dedup_key": "cg-anime-free-streaming-15th",
+    "reason": "既報",
+    "note": "12/9にアニメ全25話無料公開の記事済み。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

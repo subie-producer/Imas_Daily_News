@@ -1,0 +1,74 @@
+{
+ "decisions": {
+  "million-snapshot-memories-gasha-2026-12": {
+   "action": "article",
+   "angle": "Snapshot Memoriesガシャは明日12月16日14時59分終了。杏奈・奈緒の限定SSRを引けるのは残りわずか",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内(翌日)のトリガー"
+  },
+  "fan-ai-illustration-minako-2026-12-15": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで未確認。単体では記事にしない"
+  },
+  "million-x-stream-theater-vol1-2026": {
+   "action": "article",
+   "angle": "X-STREAM VOL.1パスの有償ジュエルからのポイント交換は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。当日が期限"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-snapshot-memories-gasha-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Snapshot Memoriesガシャは明日12月16日14時59分終了。杏奈・奈緒の限定SSRを引けるのは残りわずか",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-snapshot-memories-gasha-2026-12",
+    "candidate_ids": [
+     "202612141834-explore-4",
+     "202612150225-grok-13"
+    ]
+   },
+   {
+    "slug": "million-x-stream-theater-vol1-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "X-STREAM VOL.1パスの有償ジュエルからのポイント交換は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 50,
+    "dedup_key": "million-x-stream-theater-vol1-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-million-x-stream-theater-vol1-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "fan-ai-illustration-minako-2026-12-15",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで未確認。単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-15T02:25:57+09:00",
+   "edition": "2026-12-15",
+   "started_at": "2026-12-15T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 358,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 70,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 0,
+    "explore:million": 0,
+    "explore:shiny": 2,
+    "explore:sidem": 0,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 0,
+    "explore:trend": 0,
+    "grok:765as": 7,
+    "grok:cinderella": 11,
+    "grok:million": 1,
+    "grok:shiny": 12,
+    "grok:sidem": 4,
+    "grok:gakuen": 14,
+    "grok:dsva": 32,
+    "grok:joint-other": 1,
+    "grok:trend": 7,
+    "grok_searches:cg": 10,
+    "grok_searches:gaku": 7,
+    "grok_searches:dsva": 7,
+    "grok_searches:joint": 9,
+    "grok_searches:million": 5,
+    "grok_searches:general": 9,
+    "grok_searches:765": 6,
+    "grok_searches:sidem": 6,
+    "grok_searches:shiny": 10
+   },
+   "normalized": 92,
+   "added": 82,
+   "verify": {
+    "confirmed": 80,
+    "unconfirmed": 12,
+    "failed": 0
+   },
+   "duration_s": 1536
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-15T02:27:59+09:00",
+   "edition": "2026-12-15",
+   "started_at": "2026-12-15T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1143,
+   "elapsed_s": 123
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-15T03:36:11+09:00",
+   "edition": "2026-12-15",
+   "rounds": 6,
+   "approved": true,
+   "lint_green": true,
+   "planned": 38,
+   "written": 35,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 88,
+    "covered": 88,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "gaku-asari-produce-seminar-2026",
+    "dsva-va-liv-3rd-live-meeting-2026"
+   ],
+   "stages_min": {
+    "選定": 1.0778742988904317,
+    "執筆": 10.728687628110249,
+    "出典の判定": 1.0772230863571166,
+    "組版": 0.9627461791038513,
+    "校閲": 0.43734135627746584,
+    "校閲1波": 0.43734135627746584
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "shiny-style-collection-refrac7ions-goods-2026"
+   ],
+   "duration_s": 2150
+  }
+ ]
+}

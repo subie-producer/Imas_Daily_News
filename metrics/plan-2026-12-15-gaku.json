@@ -1,0 +1,413 @@
+{
+ "decisions": {
+  "gakumas-fan-anticipation-year-end-hr-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報サイトの反応欄のみ。ファンの期待の声で新事実なし"
+  },
+  "gaku-update-2026-08": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は店舗ページ全体の告知・表示の変化のみ。商品・価格は既報と同じで、締切や条件の変更は確認できない"
+  },
+  "gaku-update-2026-09": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は店舗ページ全体の告知・表示の変化のみ。商品・価格は既報と同じで、締切や条件の変更は確認できない"
+  },
+  "gaku-kaito-lullaby-gasha-2026": {
+   "action": "article",
+   "angle": "新プロデュースアイドル【海奏ララバイ】秦谷美鈴とSSR・SRサポートカードが登場する「海奏ララバイ ガシャ」が今日11時から始まる",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "海奏ララバイ ガシャ告知の主題をここへ統合"
+  },
+  "gaku-radio-117-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/10に同じYouTube動画(第117回)のアーカイブを記事にしている。切り抜きに新しい事実なし"
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "article",
+   "angle": "「初星学園 Duet Song Collection」特装盤3種セットが10,500円で2027年3月17日に発売予定で、同時購入特典はスマホサイズステッカー3点",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "商品としての発表は新規。既報の試聴公開とは別の知らせ"
+  },
+  "gaku-seasong-lullaby-mv-premiere-2026": {
+   "action": "article",
+   "angle": "『海奏ララバイ』Official Music Videoが今夜22時にプレミア公開される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャ開始とは読者の行動が別(MV視聴)"
+  },
+  "gaku-virtual-pop-frontier-cover-kaname-2026": {
+   "action": "article",
+   "angle": "「Virtual Pop Frontier」プレイリストのカバーが初星学園の氷渡香名江に更新された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "事実は少ないが新しい発表なので短い記事にする"
+  },
+  "gaku-unbalance-mv-million-views-2026": {
+   "action": "article",
+   "angle": "『アンバランス』のMusic Videoが100万再生を突破した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-idol-training-month-starlight-2026": {
+   "action": "article",
+   "angle": "「十王邦夫のアイドル強化月間〜星々のきらめき〜」が今日11時から始まり、対象は秦谷美鈴と葛城リーリヤ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開催開始の発表は単独記事"
+  },
+  "gaku-hif-assist-mode-2026": {
+   "action": "article",
+   "angle": "H.I.F編にアシストモードが追加され、設定＞プロデュースからライバルの獲得スコアを下げられる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tops-content-2026": {
+   "action": "article",
+   "angle": "メモリーを編成して挑む新プレイコンテンツ「TOPS」が追加される。レッスンとセットアップで準備し、関門の試験を突破する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "センスPアイドルセレクトガシャはTOPS追加記念の別施策として別記事"
+  },
+  "gaku-sense-produce-select-pickup-gacha-2026": {
+   "action": "article",
+   "angle": "TOPS追加を記念した「センスPアイドルセレクトピックアップガシャ」が今日11時から12月26日10時59分まで開催され、初回10連は無料",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャを引く行動はTOPSの記事と別"
+  },
+  "gaku-seasong-lullaby-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kaito-lullaby-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ海奏ララバイ ガシャの告知"
+  },
+  "anniversary-jewel-sale": {
+   "action": "article",
+   "angle": "アニバーサリージュエル増量セールは今日10時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。今日が最終日"
+  },
+  "gaku-asari-produce-seminar-2026": {
+   "action": "article",
+   "angle": "「あさり先生のプロデュースゼミ」は今日10時59分まで。センスのアイドルをイベントモードでプロデュースできる最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切・終了)を1本にまとめる"
+  },
+  "gaku-temari-rinami-shirube-gacha-2026": {
+   "action": "article",
+   "angle": "月村手毬・姫崎莉波の「標」ガシャは今日10時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。今日が最終日"
+  },
+  "gaku-wednesday-jewel-20261209": {
+   "action": "article",
+   "angle": "「学マ水曜日」のジュエル250個配布は、あす16日4時59分の終了前に受け取れる最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・締切)を1本にまとめる。終了まで3日以内"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-kaito-lullaby-gasha-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "新プロデュースアイドル【海奏ララバイ】秦谷美鈴とSSR・SRサポートカードが登場する「海奏ララバイ ガシャ」が今日11時から始まる",
+    "purpose": "新情報",
+    "lead_score": 90,
+    "dedup_key": "gaku-kaito-lullaby-gasha-2026",
+    "candidate_ids": [
+     "202612142334-explore-2",
+     "202612150225-grok-37"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-special-edition-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「初星学園 Duet Song Collection」特装盤3種セットが10,500円で2027年3月17日に発売予定で、同時購入特典はスマホサイズステッカー3点",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-duet-song-collection-special-edition-2027",
+    "candidate_ids": [
+     "202612150225-grok-29",
+     "202612150225-grok-64"
+    ]
+   },
+   {
+    "slug": "gaku-seasong-lullaby-mv-premiere-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "『海奏ララバイ』Official Music Videoが今夜22時にプレミア公開される",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-seasong-lullaby-mv-premiere-2026",
+    "candidate_ids": [
+     "202612150225-grok-30"
+    ]
+   },
+   {
+    "slug": "gaku-virtual-pop-frontier-cover-kaname-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「Virtual Pop Frontier」プレイリストのカバーが初星学園の氷渡香名江に更新された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-virtual-pop-frontier-cover-kaname-2026",
+    "candidate_ids": [
+     "202612150225-grok-31"
+    ]
+   },
+   {
+    "slug": "gaku-unbalance-mv-million-views-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "『アンバランス』のMusic Videoが100万再生を突破した",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-unbalance-mv-million-views-2026",
+    "candidate_ids": [
+     "202612150225-grok-32"
+    ]
+   },
+   {
+    "slug": "gaku-idol-training-month-starlight-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「十王邦夫のアイドル強化月間〜星々のきらめき〜」が今日11時から始まり、対象は秦谷美鈴と葛城リーリヤ",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-idol-training-month-starlight-2026",
+    "candidate_ids": [
+     "202612150225-grok-33"
+    ]
+   },
+   {
+    "slug": "gaku-hif-assist-mode-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "H.I.F編にアシストモードが追加され、設定＞プロデュースからライバルの獲得スコアを下げられる",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-hif-assist-mode-2026",
+    "candidate_ids": [
+     "202612150225-grok-34"
+    ]
+   },
+   {
+    "slug": "gaku-tops-content-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "メモリーを編成して挑む新プレイコンテンツ「TOPS」が追加される。レッスンとセットアップで準備し、関門の試験を突破する",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gaku-tops-content-2026",
+    "candidate_ids": [
+     "202612150225-grok-35"
+    ]
+   },
+   {
+    "slug": "gaku-sense-produce-select-pickup-gacha-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "TOPS追加を記念した「センスPアイドルセレクトピックアップガシャ」が今日11時から12月26日10時59分まで開催され、初回10連は無料",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-sense-produce-select-pickup-gacha-2026",
+    "candidate_ids": [
+     "202612150225-grok-36"
+    ]
+   },
+   {
+    "slug": "gaku-anniversary-jewel-sale",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "アニバーサリージュエル増量セールは今日10時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "anniversary-jewel-sale",
+    "candidate_ids": [
+     "sched-2026-12-15-anniversary-jewel-sale-終了",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src1",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src2",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src3",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src4",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src5",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src6",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src7",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src8",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src9",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src10",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src11",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src12",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src13",
+     "sched-2026-12-15-anniversary-jewel-sale-終了-src14"
+    ]
+   },
+   {
+    "slug": "gaku-asari-produce-seminar-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「あさり先生のプロデュースゼミ」は今日10時59分まで。センスのアイドルをイベントモードでプロデュースできる最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-asari-produce-seminar-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切-src1",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切-src2",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切-src3",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切-src4",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-締切-src5",
+     "sched-2026-12-15-gaku-asari-produce-seminar-2026-終了"
+    ]
+   },
+   {
+    "slug": "gaku-temari-rinami-shirube-gacha-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "月村手毬・姫崎莉波の「標」ガシャは今日10時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-temari-rinami-shirube-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切",
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切-src1",
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切-src2",
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切-src3",
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切-src4",
+     "sched-2026-12-15-gaku-temari-rinami-shirube-gacha-2026-締切-src5"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-jewel-20261209",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「学マ水曜日」のジュエル250個配布は、あす16日4時59分の終了前に受け取れる最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-wednesday-jewel-20261209",
+    "candidate_ids": [
+     "sched-2026-12-15-gaku-wednesday-jewel-20261209-終了",
+     "sched-2026-12-15-gaku-wednesday-jewel-20261209-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gakumas-fan-anticipation-year-end-hr-2026",
+    "reason": "出典不足",
+    "note": "二次情報サイトの反応欄のみ。ファンの期待の声で新事実なし"
+   },
+   {
+    "dedup_key": "gaku-update-2026-08",
+    "reason": "既報",
+    "note": "出典の変化は店舗ページ全体の告知・表示の変化のみ。商品・価格は既報と同じで、締切や条件の変更は確認できない"
+   },
+   {
+    "dedup_key": "gaku-update-2026-09",
+    "reason": "既報",
+    "note": "出典の変化は店舗ページ全体の告知・表示の変化のみ。商品・価格は既報と同じで、締切や条件の変更は確認できない"
+   },
+   {
+    "dedup_key": "gaku-radio-117-archive-2026",
+    "reason": "既報",
+    "note": "12/10に同じYouTube動画(第117回)のアーカイブを記事にしている。切り抜きに新しい事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

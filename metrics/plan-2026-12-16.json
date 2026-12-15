@@ -1,0 +1,594 @@
+{
+ "articles": [
+  {
+   "slug": "joint-tours-mini-score-ranking-2026",
+   "brand": "joint",
+   "rank": "medium",
+   "angle": "ツアマス初のミニスコアランキング、R以下限定大会を12月18日から3日間開催",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "tours-mini-score-ranking-2026",
+   "candidate_ids": [
+    "202612160223-grok-60",
+    "202612160223-grok-91"
+   ]
+  },
+  {
+   "slug": "joint-tours-s2ex-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "S2弾Exで黛冬優子が登場、追加楽曲『SOS』と新衣装も判明、12月22日開始(15日の生配信の内容を含む)",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "tours-s2ex-2026",
+   "candidate_ids": [
+    "202612160223-grok-61",
+    "202612160223-grok-92",
+    "202612160223-explore-11",
+    "202612160223-grok-62"
+   ]
+  },
+  {
+   "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "SPARKLE SHOWDOWN 2次先行の当選者の入金は本日23時59分が締切",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+   "candidate_ids": [
+    "sched-2026-12-16-sidem-shinycolors-sparkle-showdown-2027-ticket-締切",
+    "sched-2026-12-16-sidem-shinycolors-sparkle-showdown-2027-ticket-締切-src1"
+   ]
+  },
+  {
+   "slug": "shiny-winter-idol-training-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "冬のアイドル強化週間は17日開始、W.I.N.G.編の特別オーディションやG.R.A.D.編のファン満足度アップなど内容と報酬が判明",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "shiny-winter-idol-training-2026",
+   "candidate_ids": [
+    "202612150742-explore-0",
+    "202612160223-grok-34"
+   ]
+  },
+  {
+   "slug": "shiny-still-blue-ar-sticker-campaign",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "Still blue会場のシャニソンARステッカー企画、参加は「イベント各日に1回限り」と更新",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+   "candidate_ids": [
+    "update-7bf02b14c012",
+    "202612160223-grok-79"
+   ]
+  },
+  {
+   "slug": "shiny-new-idol-teaser-2026-12-17",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "新アイドルが12月17日15時に登場、公式が予告",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "shiny-new-idol-teaser-2026-12-17",
+   "candidate_ids": [
+    "202612160223-grok-28"
+   ]
+  },
+  {
+   "slug": "shiny-noctchill-asobi-general-2027",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "noctchill単独ライブのアソビストア一般会員先行、当選者の入金は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "shiny-noctchill-asobi-general-2027",
+   "candidate_ids": [
+    "sched-2026-12-16-shiny-noctchill-asobi-general-2027-締切",
+    "sched-2026-12-16-shiny-noctchill-asobi-general-2027-締切-src1",
+    "sched-2026-12-16-shiny-noctchill-asobi-general-2027-締切-src2",
+    "sched-2026-12-16-shiny-noctchill-asobi-general-2027-締切-src3",
+    "sched-2026-12-16-shiny-noctchill-asobi-general-2027-締切-src4",
+    "sched-2026-12-16-shiny-noctchill-live-2027-presale-締切",
+    "sched-2026-12-16-shiny-noctchill-live-2027-presale-締切-src1",
+    "sched-2026-12-16-shiny-noctchill-live-2027-presale-締切-src2",
+    "sched-2026-12-16-shiny-noctchill-live-2027-締切",
+    "sched-2026-12-16-shiny-noctchill-live-2027-締切-src1"
+   ]
+  },
+  {
+   "slug": "shiny-orchestra-concert-2027-radiant-chord",
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "「Radiant Chord」ゲーム先行の当選者の入金は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "shiny-orchestra-concert-2027-radiant-chord",
+   "candidate_ids": [
+    "sched-2026-12-16-shiny-orchestra-concert-2027-radiant-chord-締切",
+    "sched-2026-12-16-shiny-orchestra-concert-2027-radiant-chord-締切-src1",
+    "sched-2026-12-16-shiny-orchestra-concert-2027-radiant-chord-締切-src2"
+   ]
+  },
+  {
+   "slug": "shiny-technical-challenge-cup-19-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "第19回テクニカルチャレンジ杯は本日12時から結果発表期間、12月19日11時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "shiny-technical-challenge-cup-19-2026",
+   "candidate_ids": [
+    "sched-2026-12-16-shiny-technical-challenge-cup-19-2026-結果"
+   ]
+  },
+  {
+   "slug": "shiny-ops-roundup",
+   "brand": "shiny",
+   "rank": "roundup",
+   "angle": "配信出演・番組:まったりはばたきラジオ12月放送(12/15放送済み、おたより受付は16日頃まで)",
+   "lead_score": 0,
+   "dedup_key": "shiny-habataki-radio-december-2026",
+   "candidate_ids": [
+    "202612160223-grok-24",
+    "202612160223-grok-75",
+    "202612160223-grok-76",
+    "202612160223-grok-29",
+    "202612160223-grok-30",
+    "202612160223-grok-31",
+    "202612160223-grok-39",
+    "202612160223-grok-40"
+   ]
+  },
+  {
+   "slug": "gaku-seasong-lullaby-mv-premiere-2026",
+   "brand": "gaku",
+   "rank": "lead",
+   "angle": "「海奏ララバイ」Official Music Videoが公開され、歌は秦谷美鈴(春咲暖)、作詞nakotanmaru、作曲・編曲PIKASONIC",
+   "purpose": "新情報",
+   "lead_score": 70,
+   "dedup_key": "gaku-seasong-lullaby-mv-premiere-2026",
+   "candidate_ids": [
+    "202612151834-explore-4",
+    "202612160223-grok-43",
+    "202612160223-grok-44",
+    "202612160223-grok-69",
+    "202612160223-grok-80",
+    "202612160223-grok-81",
+    "202612160223-grok-82"
+   ]
+  },
+  {
+   "slug": "gaku-tops-assist-mode-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "TOPSはAP・アイテム不要で遊べ報酬はスキンと名刺パーツ、当面はセンスPのみ。H.I.F編アシストモードの注意点と記念ガシャも併せて伝える",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "gaku-tops-assist-mode-2026",
+   "candidate_ids": [
+    "202612152333-explore-2",
+    "202612160223-explore-5",
+    "202612160223-grok-48",
+    "202612160223-grok-49",
+    "202612160223-grok-50"
+   ]
+  },
+  {
+   "slug": "gaku-four-panel-186",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "学マス4コマ漫画第186話「まどろみの奥底へ」が公開された",
+   "purpose": "新情報",
+   "lead_score": 5,
+   "dedup_key": "gaku-four-panel-186",
+   "candidate_ids": [
+    "202612160223-grok-45"
+   ]
+  },
+  {
+   "slug": "gaku-idol-training-month-starlight-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "十王邦夫のアイドル強化月間〜星々のきらめき〜は12月25日4時59分までの開催と判明(対象は秦谷美鈴・葛城リーリヤ)",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "gaku-idol-training-month-starlight-2026",
+   "candidate_ids": [
+    "202612160223-grok-47"
+   ]
+  },
+  {
+   "slug": "gaku-year-end-hatsuboshi-quiz-q2-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "どやっと☆年末初星クイズ第二問が出題され、回答は12月21日19時29分まで",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "gaku-year-end-hatsuboshi-quiz-q2-2026",
+   "candidate_ids": [
+    "202612160223-grok-51"
+   ]
+  },
+  {
+   "slug": "gaku-radio-20261216",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "初星学園放送部は本日16日放送、ゲストは花岩香奈(葛城リーリヤ役)",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "gaku-radio-20261216",
+   "candidate_ids": [
+    "sched-2026-12-16-gaku-radio-20261216-開始"
+   ]
+  },
+  {
+   "slug": "sidem-whats-it-taste-like-sweet-2027",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "「What's it taste like?～Sweet」の初回限定盤は5,500円(税込)、品番LACM-35333～4と通常盤の仕様が判明、2月24日発売",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-whats-it-taste-like-sweet-2027",
+   "candidate_ids": [
+    "202612151834-watch-0",
+    "202612160223-grok-93"
+   ]
+  },
+  {
+   "slug": "sidem-nagamasu-collab-2026",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "「ながます」の申込受付開始が12月15日から17日午後以降(予定)に変更、協力名義も表記が変わった。開幕は12月18日",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "sidem-nagamasu-collab-2026",
+   "candidate_ids": [
+    "update-12849ed2153a"
+   ]
+  },
+  {
+   "slug": "sidem-passion-challenge-battle-fes-pre-battle-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "バトルフェス前哨戦「パッションチャレンジ」特別編を本日20時から配信、出演8ユニットの代表が参加",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "sidem-passion-challenge-battle-fes-pre-battle-2026",
+   "candidate_ids": [
+    "202612152333-explore-1",
+    "202612160223-grok-41"
+   ]
+  },
+  {
+   "slug": "sidem-remember-shot-acrylic-stand-2027",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "原作版SideM『リメンバーショット』天ヶ瀬冬馬のアクリルスタンド、ムービックから2027年2月27日発売、1,980円",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+   "candidate_ids": [
+    "202612160223-grok-67"
+   ]
+  },
+  {
+   "slug": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "brand": "sidem",
+   "rank": "large",
+   "angle": "長野公演の一般先着受付は12月19日23時59分まで(あと3日)、17日0時以降の支払いはクレジットカードのみ。SP席は完売",
+   "purpose": "期日の知らせ",
+   "lead_score": 55,
+   "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "candidate_ids": [
+    "sched-2026-12-16-sidem-fantastic-battle-fes-2026-nagano-sale-締切前",
+    "sched-2026-12-16-sidem-wsi-ticket-締切前",
+    "sched-2026-12-16-sidem-wsi-ticket-締切前-src1",
+    "sched-2026-12-16-sidem-wsi-ticket-締切前-src2",
+    "sched-2026-12-16-sidem-fanfes-nagano-general-2026-締切前",
+    "sched-2026-12-16-sidem-fanfes-nagano-general-2026-締切前-src1"
+   ]
+  },
+  {
+   "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+   "brand": "sidem",
+   "rank": "medium",
+   "angle": "長野公演12月26日10時枠の物販整理券、申込は本日23時59分締切(抽選)",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+   "candidate_ids": [
+    "sched-2026-12-16-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-締切"
+   ]
+  },
+  {
+   "slug": "million-platinum-tour-bingo-gradation-2026",
+   "brand": "million",
+   "rank": "medium",
+   "angle": "プラチナスターツアービンゴ～Gradation～が本日15時開始、楽曲「Gradation」解放とビンゴ形式の報酬",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "million-platinum-tour-bingo-gradation-2026",
+   "candidate_ids": [
+    "202612160223-explore-0",
+    "202612160223-grok-22"
+   ]
+  },
+  {
+   "slug": "million-nakatani-iku-birthday-2026",
+   "brand": "million",
+   "rank": "small",
+   "angle": "中谷育の誕生日に合わせ、Birthdayガシャとセット2026が登場、劇場も特別仕様に",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "nakatani-iku-birthday-2026",
+   "candidate_ids": [
+    "202612160223-grok-19",
+    "202612160223-grok-20",
+    "202612160223-grok-21"
+   ]
+  },
+  {
+   "slug": "million-snapshot-memories-gasha-2026-12",
+   "brand": "million",
+   "rank": "small",
+   "angle": "Snapshot Memoriesガシャは本日14時59分が終了、杏奈・奈緒の限定SSRを引ける最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "million-snapshot-memories-gasha-2026-12",
+   "candidate_ids": [
+    "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-終了",
+    "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-終了-src1",
+    "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切",
+    "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切-src1",
+    "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切-src2",
+    "202612160223-grok-23",
+    "sched-2026-12-16-million-snapshot-memories-anna-2026-終了",
+    "sched-2026-12-16-million-snapshot-memories-anna-2026-終了-src1",
+    "sched-2026-12-16-million-snapshot-memories-nao-2026-締切",
+    "sched-2026-12-16-million-snapshot-memories-nao-2026-締切-src1"
+   ]
+  },
+  {
+   "slug": "cg-popn-toybox-archive-resale-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "Pop'n ToyBox!!配信アーカイブ再販売の視聴期間が12月14日から2027年1月10日までと判明(既報の販売開始日時に無い新事実)",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "popn-toybox-archive-resale-2026",
+   "candidate_ids": [
+    "202612151834-explore-1"
+   ]
+  },
+  {
+   "slug": "765-hangetsu-revival-survey-2026",
+   "brand": "765",
+   "rank": "small",
+   "angle": "「はんげつ」に加え「トイボ公演 もういっかい」向けのアンケートも同時に実施中で、回答は12月21日まで",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "hangetsu-revival-survey-2026",
+   "candidate_ids": [
+    "202612160223-grok-13"
+   ]
+  },
+  {
+   "slug": "general-imas-birthdays-2026-12-16",
+   "brand": "general",
+   "rank": "culture",
+   "angle": "12月16日は小日向美穂・大和亜季・中谷育の誕生日で、公式チャンネルが祝福。ファンのうちわ制作や「海奏ララバイ」のXトレンド入りも併せ、界隈の盛り上がりを伝える",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "imas-birthdays-2026-12-16",
+   "candidate_ids": [
+    "202612160223-grok-64",
+    "202612160223-explore-12",
+    "202612160223-grok-36"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "xr-live-revival-2026",
+   "reason": "既報",
+   "note": "出典の変化はお知らせ一覧の表示で、読者に関わる変更なし。公演は12日に終了済み"
+  },
+  {
+   "dedup_key": "deremiri-clash-match-warmup-stream-2026",
+   "reason": "既報",
+   "note": "のぼり企画は11月27日の既報と同内容。締切12月20日は3日以内ではなく当日のトリガー無し"
+  },
+  {
+   "dedup_key": "tours-hakata-store-event-2026-12",
+   "reason": "既報",
+   "note": "12月11日の既報と同内容。開催は26日で当日のトリガー無し"
+  },
+  {
+   "dedup_key": "shiny-monthly-recommend-playlist-2026-12",
+   "reason": "既報",
+   "note": "12/15号で記事化済み"
+  },
+  {
+   "dedup_key": "shiny-kimi-koi-cueshu-2026",
+   "reason": "既報",
+   "note": "試聴動画の既報と同内容。ランキング順位のみ"
+  },
+  {
+   "dedup_key": "shiny-kimikoi-cueshu-trial-video-2026",
+   "reason": "既報",
+   "note": "12/15号の試聴動画記事で既出"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-countdown-desire-2026",
+   "reason": "既報",
+   "note": "ライブ告知のカウントダウン投稿で新事実なし"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-countdown-sonic-heart-2026",
+   "reason": "既報",
+   "note": "カウントダウン投稿で新事実なし"
+  },
+  {
+   "dedup_key": "shiny-style-collection-refrac7ions-2026",
+   "reason": "既報",
+   "note": "価格・12/20受注期限は既報。締切は4日先でトリガー無し"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-kimikoi-cue-2026",
+   "reason": "既報",
+   "note": "12/15号で記事化済み。次回12/18 0時は当日でない"
+  },
+  {
+   "dedup_key": "shiny-maintenance-2026-12-17",
+   "reason": "既報",
+   "note": "12/15号で記事化済み、新事実なし。17日は明日"
+  },
+  {
+   "dedup_key": "fan-yunear-hekiganryu-collab-report-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-song-16-fan-ranking-2026",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿"
+  },
+  {
+   "dedup_key": "shiny-bitter-valentine-cafe-2027",
+   "reason": "既報",
+   "note": "12/15号の記事に全事実が既出"
+  },
+  {
+   "dedup_key": "shiny-style-collection-refrac7ions-goods-2026",
+   "reason": "既報",
+   "note": "第4弾グッズの既報と同内容。carriedの理由と同じ"
+  },
+  {
+   "dedup_key": "gaku-kaito-lullaby-gasha-2026",
+   "reason": "既報",
+   "note": "15日号で開始を報道済み。新事実・当日トリガー無し"
+  },
+  {
+   "dedup_key": "gaku-duet-song-collection-special-edition-2027",
+   "reason": "既報",
+   "note": "15日号に価格・品番・BOXサイズ・私服ver.・試聴動画まで掲載済み"
+  },
+  {
+   "dedup_key": "gaku-unbalance-mv-million-views-2026",
+   "reason": "既報",
+   "note": "15日号で100万再生を報道済み"
+  },
+  {
+   "dedup_key": "gaku-song-16-sharing-trend-2026",
+   "reason": "同人・ファン主催",
+   "note": "ファン個人の投稿で未確認。gaku面はculture対象外"
+  },
+  {
+   "dedup_key": "sidem-315-shop-lottery-stock-2026-09-22",
+   "reason": "既報",
+   "note": "12/14版の在庫表はA賞の内訳が12/14付の既報と同じで、読者に関わる変更なし(在庫の増減のみ)"
+  },
+  {
+   "dedup_key": "sidem-315pronight-personalities-2027-02",
+   "reason": "既報",
+   "note": "12/13付で2月パーソナリティー(渡辺紘ら)を記事にした済み。新事実なし"
+  },
+  {
+   "dedup_key": "sidem-fan-battle-fes-essay-2026",
+   "reason": "同人・ファン主催",
+   "note": "個人ファンのnote紹介。sidem面にculture枠なし"
+  },
+  {
+   "dedup_key": "valiv-nagoya-guests-2027",
+   "reason": "既報",
+   "note": "ゲスト・チケット情報は12/15号の記事に全て掲載済み。2次先行の締切も昨日で終了。"
+  },
+  {
+   "dedup_key": "valiv-radio-egg-episode-2-2026",
+   "reason": "既報",
+   "note": "ラジオ第2回の配信は12/15号で記事化済み。新しい事実なし。"
+  },
+  {
+   "dedup_key": "virtual-music-award-2026-letora",
+   "reason": "既報",
+   "note": "セットリストとアーカイブ案内は12/14号で記事化済み。"
+  },
+  {
+   "dedup_key": "valiv-special-stream-2026-11",
+   "reason": "既報",
+   "note": "出典の変更は再生数・表示の変化のみで、読者に関わる変更ではない。"
+  },
+  {
+   "dedup_key": "valiv-onsen-radio-egg",
+   "reason": "既報",
+   "note": "出典の変更は第2回の掲載・表示の更新のみ。第2回配信は12/15号で既報。"
+  },
+  {
+   "dedup_key": "valiv-3rdlive-ticket-second-presale-2026",
+   "reason": "既報",
+   "note": "締切は12/15で終了済み。おすわりぬいぐるみ付き券も12/15号の記事に既出。"
+  },
+  {
+   "dedup_key": "valiv-3rdlive-ticket-presale-deadline-2026",
+   "reason": "既報",
+   "note": "締切告知は12/15で終了済み。ぬいぐるみの情報も既報。"
+  },
+  {
+   "dedup_key": "valiv-radio-tamago-episode-2-2026",
+   "reason": "既報",
+   "note": "第2回配信は12/15号で記事化済み。"
+  },
+  {
+   "dedup_key": "valiv-qonnect-as-one-ticket-2027",
+   "reason": "既報",
+   "note": "受付期間・当落発表・入金期間は12/15号の記事に既出。受付は終了済みで、当落発表は12/25。"
+  },
+  {
+   "dedup_key": "snack-letora-letter-call-2026-12",
+   "reason": "既報",
+   "note": "お便りの締切(12/15)は終了済み。配信は12/20で、本日のトリガーなし。"
+  },
+  {
+   "dedup_key": "valiv-qonnect-tokyo-meeting-guests-2027",
+   "reason": "既報",
+   "note": "東京ゲスト(土佐兄弟・アイカツアカデミー！4人)は12/15号と11/4号で既報。締切も終了済み。"
+  },
+  {
+   "dedup_key": "cg-apple-of-my-ai-goods-2026",
+   "reason": "その他",
+   "note": "出典変更は表示文言(カート表示・Cookie・サイズ表記)のみで、価格・期間・品目の変更なし。販売終了は2027年1月17日でトリガーなし"
+  },
+  {
+   "dedup_key": "cg-musical-new-work-3-2027",
+   "reason": "既報",
+   "note": "15周年記念グッズの受注(12月20日まで)は11/28記事に価格・期間・発送時期とも掲載済み。新事実なし、締切は4日後でトリガー(3日以内)に未達"
+  },
+  {
+   "dedup_key": "december-16-character-birthday-list-2026",
+   "reason": "個人の話題",
+   "note": "個人SNSの誕生日キャラ列挙投稿で未確認。公式発表ではなく、cg面にはculture枠もない"
+  },
+  {
+   "dedup_key": "cg-fan-idol-recommendations-2026",
+   "reason": "個人の話題",
+   "note": "個人の担当アイドル募集投稿で、公式の新情報ではない"
+  },
+  {
+   "dedup_key": "xr-live-revival-bd-2026",
+   "reason": "既報",
+   "note": "価格・収録内容・特典・お届け時期は12/13号の本文に既出。新事実も当日のトリガーも無い"
+  },
+  {
+   "dedup_key": "hangets-young-attendee-observation-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件のみで未確認。単体では記事にしない"
+  }
+ ],
+ "editorial_slug": "gaku-seasong-lullaby-mv-premiere-2026",
+ "editorial_brand": "gaku"
+}

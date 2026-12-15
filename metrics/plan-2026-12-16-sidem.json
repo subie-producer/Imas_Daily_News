@@ -1,0 +1,226 @@
+{
+ "decisions": {
+  "sidem-315-shop-lottery-stock-2026-09-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14版の在庫表はA賞の内訳が12/14付の既報と同じで、読者に関わる変更なし(在庫の増減のみ)"
+  },
+  "sidem-315pronight-personalities-2027-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/13付で2月パーソナリティー(渡辺紘ら)を記事にした済み。新事実なし"
+  },
+  "sidem-whats-it-taste-like-sweet-2027": {
+   "action": "article",
+   "angle": "「What's it taste like?～Sweet」の初回限定盤は5,500円(税込)、品番LACM-35333～4と通常盤の仕様が判明、2月24日発売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/10の記事に無い価格・品番が新事実"
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "article",
+   "angle": "「ながます」の申込受付開始が12月15日から17日午後以降(予定)に変更、協力名義も表記が変わった。開幕は12月18日",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: 申込開始日の変更は読者に関わる"
+  },
+  "sidem-passion-challenge-battle-fes-pre-battle-2026": {
+   "action": "article",
+   "angle": "バトルフェス前哨戦「パッションチャレンジ」特別編を本日20時から配信、出演8ユニットの代表が参加",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日20時配信。素材2件"
+  },
+  "sidem-fan-battle-fes-essay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人ファンのnote紹介。sidem面にculture枠なし"
+  },
+  "sidem-remember-shot-acrylic-stand-2027": {
+   "action": "article",
+   "angle": "原作版SideM『リメンバーショット』天ヶ瀬冬馬のアクリルスタンド、ムービックから2027年2月27日発売、1,980円",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "article",
+   "angle": "長野公演の一般先着受付は12月19日23時59分まで(あと3日)、17日0時以降の支払いはクレジットカードのみ。SP席は完売",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "wsi-ticketとfanfes-nagano-generalを統合。続報予約3件が同じ受付"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "article",
+   "angle": "長野公演12月26日10時枠の物販整理券、申込は本日23時59分締切(抽選)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケット受付とは別の手続きなので別記事"
+  },
+  "sidem-wsi-ticket": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ長野公演の一般先着受付"
+  },
+  "sidem-fanfes-nagano-general-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/27夜公演の一般先着。コンビニ・ペイジー支払いは本日23:59までの点も盛り込む"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-whats-it-taste-like-sweet-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like?～Sweet」の初回限定盤は5,500円(税込)、品番LACM-35333～4と通常盤の仕様が判明、2月24日発売",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-whats-it-taste-like-sweet-2027",
+    "candidate_ids": [
+     "202612151834-watch-0",
+     "202612160223-grok-93"
+    ]
+   },
+   {
+    "slug": "sidem-nagamasu-collab-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「ながます」の申込受付開始が12月15日から17日午後以降(予定)に変更、協力名義も表記が変わった。開幕は12月18日",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "candidate_ids": [
+     "update-12849ed2153a"
+    ]
+   },
+   {
+    "slug": "sidem-passion-challenge-battle-fes-pre-battle-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "バトルフェス前哨戦「パッションチャレンジ」特別編を本日20時から配信、出演8ユニットの代表が参加",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-passion-challenge-battle-fes-pre-battle-2026",
+    "candidate_ids": [
+     "202612152333-explore-1",
+     "202612160223-grok-41"
+    ]
+   },
+   {
+    "slug": "sidem-remember-shot-acrylic-stand-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "原作版SideM『リメンバーショット』天ヶ瀬冬馬のアクリルスタンド、ムービックから2027年2月27日発売、1,980円",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+    "candidate_ids": [
+     "202612160223-grok-67"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "長野公演の一般先着受付は12月19日23時59分まで(あと3日)、17日0時以降の支払いはクレジットカードのみ。SP席は完売",
+    "purpose": "期日の知らせ",
+    "lead_score": 55,
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "candidate_ids": [
+     "sched-2026-12-16-sidem-fantastic-battle-fes-2026-nagano-sale-締切前",
+     "sched-2026-12-16-sidem-wsi-ticket-締切前",
+     "sched-2026-12-16-sidem-wsi-ticket-締切前-src1",
+     "sched-2026-12-16-sidem-wsi-ticket-締切前-src2",
+     "sched-2026-12-16-sidem-fanfes-nagano-general-2026-締切前",
+     "sched-2026-12-16-sidem-fanfes-nagano-general-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演12月26日10時枠の物販整理券、申込は本日23時59分締切(抽選)",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "candidate_ids": [
+     "sched-2026-12-16-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-315-shop-lottery-stock-2026-09-22",
+    "reason": "既報",
+    "note": "12/14版の在庫表はA賞の内訳が12/14付の既報と同じで、読者に関わる変更なし(在庫の増減のみ)"
+   },
+   {
+    "dedup_key": "sidem-315pronight-personalities-2027-02",
+    "reason": "既報",
+    "note": "12/13付で2月パーソナリティー(渡辺紘ら)を記事にした済み。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-fan-battle-fes-essay-2026",
+    "reason": "同人・ファン主催",
+    "note": "個人ファンのnote紹介。sidem面にculture枠なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

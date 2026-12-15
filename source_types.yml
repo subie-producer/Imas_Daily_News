@@ -149,6 +149,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - xtrends.today         # 合議で追加: 運営情報で公開データの集計と明記。独自取材の形跡なし
   - itmedia.co.jp         # 合議で追加: Cygamesの発表とXの告知を言い換えた記事。取材の形跡はない
   - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
   - media.raxus.inc       # 合議で追加: 署名は編集部のみ。公式リセールの告知を言い換えて伝えている
@@ -572,6 +573,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - jQ_oVR-TM2I         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - MRIGyEg6qps         # 機械で追加: @hatsuboshi_gakuen「初星学園 「海奏ララバイ」Official Music Vi」
     - hizjOw8npKA         # 機械で追加: @imas-official「ゲーム【ミリシタ】横山 奈緒 スペシャル動画【アイドルマスタ」
     - Th5Sx4FU28c         # 機械で追加: @imas-official「ゲーム【ミリシタ】望月 杏奈 スペシャル動画【アイドルマスタ」
@@ -674,6 +676,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - umyvkJ2is4I         # 機械で追加: @Lantis「【試聴動画】キミ恋Cue世主♡ / I'm a Cutie 」
     - 3VrM6LpVkRA         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～P」
     - A0vFI9nPuHw         # 機械で追加: @Lantis「【試聴動画】還り水-KAERIMIZU- / 彼岸流 #シャ」
     - EbPjBxz6vSc         # 機械で追加: @Lantis「【SideM】Mフェス2026 in Winter Wond」
@@ -792,6 +795,14 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - vvvmeteo            # 合議で追加: 個人によるファン制作のうちわの紹介
+    - tsuboSC             # 合議で追加: 個人による選曲共有の投稿
+    - sisui_zero          # 合議で追加: 個人による三万字の創作エッセイ(ファンの創作)
+    - miyabi0702x         # 合議で追加: 個人アカウントによるキャラクター誕生日の紹介投稿
+    - mirizatu            # 合議で追加: 個人アカウントによるガシャ終了間近の告知
+    - huskydog111         # 合議で追加: 個人によるコラボ店の体験レポート。個人発信はファン
+    - hamanasu_Bsfan      # 合議で追加: 個人による公演での目撃談の投稿
+    - Kaere_ch            # 合議で追加: 個人アカウントによる担当アイドルの魅力・コミュ募集の投稿
     - yume_x_xoO          # 合議で追加: 個人のファンがコラボカフェのイラストに反応
     - shinicosan          # 合議で追加: 個人がシャニマス人力歌謡合作動画を紹介
     - BattleCry_YDB       # 合議で追加: 個人がデレステARで及川雫の合成写真を投稿
@@ -1625,6 +1636,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  www.lantis.jp/sidem/releaseinfo/release_LACA-25333.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20617(公式)。リンク元の通常盤の商品詳細ページで、同じ CD(通常盤・315 STARS)の商
+  onsen.ag/program/va-liv: 公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2132396438436934107(公式)。リンク元の同番組第2回配信告知と同じ番組ページ。番組・メール募集を案内
   youtube.com/watch?v=jD779Ehvp4M: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2132400214468403683(公式)。告知の踊ってみた動画そのもので、視聴ページ
   x.com/i/spaces/1jPXbJgonzKXkj: 公式           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2132410094965215541(公式)。公開MTG「作戦MTG」の録音再生ページで、告知の催しと同じ
   shop.asobistore.jp/s/products/detail/255703-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2131718710511665408(公式)。リンク元はこのLive Blu-rayの受注開始告知で、リンク先は同じ商品の購入

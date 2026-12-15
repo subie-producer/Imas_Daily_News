@@ -1,0 +1,28 @@
+{
+ "sidem-remember-shot-acrylic-stand-2027": {
+  "title": "原作版SideM『リメンバーショット』天ヶ瀬冬馬のアクリルスタンド、ムービックから2027年2月27日発売、1,980円",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE ムービックの商品ページはHTTP 503で本文を取得できず、商品名・発売日・価格を公式情報で確認できませんでした。公式ポータルで確認できたのはリメンバーショット第5弾フェアの開催情報で、この記事の主題であるアクリルスタンドの情報はありません",
+  "candidate_ids": [
+   "202612160223-grok-67"
+  ]
+ },
+ "sidem-passion-challenge-battle-fes-pre-battle-2026": {
+  "title": "SideM「パッションチャレンジ」今夜20時配信",
+  "stage": "校閲ブロック",
+  "why": "R2 R2: N2 の url(Lantis の 2026.12.10 更新「MONTHLY THEME SONG 15 彩の特典デザインが決定！」の節)を開いても、「16ユニットでつないでいく」という数は書かれていない。ページに見えるのは MO",
+  "candidate_ids": [
+   "202612152333-explore-1",
+   "202612160223-grok-41"
+  ]
+ },
+ "sidem-whats-it-taste-like-sweet-2027": {
+  "title": "THE IDOLM@STER SideM ～What's it taste like?～は",
+  "stage": "校閲ブロック",
+  "why": "R4 品番がリード・商品情報で LACM と書かれているが、本文が引く Lantis の商品ページ（初回限定盤 release_LACA-35333・通常盤 release_LACA-25333）の品番は LACA-35333～4 / LACA-",
+  "candidate_ids": [
+   "202612151834-watch-0",
+   "202612160223-grok-93"
+  ]
+ }
+}

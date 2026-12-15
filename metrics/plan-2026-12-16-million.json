@@ -1,0 +1,157 @@
+{
+ "decisions": {
+  "million-platinum-tour-bingo-gradation-2026": {
+   "action": "article",
+   "angle": "プラチナスターツアービンゴ～Gradation～が本日15時開始、楽曲「Gradation」解放とビンゴ形式の報酬",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "platinum-star-tour-bingo-gradation-2026 を統合"
+  },
+  "platinum-star-tour-bingo-gradation-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-platinum-tour-bingo-gradation-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの公式告知"
+  },
+  "nakatani-iku-birthday-2026": {
+   "action": "article",
+   "angle": "中谷育の誕生日に合わせ、Birthdayガシャとセット2026が登場、劇場も特別仕様に",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャ・セットを統合した1記事"
+  },
+  "nakatani-iku-birthday-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "nakatani-iku-birthday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策"
+  },
+  "nakatani-iku-birthday-set-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "nakatani-iku-birthday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日施策"
+  },
+  "million-snapshot-memories-gasha-2026-12": {
+   "action": "article",
+   "angle": "Snapshot Memoriesガシャは本日14時59分が終了、杏奈・奈緒の限定SSRを引ける最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・締切)の当日トリガー。他3主題を統合"
+  },
+  "million-snapshot-memories-anna-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-snapshot-memories-gasha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャの終了"
+  },
+  "million-snapshot-memories-nao-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-snapshot-memories-gasha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャの終了"
+  },
+  "snapshot-memories-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-snapshot-memories-gasha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャの終了間近(まとめサイト)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-platinum-tour-bingo-gradation-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "プラチナスターツアービンゴ～Gradation～が本日15時開始、楽曲「Gradation」解放とビンゴ形式の報酬",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "million-platinum-tour-bingo-gradation-2026",
+    "candidate_ids": [
+     "202612160223-explore-0",
+     "202612160223-grok-22"
+    ]
+   },
+   {
+    "slug": "million-nakatani-iku-birthday-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "中谷育の誕生日に合わせ、Birthdayガシャとセット2026が登場、劇場も特別仕様に",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "nakatani-iku-birthday-2026",
+    "candidate_ids": [
+     "202612160223-grok-19",
+     "202612160223-grok-20",
+     "202612160223-grok-21"
+    ]
+   },
+   {
+    "slug": "million-snapshot-memories-gasha-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Snapshot Memoriesガシャは本日14時59分が終了、杏奈・奈緒の限定SSRを引ける最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-snapshot-memories-gasha-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-終了",
+     "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-終了-src1",
+     "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切",
+     "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切-src1",
+     "sched-2026-12-16-million-snapshot-memories-gasha-2026-12-締切-src2",
+     "202612160223-grok-23",
+     "sched-2026-12-16-million-snapshot-memories-anna-2026-終了",
+     "sched-2026-12-16-million-snapshot-memories-anna-2026-終了-src1",
+     "sched-2026-12-16-million-snapshot-memories-nao-2026-締切",
+     "sched-2026-12-16-million-snapshot-memories-nao-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

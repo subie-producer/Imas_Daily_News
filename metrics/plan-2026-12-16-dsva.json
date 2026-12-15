@@ -1,0 +1,186 @@
+{
+ "decisions": {
+  "valiv-nagoya-guests-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ゲスト・チケット情報は12/15号の記事に全て掲載済み。2次先行の締切も昨日で終了。"
+  },
+  "valiv-radio-egg-episode-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ラジオ第2回の配信は12/15号で記事化済み。新しい事実なし。"
+  },
+  "virtual-music-award-2026-letora": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "セットリストとアーカイブ案内は12/14号で記事化済み。"
+  },
+  "valiv-special-stream-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は再生数・表示の変化のみで、読者に関わる変更ではない。"
+  },
+  "valiv-onsen-radio-egg": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は第2回の掲載・表示の更新のみ。第2回配信は12/15号で既報。"
+  },
+  "valiv-3rdlive-ticket-second-presale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "締切は12/15で終了済み。おすわりぬいぐるみ付き券も12/15号の記事に既出。"
+  },
+  "valiv-3rdlive-ticket-presale-deadline-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "締切告知は12/15で終了済み。ぬいぐるみの情報も既報。"
+  },
+  "valiv-radio-tamago-episode-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第2回配信は12/15号で記事化済み。"
+  },
+  "valiv-qonnect-as-one-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受付期間・当落発表・入金期間は12/15号の記事に既出。受付は終了済みで、当落発表は12/25。"
+  },
+  "snack-letora-letter-call-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "お便りの締切(12/15)は終了済み。配信は12/20で、本日のトリガーなし。"
+  },
+  "valiv-qonnect-tokyo-meeting-guests-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "東京ゲスト(土佐兄弟・アイカツアカデミー！4人)は12/15号と11/4号で既報。締切も終了済み。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "valiv-nagoya-guests-2027",
+    "reason": "既報",
+    "note": "ゲスト・チケット情報は12/15号の記事に全て掲載済み。2次先行の締切も昨日で終了。"
+   },
+   {
+    "dedup_key": "valiv-radio-egg-episode-2-2026",
+    "reason": "既報",
+    "note": "ラジオ第2回の配信は12/15号で記事化済み。新しい事実なし。"
+   },
+   {
+    "dedup_key": "virtual-music-award-2026-letora",
+    "reason": "既報",
+    "note": "セットリストとアーカイブ案内は12/14号で記事化済み。"
+   },
+   {
+    "dedup_key": "valiv-special-stream-2026-11",
+    "reason": "既報",
+    "note": "出典の変更は再生数・表示の変化のみで、読者に関わる変更ではない。"
+   },
+   {
+    "dedup_key": "valiv-onsen-radio-egg",
+    "reason": "既報",
+    "note": "出典の変更は第2回の掲載・表示の更新のみ。第2回配信は12/15号で既報。"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-ticket-second-presale-2026",
+    "reason": "既報",
+    "note": "締切は12/15で終了済み。おすわりぬいぐるみ付き券も12/15号の記事に既出。"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-ticket-presale-deadline-2026",
+    "reason": "既報",
+    "note": "締切告知は12/15で終了済み。ぬいぐるみの情報も既報。"
+   },
+   {
+    "dedup_key": "valiv-radio-tamago-episode-2-2026",
+    "reason": "既報",
+    "note": "第2回配信は12/15号で記事化済み。"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-ticket-2027",
+    "reason": "既報",
+    "note": "受付期間・当落発表・入金期間は12/15号の記事に既出。受付は終了済みで、当落発表は12/25。"
+   },
+   {
+    "dedup_key": "snack-letora-letter-call-2026-12",
+    "reason": "既報",
+    "note": "お便りの締切(12/15)は終了済み。配信は12/20で、本日のトリガーなし。"
+   },
+   {
+    "dedup_key": "valiv-qonnect-tokyo-meeting-guests-2027",
+    "reason": "既報",
+    "note": "東京ゲスト(土佐兄弟・アイカツアカデミー！4人)は12/15号と11/4号で既報。締切も終了済み。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

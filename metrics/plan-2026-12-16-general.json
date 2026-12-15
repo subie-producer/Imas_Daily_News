@@ -1,0 +1,57 @@
+{
+ "decisions": {
+  "imas-birthdays-2026-12-16": {
+   "action": "article",
+   "angle": "12月16日は小日向美穂・大和亜季・中谷育の誕生日で、公式チャンネルが祝福。ファンのうちわ制作や「海奏ララバイ」のXトレンド入りも併せ、界隈の盛り上がりを伝える",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。他2主題を束ねる"
+  },
+  "kaisou-lullaby-x-trend-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-birthdays-2026-12-16",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面culture記事の素材として統合(MV公開自体は学マス面が記事化済み)"
+  },
+  "fan-mei-uchiwaya-refrac7ions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-birthdays-2026-12-16",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人のSNS投稿は単体で記事にせず、culture記事の素材に統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-birthdays-2026-12-16",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "12月16日は小日向美穂・大和亜季・中谷育の誕生日で、公式チャンネルが祝福。ファンのうちわ制作や「海奏ララバイ」のXトレンド入りも併せ、界隈の盛り上がりを伝える",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-birthdays-2026-12-16",
+    "candidate_ids": [
+     "202612160223-grok-64",
+     "202612160223-explore-12",
+     "202612160223-grok-36"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

@@ -1614,5 +1614,60 @@
   "event_date": "2026-12-17",
   "deadline": "2027-01-12",
   "src_candidate_id": "202612150225-grok-19"
+ },
+ {
+  "id": "sched-2027-01-12-shiny-winter-idol-training-week-2026-終了",
+  "dedup_key": "shiny-winter-idol-training-week-2026",
+  "brand": "shiny",
+  "subject": "冬のアイドル強化週間",
+  "kind": "終了",
+  "note": "11:59(予定)で終了。報酬を受け取れる最終日",
+  "reserved_on": "2026-12-16",
+  "occurs_on": "2027-01-12",
+  "title": "シャニマス『冬のアイドル強化週間』",
+  "url": "https://x.com/imassc_official/status/2132355152569114884",
+  "source_type": "公式",
+  "facts": [
+   "育成イベント『冬のアイドル強化週間』を開催。",
+   "開催期間: 2026年12月17日～2027年1月12日11:59(予定)。",
+   "イベント期間中、アイドルを成長させられる。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-17",
+  "deadline": "2027-01-12",
+  "src_candidate_id": "202612160223-grok-34"
+ },
+ {
+  "id": "sched-2027-01-12-shiny-winter-idol-training-week-2026-終了-src1",
+  "dedup_key": "shiny-winter-idol-training-week-2026",
+  "brand": "shiny",
+  "subject": "冬のアイドル強化週間",
+  "kind": "終了",
+  "note": "11:59(予定)で終了。報酬を受け取れる最終日",
+  "reserved_on": "2026-12-16",
+  "occurs_on": "2027-01-12",
+  "title": "育成イベント「冬のアイドル強化週間」開催決定",
+  "url": "https://gameo.jp/imassc/171778",
+  "source_type": "二次情報",
+  "facts": [
+   "開催期間: 2026年12月17日 ～ 2027年1月12日まで（予定）",
+   "好きなアイドルをユニットに編成してプロデュースする育成イベント。",
+   "イベント限定のミッションを達成すると、トレーニングチケットや限定サポートアイドルを獲得できる。",
+   "『W.I.N.G.』編で「期間限定特別オーディション」を開催。",
+   "ファン感謝祭編に「期間限定アイデアノート」を追加。",
+   "『G.R.A.D.』編でPR活動を行った際のファン満足度上昇量が通常時よりアップする。",
+   "イベント報酬はイベント限定SRサポートアイドル、イベント限定称号、各種トレーニングチケット、プチセレクションチケットなど。",
+   "エンゲージメント: 中",
+   "言及アイドル: 雛菜"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-17",
+  "deadline": "2027-01-12",
+  "src_candidate_id": "202612150742-explore-0",
+  "companion_of": "sched-2027-01-12-shiny-winter-idol-training-week-2026-終了",
+  "src_dedup_key": "shiny-winter-idol-training-week-2026"
  }
 ]

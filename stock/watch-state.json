@@ -1,14 +1,15 @@
 {
  "imas-portal": [
+  "https://idolmaster-official.jp/news/01_20617",
   "https://idolmaster-official.jp/news/01_20613",
   "https://idolmaster-official.jp/news/01_20597",
   "https://idolmaster-official.jp/news/01_20592",
   "https://idolmaster-official.jp/news/01_20584",
   "https://idolmaster-official.jp/news/01_20557",
   "https://idolmaster-official.jp/news/01_20513",
-  "https://idolmaster-official.jp/news/01_20516",
-  "https://idolmaster-official.jp/news/01_20603",
   "https://idolmaster-official.jp/news/01_20599",
+  "https://idolmaster-official.jp/news/01_20603",
+  "https://idolmaster-official.jp/news/01_20516",
   "https://idolmaster-official.jp/news/01_20518",
   "https://idolmaster-official.jp/news/01_20594",
   "https://idolmaster-official.jp/news/01_20593",
@@ -19,8 +20,8 @@
   "https://idolmaster-official.jp/news/01_20556",
   "https://idolmaster-official.jp/news/01_20587",
   "https://idolmaster-official.jp/news/01_20569",
-  "https://idolmaster-official.jp/news/01_20494",
   "https://idolmaster-official.jp/news/01_20485",
+  "https://idolmaster-official.jp/news/01_20494",
   "https://idolmaster-official.jp/news/01_20528",
   "https://idolmaster-official.jp/news/01_20566",
   "https://idolmaster-official.jp/news/01_20568",
@@ -498,8 +499,7 @@
   "https://idolmaster-official.jp/news/01_19850",
   "https://idolmaster-official.jp/news/01_19833",
   "https://idolmaster-official.jp/news/01_19778",
-  "https://idolmaster-official.jp/news/01_19834",
-  "https://idolmaster-official.jp/news/01_19823"
+  "https://idolmaster-official.jp/news/01_19834"
  ],
  "columbia-imas": [
   "https://columbia.jp/idolmaster/imasnews/261211.html",
@@ -935,6 +935,7 @@
   "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/news/20260824.html"
  ],
  "imasnews765": [
+  "https://imasnews765.com/?p=32757",
   "https://imasnews765.com/?p=32755",
   "https://imasnews765.com/?p=32746",
   "https://imasnews765.com/?p=32744",
@@ -1254,6 +1255,15 @@
    "source_type": "ファン",
    "csr": false,
    "given_up_at": "2026-12-06T02:00:58+09:00"
+  },
+  {
+   "source_id": "imasnews765",
+   "brand": "general",
+   "url": "https://imasnews765.com/?p=32757",
+   "title": "アイドルマスター SideM (原作版) アクリルスタンドが2月発売",
+   "source_type": "ファン",
+   "csr": false,
+   "given_up_at": "2026-12-16T02:01:09+09:00"
   }
  ]
 }

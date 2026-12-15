@@ -643,5 +643,83 @@
   "via": "watch",
   "verify": "confirmed",
   "src_candidate_id": "update-1a4f950c559c"
+ },
+ {
+  "id": "sched-2026-12-22-tours-s2ex-2026-開始",
+  "dedup_key": "tours-s2ex-2026",
+  "brand": "joint",
+  "subject": "ツアマスS2弾Ex 開始",
+  "kind": "開始",
+  "note": "黛冬優子、楽曲『SOS』、新衣装2種が登場し遊べる",
+  "reserved_on": "2026-12-16",
+  "occurs_on": "2026-12-22",
+  "title": "ツアマス S2弾Exで黛冬優子と『SOS』などが登場",
+  "url": "https://x.com/TOURS_imas/status/2132804212153356600",
+  "source_type": "公式",
+  "facts": [
+   "S2弾Exより『黛冬優子』が登場します",
+   "黛冬優子専用SPアピールカード『ふゆと内緒話、しよ？』が登場します",
+   "S2弾Ex追加楽曲は『SOS』です",
+   "新衣装『ミッドナイトウィッチ』が登場します",
+   "全員着用可能の『ゴシックリボン』が登場します",
+   "S2弾Exは12月22日開始です",
+   "エンゲージメント: 高",
+   "言及アイドル: 黛冬優子"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-22",
+  "src_candidate_id": "202612160223-grok-61"
+ },
+ {
+  "id": "sched-2026-12-22-tours-s2ex-2026-開始-src1",
+  "dedup_key": "tours-s2ex-2026",
+  "brand": "joint",
+  "subject": "ツアマスS2弾Ex 開始",
+  "kind": "開始",
+  "note": "黛冬優子、楽曲『SOS』、新衣装2種が登場し遊べる",
+  "reserved_on": "2026-12-16",
+  "occurs_on": "2026-12-22",
+  "title": "ツアマス S2弾Exで黛冬優子と『SOS』などが登場",
+  "url": "https://x.com/TOURS_imas/status/2132806699279155687",
+  "source_type": "公式",
+  "facts": [
+   "🎉S2弾Exアップ―デート情報解禁🎉​",
+   "S2弾Ex追加楽曲は『SOS』💚​",
+   "新衣装の『ミッドナイトウィッチ』、全員着用可能の『ゴシックリボン』も注目です✨​",
+   "​⚡S2弾Exは【12月22日】開始⚡​",
+   "#ツアマス #ツアマスS2弾Ex"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612160223-grok-92",
+  "companion_of": "sched-2026-12-22-tours-s2ex-2026-開始",
+  "src_dedup_key": "tours-s2ex-2026"
+ },
+ {
+  "id": "sched-2026-12-22-tours-s2ex-2026-開始-src2",
+  "dedup_key": "tours-s2ex-2026",
+  "brand": "joint",
+  "subject": "ツアマスS2弾Ex 開始",
+  "kind": "開始",
+  "note": "黛冬優子、楽曲『SOS』、新衣装2種が登場し遊べる",
+  "reserved_on": "2026-12-16",
+  "occurs_on": "2026-12-22",
+  "title": "ツアマス S2弾Ex情報の生配信",
+  "url": "https://x.com/TOURS_imas/status/2132792879039086812",
+  "source_type": "公式",
+  "facts": [
+   "2026年12月15日20:00に『ツアマス』生配信を実施しました",
+   "配信ではS2弾Exの情報を案内しました",
+   "YouTube: https://www.youtube.com/live/SZ4Wi3Ohzss",
+   "リンク: https://www.youtube.com/live/SZ4Wi3Ohzss",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-15",
+  "src_candidate_id": "202612160223-grok-62",
+  "companion_of": "sched-2026-12-22-tours-s2ex-2026-開始",
+  "src_dedup_key": "tours-s2ex-livestream-2026-12-15"
  }
 ]

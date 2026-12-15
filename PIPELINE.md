@@ -345,6 +345,8 @@ systemd user unit は `imas-web`(Caddy)・`imas-app`(紙面・タグ・検索の
 
 **cloudflared の更新(2026-10-28)**: `~/.local/bin/cloudflared` は手で置いた実行ファイルで、自動更新は切ってある(`--no-autoupdate`)。毎月1日 01:00 に `imas-cloudflared.timer` が `scripts/update_cloudflared.py` を回し、GitHub の最新の release を、本文に載った sha256 と照らし、新しい実行ファイルが自分の版を名乗るのを確かめてから入れ替える。旧版は `cloudflared.<版>.bak` に直近2個残す。トンネルを再起動し、今回の起動(InvocationID)の cloudflared の `/ready` が今張れている接続4本を返すことと外からの 200 を確かめ、だめなら旧版に戻して異常として通知する(当番がなぜなぜ。途中の例外・戻しの失敗でも通知する)。再起動で数秒落ちるので、組版・発行と重ならない時刻に置く。01:00 に止まっていた月は復帰の時に追いつくが、02:30〜07:00 に当たったら 07:00 まで待ってから上げる(取るのに時間がかかったときのため、差し替えの直前にも見直す)。`--check` は表示だけ(通知しない)。2026-10-27 に Cloudflare から「中間証明書の侵害で 2026.10.2 未満は使えなくなる」と告知が来るまで 2026.8.2 のままだった。告知から期限まで2か月あったので月1回とした(編集長)。
 
+**同じ cloudflared を使う別プロジェクト gakuya(2026-12-16)**: `~/git/gakuya`(`gakuya.ofa.tokyo`)が、この実行ファイルを共用して別トンネル(`gakuya-tunnel.service`、imas とは別のトンネル・別の設定)を動かしている。実行ファイルを入れ替えても動いているプロセスは古い版のままなので、`~/.config/systemd/user/imas-cloudflared.service.d/gakuya.conf` の `ExecStartPost`(先頭の `-` で失敗を無視)で、更新の直後に `gakuya-tunnel.service` も再起動している。imas の更新判定には影響しない。`update_cloudflared.py` やこの service を作り直すときは、この drop-in を消さないこと。gakuya の不調は imas の異常ではない(gakuya 側で見る)。
+
 **配信サーバーの更新(2026-11-20)**: Caddy(`~/.local/bin/caddy`)と webapp の Python の依存(`~/srv/imas-news/venv`)は、どの定期にも入っていなかった(Caddy は 6 月に手で置いた 2.11.4 のまま。調べると Caddy 本体と Werkzeug に GHSA が出ていた)。毎日 10:00 に `imas-server.timer` が `scripts/update_server.py` を回す(編集長の方針):
 - 新しい版・リリースノート・GHSA・CVE・CVSS を確かめる。脆弱性は OSV(GHSA・Go の脆弱性DB・PyPA を束ねる)に、Caddy は `caddy build-info` の Go の版と全モジュール、webapp は venv の全パッケージ(依存の依存も)で問い合わせる。CVSS は GHSA があれば GitHub、無ければ CVE を NVD で引き、`~/srv/imas-news/state/server-updates.json` に残す。同じ脆弱性の別名(GHSA / GO- / PYSEC)は1つに束ねる
 - 通常の更新(新しい版)は Discord に知らせるだけ。同じ版は1回だけ

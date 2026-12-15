@@ -1,0 +1,144 @@
+{
+ "decisions": {
+  "xr-live-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化はお知らせ一覧の表示で、読者に関わる変更なし。公演は12日に終了済み"
+  },
+  "tours-s2-ex-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2ex-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "15日の生配信はS2弾Ex情報の発表と同じ出来事。配信予告は既報"
+  },
+  "deremiri-clash-match-warmup-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "のぼり企画は11月27日の既報と同内容。締切12月20日は3日以内ではなく当日のトリガー無し"
+  },
+  "tours-mini-score-ranking-2026": {
+   "action": "article",
+   "angle": "ツアマス初のミニスコアランキング、R以下限定大会を12月18日から3日間開催",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-s2ex-2026": {
+   "action": "article",
+   "angle": "S2弾Exで黛冬優子が登場、追加楽曲『SOS』と新衣装も判明、12月22日開始(15日の生配信の内容を含む)",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-hakata-store-event-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月11日の既報と同内容。開催は26日で当日のトリガー無し"
+  },
+  "sidem-shinycolors-sparkle-showdown-2027-ticket": {
+   "action": "article",
+   "angle": "SPARKLE SHOWDOWN 2次先行の当選者の入金は本日23時59分が締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日が入金締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-mini-score-ranking-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス初のミニスコアランキング、R以下限定大会を12月18日から3日間開催",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-mini-score-ranking-2026",
+    "candidate_ids": [
+     "202612160223-grok-60",
+     "202612160223-grok-91"
+    ]
+   },
+   {
+    "slug": "joint-tours-s2ex-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "S2弾Exで黛冬優子が登場、追加楽曲『SOS』と新衣装も判明、12月22日開始(15日の生配信の内容を含む)",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "tours-s2ex-2026",
+    "candidate_ids": [
+     "202612160223-grok-61",
+     "202612160223-grok-92",
+     "202612160223-explore-11",
+     "202612160223-grok-62"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "SPARKLE SHOWDOWN 2次先行の当選者の入金は本日23時59分が締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-shinycolors-sparkle-showdown-2027-ticket",
+    "candidate_ids": [
+     "sched-2026-12-16-sidem-shinycolors-sparkle-showdown-2027-ticket-締切",
+     "sched-2026-12-16-sidem-shinycolors-sparkle-showdown-2027-ticket-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-revival-2026",
+    "reason": "既報",
+    "note": "出典の変化はお知らせ一覧の表示で、読者に関わる変更なし。公演は12日に終了済み"
+   },
+   {
+    "dedup_key": "deremiri-clash-match-warmup-stream-2026",
+    "reason": "既報",
+    "note": "のぼり企画は11月27日の既報と同内容。締切12月20日は3日以内ではなく当日のトリガー無し"
+   },
+   {
+    "dedup_key": "tours-hakata-store-event-2026-12",
+    "reason": "既報",
+    "note": "12月11日の既報と同内容。開催は26日で当日のトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

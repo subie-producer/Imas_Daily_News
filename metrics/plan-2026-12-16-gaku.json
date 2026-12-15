@@ -1,0 +1,267 @@
+{
+ "decisions": {
+  "gaku-kaito-lullaby-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15日号で開始を報道済み。新事実・当日トリガー無し"
+  },
+  "gaku-seasong-lullaby-mv-premiere-2026": {
+   "action": "article",
+   "angle": "「海奏ララバイ」Official Music Videoが公開され、歌は秦谷美鈴(春咲暖)、作詞nakotanmaru、作曲・編曲PIKASONIC",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "15日号は公開予告のみ。クレジットは新事実"
+  },
+  "gaku-tops-assist-mode-2026": {
+   "action": "article",
+   "angle": "TOPSはAP・アイテム不要で遊べ報酬はスキンと名刺パーツ、当面はセンスPのみ。H.I.F編アシストモードの注意点と記念ガシャも併せて伝える",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "AP消費なし・報酬・センスP限定・厳選周回不可は既報に無い事実"
+  },
+  "misuzu-another-idol-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tops-assist-mode-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "実体はTOPS追加の二次情報(未確認)。dedup_keyと内容が不一致"
+  },
+  "gaku-four-panel-186": {
+   "action": "article",
+   "angle": "学マス4コマ漫画第186話「まどろみの奥底へ」が公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15日号に価格・品番・BOXサイズ・私服ver.・試聴動画まで掲載済み"
+  },
+  "gaku-idol-training-month-starlight-2026": {
+   "action": "article",
+   "angle": "十王邦夫のアイドル強化月間〜星々のきらめき〜は12月25日4時59分までの開催と判明(対象は秦谷美鈴・葛城リーリヤ)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文に終了日時が無い"
+  },
+  "gaku-hif-assist-mode-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tops-assist-mode-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ15日11時の実装。素材は統合"
+  },
+  "gaku-sense-produce-select-pickup-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tops-assist-mode-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "TOPS追加記念ガシャ。15日号に詳細既報、新事実無し"
+  },
+  "gaku-tops-content-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tops-assist-mode-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じTOPS追加の告知"
+  },
+  "gaku-year-end-hatsuboshi-quiz-q2-2026": {
+   "action": "article",
+   "angle": "どやっと☆年末初星クイズ第二問が出題され、回答は12月21日19時29分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第二問の出題内容が新事実"
+  },
+  "gaku-unbalance-mv-million-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "15日号で100万再生を報道済み"
+  },
+  "gaku-song-16-sharing-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン個人の投稿で未確認。gaku面はculture対象外"
+  },
+  "gaku-radio-20261216": {
+   "action": "article",
+   "angle": "初星学園放送部は本日16日放送、ゲストは花岩香奈(葛城リーリヤ役)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日放送開始"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-seasong-lullaby-mv-premiere-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "「海奏ララバイ」Official Music Videoが公開され、歌は秦谷美鈴(春咲暖)、作詞nakotanmaru、作曲・編曲PIKASONIC",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "gaku-seasong-lullaby-mv-premiere-2026",
+    "candidate_ids": [
+     "202612151834-explore-4",
+     "202612160223-grok-43",
+     "202612160223-grok-44",
+     "202612160223-grok-69",
+     "202612160223-grok-80",
+     "202612160223-grok-81",
+     "202612160223-grok-82"
+    ]
+   },
+   {
+    "slug": "gaku-tops-assist-mode-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "TOPSはAP・アイテム不要で遊べ報酬はスキンと名刺パーツ、当面はセンスPのみ。H.I.F編アシストモードの注意点と記念ガシャも併せて伝える",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-tops-assist-mode-2026",
+    "candidate_ids": [
+     "202612152333-explore-2",
+     "202612160223-explore-5",
+     "202612160223-grok-48",
+     "202612160223-grok-49",
+     "202612160223-grok-50"
+    ]
+   },
+   {
+    "slug": "gaku-four-panel-186",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス4コマ漫画第186話「まどろみの奥底へ」が公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-four-panel-186",
+    "candidate_ids": [
+     "202612160223-grok-45"
+    ]
+   },
+   {
+    "slug": "gaku-idol-training-month-starlight-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "十王邦夫のアイドル強化月間〜星々のきらめき〜は12月25日4時59分までの開催と判明(対象は秦谷美鈴・葛城リーリヤ)",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-idol-training-month-starlight-2026",
+    "candidate_ids": [
+     "202612160223-grok-47"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-hatsuboshi-quiz-q2-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "どやっと☆年末初星クイズ第二問が出題され、回答は12月21日19時29分まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-q2-2026",
+    "candidate_ids": [
+     "202612160223-grok-51"
+    ]
+   },
+   {
+    "slug": "gaku-radio-20261216",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部は本日16日放送、ゲストは花岩香奈(葛城リーリヤ役)",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-radio-20261216",
+    "candidate_ids": [
+     "sched-2026-12-16-gaku-radio-20261216-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-kaito-lullaby-gasha-2026",
+    "reason": "既報",
+    "note": "15日号で開始を報道済み。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-special-edition-2027",
+    "reason": "既報",
+    "note": "15日号に価格・品番・BOXサイズ・私服ver.・試聴動画まで掲載済み"
+   },
+   {
+    "dedup_key": "gaku-unbalance-mv-million-views-2026",
+    "reason": "既報",
+    "note": "15日号で100万再生を報道済み"
+   },
+   {
+    "dedup_key": "gaku-song-16-sharing-trend-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン個人の投稿で未確認。gaku面はculture対象外"
+   }
+  ],
+  "cross_brand": []
+ }
+}

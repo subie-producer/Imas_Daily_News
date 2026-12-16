@@ -322,5 +322,33 @@
   "src_candidate_id": "202612130226-grok-13",
   "companion_of": "sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切",
   "src_dedup_key": "cg-popn-toybox-novel-length-2026"
+ },
+ {
+  "id": "sched-2027-01-03-cg-yokohama-cosmoworld-air-cabin-2026-mailorder-締切前",
+  "dedup_key": "cg-yokohama-cosmoworld-air-cabin-2026-mailorder",
+  "brand": "cg",
+  "subject": "よこはまコスモワールド・AIR CABINコラボ事後通販 締切3日前",
+  "kind": "締切前",
+  "note": "締切まで3日、THEキャラ オンラインストアで注文できる",
+  "reserved_on": "2026-12-17",
+  "occurs_on": "2027-01-06",
+  "title": "シンデレラ よこはまコスモワールド・YOKOHAMA AIR CABIN 2026コラボ 事後通販",
+  "url": "https://idolmaster-official.jp/news/01_20615",
+  "source_type": "公式",
+  "facts": [
+   "受注期間: 2026年12月16日(水)18:00～2027年1月6日(水)23:59",
+   "事後通販のご予約受付が開始",
+   "一部商品は数量限定となります",
+   "通販ページ: https://www.the-chara.com/view/search?search_category=ct5027",
+   "公式X: https://x.com/thechara_2014",
+   "エンゲージメント: 中",
+   "よこはまコスモワールド・YOKOHAMA AIR CABIN 2026コラボの事後通販の予約受付が始まった。",
+   "一部商品は数量限定。",
+   "エンゲージメント: 低"
+  ],
+  "via": "watch",
+  "verify": "unconfirmed",
+  "deadline": "2027-01-06",
+  "src_candidate_id": "202612161835-watch-0"
  }
 ]

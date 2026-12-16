@@ -91,6 +91,7 @@ suffix_types:
 
 # --- 報道: 独立した報道メディア ---
 press_domains:
+  - kumanichi.com         # 合議で追加: 記者会見に出席し社長の発言を引用。写真はJR提供
   - niigata-nippo.co.jp   # 合議で追加: 独立した報道機関の新潟日報社が、市議会一般質問を取材して報じた記事
   - ascii.jp              # 合議で追加: 独立媒体。署名記者あり、取材・感想を含む記事。学マス発表の告知の言い換えのみでは
   - 0115765.com           # 合議で追加: 署名記者の現地取材特集(取材・撮影を明記)。独立の報道媒体
@@ -149,6 +150,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - yoridukoya.doorblog.jp # 合議で追加: 運営者情報なし。他者のX投稿を写したまとめ記事の媒体
   - xtrends.today         # 合議で追加: 運営情報で公開データの集計と明記。独自取材の形跡なし
   - itmedia.co.jp         # 合議で追加: Cygamesの発表とXの告知を言い換えた記事。取材の形跡はない
   - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
@@ -317,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - jrkyushu.co.jp        # 合議で追加: JR九州の企業サイト。SideM初コラボの告知を出すコラボ先
   - open.spotify.com      # 合議で追加: 多数作品を扱う一般の配信サービス。ストアや編集プレイリストも販売元扱い
   - keio-arena.tokyo      # 合議で追加: 会場サイト。指定管理者は東京都、ネーミングは京王電鉄で、アイマス以外の会場
   - lawson.co.jp          # 合議で追加: 一番くじ学園アイマスPart7の販売店。ライセンス商品の販売元、公式ではない
@@ -554,6 +557,7 @@ video_channels:
     - KamizuruCosmo        # 上水流 宇宙(ヴイアラ)の公式チャンネル
     - UtagawaLetora        # 歌川 レトラ(ヴイアラ)の公式チャンネル
   準公式:
+    - ColumbiaMusicJp     # 合議で追加: 日本コロムビアの公式YouTube。columbia.jpは登録済みの準公式レー
     - Lantis           # Lantis Channel
 
 video_ids:
@@ -573,6 +577,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - cuNR9IrSzBQ         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - jQ_oVR-TM2I         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - MRIGyEg6qps         # 機械で追加: @hatsuboshi_gakuen「初星学園 「海奏ララバイ」Official Music Vi」
     - hizjOw8npKA         # 機械で追加: @imas-official「ゲーム【ミリシタ】横山 奈緒 スペシャル動画【アイドルマスタ」
@@ -676,6 +681,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - 9_aPqal6h84         # 機械で追加: @ColumbiaMusicJp「【シンデレラガールズ】デレステ10thツアー千秋楽PV①【ア」
     - umyvkJ2is4I         # 機械で追加: @Lantis「【試聴動画】キミ恋Cue世主♡ / I'm a Cutie 」
     - 3VrM6LpVkRA         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～P」
     - A0vFI9nPuHw         # 機械で追加: @Lantis「【試聴動画】還り水-KAERIMIZU- / 彼岸流 #シャ」
@@ -795,6 +801,7 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - y_tanoshimitai      # 合議で追加: 応援広告の支援募集を告知する個人発信。運営は個人と見られ、公式・主催の根拠なし
     - vvvmeteo            # 合議で追加: 個人によるファン制作のうちわの紹介
     - tsuboSC             # 合議で追加: 個人による選曲共有の投稿
     - sisui_zero          # 合議で追加: 個人による三万字の創作エッセイ(ファンの創作)
@@ -1636,6 +1643,9 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=YzBr_c61TsU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2133109894760817013(公式)。『Love & Joy』のMVのページ。告知はそのMVの再生数を伝えている
+  www.the-chara.com/view/search?search_category=ct5027: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20615(公式)。同じコラボの事後通販の商品一覧。告知は事後通販の受注を伝えている
+  www.sakaseru.jp/mina/event/c1584f2d075b602251250a32d3de0593: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/y_tanoshimitai/status/2133224084985225545(ファン)。同じ応援広告の企画ページ。告知は支援募集の締切を伝えている
   www.lantis.jp/sidem/releaseinfo/release_LACA-25333.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20617(公式)。リンク元の通常盤の商品詳細ページで、同じ CD(通常盤・315 STARS)の商
   onsen.ag/program/va-liv: 公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2132396438436934107(公式)。リンク元の同番組第2回配信告知と同じ番組ページ。番組・メール募集を案内
   youtube.com/watch?v=jD779Ehvp4M: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2132400214468403683(公式)。告知の踊ってみた動画そのもので、視聴ページ

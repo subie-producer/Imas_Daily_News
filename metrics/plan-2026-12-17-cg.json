@@ -1,0 +1,240 @@
+{
+ "decisions": {
+  "kohinata-miho-birthday-fan-celebrations-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファンの誕生日祝福は culture(general面だけ)の対象。出典も未確認の個人投稿"
+  },
+  "cg-yokohama-cosmoworld-air-cabin-2026-mailorder": {
+   "action": "article",
+   "angle": "よこはまコスモワールド・YOKOHAMA AIR CABIN 2026コラボの事後通販が12月16日18時に始まり、2027年1月6日23時59分まで受け付ける(一部数量限定)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。公式発表"
+  },
+  "deresute-minigames-return-2026": {
+   "action": "article",
+   "angle": "デレステのミニゲーム5種(百曲かるた・メモリーゲーム・ファンサアシストライブ！・特訓パズル・特訓パズルクエスト)が期間限定で再登場。終了時期は後日案内",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "運営情報は1件のみで roundup の3件に足りないため small の通常記事"
+  },
+  "cg-10th-memorial-starlight-stage-bd-2027": {
+   "action": "article",
+   "angle": "10th MEMORIAL LIVE STARLIGHT STAGE Blu-ray BOXのアソビストア版予約は12月20日まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格・特典は11/2号の既報。新事実なし、締切3日前のトリガーで記事化。続報予約あり"
+  },
+  "cg-asuka-fujiwara-world-heritage-collab-2026": {
+   "action": "article",
+   "angle": "奈良県明日香村×シンデレラガールズのコラボが本日12月17日に開幕し、オンラインショップは10時から販売開始。デジタルスタンプラリーなども始まる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開幕日のトリガー。内容は12/10号既報のため新事実扱いにしない。asuka-heritage を統合"
+  },
+  "cg-10th-memorial-live-bluray-kanagawa-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-10th-memorial-starlight-stage-bd-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-ray BOXの予約締切。同一記事に統合"
+  },
+  "cg-motomachidoria-momopeaberry-2026": {
+   "action": "article",
+   "angle": "元町ドリアコラボのグッズのオンライン受注は12月20日23時59分まで、あと3日(店頭販売とコラボメニューも20日まで)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の内容。締切3日前のトリガーのみ"
+  },
+  "cg-marine-tower-2026-event": {
+   "action": "article",
+   "angle": "シンデレラ×横浜マリンタワーのコラボは12月20日で会期終了、オンライン受注も同日23時59分まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の内容。終了3日前のトリガーのみ"
+  },
+  "cinderella-15th-party-goods-2026": {
+   "action": "article",
+   "angle": "15th ANNIVERSARY PARTY開催記念グッズのASOBI STORE受注は12月20日まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "商品内容は11/28号既報。締切3日前のトリガーのみ"
+  },
+  "cg-asuka-heritage-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-asuka-fujiwara-world-heritage-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ明日香村コラボの開幕。同一記事に統合(年末年始休業12/29〜1/3は既報)"
+  },
+  "cg-rose-tea-parlor-post-event-sales-2026": {
+   "action": "article",
+   "angle": "Rose Tea Parlorコラボカフェ商品の事後通販が本日18時からSMILE BASE ONLINEで始まる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/15号既報。販売開始日のトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yokohama-cosmoworld-air-cabin-2026-mailorder",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "よこはまコスモワールド・YOKOHAMA AIR CABIN 2026コラボの事後通販が12月16日18時に始まり、2027年1月6日23時59分まで受け付ける(一部数量限定)",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-yokohama-cosmoworld-air-cabin-2026-mailorder",
+    "candidate_ids": [
+     "202612161835-watch-0"
+    ]
+   },
+   {
+    "slug": "cg-deresute-minigames-return-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレステのミニゲーム5種(百曲かるた・メモリーゲーム・ファンサアシストライブ！・特訓パズル・特訓パズルクエスト)が期間限定で再登場。終了時期は後日案内",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deresute-minigames-return-2026",
+    "candidate_ids": [
+     "202612161835-explore-14"
+    ]
+   },
+   {
+    "slug": "cg-10th-memorial-starlight-stage-bd-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "10th MEMORIAL LIVE STARLIGHT STAGE Blu-ray BOXのアソビストア版予約は12月20日まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-10th-memorial-starlight-stage-bd-2027",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-10th-memorial-starlight-stage-bd-2027-締切前",
+     "sched-2026-12-17-cg-10th-memorial-live-bluray-kanagawa-2026-締切前",
+     "sched-2026-12-17-cg-10th-memorial-live-bluray-kanagawa-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-asuka-fujiwara-world-heritage-collab-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "奈良県明日香村×シンデレラガールズのコラボが本日12月17日に開幕し、オンラインショップは10時から販売開始。デジタルスタンプラリーなども始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "cg-asuka-fujiwara-world-heritage-collab-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-asuka-fujiwara-world-heritage-collab-2026-開始",
+     "sched-2026-12-17-cg-asuka-fujiwara-world-heritage-collab-2026-開始-src1",
+     "sched-2026-12-17-cg-asuka-heritage-collab-2026-開始"
+    ]
+   },
+   {
+    "slug": "cg-motomachidoria-momopeaberry-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "元町ドリアコラボのグッズのオンライン受注は12月20日23時59分まで、あと3日(店頭販売とコラボメニューも20日まで)",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-motomachidoria-momopeaberry-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-motomachidoria-momopeaberry-2026-締切前",
+     "sched-2026-12-17-cg-motomachidoria-momopeaberry-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-marine-tower-2026-event",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラ×横浜マリンタワーのコラボは12月20日で会期終了、オンライン受注も同日23時59分まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-marine-tower-2026-event",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-marine-tower-2026-event-締切前",
+     "sched-2026-12-17-cg-marine-tower-2026-event-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-15th-party-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15th ANNIVERSARY PARTY開催記念グッズのASOBI STORE受注は12月20日まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cinderella-15th-party-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-cinderella-15th-party-goods-2026-締切前",
+     "sched-2026-12-17-cinderella-15th-party-goods-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-rose-tea-parlor-post-event-sales-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Rose Tea Parlorコラボカフェ商品の事後通販が本日18時からSMILE BASE ONLINEで始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-rose-tea-parlor-post-event-sales-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-rose-tea-parlor-post-event-sales-2026-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "kohinata-miho-birthday-fan-celebrations-2026",
+    "reason": "面違い",
+    "note": "ファンの誕生日祝福は culture(general面だけ)の対象。出典も未確認の個人投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

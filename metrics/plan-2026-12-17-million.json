@@ -1,0 +1,363 @@
+{
+ "decisions": {
+  "million-platinum-tour-bingo-gradation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16号で開始を記事化済み。新事実なし、終了は12/23で3日以内でない"
+  },
+  "nakatani-iku-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16号のガシャ・セットの記事と同内容"
+  },
+  "million-nakatani-iku-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "劇場装飾・ホワイトボードは12/16号に既出"
+  },
+  "million-x-stream-theater-radio-playlist-letters-2026": {
+   "action": "article",
+   "angle": "X-STREAM THEATER CDのドラマパート「ラジオ#プレイリスト」のお便り募集が12月23日23:59まで、テーマは「お悩み相談」と「ふつおた」。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-four-panel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-theater-banner-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-rio-item-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-gradation-limited-shop-2026": {
+   "action": "article",
+   "angle": "Gradationのイベント期間限定ショップに、スパークドリンクMAXと覚醒前後イラストのドアデコ・いろどりパネルのセット、回数限定のPASSセットが登場する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "limited-shop-items を統合"
+  },
+  "million-gradation-bingo-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-gradation-song-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "全7話コミュなど新事実のみ統合"
+  },
+  "million-gradation-song-2026": {
+   "action": "article",
+   "angle": "「Gradation」の歌唱メンバー4人(北沢志保・舞浜歩・天空橋朋花・豊川風花)と新曲映像の公開、歌い分け対応、イベントコミュ全7話。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "bingo・vocal を統合"
+  },
+  "million-gradation-vocal-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-gradation-song-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-gacha-2026": {
+   "action": "article",
+   "angle": "「Criminally Dinner」ガシャ開催。限定SSRは星井美希と中谷育、百瀬莉緒・豊川風花・高槻やよいが追加、新衣装やMV更新、4コマも公開。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カード衣装・莉緒アイテム・MV更新・4コマ・劇場バナーを統合"
+  },
+  "million-criminally-dinner-card-costumes-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-mv-update-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-little-devil-swimsuit-2026": {
+   "action": "article",
+   "angle": "衣装「リトルデビルミズギ」が衣装購入に追加。52人分とプラチナガシャ10回チケット付きで有償2500ジュエル、記念コミュ「劇場の小悪魔たち」も公開。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "コミュを統合"
+  },
+  "million-theater-little-devils-commu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-little-devil-swimsuit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-iku-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿。general面のculture向け"
+  },
+  "million-gradation-limited-shop-items-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-gradation-limited-shop-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-miki-card-costume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-criminally-dinner-toda-comment-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "演者個人のSNS投稿、未確認"
+  },
+  "million-arc-flags-pop-up-2026": {
+   "action": "article",
+   "angle": "ARC-FLAGS POP UP CORNERのコトブキヤ日本橋1F会場は12月20日まで、終了3日前。ポストカード特典は無くなり次第終了。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。osakaを統合"
+  },
+  "million-arc-flags-pop-up-osaka-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-arc-flags-pop-up-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一催し"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-x-stream-theater-radio-playlist-letters-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "X-STREAM THEATER CDのドラマパート「ラジオ#プレイリスト」のお便り募集が12月23日23:59まで、テーマは「お悩み相談」と「ふつおた」。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-x-stream-theater-radio-playlist-letters-2026",
+    "candidate_ids": [
+     "202612161835-watch-1"
+    ]
+   },
+   {
+    "slug": "million-gradation-limited-shop-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Gradationのイベント期間限定ショップに、スパークドリンクMAXと覚醒前後イラストのドアデコ・いろどりパネルのセット、回数限定のPASSセットが登場する。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-gradation-limited-shop-2026",
+    "candidate_ids": [
+     "202612170222-grok-8",
+     "202612170222-grok-23"
+    ]
+   },
+   {
+    "slug": "million-gradation-song-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「Gradation」の歌唱メンバー4人(北沢志保・舞浜歩・天空橋朋花・豊川風花)と新曲映像の公開、歌い分け対応、イベントコミュ全7話。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "million-gradation-song-2026",
+    "candidate_ids": [
+     "202612170222-grok-11",
+     "202612170222-grok-10",
+     "202612170222-grok-12"
+    ]
+   },
+   {
+    "slug": "million-criminally-dinner-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「Criminally Dinner」ガシャ開催。限定SSRは星井美希と中谷育、百瀬莉緒・豊川風花・高槻やよいが追加、新衣装やMV更新、4コマも公開。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "million-criminally-dinner-gacha-2026",
+    "candidate_ids": [
+     "202612170222-grok-13",
+     "202612170222-grok-5",
+     "202612170222-grok-6",
+     "202612170222-grok-7",
+     "202612170222-grok-14",
+     "202612170222-grok-15",
+     "202612170222-grok-24"
+    ]
+   },
+   {
+    "slug": "million-little-devil-swimsuit-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "衣装「リトルデビルミズギ」が衣装購入に追加。52人分とプラチナガシャ10回チケット付きで有償2500ジュエル、記念コミュ「劇場の小悪魔たち」も公開。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "million-little-devil-swimsuit-2026",
+    "candidate_ids": [
+     "202612170222-grok-16",
+     "202612170222-grok-17"
+    ]
+   },
+   {
+    "slug": "million-arc-flags-pop-up-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ARC-FLAGS POP UP CORNERのコトブキヤ日本橋1F会場は12月20日まで、終了3日前。ポストカード特典は無くなり次第終了。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "million-arc-flags-pop-up-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-million-arc-flags-pop-up-2026-締切前",
+     "sched-2026-12-17-million-arc-flags-pop-up-2026-締切前-src1",
+     "sched-2026-12-17-million-arc-flags-pop-up-osaka-2026-締切前",
+     "sched-2026-12-17-million-arc-flags-pop-up-osaka-2026-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-platinum-tour-bingo-gradation-2026",
+    "reason": "既報",
+    "note": "12/16号で開始を記事化済み。新事実なし、終了は12/23で3日以内でない"
+   },
+   {
+    "dedup_key": "nakatani-iku-birthday-2026",
+    "reason": "既報",
+    "note": "12/16号のガシャ・セットの記事と同内容"
+   },
+   {
+    "dedup_key": "million-nakatani-iku-birthday-2026",
+    "reason": "既報",
+    "note": "劇場装飾・ホワイトボードは12/16号に既出"
+   },
+   {
+    "dedup_key": "fan-iku-birthday-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人の投稿。general面のculture向け"
+   },
+   {
+    "dedup_key": "million-criminally-dinner-toda-comment-2026",
+    "reason": "個人の話題",
+    "note": "演者個人のSNS投稿、未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

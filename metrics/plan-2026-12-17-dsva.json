@@ -1,0 +1,66 @@
+{
+ "decisions": {
+  "dsva-radio-egg-episode-2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第2回配信は12/15号「ヴイアライヴ、ラジオ第2回や動画更新」で記事済み。新事実・当日トリガーなし"
+  },
+  "valiv-nagoya-guests-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14週の配信スケジュール公開のみで、名古屋ゲストなど prior(12/15号)に無い新事実なし。unconfirmed"
+  },
+  "valiv-cosmo-ace-combat-8-graduation-test-2026-12-16": {
+   "action": "article",
+   "angle": "上水流宇宙が「ACE COMBAT 8」の配信で「見習いパイロット卒業試験」突破を目指し、プロデューサーに協力を呼びかけた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/16の配信。素材は少なく短い記事"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-cosmo-ace-combat-8-graduation-test-2026-12-16",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が「ACE COMBAT 8」の配信で「見習いパイロット卒業試験」突破を目指し、プロデューサーに協力を呼びかけた",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "valiv-cosmo-ace-combat-8-graduation-test-2026-12-16",
+    "candidate_ids": [
+     "202612170222-explore-4"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dsva-radio-egg-episode-2",
+    "reason": "既報",
+    "note": "第2回配信は12/15号「ヴイアライヴ、ラジオ第2回や動画更新」で記事済み。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "valiv-nagoya-guests-2027",
+    "reason": "既報",
+    "note": "12/14週の配信スケジュール公開のみで、名古屋ゲストなど prior(12/15号)に無い新事実なし。unconfirmed"
+   }
+  ],
+  "cross_brand": []
+ }
+}

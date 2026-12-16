@@ -1,0 +1,227 @@
+{
+ "decisions": {
+  "sidem-passion-challenge-battle-fes-prelude-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "配信は12月16日20時に終了済み。バトルフェスは12/26開幕だが素材に当日の新事実なし"
+  },
+  "sidem-amagase-touma-remember-shot-acrylic-stand-2026": {
+   "action": "article",
+   "angle": "天ヶ瀬冬馬の「リメンバーショット」アクリルスタンドが2027年2月27日発売、1,980円(ムービック)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のみ。出典の足りるかは執筆・校閲で判断。2027キーを統合"
+  },
+  "sidem-legenders-bridal-solo-photo-banquet-2027": {
+   "action": "article",
+   "angle": "Legendersが式場のブライダルイメージモデルに。ソロフォトとバンケットの予約受付中、開催は2027年1月14日から",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式。プラン別特典あり"
+  },
+  "sidem-jr-kyushu-kumamoto-2027": {
+   "action": "article",
+   "angle": "SideM×JR九州の初コラボ「さぁ行こう！熊本を元気に！」を2027年2月1日〜3月29日に実施。信玄誠司を中心に、特設サイトは12月18日正午公開",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者(PR TIMES)が出典。熊日・JR九州サイトの素材を統合"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶、販売場所マップで♪ばくだん焼き本舗の販売が12月28日までと表示された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更。閲覧数・公開表示の変化は読者に関係なし。販売終了日の追記が新事実"
+  },
+  "sidem-jr-kyushu-kumamoto-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-jr-kyushu-kumamoto-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じJR九州コラボ。熊日の記事(きっぷ・アミュプラザ等)を統合"
+  },
+  "sidem-jr-kyushu-collab": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-jr-kyushu-kumamoto-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出来事(JR九州の会見トピック)"
+  },
+  "sidem-remember-shot-acrylic-stand-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-amagase-touma-remember-shot-acrylic-stand-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品"
+  },
+  "sidem-whats-it-taste-like-sweet-2027": {
+   "action": "article",
+   "angle": "「What's it taste like?～ Sweet」の初回限定盤5,500円・通常盤などの仕様が公式に公開された(発売は2027年2月24日)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は発売日と試聴動画のみ。価格・品番・盤種は新事実"
+  },
+  "imasch-member-radio-2026-12": {
+   "action": "article",
+   "angle": "アイマスchメンバー限定ラジオが今夜19時から。宮﨑雅也がMC、中村繪里子がゲスト",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。本日19時に無料パート、19:15頃からメンバー限定本編"
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "article",
+   "angle": "「ながます」のデジタルスタンプラリー申込が今日12月17日午後以降に開始予定。企画は明日18日開幕",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。引換時間が8:30〜18:00に変わった点も追記"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-amagase-touma-remember-shot-acrylic-stand-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "天ヶ瀬冬馬の「リメンバーショット」アクリルスタンドが2027年2月27日発売、1,980円(ムービック)",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-amagase-touma-remember-shot-acrylic-stand-2026",
+    "candidate_ids": [
+     "202612161232-explore-3",
+     "202612160223-grok-67"
+    ]
+   },
+   {
+    "slug": "sidem-legenders-bridal-solo-photo-banquet-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Legendersが式場のブライダルイメージモデルに。ソロフォトとバンケットの予約受付中、開催は2027年1月14日から",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-legenders-bridal-solo-photo-banquet-2027",
+    "candidate_ids": [
+     "202612161835-watch-11"
+    ]
+   },
+   {
+    "slug": "sidem-jr-kyushu-kumamoto-2027",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM×JR九州の初コラボ「さぁ行こう！熊本を元気に！」を2027年2月1日〜3月29日に実施。信玄誠司を中心に、特設サイトは12月18日正午公開",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-jr-kyushu-kumamoto-2027",
+    "candidate_ids": [
+     "202612161835-explore-23",
+     "202612162333-explore-13",
+     "202612162333-explore-14",
+     "202612170222-watch-0"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶、販売場所マップで♪ばくだん焼き本舗の販売が12月28日までと表示された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "update-3fd7e50500b4",
+     "update-aefc67dd98b9"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-sweet-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like?～ Sweet」の初回限定盤5,500円・通常盤などの仕様が公式に公開された(発売は2027年2月24日)",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-whats-it-taste-like-sweet-2027",
+    "candidate_ids": [
+     "202612151834-watch-0",
+     "202612160223-grok-93"
+    ]
+   },
+   {
+    "slug": "sidem-imasch-member-radio-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アイマスchメンバー限定ラジオが今夜19時から。宮﨑雅也がMC、中村繪里子がゲスト",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "imasch-member-radio-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-17-imasch-member-radio-2026-12-開始"
+    ]
+   },
+   {
+    "slug": "sidem-nagamasu-collab-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "「ながます」のデジタルスタンプラリー申込が今日12月17日午後以降に開始予定。企画は明日18日開幕",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-sidem-nagamasu-collab-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-passion-challenge-battle-fes-prelude-2026",
+    "reason": "その他",
+    "note": "配信は12月16日20時に終了済み。バトルフェスは12/26開幕だが素材に当日の新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

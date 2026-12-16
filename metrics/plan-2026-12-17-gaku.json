@@ -1,0 +1,324 @@
+{
+ "decisions": {
+  "imas-birthdays-2026-12-16": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "海奏ララバイMVは12/15・12/16号で既報。出典変更も新しい事実なし"
+  },
+  "hatsuboshi-store-antique-doll-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "facts に変更前の行しかなく、変更後が無い。変わった点を確認できない"
+  },
+  "gaku-kaisou-lullaby-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/15号の「海奏ララバイ ガシャ」本日11時開始で既報"
+  },
+  "gaku-tops-assist-mode-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16号のTOPS記事に同内容。新しい事実なし"
+  },
+  "gaku-gearbeat-concerto-usage-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concertoポップアップストア(12/24〜1/11)の購入点数上限など利用案内",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-radio-2026-12-23": {
+   "action": "article",
+   "angle": "初星学園放送部12/23放送回は小鹿なお・春咲暖がゲストで年内ラスト、2026年を振り返る",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-love-and-joy-2m-2026": {
+   "action": "article",
+   "angle": "『Love & Joy』MVが200万再生を突破",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-seasong-lullaby-mv-premiere-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/15・12/16号でMV公開と制作陣を既報"
+  },
+  "gaku-wednesday-ticket-2026-12-16": {
+   "action": "article",
+   "angle": "今週の学マ水曜日ガシャチケット1枚で海奏ララバイガシャを1回引ける",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "期限はfactsに無し。単独記事(roundup は3件未満)"
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "article",
+   "angle": "Duet Song Collection特装盤で藤田ことね・十王星南が歌う「Campus mode!!」試聴公開、ASOBI STORE限定の私服ver.ジャケット",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/15号は咲季・佑芽版のみ。ことね・星南版の試聴が新しい事実"
+  },
+  "kitamura-gakuen-new-year-cards-2027": {
+   "action": "article",
+   "angle": "学マス×キタムラ年賀状の注文・支払いは12月20日23時59分まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hiwatari-kanae-single-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江1st Singleリリース記念イベントの応募(アニメイト全額内金予約→CLUB animate申込)は12月20日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "1st-release-event キーを統合"
+  },
+  "gakumas-chibigurumi-face-pouch": {
+   "action": "article",
+   "angle": "ちびぐるみフェイスポーチvol.1(5種)が本日12/17から全国のクレーンゲームに順次登場、vol.2・3は1月・2月",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "vol1 キーを統合"
+  },
+  "gaku-patty3-reservation-extension-2026": {
+   "action": "article",
+   "angle": "ぬい・いつぬいおきがえシリーズ・Museum Cardの予約は本日12月17日13時まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hiwatari-kanae-1st-release-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ応募締切"
+  },
+  "gaku-chibiguru-face-pouch-vol1-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakumas-chibigurumi-face-pouch",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品・同じ登場日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gearbeat-concerto-usage-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "Gearbeat Concertoポップアップストア(12/24〜1/11)の購入点数上限など利用案内",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gaku-gearbeat-concerto-usage-2026",
+    "candidate_ids": [
+     "202612162333-explore-10"
+    ]
+   },
+   {
+    "slug": "gaku-radio-2026-12-23",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部12/23放送回は小鹿なお・春咲暖がゲストで年内ラスト、2026年を振り返る",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-radio-2026-12-23",
+    "candidate_ids": [
+     "202612170222-grok-29"
+    ]
+   },
+   {
+    "slug": "gaku-love-and-joy-2m-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "『Love & Joy』MVが200万再生を突破",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-love-and-joy-2m-2026",
+    "candidate_ids": [
+     "202612170222-grok-31"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-ticket-2026-12-16",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "今週の学マ水曜日ガシャチケット1枚で海奏ララバイガシャを1回引ける",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-wednesday-ticket-2026-12-16",
+    "candidate_ids": [
+     "202612170222-grok-33"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-special-edition-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Duet Song Collection特装盤で藤田ことね・十王星南が歌う「Campus mode!!」試聴公開、ASOBI STORE限定の私服ver.ジャケット",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-duet-song-collection-special-edition-2027",
+    "candidate_ids": [
+     "202612170222-grok-45",
+     "202612170222-grok-48"
+    ]
+   },
+   {
+    "slug": "gaku-kitamura-gakuen-new-year-cards-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス×キタムラ年賀状の注文・支払いは12月20日23時59分まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "kitamura-gakuen-new-year-cards-2027",
+    "candidate_ids": [
+     "sched-2026-12-17-kitamura-gakuen-new-year-cards-2027-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-single-release-event-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "氷渡香名江1st Singleリリース記念イベントの応募(アニメイト全額内金予約→CLUB animate申込)は12月20日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-hiwatari-kanae-single-release-event-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-gaku-hiwatari-kanae-single-release-event-2026-締切前",
+     "sched-2026-12-17-gaku-hiwatari-kanae-single-release-event-2026-締切前-src1",
+     "sched-2026-12-17-gaku-hiwatari-kanae-1st-release-event-2026-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-chibigurumi-face-pouch",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ちびぐるみフェイスポーチvol.1(5種)が本日12/17から全国のクレーンゲームに順次登場、vol.2・3は1月・2月",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gakumas-chibigurumi-face-pouch",
+    "candidate_ids": [
+     "sched-2026-12-17-gakumas-chibigurumi-face-pouch-開始",
+     "sched-2026-12-17-gaku-chibiguru-face-pouch-vol1-2026-発売"
+    ]
+   },
+   {
+    "slug": "gaku-patty3-reservation-extension-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ぬい・いつぬいおきがえシリーズ・Museum Cardの予約は本日12月17日13時まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-patty3-reservation-extension-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-gaku-patty3-reservation-extension-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-birthdays-2026-12-16",
+    "reason": "既報",
+    "note": "海奏ララバイMVは12/15・12/16号で既報。出典変更も新しい事実なし"
+   },
+   {
+    "dedup_key": "hatsuboshi-store-antique-doll-goods-2026",
+    "reason": "出典不足",
+    "note": "facts に変更前の行しかなく、変更後が無い。変わった点を確認できない"
+   },
+   {
+    "dedup_key": "gaku-kaisou-lullaby-gacha-2026",
+    "reason": "既報",
+    "note": "12/15号の「海奏ララバイ ガシャ」本日11時開始で既報"
+   },
+   {
+    "dedup_key": "gaku-tops-assist-mode-2026",
+    "reason": "既報",
+    "note": "12/16号のTOPS記事に同内容。新しい事実なし"
+   },
+   {
+    "dedup_key": "gaku-seasong-lullaby-mv-premiere-2026",
+    "reason": "既報",
+    "note": "12/15・12/16号でMV公開と制作陣を既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

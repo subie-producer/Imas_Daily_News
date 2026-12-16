@@ -1,0 +1,283 @@
+{
+ "decisions": {
+  "shiny-new-idol-teaser-2026-12-17": {
+   "action": "article",
+   "angle": "予告されていた新アイドルが本日15時に登場する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-merry-shinysmas-sp-2026": {
+   "action": "article",
+   "angle": "シャニマス生配信「メリー シャニスマス SP」が12月23日19時に決定。出演者と流行語大賞の発表",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-stream-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-merry-shinysmas-sp-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ生配信"
+  },
+  "shiny-chugai-comiket109-2026": {
+   "action": "article",
+   "angle": "中外鉱業がコミックマーケット109(12/29〜31)で新作シャニマスグッズを販売する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "企業の公式グッズ販売"
+  },
+  "shiny-kimikoi-cueshu-buzz-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/15号で試聴公開を記事化済み。拡散状況は二次情報"
+  },
+  "shiny-style-collection-2026-wave-four": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第4弾受注"
+  },
+  "shiny-stream-2026-12-23": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-merry-shinysmas-sp-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ生配信"
+  },
+  "shiny-song-prism-ar-lighting-221": {
+   "action": "article",
+   "angle": "シャニソンVer.2.21.0で、フォトスタジオのAR撮影でアイドルごとの照明の強さを調整できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-refrac7ions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注(12/20締切)"
+  },
+  "shiny-style-collection-refrac7ions-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注(12/20締切)"
+  },
+  "shiny-style-collection-desire-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズとポストカードブックの受注は12月20日まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-monochrome-edge-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "モノクロエッジStyleは同じ受注・同じ締切"
+  },
+  "shiny-maintenance-2026-12-17": {
+   "action": "article",
+   "angle": "本日12時〜15時にメンテナンス。10連無料スタンプガシャは開始前まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-winter-idol-training-2026": {
+   "action": "article",
+   "angle": "育成イベント「冬のアイドル強化週間」が本日開始、2027年1月12日11時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-winter-idol-training-week-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-winter-idol-training-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベント"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-new-idol-teaser-2026-12-17",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "予告されていた新アイドルが本日15時に登場する",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-new-idol-teaser-2026-12-17",
+    "candidate_ids": [
+     "202612160733-explore-5",
+     "sched-2026-12-17-shiny-new-idol-teaser-2026-12-17-開始"
+    ]
+   },
+   {
+    "slug": "shiny-merry-shinysmas-sp-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニマス生配信「メリー シャニスマス SP」が12月23日19時に決定。出演者と流行語大賞の発表",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shiny-merry-shinysmas-sp-2026",
+    "candidate_ids": [
+     "202612161232-watch-0",
+     "202612161835-explore-22",
+     "202612162333-explore-8",
+     "202612161232-explore-1",
+     "202612170222-grok-27",
+     "202612170222-grok-42",
+     "202612170222-grok-43"
+    ]
+   },
+   {
+    "slug": "shiny-chugai-comiket109-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "中外鉱業がコミックマーケット109(12/29〜31)で新作シャニマスグッズを販売する",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-chugai-comiket109-2026",
+    "candidate_ids": [
+     "202612161835-watch-2",
+     "202612162333-explore-7"
+    ]
+   },
+   {
+    "slug": "shiny-song-prism-ar-lighting-221",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンVer.2.21.0で、フォトスタジオのAR撮影でアイドルごとの照明の強さを調整できる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-song-prism-ar-lighting-221",
+    "candidate_ids": [
+     "202612170222-grok-28"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-desire-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズとポストカードブックの受注は12月20日まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-style-collection-desire-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-shiny-style-collection-desire-2026-締切前",
+     "sched-2026-12-17-shiny-style-collection-desire-2026-締切前-src1",
+     "202612170222-grok-26",
+     "202612170222-grok-41",
+     "202612170222-grok-44",
+     "202612160223-grok-78",
+     "202612150225-grok-63",
+     "sched-2026-12-17-shiny-style-monochrome-edge-2026-締切前",
+     "sched-2026-12-17-shiny-style-monochrome-edge-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-17",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "本日12時〜15時にメンテナンス。10連無料スタンプガシャは開始前まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-maintenance-2026-12-17",
+    "candidate_ids": [
+     "sched-2026-12-17-shiny-maintenance-2026-12-17-開始"
+    ]
+   },
+   {
+    "slug": "shiny-winter-idol-training-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "育成イベント「冬のアイドル強化週間」が本日開始、2027年1月12日11時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-winter-idol-training-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-shiny-winter-idol-training-2026-開始",
+     "sched-2026-12-17-shiny-winter-idol-training-week-2026-開始",
+     "sched-2026-12-17-shiny-winter-idol-training-week-2026-開始-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-kimikoi-cueshu-buzz-2026",
+    "reason": "既報",
+    "note": "12/15号で試聴公開を記事化済み。拡散状況は二次情報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

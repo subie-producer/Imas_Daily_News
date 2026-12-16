@@ -1033,5 +1033,39 @@
   "src_candidate_id": "202612160223-grok-91",
   "companion_of": "sched-2026-12-21-tours-mini-score-ranking-2026-結果",
   "src_dedup_key": "tours-mini-score-ranking-2026"
+ },
+ {
+  "id": "sched-2026-12-21-tours-mini-score-ranking-1-2026-結果",
+  "dedup_key": "tours-mini-score-ranking-1-2026",
+  "brand": "joint",
+  "subject": "ツアマス ミニスコアランキング最終結果発表",
+  "kind": "結果",
+  "note": "12:00に公開される最終結果を見に行ける",
+  "reserved_on": "2026-12-17",
+  "occurs_on": "2026-12-21",
+  "title": "第1回ミニスコアランキング R以下限定大会",
+  "url": "https://idolmaster-tours-w.bn-am.net/news/detail/61",
+  "source_type": "公式",
+  "facts": [
+   "開催期間: 2026年12月18日（金）7:00～2026年12月20日（日）25:59",
+   "最終結果発表: 2026年12月21日（月）12:00 公開",
+   "ランキングは12月19日～21日まで毎日更新。",
+   "楽曲はSpread the Wings!!。",
+   "難易度はEXPERT。",
+   "衣装、サポート、SPアピールはレアリティR以下（R、N、TR）のカードのみ使用可能。",
+   "アクセサリーはレアリティに関係なく自由に設定できる。",
+   "結果は生配信・公式Xで発表、紹介される。",
+   "現時点で称号やゲームアイテム等の報酬はない。",
+   "マイページでのエントリー期間: 2026年12月15日（火）21:00～2026年12月20日（日）25:59",
+   "エントリーにはアイドルマスター TOURSマイページの登録が必要。",
+   "プロデューサー名や編成情報を公式X等で紹介する可能性がある。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-18",
+  "deadline": "2026-12-20",
+  "link_from": "https://x.com/TOURS_imas/status/2132809160077213807",
+  "src_candidate_id": "202612170222-grok-35"
  }
 ]

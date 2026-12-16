@@ -325,5 +325,53 @@
   "src_candidate_id": "202612150225-grok-64",
   "companion_of": "sched-2027-03-17-gaku-duet-song-collection-special-edition-2027-発売",
   "src_dedup_key": "gaku-duet-song-collection-special-edition-2027"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection-special-2027-発売",
+  "dedup_key": "gaku-duet-song-collection-special-2027",
+  "brand": "gaku",
+  "subject": "初星学園 Duet Song Collection 特装盤 3種同時購入セット発売",
+  "kind": "発売",
+  "note": "ASOBI STOREで特装盤3種同時購入セット(税込10,500円)が購入できる(発売予定日)",
+  "reserved_on": "2026-12-17",
+  "occurs_on": "2027-03-17",
+  "title": "Duet Song Collection 特装盤 Campus mode!!試聴公開",
+  "url": "https://x.com/gkmas_official/status/2133124999263183355",
+  "source_type": "公式",
+  "facts": [
+   "／",
+   "Duet Song Collection 特装盤",
+   "ASOBI STOREにて予約受付中📢",
+   "＼",
+   "藤田ことね・十王星南2人で歌唱する",
+   "「Campus mode!!」の試聴動画を公開🔥",
+   "ASOBI STORE特装盤限定！✨",
+   "「お気に入りの私服ver.」の新規描き下ろしジャケットイラストにも注目です👀",
+   "🛒ご予約はこちら"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612170222-grok-45"
+ },
+ {
+  "id": "sched-2027-03-17-gaku-duet-song-collection-special-2027-発売-src1",
+  "dedup_key": "gaku-duet-song-collection-special-2027",
+  "brand": "gaku",
+  "subject": "初星学園 Duet Song Collection 特装盤 3種同時購入セット発売",
+  "kind": "発売",
+  "note": "ASOBI STOREで特装盤3種同時購入セット(税込10,500円)が購入できる(発売予定日)",
+  "reserved_on": "2026-12-17",
+  "occurs_on": "2027-03-17",
+  "title": "ASOBI STORE「初星学園 Duet Song Collection 特装盤 3種同時購入セット 【クロスファイア・慟哭のコンチェルト・FANTASTIC GATHERING!】」",
+  "url": "https://shop.asobistore.jp/products/detail/250921-00-00-00",
+  "source_type": "公式",
+  "facts": [
+   "ASOBI STOREの商品ページには「初星学園 Duet Song Collection 特装盤 3種同時購入セット」の税込価格が10,500円、品番がBNEI-00646、発売日が2027年3月17日予定と記載。BOXは特装盤1点あたり縦130mm×横145mm×高さ15mm。セット特典はクロスファイアver.、慟哭のコンチェルトver.、FANTASTIC GATHERING!ver.のスマホサイズステッカー各1点と、お気に入りの私服ver.の同ステッカー3点。サイズ約W50mm×H50mm、特典は無くなり次第終了。各CDの収録内容は5曲で、FANTASTIC GATHERING!特装盤には「FANTASTIC GATHERING!」「FANTASTIC GATHERING! [Instrumental]」「初［藤田ことね・十王星南 ver.］」「Campus mode!!［藤田ことね・十王星南 ver.］」「標［藤田ことね・十王星南 ver.］」を収録。商品ページで購入可能。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612170222-grok-45",
+  "companion_of": "sched-2027-03-17-gaku-duet-song-collection-special-2027-発売",
+  "src_dedup_key": "gaku-duet-song-collection-special-2027"
  }
 ]

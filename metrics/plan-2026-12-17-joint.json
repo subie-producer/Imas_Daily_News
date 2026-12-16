@@ -1,0 +1,166 @@
+{
+ "decisions": {
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "article",
+   "angle": "S2弾Exのツアーズレアカード全30種と、12月22日7時から1月20日25時59分までの導入期間・入手方法(Pマイル消費順など)",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(12/16)は黛冬優子・SOS・衣装のみ。レアカード30種・期間・入手条件が新規"
+  },
+  "tours-momoko-birthday-maintenance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-rhythm-live-festival-final-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典ページは決勝大会の概要(1/16・会場・タイムテーブル)に変わった。同じ決勝大会の記事に統合"
+  },
+  "tours-mini-score-ranking-2026": {
+   "action": "article",
+   "angle": "ミニスコアランキング第1回は明日12月18日7時開始、エントリーは20日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開始が翌日、エントリー締切が3日以内。新事実は無く期日の知らせ"
+  },
+  "deremiri-clash-match-warmup-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-flag-produce-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "のぼりプロデュース権の受付中告知で同じ施策"
+  },
+  "tours-s2ex-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "S2弾Exカードリスト公開の告知で同じ出来事。新しい事実は無い"
+  },
+  "tours-rhythm-live-festival-final-2027": {
+   "action": "article",
+   "angle": "RHYTHM LIVE FESTIVAL 2027の決勝大会は2027年1月16日、バンダイナムコエクスペリエンス本社で開催。タイムテーブルと生配信が公式サイトに追記された",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "桃子誕生日の出典更新の主題(決勝の日程・会場・タイムテーブル)を統合"
+  },
+  "deremilli-flag-produce-2027": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!オリジナルのぼりの購入エントリー・デザイン提出は12月20日23時59分まで(あと3日)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。ウォームアップ告知の主題を統合"
+  },
+  "union-arena-producer-card-fes-2027": {
+   "action": "article",
+   "angle": "ユニオンアリーナ3on3プロデューサーカードフェスの事前応募は12月20日まで、当選発表は12月25日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。応募締切が3日以内"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "S2弾Exのツアーズレアカード全30種と、12月22日7時から1月20日25時59分までの導入期間・入手方法(Pマイル消費順など)",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "candidate_ids": [
+     "202612161835-watch-12",
+     "202612170222-grok-50"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-ranking-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ミニスコアランキング第1回は明日12月18日7時開始、エントリーは20日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "tours-mini-score-ranking-2026",
+    "candidate_ids": [
+     "202612170222-grok-35",
+     "202612170222-grok-52"
+    ]
+   },
+   {
+    "slug": "joint-tours-rhythm-live-festival-final-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "RHYTHM LIVE FESTIVAL 2027の決勝大会は2027年1月16日、バンダイナムコエクスペリエンス本社で開催。タイムテーブルと生配信が公式サイトに追記された",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "tours-rhythm-live-festival-final-2027",
+    "candidate_ids": [
+     "202612170222-grok-51",
+     "update-d7b7d0fdf034"
+    ]
+   },
+   {
+    "slug": "joint-deremilli-flag-produce-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!オリジナルのぼりの購入エントリー・デザイン提出は12月20日23時59分まで(あと3日)",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "deremilli-flag-produce-2027",
+    "candidate_ids": [
+     "sched-2026-12-17-deremilli-flag-produce-2027-締切前",
+     "sched-2026-12-17-deremilli-flag-produce-2027-締切前-src1",
+     "sched-2026-12-17-deremilli-flag-produce-2027-締切前-src2",
+     "202612170222-grok-38",
+     "202612170222-grok-39",
+     "202612170222-grok-40"
+    ]
+   },
+   {
+    "slug": "joint-union-arena-producer-card-fes-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ユニオンアリーナ3on3プロデューサーカードフェスの事前応募は12月20日まで、当選発表は12月25日",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "union-arena-producer-card-fes-2027",
+    "candidate_ids": [
+     "sched-2026-12-17-union-arena-producer-card-fes-2027-締切前"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

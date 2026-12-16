@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "fan-yuzu-akane-ad-2027": {
+   "action": "article",
+   "angle": "デレミリ合同ライブ開催週に愛知県と千葉県で掲出予定の喜多見柚・野々原茜の応援広告が支援募集を締め切り、残り8口分は主催者が負担する。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はX投稿1件のみ(未確認・低エンゲージメント)。culture 面の細かい話題として扱い、断定せず書く。"
+  },
+  "nara-kariin-pilgrimage-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "明日香村コラボの開幕は cg 面の cg-asuka-fujiwara-world-heritage-collab-2026 が記事にする。聖地巡礼の案内は12/10号で既報。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-fan-yuzu-akane-ad-2027",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "デレミリ合同ライブ開催週に愛知県と千葉県で掲出予定の喜多見柚・野々原茜の応援広告が支援募集を締め切り、残り8口分は主催者が負担する。",
+    "purpose": "新情報",
+    "lead_score": 0,
+    "dedup_key": "fan-yuzu-akane-ad-2027",
+    "candidate_ids": [
+     "202612170222-grok-37"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "nara-kariin-pilgrimage-2026",
+    "reason": "重複",
+    "note": "明日香村コラボの開幕は cg 面の cg-asuka-fujiwara-world-heritage-collab-2026 が記事にする。聖地巡礼の案内は12/10号で既報。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

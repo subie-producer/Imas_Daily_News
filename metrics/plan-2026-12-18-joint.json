@@ -1,0 +1,148 @@
+{
+ "decisions": {
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "黛冬優子・SOS追加は12/16、レアカード全30種と入手方法は12/17の記事で既出。導入は12/22で3日以内のトリガーにも当たらない"
+  },
+  "deremilli-flags-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremilli-flag-produce-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じのぼり企画の募集告知"
+  },
+  "deremilli-flag-produce-2027": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!の会場のぼりプロデュース権、購入エントリーとデザイン提出の締切は12月20日23時59分で残り2日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内に迫っている。のぼり募集の別URL(deremilli-flags-2026)も統合"
+  },
+  "tours-christmas-commu-2026": {
+   "action": "article",
+   "angle": "ツアマスのクリスマスコミュとログインボーナスが本日12月18日7時から28日まで始まる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本日開始。定常運営まとめは3件に満たないため単独の記事にする"
+  },
+  "imas-30ms-sticker-campaign-2026": {
+   "action": "article",
+   "angle": "30MSアイマス20周年コラボのステッカー特典、第一弾は本日12月18日が最終日で、第二弾は19日から。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の終了日。出典は当事者で verify が unconfirmed なので、校閲で確認する"
+  },
+  "tours-mini-score-ranking-2026": {
+   "action": "article",
+   "angle": "ツアマスの第1回ミニスコアランキング(R以下限定大会)が本日7時に開始。エントリーは12月20日25時59分まで、最終結果は21日12時に公開。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本日開始とエントリー締切前の2つの続報予約を1記事にまとめる。-1 の主題も統合"
+  },
+  "tours-mini-score-ranking-1-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-mini-score-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ大会の開始告知(続報予約の開始)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-deremilli-flag-produce-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!の会場のぼりプロデュース権、購入エントリーとデザイン提出の締切は12月20日23時59分で残り2日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "deremilli-flag-produce-2027",
+    "candidate_ids": [
+     "202612180220-grok-13",
+     "202612180220-grok-44",
+     "202612180220-grok-47",
+     "202612180220-grok-9"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-commu-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのクリスマスコミュとログインボーナスが本日12月18日7時から28日まで始まる。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "tours-christmas-commu-2026",
+    "candidate_ids": [
+     "202612180220-grok-31"
+    ]
+   },
+   {
+    "slug": "joint-imas-30ms-sticker-campaign-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "30MSアイマス20周年コラボのステッカー特典、第一弾は本日12月18日が最終日で、第二弾は19日から。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "imas-30ms-sticker-campaign-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-imas-30ms-sticker-campaign-2026-終了"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-ranking-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "ツアマスの第1回ミニスコアランキング(R以下限定大会)が本日7時に開始。エントリーは12月20日25時59分まで、最終結果は21日12時に公開。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "tours-mini-score-ranking-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-tours-mini-score-ranking-2026-締切前",
+     "sched-2026-12-18-tours-mini-score-ranking-2026-締切前-src1",
+     "sched-2026-12-18-tours-mini-score-ranking-2026-開始",
+     "sched-2026-12-18-tours-mini-score-ranking-2026-開始-src1",
+     "sched-2026-12-18-tours-mini-score-ranking-1-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "reason": "既報",
+    "note": "黛冬優子・SOS追加は12/16、レアカード全30種と入手方法は12/17の記事で既出。導入は12/22で3日以内のトリガーにも当たらない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

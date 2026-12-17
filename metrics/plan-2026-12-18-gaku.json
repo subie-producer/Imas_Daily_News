@@ -1,0 +1,174 @@
+{
+ "decisions": {
+  "gaku-gearbeat-concerto-usage-2026": {
+   "action": "article",
+   "angle": "アトレ秋葉原店の12月24・25日分WEB事前予約(先着)が本日20時に受付開始",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の予約手順を当日の開始として伝え直す"
+  },
+  "kitamura-gakuen-new-year-cards-2027": {
+   "action": "article",
+   "angle": "学マス×カメラのキタムラ年賀状の注文・支払い締切は12月20日23時59分で残り2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガー"
+  },
+  "gaku-hiwatari-kanae-single-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江 1st Singleリリース記念イベントの応募締切は12月20日23時59分で残り2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "1st-release-event を統合"
+  },
+  "gaku-hiwatari-kanae-1st-release-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの応募締切"
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "article",
+   "angle": "秦谷美鈴の誕生日お祝いメッセージと懺悔の募集は12月21日まで、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "hatsuboshi-store-antique-doll-goods-2026": {
+   "action": "article",
+   "angle": "ハツボシストアとONLINEでアンティークドールグッズが本日12月18日から発売、店内では篠澤広のポスターも展示開始",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ポスター展示開始を統合"
+  },
+  "gaku-year-end-hatsuboshi-quiz-2026": {
+   "action": "article",
+   "angle": "どやっと☆年末初星クイズの回答締切は12月21日19時29分で残り3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "hatsuboshi-store-antique-doll-poster-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hatsuboshi-store-antique-doll-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じストア開店・同じ来店行動のため統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gearbeat-concerto-usage-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "アトレ秋葉原店の12月24・25日分WEB事前予約(先着)が本日20時に受付開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "gaku-gearbeat-concerto-usage-2026",
+    "candidate_ids": [
+     "202612172332-explore-6",
+     "sched-2026-12-18-gaku-gearbeat-concerto-usage-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-kitamura-gakuen-new-year-cards-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス×カメラのキタムラ年賀状の注文・支払い締切は12月20日23時59分で残り2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "kitamura-gakuen-new-year-cards-2027",
+    "candidate_ids": [
+     "sched-2026-12-17-kitamura-gakuen-new-year-cards-2027-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-single-release-event-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江 1st Singleリリース記念イベントの応募締切は12月20日23時59分で残り2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-hiwatari-kanae-single-release-event-2026",
+    "candidate_ids": [
+     "sched-2026-12-17-gaku-hiwatari-kanae-single-release-event-2026-締切前",
+     "sched-2026-12-17-gaku-hiwatari-kanae-single-release-event-2026-締切前-src1",
+     "sched-2026-12-17-gaku-hiwatari-kanae-1st-release-event-2026-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-misuzu-birthday-messages-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴の誕生日お祝いメッセージと懺悔の募集は12月21日まで、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "candidate_ids": [
+     "sched-2026-12-18-misuzu-birthday-messages-2027-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-store-antique-doll-goods-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "ハツボシストアとONLINEでアンティークドールグッズが本日12月18日から発売、店内では篠澤広のポスターも展示開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "hatsuboshi-store-antique-doll-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-hatsuboshi-store-antique-doll-goods-2026-発売",
+     "sched-2026-12-18-hatsuboshi-store-antique-doll-poster-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-hatsuboshi-quiz-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "どやっと☆年末初星クイズの回答締切は12月21日19時29分で残り3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-gaku-year-end-hatsuboshi-quiz-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

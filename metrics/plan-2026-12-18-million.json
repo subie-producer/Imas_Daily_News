@@ -1,0 +1,185 @@
+{
+ "decisions": {
+  "million-247-live-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "9.5周年24/7配信は既報。17日22時開始分は告知日の話題で、今日の新事実・トリガーなし"
+  },
+  "million-gradation-song-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-17号の記事に同じ内容(楽曲・限定コミュ・限定カード)が既出。新事実なし"
+  },
+  "million-criminally-dinner-gacha-2026-12": {
+   "action": "article",
+   "angle": "マンスリー・オルタナティブ『Criminally Dinner』ガシャが12月25日14:59までの開催で、限定SSRは星井美希と中谷育、衣装付きSRに百瀬莉緒。付属衣装・MV更新・劇場バナーも併せて伝える。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ施策の6主題を統合(素材7件)"
+  },
+  "million-cyber-planet-pop-up-goods-order-2026": {
+   "action": "article",
+   "angle": "Cyber Planet POP UP SHOPで販売したミリオンライブ商品が全国のホビーショップで予約受付中。MEDICOS ONLINE SHOPの受注は12月23日まで(特典なし)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "verify は unconfirmed。出典は当事者の投稿で、校閲で確認"
+  },
+  "million-criminally-dinner-four-panel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ施策の関連コンテンツ"
+  },
+  "million-criminally-dinner-theater-banner-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ施策の関連コンテンツ"
+  },
+  "million-criminally-dinner-rio-item-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャのカード付属アイテム"
+  },
+  "million-criminally-dinner-card-costumes-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャのカード付属衣装"
+  },
+  "million-criminally-dinner-mv-update-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ記念のMV更新"
+  },
+  "million-criminally-dinner-miki-card-costume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-criminally-dinner-gacha-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャのカード付属衣装"
+  },
+  "futamasu-machida-manhole-card-2026": {
+   "action": "article",
+   "angle": "ロコのマンホールカードの無料配布が本日11時から18時まで、町田のはっとまちだで始まる(1人1枚、代理受け取り不可、年末年始は12月30日〜1月2日休止)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。今日開始のトリガー。既報の価格・条件は新事実に数えない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-criminally-dinner-gacha-2026-12",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "マンスリー・オルタナティブ『Criminally Dinner』ガシャが12月25日14:59までの開催で、限定SSRは星井美希と中谷育、衣装付きSRに百瀬莉緒。付属衣装・MV更新・劇場バナーも併せて伝える。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "million-criminally-dinner-gacha-2026-12",
+    "candidate_ids": [
+     "202612180220-grok-15",
+     "202612170222-grok-5",
+     "202612170222-grok-6",
+     "202612170222-grok-7",
+     "202612170222-grok-14",
+     "202612170222-grok-15",
+     "202612170222-grok-24"
+    ]
+   },
+   {
+    "slug": "million-cyber-planet-pop-up-goods-order-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Cyber Planet POP UP SHOPで販売したミリオンライブ商品が全国のホビーショップで予約受付中。MEDICOS ONLINE SHOPの受注は12月23日まで(特典なし)。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-cyber-planet-pop-up-goods-order-2026",
+    "candidate_ids": [
+     "202612180220-grok-16"
+    ]
+   },
+   {
+    "slug": "million-futamasu-machida-manhole-card-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ロコのマンホールカードの無料配布が本日11時から18時まで、町田のはっとまちだで始まる(1人1枚、代理受け取り不可、年末年始は12月30日〜1月2日休止)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "futamasu-machida-manhole-card-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-futamasu-machida-manhole-card-2026-開始",
+     "sched-2026-12-18-futamasu-machida-manhole-card-2026-開始-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-247-live-stream-2026",
+    "reason": "既報",
+    "note": "9.5周年24/7配信は既報。17日22時開始分は告知日の話題で、今日の新事実・トリガーなし"
+   },
+   {
+    "dedup_key": "million-gradation-song-2026",
+    "reason": "既報",
+    "note": "12-17号の記事に同じ内容(楽曲・限定コミュ・限定カード)が既出。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

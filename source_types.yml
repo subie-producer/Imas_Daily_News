@@ -319,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - prtimes.com           # 合議で追加: 一般の配信サービス。掲載元はJR九州の自社発表。二次情報の媒体ではない
   - jrkyushu.co.jp        # 合議で追加: JR九州の企業サイト。SideM初コラボの告知を出すコラボ先
   - open.spotify.com      # 合議で追加: 多数作品を扱う一般の配信サービス。ストアや編集プレイリストも販売元扱い
   - keio-arena.tokyo      # 合議で追加: 会場サイト。指定管理者は東京都、ネーミングは京王電鉄で、アイマス以外の会場
@@ -681,6 +682,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - C74dmQcEeEU         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～W」
     - 9_aPqal6h84         # 機械で追加: @ColumbiaMusicJp「【シンデレラガールズ】デレステ10thツアー千秋楽PV①【ア」
     - umyvkJ2is4I         # 機械で追加: @Lantis「【試聴動画】キミ恋Cue世主♡ / I'm a Cutie 」
     - 3VrM6LpVkRA         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～P」
@@ -1394,6 +1396,8 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - animate_event       # 合議で追加: アニメイトのイベント告知。販売店が催しの主催・販売元として一次発信
+    - oentai_jrkyushu     # 合議で追加: アカウント名がJR九州系。SideMとのコラボ告知を自ら発信
     - andgallery_info     # 合議で追加: シャニマスのコラボカフェ開催の一次発信。要約は途中で切れている
     - storeinfo_TEAM      # 合議で追加: ポップアップストアの開催を告知する主催・販売側
     - nicolive_PR         # 合議で追加: 一般の配信サービスのPRで、視聴案内を発信
@@ -1643,6 +1647,7 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=cblEUjfas9M: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imassc_official/status/2133578212143968565(公式)。リンク元と同じ新曲まとめ試聴動画(REFRAC7IONS)のページ
   youtube.com/watch?v=YzBr_c61TsU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2133109894760817013(公式)。『Love & Joy』のMVのページ。告知はそのMVの再生数を伝えている
   www.the-chara.com/view/search?search_category=ct5027: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20615(公式)。同じコラボの事後通販の商品一覧。告知は事後通販の受注を伝えている
   www.sakaseru.jp/mina/event/c1584f2d075b602251250a32d3de0593: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/y_tanoshimitai/status/2133224084985225545(ファン)。同じ応援広告の企画ページ。告知は支援募集の締切を伝えている

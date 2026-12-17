@@ -692,5 +692,34 @@
   "verify": "confirmed",
   "deadline": "2026-12-20",
   "src_candidate_id": "202612130226-grok-56"
+ },
+ {
+  "id": "sched-2027-03-03-sidem-whats-it-taste-like-spicy-2027-発売",
+  "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+  "brand": "sidem",
+  "subject": "SideM「What's it taste like?」Spicy 発売",
+  "kind": "発売",
+  "note": "CDが発売され、店頭やCD SHOPで購入できる",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2027-03-03",
+  "title": "『What's it taste like?』Spicy 試聴動画公開",
+  "url": "https://x.com/SideM_lantis/status/2133079680009810143",
+  "source_type": "準公式",
+  "facts": [
+   "「THE IDOLM@STER SideM ～What's it taste like?～ Spicy」は2027年3月3日発売。",
+   "新ストーリーシリーズ「AJIプロジェクト」と連動した楽曲を収録するCD。",
+   "試聴動画が公開された。YouTube: https://t.co/Kqw5v6xPTC",
+   "初回限定盤には各アイドルのソロVer.も収録される。",
+   "各CDそれぞれに異なるグッズが付属する。",
+   "パッケージは豪華仕様。",
+   "CD SHOP: https://t.co/04LAVOm4H7",
+   "リンク: https://t.co/Kqw5v6xPTC",
+   "リンク: https://t.co/04LAVOm4H7",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2027-03-03",
+  "src_candidate_id": "202612180220-grok-23"
  }
 ]

@@ -309,5 +309,82 @@
   "src_candidate_id": "202612130226-grok-42",
   "companion_of": "sched-2027-01-08-315pronight-january-broadcast-2027-開始",
   "src_dedup_key": "315pronight-public-recording-broadcast-2027"
+ },
+ {
+  "id": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前",
+  "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+  "brand": "sidem",
+  "subject": "冬馬リメンバーショットAS 確実確保の予約締切3日前",
+  "kind": "締切前",
+  "note": "1月11日までの予約で確実に用意されるため、ムービック通販で予約できる",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2027-01-11",
+  "title": "SideM原作版『リメンバーショット』アクリルスタンド",
+  "url": "https://x.com/imasnews765/status/2132800417855906063",
+  "source_type": "二次情報",
+  "facts": [
+   "発売日: 2027年02月27日",
+   "販売元: ムービック",
+   "商品: アイドルマスター SideM（原作版）アクリルスタンド／天ヶ瀬冬馬 リメンバーショット",
+   "価格: 1,980円（税込、送料無料）",
+   "「リメンバーショット」の描き下ろしイラストを使用。",
+   "JAN: 4550621781421",
+   "リンク: https://imasnews765.com/?p=32757",
+   "エンゲージメント: 低",
+   "言及アイドル: 天ヶ瀬冬馬"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2027-02-27",
+  "src_candidate_id": "202612160223-grok-67"
+ },
+ {
+  "id": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前-src1",
+  "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+  "brand": "sidem",
+  "subject": "冬馬リメンバーショットAS 確実確保の予約締切3日前",
+  "kind": "締切前",
+  "note": "1月11日までの予約で確実に用意されるため、ムービック通販で予約できる",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2027-01-11",
+  "title": "SideM原作版「リメンバーショット」アクリルスタンド",
+  "url": "https://imasnews765.com/?p=32757",
+  "source_type": "二次情報",
+  "facts": [
+   "商品名は「アイドルマスター SideM（原作版） アクリルスタンド／天ヶ瀬冬馬 リメンバーショット」。",
+   "「リメンバーショット」の描き下ろしイラストを使用したアクリルスタンド。",
+   "発売日: 2027年02月27日",
+   "販売元はムービック。",
+   "JAN: 4550621781421",
+   "価格: 1,980円（税込、送料無料）。",
+   "エンゲージメント: 低",
+   "言及アイドル: 天ヶ瀬冬馬"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612161232-explore-3",
+  "companion_of": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前",
+  "src_dedup_key": "sidem-amagase-touma-remember-shot-acrylic-stand-2026"
+ },
+ {
+  "id": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前-src2",
+  "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+  "brand": "sidem",
+  "subject": "冬馬リメンバーショットAS 確実確保の予約締切3日前",
+  "kind": "締切前",
+  "note": "1月11日までの予約で確実に用意されるため、ムービック通販で予約できる",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2027-01-11",
+  "title": "ムービック通販「アイドルマスター SideM アクリルスタンド／天ヶ瀬冬馬 リメンバーショット」",
+  "url": "https://www.movic.jp/shop/g/g00999-00350-04730/",
+  "source_type": "当事者",
+  "facts": [
+   "ムービック通販の商品ページでは「アイドルマスター SideM アクリルスタンド／天ヶ瀬冬馬 リメンバーショット」を1,980円で販売。発売日は2027年2月27日頃発売予定。購入上限は1会計おひとり様5点まで。2027年1月11日までの予約で確実に用意され、それ以降は上限数に達し次第受付終了。サイズは高さ約20cm以内（キャラクターにより異なる）、素材・仕様はアクリル製／フルカラー印刷。JANコード4550621781421。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612160223-grok-67",
+  "companion_of": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前",
+  "src_dedup_key": "sidem-remember-shot-acrylic-stand-2027"
  }
 ]

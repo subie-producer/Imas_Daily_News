@@ -1265,5 +1265,32 @@
   "src_candidate_id": "202612130226-grok-117",
   "companion_of": "sched-2026-12-28-valiv-3rdlive-meeting-ticket-2027-締切前",
   "src_dedup_key": "valiv-3rdlive-meeting-ticket-2027"
+ },
+ {
+  "id": "sched-2026-12-28-tours-christmas-commu-2026-終了",
+  "dedup_key": "tours-christmas-commu-2026",
+  "brand": "joint",
+  "subject": "ツアマス クリスマスコミュ再生期間終了",
+  "kind": "終了",
+  "note": "担当アイドルのクリスマスコミュを見られる最終日(コミュは29日1:59、ログインボーナスは28日23:59まで)",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2026-12-29",
+  "title": "ツアマス クリスマスコミュとログインボーナス",
+  "url": "https://x.com/TOURS_imas/status/2133487383202914760",
+  "source_type": "公式",
+  "facts": [
+   "コミュ再生期間: 12/18(金)07:00～12/28(月)25:59",
+   "ログインボーナス期間: 12/18(金)07:00～12/28(月)23:59",
+   "期間中にログインすると、担当にしているアイドルの特別なコミュを見られる。",
+   "ログインボーナスも同時実施。",
+   "コミュはアミューズメントICカードを使用したプレイ時にのみ見られ、ログイン時に自動で発生する。",
+   "各アイドルにつき1日1回ずつログイン時に見られる。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-18",
+  "deadline": "2026-12-29",
+  "src_candidate_id": "202612180220-grok-31"
  }
 ]

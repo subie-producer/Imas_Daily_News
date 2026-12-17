@@ -781,5 +781,27 @@
   "src_candidate_id": "202612161835-explore-22",
   "companion_of": "sched-2026-12-23-shiny-merry-shinysmas-sp-2026-開始",
   "src_dedup_key": "shiny-merry-shanismas-sp-2026"
+ },
+ {
+  "id": "sched-2026-12-23-sidem-beit-monthly-theme-song-14-story-2026-発売",
+  "dedup_key": "sidem-beit-monthly-theme-song-14-story-2026",
+  "brand": "sidem",
+  "subject": "Beit「MONTHLY THEME SONG 14」CD発売",
+  "kind": "発売",
+  "note": "CDが発売され、封入シリアルコードで特典ストーリーを読める",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2026-12-23",
+  "title": "CD特典ストーリー『色々とりどり！』公開",
+  "url": "https://x.com/SideM_official/status/2133079681846923455",
+  "source_type": "公式",
+  "facts": [
+   "CD特典ストーリー『色々とりどり！』が公開された。",
+   "2026年12月23日発売予定のCD「THE IDOLM@STER SideM ～P@SSION CHALLENGE We are 315！～ MONTHLY THEME SONG 14 Beit」に同封のストーリー解放用シリアルコードを入力すると読める。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-23",
+  "src_candidate_id": "202612180220-grok-22"
  }
 ]

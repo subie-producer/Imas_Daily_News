@@ -1,0 +1,81 @@
+{
+ "decisions": {
+  "765-little-devil-swimsuit-2026": {
+   "action": "article",
+   "angle": "ミリシタに765PRO ALLSTARS13人用の新衣装「リトルデビルミズギ」が追加。衣装13人分とプラチナガシャ10回チケット付きで有償2500ジュエル。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プラチナスターツアービンゴ~Gradation~は12/23 20:59まで。同ids2件は同一知らせ。"
+  },
+  "imas-ch-members-radio-2027-01": {
+   "action": "article",
+   "angle": "アイマスchの2027年1月メンバー限定配信は1月26日、MC中村繪里子・ゲスト原涼子のリレー形式で、お便りも募集中。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典に「1月26日（木）」とあるが2027年1月26日は火曜。曜日は出典と照合して校閲で確認を。"
+  },
+  "hangetsu-revival-survey-2026": {
+   "action": "article",
+   "angle": "「はんげつ_REVIVAL」アンケートの回答締切は12月21日(月)で残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。既報の本文は期日とフォームのみで、新事実は無く期日の知らせとして扱う。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-little-devil-swimsuit-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "ミリシタに765PRO ALLSTARS13人用の新衣装「リトルデビルミズギ」が追加。衣装13人分とプラチナガシャ10回チケット付きで有償2500ジュエル。",
+    "purpose": "新情報",
+    "lead_score": 45,
+    "dedup_key": "765-little-devil-swimsuit-2026",
+    "candidate_ids": [
+     "202612170733-explore-0",
+     "202612180220-explore-1"
+    ]
+   },
+   {
+    "slug": "765-imas-ch-members-radio-2027-01",
+    "brand": "765",
+    "rank": "small",
+    "angle": "アイマスchの2027年1月メンバー限定配信は1月26日、MC中村繪里子・ゲスト原涼子のリレー形式で、お便りも募集中。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "imas-ch-members-radio-2027-01",
+    "candidate_ids": [
+     "202612180220-grok-7",
+     "202612180220-grok-35"
+    ]
+   },
+   {
+    "slug": "765-hangetsu-revival-survey-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "「はんげつ_REVIVAL」アンケートの回答締切は12月21日(月)で残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "hangetsu-revival-survey-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-hangetsu-revival-survey-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

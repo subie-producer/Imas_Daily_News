@@ -1,0 +1,94 @@
+{
+ "sidem-fbfes-wsi-linked-story-2026-12": {
+  "title": "「パッションチャレンジ特別編 バトルフェス前哨戦SP!!!」の配信アーカイブが公開され、26・27日の長野公演のチケットも販売中。",
+  "stage": "執筆で見送り",
+  "why": "OTHER 指定された手順のうち、素材の全URLをfetch_page.pyで読み、公式の公演情報・アーカイブを確認する工程を完了できていないため、根拠を確保した記事を作成できない。",
+  "candidate_ids": [
+   "202612180220-grok-21",
+   "202612180220-grok-52",
+   "202612180220-grok-53",
+   "202612160733-explore-6",
+   "202612160223-grok-41"
+  ]
+ },
+ "sidem-whats-it-taste-like-sweet-2027": {
+  "title": "CD「What's it taste like? Sweet」の初回限定盤は5,500円(税込)、通常盤との仕様が判明した(2月24日発売)。",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 2026年12月15日付の公式告知で確認できた発売日、初回限定盤・通常盤の価格や品番、収録内容、店舗別特典は、本紙の2026年11月11日号と12月10日号ですでに報じている。今回の告知に新たな事実は確認できなかった。",
+  "candidate_ids": [
+   "202612151834-watch-0",
+   "202612160223-grok-93"
+  ]
+ },
+ "sidem-nagamasu-collab-2026": {
+  "title": "「ながます」×SideMが本日12月18日、長野市で開幕し、スタンプラリー・コラボグッズ販売・コラボパネルなどが始まる。",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 公式・準公式の告知ページを取得できず、更新後の開催情報を原本で確認できなかった。",
+  "candidate_ids": [
+   "sched-2026-12-18-sidem-nagamasu-collab-2026-開幕"
+  ]
+ },
+ "cg-marine-tower-2026-event": {
+  "title": "横浜マリンタワーのシンデレラコラボ(展望台・謎解きラリー・グッズ)は12月20日の最終日まで残り2日、コラボチケットは2,500円。",
+  "stage": "執筆で見送り",
+  "why": "OTHER 記事の出力に必要な全素材URLの原文確認と、指定された形式での出典照合が完了していないため。",
+  "candidate_ids": [
+   "sched-2026-12-17-cg-marine-tower-2026-event-締切前",
+   "sched-2026-12-17-cg-marine-tower-2026-event-締切前-src1"
+  ]
+ },
+ "dsva-ops-roundup": {
+  "title": "vα-livの配信・ショート動画の更新(灯里愛夏の配信、レトラと上水流宇宙のショート動画)",
+  "stage": "執筆で見送り",
+  "why": "TOO_FEW_MATERIALS 指定された素材のURLをすべて fetch_page.py で確認できていないため、残る項目を検証できない。",
+  "candidate_ids": [
+   "202612180220-grok-25",
+   "202612180220-grok-54",
+   "202612180220-grok-55",
+   "202612180220-grok-57",
+   "202612180220-grok-58",
+   "202612180220-grok-59",
+   "202612180220-grok-26",
+   "202612180220-grok-56",
+   "202612180220-grok-60",
+   "202612180220-grok-61",
+   "202612180220-grok-29"
+  ]
+ },
+ "shiny-halo-around-03-hokura-straylight-2026": {
+  "title": "「円環 -Halo around-」#03・#04 放クラ×ストレイライトのガシャは12月21日11時59分の終了まで残り3日。",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 指定ファイルの全文を取得できず、記事作成手順の素材URL全件確認、過去記事・スキルの確認、差し戻し対象の前稿の事実照合を完了できませんでした。根拠のない内容を補わず、記事を見送ります。",
+  "candidate_ids": [
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src1",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src2",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src3",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src4",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src5",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src6",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src7",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src1",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src2"
+  ]
+ },
+ "cg-cinderella-15th-orchestra-2027": {
+  "title": "シンデレラ15周年オーケストラ、一般販売は19日開始",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 前回記事のsourcesにある公式告知 https://idolmaster-official.jp/news/01_20333 を python3 scripts/fetch_page.py で確認し、先行受付の経緯を裏付ける必要があるが、ページ本文を取得して確認できていない。指示",
+  "candidate_ids": [
+   "202612171232-watch-3",
+   "202612180220-grok-10",
+   "202612180220-grok-45"
+  ]
+ },
+ "million-cyber-planet-pop-up-goods-order-2026": {
+  "title": "ミリオンライブ商品、予約は12月23日まで",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE R5を満たす公式出典を確認できなかった。素材のX投稿とMEDICOS ONLINE SHOPは当事者の出典である。公式サイトで同じ企画の告知を確認しようとしたが、https://idolmaster-official.jp/news/01_17492 は FETCH_FAILED: ",
+  "candidate_ids": [
+   "202612180220-grok-16"
+  ]
+ }
+}

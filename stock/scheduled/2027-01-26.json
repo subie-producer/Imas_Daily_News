@@ -42,5 +42,35 @@
   "deadline": "2027-01-26",
   "link_from": "https://x.com/imas_official/status/2125137607894159521",
   "src_candidate_id": "202611241835-watch-1"
+ },
+ {
+  "id": "sched-2027-01-26-imas-ch-members-radio-2027-01-開始",
+  "dedup_key": "imas-ch-members-radio-2027-01",
+  "brand": "765",
+  "subject": "アイマスch 2027年1月メンバー限定配信",
+  "kind": "開始",
+  "note": "中村繪里子・原涼子出演のメンバー限定配信を視聴できる",
+  "reserved_on": "2026-12-18",
+  "occurs_on": "2027-01-26",
+  "title": "アイマスch 2027年1月メンバー限定配信",
+  "url": "https://x.com/imas_ch/status/2133541172056596563",
+  "source_type": "公式",
+  "facts": [
+   "2027年1月メンバー限定配信の配信日時は2027年1月26日（木）。",
+   "出演者: MC 中村繪里子（「アイドルマスター」天海 春香役）。",
+   "出演者: ゲスト 原涼子（「アイドルマスター シンデレラガールズ」望月 聖役）。",
+   "配信はパーソナリティーが次のゲストを指名していくリレー形式の雑談番組。",
+   "お便りは出演者への質問や話してほしいトークテーマ、直近のアイマスの話題、今後メンバー限定コンテンツで行ってほしい企画などを募集。",
+   "投稿は誰でも可能。",
+   "いただいたメッセージは生配信中に紹介される場合がある。",
+   "リンク: https://docs.google.com/forms/d/e/1FAIpQLSfZVNOhPhPThv8acFBOEkdlxhDAGTNUuYtKUJn7gZZd1CjfWg/viewform?usp=send_form",
+   "リンク: https://www.youtube.com/@imas-official/join",
+   "エンゲージメント: 中",
+   "言及アイドル: 天海春香、望月聖"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-26",
+  "src_candidate_id": "202612180220-grok-7"
  }
 ]

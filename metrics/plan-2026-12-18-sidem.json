@@ -1,0 +1,380 @@
+{
+ "decisions": {
+  "sidem-jr-kyushu-kumamoto-2027": {
+   "action": "article",
+   "angle": "SideM×JR九州「さぁ行こう！熊本を元気に！」の特設サイトが本日正午に公開され、後日発表とされた各企画の詳細を確認できる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェス2026対象商品欄が更新され、虎牙道のアクリルブロックなどが加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "変更後と変更前の商品行の差分を執筆時に確認"
+  },
+  "sidem-producer-meeting-2027": {
+   "action": "article",
+   "angle": "SideMプロミ「AJewelholIc!!!」のアソビストア一般会員先行が12月17日12時から2027年1月24日23時59分まで受付中。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ajewelholic の出典更新も同じ施策なので統合"
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後の商品・価格は12/2までの既報本文に載っており、表示・並びの変化のみ"
+  },
+  "sidem-nippan-bookstore-collab-2027": {
+   "action": "article",
+   "angle": "日販の書店コラボに「Altessimo」「S.E.M」がアンバサダーで就任し、2027年1月14日から2月7日まで開催、1,000円購入ごとにしおり全12種をランダム配布。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-producer-meeting-ajewelholic-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-producer-meeting-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般会員先行受付の出典更新"
+  },
+  "sidem-315pronight-20261211": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月11日放送回のチラ見せ動画で、放送済みの回の紹介"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "「パッションチャレンジ特別編 バトルフェス前哨戦SP!!!」の配信アーカイブが公開され、26・27日の長野公演のチケットも販売中。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "passion-challenge の主題を統合"
+  },
+  "sidem-beit-monthly-theme-song-14-story-2026": {
+   "action": "article",
+   "angle": "12月23日発売のBeit「MONTHLY THEME SONG 14」CD特典ストーリー『色々とりどり！』が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "article",
+   "angle": "CD「What's it taste like? Spicy」の試聴動画が公開され、2027年3月3日に発売される。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-amagase-touma-remember-shot-acrylic-stand-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-remember-shot-acrylic-stand-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品(天ヶ瀬冬馬のリメンバーショット アクリルスタンド)"
+  },
+  "sidem-remember-shot-acrylic-stand-2027": {
+   "action": "article",
+   "angle": "原作版「リメンバーショット」天ヶ瀬冬馬のアクリルスタンドを、ムービックが2027年2月27日に1,980円(税込、送料無料)で発売する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-legenders-bridal-solo-photo-banquet-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2の既報と同内容で、今日の期日も新しい事実も無い"
+  },
+  "sidem-whats-it-taste-like-sweet-2027": {
+   "action": "article",
+   "angle": "CD「What's it taste like? Sweet」の初回限定盤は5,500円(税込)、通常盤との仕様が判明した(2月24日発売)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格・品番は12/10の既報本文に無い"
+  },
+  "sidem-passion-challenge-battle-fes-prelude-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-linked-story-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信回のアーカイブ公開"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶が本日12月18日から、ゲット・ゲーム函館北斗店と自遊空間 室蘭中島サンプラザ店で販売開始。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-oyayubi-props-design": {
+   "action": "article",
+   "angle": "親指プロップスSideMデザイン全6種(各900円)が本日12月18日から315!!!SHOPなどの店頭で先行販売される。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "article",
+   "angle": "「ながます」×SideMが本日12月18日、長野市で開幕し、スタンプラリー・コラボグッズ販売・コラボパネルなどが始まる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-jr-kyushu-kumamoto-2027",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM×JR九州「さぁ行こう！熊本を元気に！」の特設サイトが本日正午に公開され、後日発表とされた各企画の詳細を確認できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-jr-kyushu-kumamoto-2027",
+    "candidate_ids": [
+     "202612170733-explore-12",
+     "202612172332-explore-5",
+     "202612172332-explore-7",
+     "202612180220-grok-24",
+     "sched-2026-12-18-sidem-jr-kyushu-kumamoto-2027-開始"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのMフェス2026対象商品欄が更新され、虎牙道のアクリルブロックなどが加わった。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-9ff05d201f1e"
+    ]
+   },
+   {
+    "slug": "sidem-producer-meeting-2027",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideMプロミ「AJewelholIc!!!」のアソビストア一般会員先行が12月17日12時から2027年1月24日23時59分まで受付中。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-producer-meeting-2027",
+    "candidate_ids": [
+     "202612171232-watch-0",
+     "update-9830525cdb14"
+    ]
+   },
+   {
+    "slug": "sidem-nippan-bookstore-collab-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "日販の書店コラボに「Altessimo」「S.E.M」がアンバサダーで就任し、2027年1月14日から2月7日まで開催、1,000円購入ごとにしおり全12種をランダム配布。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-nippan-bookstore-collab-2027",
+    "candidate_ids": [
+     "202612171833-watch-0",
+     "202612180220-grok-63"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「パッションチャレンジ特別編 バトルフェス前哨戦SP!!!」の配信アーカイブが公開され、26・27日の長野公演のチケットも販売中。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612180220-grok-21",
+     "202612180220-grok-52",
+     "202612180220-grok-53",
+     "202612160733-explore-6",
+     "202612160223-grok-41"
+    ]
+   },
+   {
+    "slug": "sidem-beit-monthly-theme-song-14-story-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "12月23日発売のBeit「MONTHLY THEME SONG 14」CD特典ストーリー『色々とりどり！』が公開された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-beit-monthly-theme-song-14-story-2026",
+    "candidate_ids": [
+     "202612180220-grok-22"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-spicy-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "CD「What's it taste like? Spicy」の試聴動画が公開され、2027年3月3日に発売される。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+    "candidate_ids": [
+     "202612180220-grok-23"
+    ]
+   },
+   {
+    "slug": "sidem-remember-shot-acrylic-stand-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "原作版「リメンバーショット」天ヶ瀬冬馬のアクリルスタンドを、ムービックが2027年2月27日に1,980円(税込、送料無料)で発売する。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-remember-shot-acrylic-stand-2027",
+    "candidate_ids": [
+     "202612160223-grok-67",
+     "202612161232-explore-3"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-sweet-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "CD「What's it taste like? Sweet」の初回限定盤は5,500円(税込)、通常盤との仕様が判明した(2月24日発売)。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-whats-it-taste-like-sweet-2027",
+    "candidate_ids": [
+     "202612151834-watch-0",
+     "202612160223-grok-93"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶が本日12月18日から、ゲット・ゲーム函館北斗店と自遊空間 室蘭中島サンプラザ店で販売開始。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-sidem-mfes-label-cans-2026-開始"
+    ]
+   },
+   {
+    "slug": "sidem-oyayubi-props-design",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "親指プロップスSideMデザイン全6種(各900円)が本日12月18日から315!!!SHOPなどの店頭で先行販売される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-oyayubi-props-design",
+    "candidate_ids": [
+     "sched-2026-12-18-sidem-oyayubi-props-design-発売"
+    ]
+   },
+   {
+    "slug": "sidem-nagamasu-collab-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "「ながます」×SideMが本日12月18日、長野市で開幕し、スタンプラリー・コラボグッズ販売・コラボパネルなどが始まる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-sidem-nagamasu-collab-2026-開幕"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "reason": "既報",
+    "note": "変更後の商品・価格は12/2までの既報本文に載っており、表示・並びの変化のみ"
+   },
+   {
+    "dedup_key": "sidem-315pronight-20261211",
+    "reason": "その他",
+    "note": "12月11日放送回のチラ見せ動画で、放送済みの回の紹介"
+   },
+   {
+    "dedup_key": "sidem-legenders-bridal-solo-photo-banquet-2027",
+    "reason": "既報",
+    "note": "12/2の既報と同内容で、今日の期日も新しい事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

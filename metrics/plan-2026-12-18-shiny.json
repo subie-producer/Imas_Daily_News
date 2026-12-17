@@ -1,0 +1,227 @@
+{
+ "decisions": {
+  "shiny-merry-shinysmas-sp-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-17の記事に出演者・配信先まで掲載済み。新事実も当日トリガーも無い(配信は23日)"
+  },
+  "shiny-kimikoi-cueshu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-15の記事で試聴動画公開を報じ済み。曲名・歌唱以外の新事実なし"
+  },
+  "shinycolors-photopanel-new-design-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-idol-photo-panel-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新柄フォトパネル取り扱い開始の知らせ"
+  },
+  "shiny-idol-photo-panel-2026-12": {
+   "action": "article",
+   "angle": "アイドルフォトパネルの新柄3種(芹沢あさひ・黛冬優子・和泉愛依)が本日12月18日からオフィシャルショップ5店舗で取り扱い開始。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "店舗・価格・サイズを含む"
+  },
+  "shiny-refrac7ions-new-songs-2026": {
+   "action": "article",
+   "angle": "PJ：REFRAC7IONS全7ユニットの新曲まとめ試聴動画が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本日0時公開の次の試聴動画の予約(kimikoi-cue)もここに統合"
+  },
+  "shiny-style-collection-desire-2026": {
+   "action": "article",
+   "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズの受注は12月20日まで、残り3日以内。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "受注終了3日以内の当日トリガー。価格などは既報なので締切の伝え直し"
+  },
+  "shinyson-3rd-anniversary-webstore-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-thunderous-exodus-jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "サンダラスエクソダス記念ジュエルセール第1弾。第2弾と同じ施策・同じ終了日時"
+  },
+  "shiny-halo-around-03-hokura-straylight-2026": {
+   "action": "article",
+   "angle": "「円環 -Halo around-」#03・#04 放クラ×ストレイライトのガシャは12月21日11時59分の終了まで残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "#04を統合。ピックアップ・交換期限・ステップアップの終了を伝え直す"
+  },
+  "shiny-halo-04-pickup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-halo-around-03-hokura-straylight-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ円環シリーズで同じ終了日時のガシャ"
+  },
+  "shiny-thunderous-exodus-jewel-sale-2026": {
+   "action": "article",
+   "angle": "シャニソンのASOBI STORE限定ジュエルセール(第1弾・第2弾)は12月21日11時59分の終了まで残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第1弾(shinyson-3rd...)を統合。購入は各1回限り"
+  },
+  "shiny-refrac7ions-kimikoi-cue-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-new-songs-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の「12月18日0時の次の試聴動画」が全7ユニット新曲まとめ動画に当たる"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-idol-photo-panel-2026-12",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "アイドルフォトパネルの新柄3種(芹沢あさひ・黛冬優子・和泉愛依)が本日12月18日からオフィシャルショップ5店舗で取り扱い開始。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-idol-photo-panel-2026-12",
+    "candidate_ids": [
+     "202612172332-explore-4",
+     "202612171833-watch-6",
+     "202612180220-grok-64"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-new-songs-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "PJ：REFRAC7IONS全7ユニットの新曲まとめ試聴動画が公開された。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shiny-refrac7ions-new-songs-2026",
+    "candidate_ids": [
+     "202612180220-grok-17",
+     "sched-2026-12-18-shiny-refrac7ions-kimikoi-cue-2026-開始",
+     "sched-2026-12-18-shiny-refrac7ions-kimikoi-cue-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "shiny-style-collection-desire-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "SHINY Style COLLECTION第4弾「Σ Desire」グッズの受注は12月20日まで、残り3日以内。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-style-collection-desire-2026",
+    "candidate_ids": [
+     "202612180220-grok-18",
+     "202612180220-grok-48",
+     "202612180220-grok-49",
+     "202612180220-grok-50"
+    ]
+   },
+   {
+    "slug": "shiny-halo-around-03-hokura-straylight-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「円環 -Halo around-」#03・#04 放クラ×ストレイライトのガシャは12月21日11時59分の終了まで残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-halo-around-03-hokura-straylight-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src2",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src3",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src4",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src5",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src6",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src7",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src2"
+    ]
+   },
+   {
+    "slug": "shiny-thunderous-exodus-jewel-sale-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソンのASOBI STORE限定ジュエルセール(第1弾・第2弾)は12月21日11時59分の終了まで残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-thunderous-exodus-jewel-sale-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src1",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src2",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src3",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src4",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src5",
+     "sched-2026-12-18-shiny-thunderous-exodus-jewel-sale-2026-締切前-src6",
+     "sched-2026-12-18-shinyson-3rd-anniversary-webstore-jewel-sale-2026-締切前",
+     "sched-2026-12-18-shinyson-3rd-anniversary-webstore-jewel-sale-2026-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-merry-shinysmas-sp-2026",
+    "reason": "既報",
+    "note": "12-17の記事に出演者・配信先まで掲載済み。新事実も当日トリガーも無い(配信は23日)"
+   },
+   {
+    "dedup_key": "shiny-kimikoi-cueshu-2026",
+    "reason": "既報",
+    "note": "12-15の記事で試聴動画公開を報じ済み。曲名・歌唱以外の新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

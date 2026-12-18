@@ -1,0 +1,161 @@
+{
+ "decisions": {
+  "cinderella-15th-party-goods-2026": {
+   "action": "article",
+   "angle": "15周年公演の開催記念グッズ(ASOBI STORE受注)は明日12月20日が受注締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の期日を伝え直す。締切3日以内のトリガー"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "article",
+   "angle": "10th MEMORIAL LIVE Blu-ray BOX、アソビストア限定の特装版(4万4300円・額装A3ポスター)と通常版(特典付き)の予約は12月20日まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アソビストア版の価格・同梱物・予約期限は既報本文に無い。PV公開も同記事に統合"
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "article",
+   "angle": "15周年オーケストラ(2027年1月11日・12日、パシフィコ横浜)の現地チケット一般販売(先着)が本日12時に開始、1月3日23時59分まで・1公演2枚まで、公式リセールも実施",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "一般販売の開始は新情報かつ当日のトリガー。同じ話題の他2主題を統合"
+  },
+  "cg-starlight-stage-10th-bluray-pv-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-10th-tour-final-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-ray BOX。PV公開は予約記事に含める"
+  },
+  "cg-popn-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-14「配信再販売」・12-16「視聴は1月10日まで」で既報。新事実もトリガーも無い"
+  },
+  "cinderella-15th-orchestra-ticket-sales-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-sales-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般販売・リセールの告知"
+  },
+  "cg-marine-tower-2026-event": {
+   "action": "article",
+   "angle": "シンデレラ×横浜マリンタワーのコラボは明日12月20日が最終日で、オンラインショップの受注も同日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内のトリガー。既報の期日・手続きを伝え直す"
+  },
+  "cg-orchestra-tickets-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-sales-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ一般販売の告知"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-cinderella-15th-party-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年公演の開催記念グッズ(ASOBI STORE受注)は明日12月20日が受注締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-15th-party-goods-2026",
+    "candidate_ids": [
+     "202612181836-watch-3",
+     "202612190222-grok-74"
+    ]
+   },
+   {
+    "slug": "cg-deresute-10th-tour-final-bd-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "10th MEMORIAL LIVE Blu-ray BOX、アソビストア限定の特装版(4万4300円・額装A3ポスター)と通常版(特典付き)の予約は12月20日まで",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "candidate_ids": [
+     "202612181836-watch-11",
+     "202612182336-watch-3",
+     "202612190222-grok-52",
+     "202612182336-explore-7",
+     "202612190222-grok-71",
+     "202612190222-grok-73"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-sales-2027",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "15周年オーケストラ(2027年1月11日・12日、パシフィコ横浜)の現地チケット一般販売(先着)が本日12時に開始、1月3日23時59分まで・1公演2枚まで、公式リセールも実施",
+    "purpose": "新情報",
+    "lead_score": 75,
+    "dedup_key": "cg-15th-orchestra-ticket-sales-2027",
+    "candidate_ids": [
+     "202612182336-explore-6",
+     "202612190222-grok-78",
+     "202612180220-grok-10"
+    ]
+   },
+   {
+    "slug": "cg-marine-tower-2026-event",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラ×横浜マリンタワーのコラボは明日12月20日が最終日で、オンラインショップの受注も同日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-marine-tower-2026-event",
+    "candidate_ids": [
+     "sched-2026-12-17-cg-marine-tower-2026-event-締切前",
+     "sched-2026-12-17-cg-marine-tower-2026-event-締切前-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-popn-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "12-14「配信再販売」・12-16「視聴は1月10日まで」で既報。新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

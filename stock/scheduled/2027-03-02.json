@@ -1,0 +1,57 @@
+[
+ {
+  "id": "sched-2027-03-02-gaku-kananae-single-campaign-2027-開始",
+  "dedup_key": "gaku-kananae-single-campaign-2027",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single 抽選プレゼントキャンペーン開始",
+  "kind": "開始",
+  "note": "抽選プレゼントキャンペーンの応募受付が始まり、応募できる",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2027-03-02",
+  "title": "氷渡香名江 1st Single「メタモルフォーゼ」抽選プレゼントキャンペーン",
+  "url": "https://x.com/animatetoyota/status/2133843902851649657",
+  "source_type": "当事者",
+  "facts": [
+   "2027年3月3日発売。",
+   "早期予約特典は発売記念イベント応募シリアル、締切は12月20日。",
+   "アニメイト特典はA3クリアポスター。",
+   "2027年3月2日より抽選プレゼントキャンペーン開催。",
+   "リンク: https://www.animate-onlineshop.jp/pd/3644737/?utm_source=twitter&utm_medium=social&utm_campaign=shop_animatetoyota_pd3644737_20261218",
+   "エンゲージメント: 中",
+   "言及アイドル: 氷渡香名江"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-20",
+  "src_candidate_id": "202612190222-grok-22"
+ },
+ {
+  "id": "sched-2027-03-02-gaku-kananae-single-campaign-2027-開始-src1",
+  "dedup_key": "gaku-kananae-single-campaign-2027",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single 抽選プレゼントキャンペーン開始",
+  "kind": "開始",
+  "note": "抽選プレゼントキャンペーンの応募受付が始まり、応募できる",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2027-03-02",
+  "title": "氷渡香名江 1st Single リリース記念イベント",
+  "url": "https://x.com/gkmas_official/status/2133487370498363599",
+  "source_type": "公式",
+  "facts": [
+   "／",
+   "氷渡香名江 1st Single",
+   "「#メタモルフォーゼ」予約受付中📢",
+   "＼",
+   "CD限定収録の\"初 [氷渡香名江 Solo ver.]\" 試聴動画を公開！",
+   "ジャケットイラストは完全新規描き下ろし✨",
+   "リリース記念イベントの応募も受付中！",
+   "🛒ご予約はこちら",
+   "#学マス"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612190222-grok-61",
+  "companion_of": "sched-2027-03-02-gaku-kananae-single-campaign-2027-開始",
+  "src_dedup_key": "gaku-kananae-release-event-2027"
+ }
+]

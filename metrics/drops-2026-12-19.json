@@ -1,0 +1,83 @@
+{
+ "sidem-whats-it-taste-like-spicy-2027": {
+  "title": "AJIプロジェクト連動CD「What's it taste like?」3作の発売日が判明。Sweetは2027年2月24日、Spicyは3月3日、Bitterは3月10日",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 3作の発売日は2026年11月21日付の本紙記事ですでに報じられており、SweetとSpicyの予約案内も既報である。今回の告知に、記事の軸にできる新情報は確認できなかった。",
+  "candidate_ids": [
+   "202612190222-grok-19",
+   "202612190222-grok-18",
+   "202612190222-grok-60"
+  ]
+ },
+ "dsva-ops-roundup": {
+  "title": "灯里愛夏・上水流宇宙の配信出演と踊ってみたショート動画の更新",
+  "stage": "執筆で見送り",
+  "why": "TOO_FEW_MATERIALS 確認したX投稿のコラボショート動画は2026年12月18日に公開済みで、配信出演の素材も12月17日・18日の終了済み配信を扱っている。2026年12月19日06:00以降に視聴・参加できる運営情報は確認できず、定常運営まとめに残せる項目が",
+  "candidate_ids": [
+   "202612180734-explore-7",
+   "202612190222-grok-33",
+   "202612190222-grok-36",
+   "202612190222-grok-62",
+   "202612190222-grok-66",
+   "202612190222-grok-67",
+   "202612180220-grok-54",
+   "202612180220-grok-57",
+   "202612180220-grok-58",
+   "202612180220-grok-59",
+   "202612190222-grok-29",
+   "202612190222-grok-63",
+   "202612190222-grok-64",
+   "202612190222-grok-31",
+   "202612190222-grok-32",
+   "202612190222-grok-65",
+   "202612180220-grok-29",
+   "202612190222-grok-34"
+  ]
+ },
+ "million-iku-igra-missions-2026": {
+  "title": "育のアイグラ追加記念ミッションは12月25日23:59まで、全達成でフラッシュGPメダルiGP引換券を計210枚獲得できる",
+  "stage": "執筆で見送り",
+  "why": "OTHER 指定ファイルをこの環境で読み取れませんでした。内容を共有してください。",
+  "candidate_ids": [
+   "202612190222-grok-12"
+  ]
+ },
+ "sidem-fbfes-wsi-linked-story-2026-12": {
+  "title": "SideM特別編の配信アーカイブ公開",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 発行日である2026年12月19日時点で新たに発表・発生した事実が記事の中核になく、12月16日に公開された配信の紹介にとどまるため、記事として出稿しない。",
+  "candidate_ids": [
+   "202612180220-grok-21",
+   "202612180220-grok-52",
+   "202612180220-grok-53"
+  ]
+ },
+ "765-bottotakatsuki-chuushougi-2027-no7": {
+  "title": "高槻やよい、BOTTOたかつき中将棋対局 第7局に出演",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE I1のR5を解消できる公式・準公式または報道の出典を確認できなかった。指定URL https://imasnews765.com/?p=32769 を fetch_page.py で読んだところ、出典の種別は二次情報だった。",
+  "candidate_ids": [
+   "202612182336-watch-2",
+   "202612190222-grok-38"
+  ]
+ },
+ "shiny-ops-roundup": {
+  "title": "シャニソン、円環ガシャとテクチャレ結果発表を案内",
+  "stage": "校閲ブロック",
+  "why": "R1 第19回テクニカルチャレンジ杯の段落に「結果発表期間中は自分の結果を確認でき」とあるが、素材の facts(ev133 の結果発表期間・報酬)にも、N12 の出典である X 投稿 2131585079625269391 の原文にも、この記述",
+  "candidate_ids": [
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src1",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src2",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src3",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src4",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src5",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src6",
+   "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src7",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src1",
+   "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src2",
+   "sched-2026-12-19-shiny-technical-challenge-cup-19-2026-終了"
+  ]
+ }
+}

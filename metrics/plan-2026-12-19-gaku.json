@@ -1,0 +1,234 @@
+{
+ "decisions": {
+  "gaku-kananae-metamorphose-single-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ1st Single予約の話。「初 Solo ver.」試聴公開が新しい事実なので、イベント応募記事に統合"
+  },
+  "gaku-hoshigaku-radio-guests-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-17に年内最後の放送回(2026年の振り返り)を記事化済み。放送は23日で今日のトリガーなし"
+  },
+  "gaku-duet-song-collection-campus-mode-kotone-sena-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-17「ことね・星南版Campus mode!!試聴公開」と同じ内容"
+  },
+  "gaku-hatsuboshi-antique-doll-store-2026": {
+   "action": "article",
+   "angle": "ハツボシストア「アンティークドール」で氷渡香名江・姫崎莉波のポスターを店内展示中、20日13時30分までは事前配布のweb整理券を持つ人のみ入店",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売自体は12-18に既報。ポスター展示を新情報とし、整理券案内を添える。products・両ポスターを統合"
+  },
+  "gaku-antique-doll-kananae-poster-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-antique-doll-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ店舗施策"
+  },
+  "gaku-antique-doll-rinami-poster-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-antique-doll-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ店舗施策"
+  },
+  "gaku-gearbeat-concerto-card-set": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更はASOBI STORE全体の代金引換終了・規程改定のお知らせで、カードセットの価格・内容・特典は不変(既報どおり)"
+  },
+  "gaku-kananae-single-campaign-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ予約施策。3月2日開始の抽選プレゼントキャンペーンが新しい事実"
+  },
+  "gaku-yearend-hoshikuzu-quiz-2026-q3": {
+   "action": "article",
+   "angle": "年末初星クイズの第三問は「次回グラビアガシャのライブ中に登場する歌詞」、回答はゲーム内で21日19時29分まで、正解は21日の生配信で発表",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。第三問の内容は新情報"
+  },
+  "gaku-metamorphose-9m-views-2026": {
+   "action": "article",
+   "angle": "氷渡香名江「メタモルフォーゼ」のMVが900万再生を突破(12日時点は800万再生)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "article",
+   "angle": "秦谷美鈴の生誕記念配信に向けたお祝いメッセージと懺悔の募集、締切は12月21日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。既報の手続きを伝え直す"
+  },
+  "gaku-antique-doll-products-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-antique-doll-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ店舗施策(整理券案内・フォトスポット変更)"
+  },
+  "gaku-hiwatari-kanae-single-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江 1st Singleのリリース記念イベント応募(アニメイト全額内金予約でシリアル配布)は明日12月20日23時59分まで。あわせて3月2日からの抽選プレゼント、「初 Solo ver.」試聴公開にも触れる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が明日。metamorphose-single・single-campaignを統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-hatsuboshi-antique-doll-store-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストア「アンティークドール」で氷渡香名江・姫崎莉波のポスターを店内展示中、20日13時30分までは事前配布のweb整理券を持つ人のみ入店",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-hatsuboshi-antique-doll-store-2026",
+    "candidate_ids": [
+     "202612180734-explore-4",
+     "202612180734-explore-5",
+     "202612180734-explore-6",
+     "202612190222-grok-28"
+    ]
+   },
+   {
+    "slug": "gaku-yearend-hoshikuzu-quiz-2026-q3",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "年末初星クイズの第三問は「次回グラビアガシャのライブ中に登場する歌詞」、回答はゲーム内で21日19時29分まで、正解は21日の生配信で発表",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-yearend-hoshikuzu-quiz-2026-q3",
+    "candidate_ids": [
+     "202612190222-grok-23"
+    ]
+   },
+   {
+    "slug": "gaku-metamorphose-9m-views-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江「メタモルフォーゼ」のMVが900万再生を突破(12日時点は800万再生)",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-metamorphose-9m-views-2026",
+    "candidate_ids": [
+     "202612190222-grok-25"
+    ]
+   },
+   {
+    "slug": "gaku-misuzu-birthday-messages-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴の生誕記念配信に向けたお祝いメッセージと懺悔の募集、締切は12月21日",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "candidate_ids": [
+     "202612190222-grok-26"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-single-release-event-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "氷渡香名江 1st Singleのリリース記念イベント応募(アニメイト全額内金予約でシリアル配布)は明日12月20日23時59分まで。あわせて3月2日からの抽選プレゼント、「初 Solo ver.」試聴公開にも触れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 45,
+    "dedup_key": "gaku-hiwatari-kanae-single-release-event-2026",
+    "candidate_ids": [
+     "202612190222-grok-61",
+     "202612180734-explore-1",
+     "202612190222-grok-22"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-hoshigaku-radio-guests-2026-12-23",
+    "reason": "既報",
+    "note": "12-17に年内最後の放送回(2026年の振り返り)を記事化済み。放送は23日で今日のトリガーなし"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-campus-mode-kotone-sena-2026",
+    "reason": "既報",
+    "note": "12-17「ことね・星南版Campus mode!!試聴公開」と同じ内容"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-card-set",
+    "reason": "既報",
+    "note": "変更はASOBI STORE全体の代金引換終了・規程改定のお知らせで、カードセットの価格・内容・特典は不変(既報どおり)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

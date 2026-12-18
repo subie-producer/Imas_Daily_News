@@ -1,0 +1,136 @@
+{
+ "decisions": {
+  "delemili-clash-match-2027-nobori": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!会場のオリジナルのぼりプロデュース権、購入エントリーとデザイン提出は明日12月20日23時59分で締め切り(掲出は場内のみに変更)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。deremilli-flag-produce-2027(公式Xの告知)を統合"
+  },
+  "sidem-shiny-sparkle-showdown-2027": {
+   "action": "article",
+   "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」の一般会員先行が12月18日に開始。受付は2027年1月24日まで、当落発表は2月6日13時、入金は2月10日まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は2次先行までで、一般会員先行(受付期間・当落・入金)は新しい事実"
+  },
+  "deremilli-clash-match-2027-radio-3rd-letters": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!の第3回「れいともラジオ」(小関麗奈さん・天空橋朋花さん)がおたより募集を開始、締切は12月24日23時59分",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "CG×MLの共同企画。既報に無い新しい発表"
+  },
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16・12/17の記事に導入期間・全30種・入手方法・7日ログイン特典まで記載済み。導入開始は12/22で今日のトリガーは無い"
+  },
+  "deremilli-flag-produce-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "delemili-clash-match-2027-nobori",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じのぼり企画の公式X告知。新しい事実は無く、締切記事に統合"
+  },
+  "imas-30ms-sticker-campaign-2026": {
+   "action": "article",
+   "angle": "30MSアイマス20周年コラボのステッカー特典、第二弾(天海春香・如月千早・星井美希)が本日12月19日に開始、景品がなくなり次第終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始日が当日。出典は当事者(バンダイ ホビーサイト)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-delemili-clash-match-2027-nobori",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!会場のオリジナルのぼりプロデュース権、購入エントリーとデザイン提出は明日12月20日23時59分で締め切り(掲出は場内のみに変更)",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "delemili-clash-match-2027-nobori",
+    "candidate_ids": [
+     "202612181836-watch-1",
+     "202612190222-grok-51",
+     "202612190222-grok-54",
+     "202612190222-grok-56"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shiny-sparkle-showdown-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "SideM×シャニマス「SPARKLE SHOWDOWN」の一般会員先行が12月18日に開始。受付は2027年1月24日まで、当落発表は2月6日13時、入金は2月10日まで",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "sidem-shiny-sparkle-showdown-2027",
+    "candidate_ids": [
+     "202612181836-watch-10"
+    ]
+   },
+   {
+    "slug": "joint-deremilli-clash-match-2027-radio-3rd-letters",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!の第3回「れいともラジオ」(小関麗奈さん・天空橋朋花さん)がおたより募集を開始、締切は12月24日23時59分",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deremilli-clash-match-2027-radio-3rd-letters",
+    "candidate_ids": [
+     "202612182336-watch-1",
+     "202612190222-grok-50",
+     "202612190222-grok-53",
+     "202612190222-grok-69"
+    ]
+   },
+   {
+    "slug": "joint-imas-30ms-sticker-campaign-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "30MSアイマス20周年コラボのステッカー特典、第二弾(天海春香・如月千早・星井美希)が本日12月19日に開始、景品がなくなり次第終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "imas-30ms-sticker-campaign-2026",
+    "candidate_ids": [
+     "sched-2026-12-19-imas-30ms-sticker-campaign-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "reason": "既報",
+    "note": "12/16・12/17の記事に導入期間・全30種・入手方法・7日ログイン特典まで記載済み。導入開始は12/22で今日のトリガーは無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "fan-ono-store-collab-display-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人のX投稿1件のみ(未確認)。単体では記事にしない"
+  },
+  "refrac7ions-still-blue-kamisabi-2026": {
+   "action": "article",
+   "angle": "Still blue会場の原宿口前ブースでKAMISABI体験会(イントロクイズ×かるた)が本日11〜18時に開始、参加無料で20日も11〜17時に開催",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始が当日。12/12号の既報と同内容のため当日トリガーで記事化"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-refrac7ions-still-blue-kamisabi-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "Still blue会場の原宿口前ブースでKAMISABI体験会(イントロクイズ×かるた)が本日11〜18時に開始、参加無料で20日も11〜17時に開催",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "refrac7ions-still-blue-kamisabi-2026",
+    "candidate_ids": [
+     "sched-2026-12-19-refrac7ions-still-blue-kamisabi-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "fan-ono-store-collab-display-2026",
+    "reason": "出典不足",
+    "note": "個人のX投稿1件のみ(未確認)。単体では記事にしない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

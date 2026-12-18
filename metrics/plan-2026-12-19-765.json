@@ -1,0 +1,94 @@
+{
+ "decisions": {
+  "million-criminally-dinner-gacha-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "リトルデビルミズギは12/18号で記事済み。facts は本文と同じで新事実・当日トリガー無し。ガシャも12/18号で記事済み。"
+  },
+  "bottotakatsuki-chuushougi-2027-no7": {
+   "action": "article",
+   "angle": "「BOTTOたかつき中将棋対局 第7局」が2027年1月11日15時30分からニコ生で放送され、たかつき観光大使として高槻やよいがスペシャルゲストに出る。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はニコ生ページのみ(未確認)。出典が足りるかは執筆・校閲で判断。"
+  },
+  "imas-ch-december-members-radio-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/17号「12月メン限配信は本日19時」と同じ催し。配信は終了済みで、新しい事実はアーカイブのリンクのみ。"
+  },
+  "imas-ch-members-radio-2027-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/18号で出演者・日時・お便り募集まで記事済み。新事実も当日トリガーも無い。"
+  },
+  "botto-takatsuki-shogi-match-7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "bottotakatsuki-chuushougi-2027-no7",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ対局第7局の話題。二次情報なので素材として統合する。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-bottotakatsuki-chuushougi-2027-no7",
+    "brand": "765",
+    "rank": "small",
+    "angle": "「BOTTOたかつき中将棋対局 第7局」が2027年1月11日15時30分からニコ生で放送され、たかつき観光大使として高槻やよいがスペシャルゲストに出る。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "bottotakatsuki-chuushougi-2027-no7",
+    "candidate_ids": [
+     "202612182336-watch-2",
+     "202612190222-grok-38"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-criminally-dinner-gacha-2026-12",
+    "reason": "既報",
+    "note": "リトルデビルミズギは12/18号で記事済み。facts は本文と同じで新事実・当日トリガー無し。ガシャも12/18号で記事済み。"
+   },
+   {
+    "dedup_key": "imas-ch-december-members-radio-2026",
+    "reason": "既報",
+    "note": "12/17号「12月メン限配信は本日19時」と同じ催し。配信は終了済みで、新しい事実はアーカイブのリンクのみ。"
+   },
+   {
+    "dedup_key": "imas-ch-members-radio-2027-01",
+    "reason": "既報",
+    "note": "12/18号で出演者・日時・お便り募集まで記事済み。新事実も当日トリガーも無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

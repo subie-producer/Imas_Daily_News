@@ -1,0 +1,387 @@
+{
+ "decisions": {
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "「Still blue」DAY1が本日12月19日、17時開場・18時開演。冒頭は無料配信、出演内容変更や会場の案内も含めて初日の見どころを伝える",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "初日開演のトリガー。asobipremium・グッズ事前販売・あさひ出演変更の素材を統合"
+  },
+  "shiny-stillblue-asobipremium-lottery": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演。先行販売は終了済みで初日記事に統合"
+  },
+  "refrac7ions-still-blue-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公演DAY1開演の予約。事前販売は終了済み"
+  },
+  "shiny-still-blue-2026-asahi-limit": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出演内容変更は12/8に既報。初日記事で触れる程度"
+  },
+  "shiny-first-refrac7ions-still-blue-2026-gift": {
+   "action": "article",
+   "angle": "「Still blue」の贈り物受付は本日11時から開演まで、受け取りは手紙・色紙などメッセージ類のみで花は不可",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日11:00受付開始のトリガー。読者の行動が別"
+  },
+  "shiny-still-blue-2026-banpresto-truck": {
+   "action": "article",
+   "angle": "会場のBANPRESTO TRUCKでちびぐるみクレーンゲームが本日11時から。抽選当選者のみ、1プレイ500円・現金のみ",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開始のトリガー。第一体育館協賛企業展示エリア"
+  },
+  "shiny-first-refrac7ions-2026-banpresto-truck": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-banpresto-truck",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ施策"
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "article",
+   "angle": "「Still blue」DAY1の会場物販が本日11時から、原宿口前の特設テントで。会場限定CD「SOLO COLLECTION」も発売",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "整理券当選者向け。物販11:00〜18:00、CDは3,960円"
+  },
+  "shiny-still-blue-2026-solo-collection-cd": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ会場物販の施策(会場限定CD)"
+  },
+  "shiny-still-blue-solo-collection-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-venue-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ会場物販の施策(会場限定CD)"
+  },
+  "shiny-still-blue-ar-sticker-campaign": {
+   "action": "article",
+   "angle": "シャニソンARキャンペーンが本日12時から会場フォトスポットで開始。#シャニソンAR付きでX投稿するとステッカー全35種から1枚(各日1回、なくなり次第終了)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY1は12:00〜17:00。12/13・12/16に既報だが当日開始のトリガーあり"
+  },
+  "shiny-fumage-cruise-2026": {
+   "action": "article",
+   "angle": "『Fumage』コラボクルーズ「船の上の撮影会」が本日12月19日に初日、1日3便(9時・11時・13時発)で当選者が乗船",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開幕のトリガー。通常15,600円ほかオプションあり"
+  },
+  "shiny-antica-kakuni-manju-iwasaki-honpo": {
+   "action": "article",
+   "angle": "アンティーカ×岩崎本舗の「長崎角煮まんじゅう」コラボが本日12月19日発売、オンラインと直営店で数量限定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式出典のこちらを主。限定印・オリジナルパッケージ・手提げ袋付き"
+  },
+  "lantica-iwasaki-kakuni-manju-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-antica-kakuni-manju-iwasaki-honpo",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品。未確認の出典のため公式側に統合"
+  },
+  "shiny-song-for-prism-jacket-collection": {
+   "action": "article",
+   "angle": "「Song for Prism」PJ: REFRAC7IONSのジャケットアイテム4種が新登場、通販は2027年1月11日23時59分まで、CD記念グッズの一部も再販",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "通販は12/18 18:00開始。アソビストア・A-on STORE・アニメイト"
+  },
+  "shiny-coherent-light-free-2026": {
+   "action": "article",
+   "angle": "『コヒーレントライト』が12月21日11時まで全話無料公開中、ライブ開催記念",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了3日以内。出典は当事者"
+  },
+  "shiny-halo-around-03-hokura-straylight-2026": {
+   "action": "roundup",
+   "angle": "シャニソン開催中のガシャ(円環 #03・#04)と第19回テクニカルチャレンジ杯の結果発表最終日を、定常運営としてまとめる",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "#03は12/21 11:59まで"
+  },
+  "shiny-halo-04-pickup-2026": {
+   "action": "roundup",
+   "angle": "シャニソン開催中のガシャ(円環 #04のステップアップ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "運営まとめに束ねる"
+  },
+  "shiny-technical-challenge-cup-19-2026": {
+   "action": "roundup",
+   "angle": "第19回テクニカルチャレンジ杯の結果確認は本日11:59まで",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "運営まとめに束ねる。大会は15日終了済み"
+  },
+  "shiny-idol-photo-panel-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/18号に同内容を掲載済み、新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-antica-kakuni-manju-iwasaki-honpo",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "アンティーカ×岩崎本舗の「長崎角煮まんじゅう」コラボが本日12月19日発売、オンラインと直営店で数量限定",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-antica-kakuni-manju-iwasaki-honpo",
+    "candidate_ids": [
+     "202612181836-watch-2",
+     "202612190222-grok-42"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tickets",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "「Still blue」DAY1が本日12月19日、17時開場・18時開演。冒頭は無料配信、出演内容変更や会場の案内も含めて初日の見どころを伝える",
+    "purpose": "期日の知らせ",
+    "lead_score": 90,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "202612181836-watch-4",
+     "202612190222-grok-58",
+     "202612190222-grok-75",
+     "sched-2026-12-19-shiny-still-blue-tickets-開幕",
+     "sched-2026-12-19-shiny-still-blue-tickets-開幕-src1",
+     "sched-2026-12-19-shiny-stillblue-asobipremium-lottery-開幕",
+     "sched-2026-12-19-shiny-stillblue-asobipremium-lottery-開幕-src1",
+     "sched-2026-12-19-refrac7ions-still-blue-2026-開幕",
+     "sched-2026-12-19-shiny-still-blue-2026-asahi-limit-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-jacket-collection",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Song for Prism」PJ: REFRAC7IONSのジャケットアイテム4種が新登場、通販は2027年1月11日23時59分まで、CD記念グッズの一部も再販",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-song-for-prism-jacket-collection",
+    "candidate_ids": [
+     "202612181836-watch-8",
+     "202612190222-grok-76"
+    ]
+   },
+   {
+    "slug": "shiny-coherent-light-free-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『コヒーレントライト』が12月21日11時まで全話無料公開中、ライブ開催記念",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-coherent-light-free-2026",
+    "candidate_ids": [
+     "202612182336-explore-8"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-venue-goods",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」DAY1の会場物販が本日11時から、原宿口前の特設テントで。会場限定CD「SOLO COLLECTION」も発売",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "candidate_ids": [
+     "202612190222-explore-1",
+     "sched-2026-12-19-shiny-still-blue-2026-venue-goods-開始",
+     "sched-2026-12-19-shiny-still-blue-2026-solo-collection-cd-発売",
+     "sched-2026-12-19-shiny-still-blue-2026-solo-collection-cd-発売-src1",
+     "sched-2026-12-19-shiny-still-blue-2026-solo-collection-cd-発売-src2",
+     "sched-2026-12-19-shiny-still-blue-solo-collection-2026-発売",
+     "sched-2026-12-19-shiny-still-blue-solo-collection-2026-発売-src1",
+     "sched-2026-12-19-shiny-still-blue-solo-collection-2026-発売-src2"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-ar-sticker-campaign",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンARキャンペーンが本日12時から会場フォトスポットで開始。#シャニソンAR付きでX投稿するとステッカー全35種から1枚(各日1回、なくなり次第終了)",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+    "candidate_ids": [
+     "202612190222-grok-15",
+     "sched-2026-12-19-shiny-still-blue-ar-sticker-campaign-開始",
+     "sched-2026-12-19-shiny-still-blue-ar-sticker-campaign-開始-src1",
+     "sched-2026-12-19-shiny-still-blue-ar-sticker-campaign-開始-src2"
+    ]
+   },
+   {
+    "slug": "shiny-fumage-cruise-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『Fumage』コラボクルーズ「船の上の撮影会」が本日12月19日に初日、1日3便(9時・11時・13時発)で当選者が乗船",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-fumage-cruise-2026",
+    "candidate_ids": [
+     "sched-2026-12-19-shiny-fumage-cruise-2026-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-first-refrac7ions-still-blue-2026-gift",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Still blue」の贈り物受付は本日11時から開演まで、受け取りは手紙・色紙などメッセージ類のみで花は不可",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-first-refrac7ions-still-blue-2026-gift",
+    "candidate_ids": [
+     "sched-2026-12-19-shiny-first-refrac7ions-still-blue-2026-gift-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-banpresto-truck",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "会場のBANPRESTO TRUCKでちびぐるみクレーンゲームが本日11時から。抽選当選者のみ、1プレイ500円・現金のみ",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-2026-banpresto-truck",
+    "candidate_ids": [
+     "sched-2026-12-19-shiny-still-blue-2026-banpresto-truck-開幕",
+     "sched-2026-12-19-shiny-first-refrac7ions-2026-banpresto-truck-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソン開催中のガシャ(円環 #03・#04)と第19回テクニカルチャレンジ杯の結果発表最終日を、定常運営としてまとめる",
+    "lead_score": 0,
+    "dedup_key": "shiny-halo-around-03-hokura-straylight-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src2",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src3",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src4",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src5",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src6",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src7",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src2",
+     "sched-2026-12-19-shiny-technical-challenge-cup-19-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-idol-photo-panel-2026-12",
+    "reason": "既報",
+    "note": "12/18号に同内容を掲載済み、新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

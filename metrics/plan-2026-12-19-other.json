@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "netkeiba-arima-2026-collab-teaser": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "netkeibaの予告投稿1件のみ。コラボ相手は伏せ字で、アイマスとの関係は返信の反応からの推測。12/21に正式発表があれば改めて扱う"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "netkeiba-arima-2026-collab-teaser",
+    "reason": "出典不足",
+    "note": "netkeibaの予告投稿1件のみ。コラボ相手は伏せ字で、アイマスとの関係は返信の反応からの推測。12/21に正式発表があれば改めて扱う"
+   }
+  ],
+  "cross_brand": []
+ }
+}

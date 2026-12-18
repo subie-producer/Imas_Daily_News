@@ -1,0 +1,263 @@
+{
+ "decisions": {
+  "sidem-jr-kyushu-kumamoto-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/17・12/18号で期間・内容・ラリー・きっぷまで既報。新事実もトリガーも無い"
+  },
+  "sidem-shisai-sanbonzakura-popup-2027": {
+   "action": "article",
+   "angle": "歌舞伎×彩のPOP UP SHOP『紫彩三本桜』が、東京(SHIBUYA TSUTAYA IP書店、2027年1月5日〜2月2日)と京都(京都髙島屋S.C.、2月25日〜3月18日)で開催決定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "松竹監修、華村翔真・清澄九郎・猫柳キリオが歌舞伎の扮装で登場"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶、長野電鉄長野駅の販売開始が12月18日から12月22日に変更(販売場所マップの表記)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更前後で開始日が変わった。読者に関わる日程変更"
+  },
+  "sidem-fbfes-wgf-1oku-2026": {
+   "action": "article",
+   "angle": "劇場版SideM「Who goes first」が興行収入1億円を突破し、一部劇場で5週目の続映が決定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式Xの告知。verify未確認のため出典の確認は校閲に任せる"
+  },
+  "sidem-aji-project-cd-announcement-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-whats-it-taste-like-spicy-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCDシリーズの告知。シリーズ名・初回限定盤グッズのサンプル公開を発売日の記事へ統合"
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "article",
+   "angle": "AJIプロジェクト連動CD「What's it taste like?」3作の発売日が判明。Sweetは2027年2月24日、Spicyは3月3日、Bitterは3月10日",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Spicyの3/3は既報。Sweet・Bitterの発売日と3作構成、初回限定盤グッズのサンプル公開が新しい事実"
+  },
+  "sidem-episode-busy-winter-holiday-2026": {
+   "action": "article",
+   "angle": "315プロダクション エピソード「アイドルたちの1コマ」に『多忙な冬休み』が更新され、315 PASSION CONTENTSで公開中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/12・12/13の1コマ記事とは別の新しい更新"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "「パッションチャレンジ We are 315！特別編！ バトルフェス前哨戦SP!!!」の配信アーカイブが公開され、YouTubeで視聴できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報の連動ストーリー記事にアーカイブ公開の事実は無い。配信は12/16"
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "申込開始の変更・協力名義・スポット名表記・引換時間は12/16・12/17号で既報。開幕も12/18で終了済み"
+  },
+  "sidem-legenders-bridal-solo-photo-banquet-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2の既報と同じ内容で、新事実も当日のトリガーも無い(予約は2027年3月30日まで)"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "article",
+   "angle": "Wanna step in長野公演の一般先着販売(12月27日夜公演のS席・A席)は本日23:59が締切。ASOBI TICKETで申し込め、クレジットカード払いのみ、予定枚数に達すれば早期終了",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日締切。同じ販売の他2主題(wsi-ticket、fanfes-nagano-general)を統合"
+  },
+  "sidem-wsi-ticket": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ長野公演一般先着の締切"
+  },
+  "sidem-fanfes-nagano-general-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fantastic-battle-fes-2026-nagano-sale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12月27日夜公演の一般先着の締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-shisai-sanbonzakura-popup-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "歌舞伎×彩のPOP UP SHOP『紫彩三本桜』が、東京(SHIBUYA TSUTAYA IP書店、2027年1月5日〜2月2日)と京都(京都髙島屋S.C.、2月25日〜3月18日)で開催決定",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-shisai-sanbonzakura-popup-2027",
+    "candidate_ids": [
+     "202612181836-watch-0",
+     "202612190222-grok-72"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶、長野電鉄長野駅の販売開始が12月18日から12月22日に変更(販売場所マップの表記)",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "update-c4d144f09640"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wgf-1oku-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "劇場版SideM「Who goes first」が興行収入1億円を突破し、一部劇場で5週目の続映が決定",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-wgf-1oku-2026",
+    "candidate_ids": [
+     "202612182336-watch-0"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-spicy-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "AJIプロジェクト連動CD「What's it taste like?」3作の発売日が判明。Sweetは2027年2月24日、Spicyは3月3日、Bitterは3月10日",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+    "candidate_ids": [
+     "202612190222-grok-19",
+     "202612190222-grok-18",
+     "202612190222-grok-60"
+    ]
+   },
+   {
+    "slug": "sidem-episode-busy-winter-holiday-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "315プロダクション エピソード「アイドルたちの1コマ」に『多忙な冬休み』が更新され、315 PASSION CONTENTSで公開中",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-episode-busy-winter-holiday-2026",
+    "candidate_ids": [
+     "202612190222-grok-59"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「パッションチャレンジ We are 315！特別編！ バトルフェス前哨戦SP!!!」の配信アーカイブが公開され、YouTubeで視聴できる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612180220-grok-21",
+     "202612180220-grok-52",
+     "202612180220-grok-53"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Wanna step in長野公演の一般先着販売(12月27日夜公演のS席・A席)は本日23:59が締切。ASOBI TICKETで申し込め、クレジットカード払いのみ、予定枚数に達すれば早期終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-fantastic-battle-fes-2026-nagano-sale",
+    "candidate_ids": [
+     "sched-2026-12-19-sidem-fantastic-battle-fes-2026-nagano-sale-締切",
+     "sched-2026-12-19-sidem-wsi-ticket-締切",
+     "sched-2026-12-19-sidem-wsi-ticket-締切-src1",
+     "sched-2026-12-19-sidem-wsi-ticket-締切-src2",
+     "sched-2026-12-19-sidem-fanfes-nagano-general-2026-締切",
+     "sched-2026-12-19-sidem-fanfes-nagano-general-2026-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-jr-kyushu-kumamoto-2027",
+    "reason": "既報",
+    "note": "12/17・12/18号で期間・内容・ラリー・きっぷまで既報。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "reason": "既報",
+    "note": "申込開始の変更・協力名義・スポット名表記・引換時間は12/16・12/17号で既報。開幕も12/18で終了済み"
+   },
+   {
+    "dedup_key": "sidem-legenders-bridal-solo-photo-banquet-2027",
+    "reason": "既報",
+    "note": "12/2の既報と同じ内容で、新事実も当日のトリガーも無い(予約は2027年3月30日まで)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -386,5 +386,59 @@
   "src_candidate_id": "202612160223-grok-67",
   "companion_of": "sched-2027-01-08-sidem-remember-shot-acrylic-stand-2027-締切前",
   "src_dedup_key": "sidem-remember-shot-acrylic-stand-2027"
+ },
+ {
+  "id": "sched-2027-01-08-shiny-song-for-prism-jacket-collection-締切前",
+  "dedup_key": "shiny-song-for-prism-jacket-collection",
+  "brand": "shiny",
+  "subject": "REFRAC7IONSジャケットアイテム通販",
+  "kind": "締切前",
+  "note": "11日23:59の受付終了まで残り3日。通販サイトで注文できる",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2027-01-11",
+  "title": "「THE IDOLM@STER SHINY COLORS Song for Prism」PJ: REFRAC7IONS ジャケットアイテムコレクション（通販）",
+  "url": "https://idolmaster-official.jp/news/01_20628",
+  "source_type": "公式",
+  "facts": [
+   "通販受付期間: 2026年12月18日（金）18:00～2027年1月11日（月・祝）23:59まで",
+   "ジャケットイラストを使用した4アイテムが新登場",
+   "CD発売記念グッズの一部再販売を実施",
+   "受付サイト: ■アソビストア https://shop.asobistore.jp/",
+   "受付サイト: ■A-on STORE Powered by A!SMART https://www.asmart.jp/shinycolors",
+   "受付サイト: ■アニメイト通販 https://www.animate-onlineshop.jp/corner/cc/shinycolors-idolmaster-1218goods/cd/5028/",
+   "アニメイト各店でも予約受付中。店頭販売は3月23日（火）を予定",
+   "注意: 複数商品を同時注文の場合は、お届け時期がもっとも遅い商品に合わせて一括でのお届け",
+   "注意: 不良品以外の返品・交換はできません",
+   "注意: 表示価格には10%の消費税が含まれております",
+   "エンゲージメント: 中",
+   "言及アイドル: REFRAC7IONS",
+   "『THE IDOLM@STER SHINY COLORS Song for Prism』PJ: REFRAC7IONSのジャケットアイテムコレクション通販実施が決定。"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-01-11",
+  "link_from": "https://x.com/imas_official/status/2133759670439514442",
+  "src_candidate_id": "202612181836-watch-8"
+ },
+ {
+  "id": "sched-2027-01-08-shiny-song-for-prism-jacket-collection-締切前-src1",
+  "dedup_key": "shiny-song-for-prism-jacket-collection",
+  "brand": "shiny",
+  "subject": "REFRAC7IONSジャケットアイテム通販",
+  "kind": "締切前",
+  "note": "11日23:59の受付終了まで残り3日。通販サイトで注文できる",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2027-01-11",
+  "title": "REFRAC7IONSジャケットアイテムコレクション通販",
+  "url": "https://x.com/imas_official/status/2133759670439514442",
+  "source_type": "公式",
+  "facts": [
+   "「THE IDOLM@STER SHINY COLORS Song for Prism」PJ: REFRAC7IONS ジャケットアイテムコレクション通販実施決定！ #シャニマス #シャイニーカラーズ #idolmaster https://idolmaster-official.jp/news/01_20628"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612190222-grok-76",
+  "companion_of": "sched-2027-01-08-shiny-song-for-prism-jacket-collection-締切前",
+  "src_dedup_key": "refrac7ions-jacket-items-online-2026"
  }
 ]

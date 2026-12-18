@@ -1098,5 +1098,51 @@
   "src_candidate_id": "202612170222-grok-24",
   "companion_of": "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前",
   "src_dedup_key": "million-criminally-dinner-miki-card-costume-2026"
+ },
+ {
+  "id": "sched-2026-12-22-million-christmas-login-bonus-2026-締切前",
+  "dedup_key": "million-christmas-login-bonus-2026",
+  "brand": "million",
+  "subject": "ミリシタ クリスマスログインボーナス",
+  "kind": "締切前",
+  "note": "25日の終了まで残り3日。ログインして受け取り漏れを確認できる",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2026-12-25",
+  "title": "2026年クリスマススペシャルログインボーナス",
+  "url": "https://x.com/imasml_theater/status/2133940362393645426",
+  "source_type": "公式",
+  "facts": [
+   "開催期間: 2026/12/19（土）～2026/12/25（金）",
+   "合計500個のミリオンジュエルを受け取れる",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-25",
+  "src_candidate_id": "202612190222-grok-8"
+ },
+ {
+  "id": "sched-2026-12-22-sidem-mfes-label-cans-2026-発売",
+  "dedup_key": "sidem-mfes-label-cans-2026",
+  "brand": "sidem",
+  "subject": "Mフェスラベル缶 長野電鉄長野駅で販売開始",
+  "kind": "発売",
+  "note": "長野電鉄長野駅でSideM Mフェスのラベル缶を買える",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2026-12-22",
+  "title": "出典の更新: SideM Mフェスのラベル缶、本日発売",
+  "url": "https://www.google.com/maps/d/viewer?mid=1oLR4rz1OqefYD7DiLM2teP0lNmJSKrw&ll=35.530375507341994%2C135.45038510000003&z=5",
+  "source_type": "当事者",
+  "facts": [
+   "変更後(12月18日12時59分に読んだ版): 表示回数 88,404 回",
+   "変更後(12月18日12時59分に読んだ版): 公開: 49 分前",
+   "変更後(12月18日12時59分に読んだ版): 【12/22~販売開始】♪長野電鉄長野駅",
+   "変更前(12月18日8時09分に読んだ版): 表示回数 87,722 回",
+   "変更前(12月18日8時09分に読んだ版): 公開: 3 日前",
+   "変更前(12月18日8時09分に読んだ版): 【12/18~販売開始】♪長野電鉄長野駅"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "src_candidate_id": "update-c4d144f09640"
  }
 ]

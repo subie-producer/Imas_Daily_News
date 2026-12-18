@@ -563,6 +563,7 @@ video_channels:
 
 video_ids:
   当事者:
+    - lv351842470         # 機械で追加: ch.nicovideo.jp/shogi「【市長vs町長】BOTTOたかつき中将棋対局 第7局 - 2」
     - uE8Eiu1p6XM         # 機械で追加: @GoodsmileJP「【超巡！超条先輩】「READY!!」リリックビデオ」
     - AUMtL0I6_44         # 機械で追加: @GoodsmileJP「【第10話ノンクレジットエンディング】TVアニメ『超巡！超条」
     - lv351750611         # 機械で追加: ch.nicovideo.jp/asami-niconicossg「【桃鉄2／ゲスト釘宮理恵、沼倉愛美、長谷川明子】今井麻美のニ」
@@ -803,6 +804,7 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - 7thm430             # 合議で追加: 個人アカウントと推定。SideM・デレマス奈良コラボ店舗の訪問報告で、報道や公式
     - y_tanoshimitai      # 合議で追加: 応援広告の支援募集を告知する個人発信。運営は個人と見られ、公式・主催の根拠なし
     - vvvmeteo            # 合議で追加: 個人によるファン制作のうちわの紹介
     - tsuboSC             # 合議で追加: 個人による選曲共有の投稿
@@ -1396,6 +1398,9 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - iwasaki0806         # 合議で追加: 岩崎本舗のコラボ商品の製造・販売元の発信と推定。角煮まんじゅう発売告知
+    - animatetoyota       # 合議で追加: アニメイト豊田の販売元。氷渡香名江シングルの抽選キャンペーンを実施
+    - netkeiba            # 合議で追加: 有馬記念のアイマスコラボ予告。コラボ先の競馬情報サイト
     - animate_event       # 合議で追加: アニメイトのイベント告知。販売店が催しの主催・販売元として一次発信
     - oentai_jrkyushu     # 合議で追加: アカウント名がJR九州系。SideMとのコラボ告知を自ら発信
     - andgallery_info     # 合議で追加: シャニマスのコラボカフェ開催の一次発信。要約は途中で切れている
@@ -1567,6 +1572,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  ch.nicovideo.jp/shogi: 当事者                   # 合議で追加: 一般の配信サービス「ニコニコ」内の将棋チャンネル。アイマス作品とは無関係
   note.com/poteto000129: ファン                   # 合議で追加: 個人のnoteアカウント。個人が日刊ニュースまとめを執筆し、会社情報・運営者情報
   forms.cloud.microsoft/r/xFpFyxG8q1: 公式      # 合議で追加: ブランド公式X(@shinyc_official)が同じノクチル企画の回答先とし
   tiktok.com/@sidem_315production: 公式         # 合議で追加: プロフの【公式】表記と公式サイトのリンク。SideM劇場版の告知投稿
@@ -1647,6 +1653,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  animate-onlineshop.jp/contents/fair_event/detail.php?id=116833: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2133487370498363599(公式)。リンク先は同じ『氷渡香名江 1st Single』リリース記念イベントの申込ペー
+  youtube.com/watch?v=ntwVCf0dj5A: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2133517589892460915(公式)。リンク先は告知と同じ灯里愛夏の『Trees Hate You』配信の動画
   youtube.com/watch?v=cblEUjfas9M: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imassc_official/status/2133578212143968565(公式)。リンク元と同じ新曲まとめ試聴動画(REFRAC7IONS)のページ
   youtube.com/watch?v=YzBr_c61TsU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2133109894760817013(公式)。『Love & Joy』のMVのページ。告知はそのMVの再生数を伝えている
   www.the-chara.com/view/search?search_category=ct5027: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20615(公式)。同じコラボの事後通販の商品一覧。告知は事後通販の受注を伝えている

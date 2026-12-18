@@ -803,5 +803,30 @@
   "verify": "confirmed",
   "event_date": "2026-12-23",
   "src_candidate_id": "202612180220-grok-22"
+ },
+ {
+  "id": "sched-2026-12-23-million-cyber-planet-pop-up-goods-order-2026-締切",
+  "dedup_key": "million-cyber-planet-pop-up-goods-order-2026",
+  "brand": "million",
+  "subject": "Cyber Planet商品 MEDICOS ONLINE SHOP受注",
+  "kind": "締切",
+  "note": "受注の最終日。MEDICOS ONLINE SHOPで注文できる最後の日",
+  "reserved_on": "2026-12-19",
+  "occurs_on": "2026-12-23",
+  "title": "ミリオンライブ商品 一般販売予約受付",
+  "url": "https://x.com/medicos_et_02/status/2133127491909005725",
+  "source_type": "当事者",
+  "facts": [
+   "Cyber Planet POP UP SHOPで販売した「アイドルマスター ミリオンライブ！」商品が全国のホビーショップなどで予約受付中。",
+   "MEDICOS ONLINE SHOPでの受注期間: ～2026年12月23日(水)まで。",
+   "ミニフォトカードはランダムで箔押しサイン入り。",
+   "MEDICOS ONLINE SHOPでの受注には特典は付属しない。",
+   "リンク: https://t.co/JO26SLqWGh",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-23",
+  "src_candidate_id": "202612180220-grok-16"
  }
 ]

@@ -1,0 +1,68 @@
+{
+ "decisions": {
+  "takatsuki-yayoi-manhole-card-2026": {
+   "action": "article",
+   "angle": "高槻市が高槻やよいのマンホールカードを安満遺跡公園で無料配布中、1人1枚・年末年始は休み・予約と郵送は不可",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月18日配布開始。既報なし。出典は高槻市の公式ページ"
+  },
+  "bottotakatsuki-chuushougi-2027-no7": {
+   "action": "article",
+   "angle": "「市長vs町長 BOTTOたかつき中将棋対局 第7局」が2027年1月11日15:30からニコ生で放送、高槻やよいがたかつき観光大使として出演",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried 1回目。放送は1月11日。出典はニコ生の放送ページ"
+  },
+  "botto-takatsuki-shogi-match-7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "bottotakatsuki-chuushougi-2027-no7",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第7局への高槻やよい出演の知らせ。二次情報なので素材として統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-takatsuki-yayoi-manhole-card-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "高槻市が高槻やよいのマンホールカードを安満遺跡公園で無料配布中、1人1枚・年末年始は休み・予約と郵送は不可",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "takatsuki-yayoi-manhole-card-2026",
+    "candidate_ids": [
+     "202612191832-watch-0"
+    ]
+   },
+   {
+    "slug": "765-bottotakatsuki-chuushougi-2027-no7",
+    "brand": "765",
+    "rank": "small",
+    "angle": "「市長vs町長 BOTTOたかつき中将棋対局 第7局」が2027年1月11日15:30からニコ生で放送、高槻やよいがたかつき観光大使として出演",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "bottotakatsuki-chuushougi-2027-no7",
+    "candidate_ids": [
+     "202612182336-watch-2",
+     "202612190222-grok-38"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

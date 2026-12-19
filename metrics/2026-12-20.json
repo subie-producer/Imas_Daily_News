@@ -1,0 +1,165 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-20T02:32:22+09:00",
+   "edition": "2026-12-20",
+   "started_at": "2026-12-20T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 359,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 2,
+      "deferred": 0
+     }
+    },
+    "new": 2,
+    "facted": 16,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 0,
+    "explore:million": 3,
+    "explore:shiny": 1,
+    "explore:sidem": 2,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 1,
+    "explore:trend": 0,
+    "grok_week_searches": 511,
+    "grok:765as": 0,
+    "grok_none:765as": 1,
+    "grok:cinderella": 24,
+    "grok:million": 2,
+    "grok:shiny": 50,
+    "grok:sidem": 10,
+    "grok:gakuen": 8,
+    "grok:dsva": 2,
+    "grok:joint-other": 15,
+    "grok:trend": 3,
+    "grok_searches:765": 7,
+    "grok_searches:sidem": 11,
+    "grok_searches:cg": 8,
+    "grok_searches:gaku": 6,
+    "grok_searches:joint": 15,
+    "grok_searches:shiny": 10,
+    "grok_searches:general": 8,
+    "grok_searches:dsva": 11,
+    "grok_searches:million": 9
+   },
+   "normalized": 138,
+   "added": 101,
+   "verify": {
+    "confirmed": 116,
+    "unconfirmed": 18,
+    "failed": 4
+   },
+   "duration_s": 1921
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-20T02:34:47+09:00",
+   "edition": "2026-12-20",
+   "started_at": "2026-12-20T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 759,
+   "elapsed_s": 147
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-20T03:39:05+09:00",
+   "edition": "2026-12-20",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 45,
+   "written": 37,
+   "roundups": 2,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 119,
+    "covered": 119,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "gaku-hiwatari-kanae-single-release-event-2026",
+    "general-fan-impressions-refrac7ions-day1-2026",
+    "million-cyber-planet-popup-general-order-2026",
+    "shiny-whisper-voice-hana-suzuki-2026"
+   ],
+   "stages_min": {
+    "選定": 1.7502586563428244,
+    "執筆": 10.697831590970358,
+    "出典の判定": 0.5908671021461487,
+    "組版": 0.947291898727417,
+    "校閲": 0.694834585984548,
+    "校閲1波": 0.694834585984548
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "shiny-refrac7ions-seven-songs-download-2026",
+    "shiny-media-shiny-refrac7ions-day1-setlist-2026",
+    "shiny-ops-roundup",
+    "dsva-ops-roundup"
+   ],
+   "duration_s": 2324
+  }
+ ]
+}

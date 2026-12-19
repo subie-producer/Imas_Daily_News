@@ -1,0 +1,183 @@
+{
+ "decisions": {
+  "va-liv-situation-voice-2026-12": {
+   "action": "article",
+   "angle": "vα-liv シチュエーションボイス第十八弾「寝落ちでもちもち おやすみ通話ボイス」全4種がBOOTHで販売開始、2027年1月11日23:59まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式3件、既報なし"
+  },
+  "manaka-trees-hate-you-stream-2026-12-17": {
+   "action": "roundup",
+   "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/17の灯里愛夏ゲーム配信"
+  },
+  "valiv-nowloading-stream-2026-12-18": {
+   "action": "roundup",
+   "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/18の上水流宇宙ゲーム配信"
+  },
+  "manaka-koihajimemashita-short-2026-12-18": {
+   "action": "roundup",
+   "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "灯里愛夏の踊ってみたショート"
+  },
+  "cosmo-signalize-collab-short-2026-12-18": {
+   "action": "roundup",
+   "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "上水流宇宙のコラボ踊ってみたショート"
+  },
+  "valiv-usuzuru-metamorphose-dance-2026-12-16": {
+   "action": "roundup",
+   "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "上水流宇宙の踊ってみたショート"
+  },
+  "valiv-night-streams-2026-12-18": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nowloading-stream-2026-12-18",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/18 20時のNowLoading配信。レトラのXスペースも同梱"
+  },
+  "letora-short-valorant-quiz-2026-12-17": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "facts は個人面談の投稿のみで、見出しのショート動画の内容が確認できない"
+  },
+  "letora-snack-letter-submission-2026": {
+   "action": "article",
+   "angle": "「スナックレトラ」配信が本日12月20日に実施、レトラがお便りを紹介し話を聞く",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始。お便り募集は既報、当日の配信を知らせる"
+  },
+  "snack-letora-letter-call-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-snack-letter-submission-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じスナックレトラ配信の続報予約"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-va-liv-situation-voice-2026-12",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "vα-liv シチュエーションボイス第十八弾「寝落ちでもちもち おやすみ通話ボイス」全4種がBOOTHで販売開始、2027年1月11日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "va-liv-situation-voice-2026-12",
+    "candidate_ids": [
+     "202612191232-watch-0",
+     "202612200226-grok-71",
+     "202612200226-grok-131"
+    ]
+   },
+   {
+    "slug": "dsva-letora-snack-letter-submission-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「スナックレトラ」配信が本日12月20日に実施、レトラがお便りを紹介し話を聞く",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "letora-snack-letter-submission-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-letora-snack-letter-submission-2026-開始",
+     "sched-2026-12-20-letora-snack-letter-submission-2026-開始-src1",
+     "sched-2026-12-20-snack-letora-letter-call-2026-12-開始",
+     "sched-2026-12-20-snack-letora-letter-call-2026-12-開始-src1"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "ヴイアライヴ所属の配信・ショート動画(ゲーム配信、踊ってみた)",
+    "lead_score": 0,
+    "dedup_key": "manaka-trees-hate-you-stream-2026-12-17",
+    "candidate_ids": [
+     "202612180734-explore-7",
+     "202612190222-grok-33",
+     "202612190222-grok-36",
+     "202612190222-grok-62",
+     "202612190222-grok-66",
+     "202612190222-grok-67",
+     "202612180220-grok-54",
+     "202612180220-grok-57",
+     "202612180220-grok-58",
+     "202612180220-grok-59",
+     "202612190222-grok-29",
+     "202612190222-grok-63",
+     "202612190222-grok-64",
+     "202612190222-grok-31",
+     "202612190222-grok-32",
+     "202612190222-grok-65",
+     "202612180220-grok-29",
+     "202612190222-grok-34"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "letora-short-valorant-quiz-2026-12-17",
+    "reason": "出典不足",
+    "note": "facts は個人面談の投稿のみで、見出しのショート動画の内容が確認できない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

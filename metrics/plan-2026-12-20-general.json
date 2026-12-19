@@ -1,0 +1,56 @@
+{
+ "decisions": {
+  "fan-impressions-refrac7ions-day1-2026": {
+   "action": "article",
+   "angle": "「Still blue」DAY1を見たファンの感想(彼岸流の圧巻のパフォーマンス、I'm a cute finderの可愛さ)を、ライブ後の界隈の盛り上がりとして伝える",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人1人を主役にせず、ファン面の記事として扱う。出典は未確認の投稿のため、執筆・校閲で出典を確認する"
+  },
+  "refrac7ions-still-blue-kamisabi-2026": {
+   "action": "article",
+   "angle": "「Still blue」会場のKAMISABI無料体験会は本日20日が最終日で、11〜17時に原宿口前の協賛社ブースで参加できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(千秋楽)で当日のトリガーあり。既報本文と同じ事実は伝え直しとして扱う"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-fan-impressions-refrac7ions-day1-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "「Still blue」DAY1を見たファンの感想(彼岸流の圧巻のパフォーマンス、I'm a cute finderの可愛さ)を、ライブ後の界隈の盛り上がりとして伝える",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "fan-impressions-refrac7ions-day1-2026",
+    "candidate_ids": [
+     "202612200226-grok-47"
+    ]
+   },
+   {
+    "slug": "general-refrac7ions-still-blue-kamisabi-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "「Still blue」会場のKAMISABI無料体験会は本日20日が最終日で、11〜17時に原宿口前の協賛社ブースで参加できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "refrac7ions-still-blue-kamisabi-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-refrac7ions-still-blue-kamisabi-2026-千秋楽"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

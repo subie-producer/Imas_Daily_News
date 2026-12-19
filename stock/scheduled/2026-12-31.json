@@ -1397,5 +1397,29 @@
   "src_candidate_id": "202612162333-explore-7",
   "companion_of": "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽",
   "src_dedup_key": "shiny-chugai-c109-goods-2026"
+ },
+ {
+  "id": "sched-2026-12-31-tours-christmas-commu-period-correction-2026-終了",
+  "dedup_key": "tours-christmas-commu-period-correction-2026",
+  "brand": "joint",
+  "subject": "ツアマス クリスマスコミュ再生期間終了",
+  "kind": "終了",
+  "note": "25時59分(翌1時59分)の終了前にクリスマスコミュを再生できる最終日",
+  "reserved_on": "2026-12-20",
+  "occurs_on": "2027-01-01",
+  "title": "ツアマス クリスマスコミュ再生期間の訂正",
+  "url": "https://x.com/TOURS_imas/status/2133848725609181434",
+  "source_type": "公式",
+  "facts": [
+   "クリスマスコミュ再生期間（訂正後）: 12月25日（金）07:00～12月31日（木）25:59。",
+   "ログインボーナスの内容に変更はない。",
+   "誤った情報を案内したことについて謝罪した。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-25",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612200226-grok-79"
  }
 ]

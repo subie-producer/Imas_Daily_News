@@ -1,0 +1,269 @@
+{
+ "decisions": {
+  "sidem-jr-kyushu-kumamoto-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "衣装展示・ラリー対象スポット・きっぷ期間は12/17号の本文に既出。特設サイト公開も12/18号で既報。"
+  },
+  "sidem-kuppyramune-collab-2027": {
+   "action": "article",
+   "angle": "池袋P'PARCOのeeo POP-UP STOREの会期末が、出典の更新で2月3日から2月2日に訂正された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: 会期末の変更(2/3→2/2)。読者に関わる日程訂正。"
+  },
+  "sidem-kabuki-aya-shisai-sanhonzakura-2027": {
+   "action": "article",
+   "angle": "歌舞伎×彩「紫彩三本桜」のPOP UP SHOPが、渋谷(1/5〜2/2)と京都(2/25〜3/18)のIP書店で開かれ、描きおろしグッズを販売する。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/19号に記事があるが同じ主題の既報は付いていない。直近の記事に「紫彩三本桜」東京・京都で開催(12/19)があり要確認。"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトMフェス2026の対象商品欄に、Jupiterのクリアファイル(440円)とF＠NTASTIC BATTLE FESのLIVE Blu-ray(26,400円)が加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change: 対象品目の追加。フェアは12月25日まで。"
+  },
+  "sidem-bookstore-collaboration-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/18号「SideMと日販が書店コラボ、しおり全12種」と同じ施策。"
+  },
+  "sidem-aji-project-cd-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "3作の発売日は11/21号で既報。carriedの理由どおり、新しい事実も当日のトリガーも無い。"
+  },
+  "sidem-aji-project-cd-release-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Sweetの発売日・価格・品番は11/21号と12/10号の本文に既出。"
+  },
+  "sidem-episode-busy-winter-holiday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/19号「多忙な冬休み」と同じ更新の告知。12/20の投稿に新しい題名や内容は無い。"
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "発売日は11/21号と12/18号で既報。carriedの理由が挙げた既報を適用。"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16の配信終了とアーカイブ紹介で、新しい事実が無い。長野公演は6日後で、3日以内のトリガーに当たらない。"
+  },
+  "sidem-nagamasu-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "申込開始の変更と名義の変更は12/16号・12/17号で既報。スポット一覧も12/12号と12/16号に既出。"
+  },
+  "sidem-daimaru-matsuzakaya-2026": {
+   "action": "article",
+   "angle": "SideM×大丸松坂屋のオンライン受注販売は12月23日23時59分の締切まであと3日で、3,300円以上の購入ごとにクリアカードが付く。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。同じ施策のpopup主題をここへ統合。"
+  },
+  "sidem-mfes-2026-willer-cruise": {
+   "action": "article",
+   "angle": "WILLER ACROSSのMフェス2026クリスマスクルーズの横浜便が本日20日に、17時と19時の2便で実施される。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開幕)。申込は終了済みで、参加は申込者のみ。"
+  },
+  "sidem-daimaru-matsuzakaya-popup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-daimaru-matsuzakaya-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じオンライン受注の締切3日前の予約。読者の行動が同じ。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-kuppyramune-collab-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "池袋P'PARCOのeeo POP-UP STOREの会期末が、出典の更新で2月3日から2月2日に訂正された。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-kuppyramune-collab-2027",
+    "candidate_ids": [
+     "update-074f8900a876"
+    ]
+   },
+   {
+    "slug": "sidem-kabuki-aya-shisai-sanhonzakura-2027",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "歌舞伎×彩「紫彩三本桜」のPOP UP SHOPが、渋谷(1/5〜2/2)と京都(2/25〜3/18)のIP書店で開かれ、描きおろしグッズを販売する。",
+    "purpose": "新情報",
+    "lead_score": 55,
+    "dedup_key": "sidem-kabuki-aya-shisai-sanhonzakura-2027",
+    "candidate_ids": [
+     "202612192335-explore-18"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトMフェス2026の対象商品欄に、Jupiterのクリアファイル(440円)とF＠NTASTIC BATTLE FESのLIVE Blu-ray(26,400円)が加わった。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-98ceb573dd71"
+    ]
+   },
+   {
+    "slug": "sidem-daimaru-matsuzakaya-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM×大丸松坂屋のオンライン受注販売は12月23日23時59分の締切まであと3日で、3,300円以上の購入ごとにクリアカードが付く。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-daimaru-matsuzakaya-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-sidem-daimaru-matsuzakaya-2026-締切前",
+     "sched-2026-12-20-sidem-daimaru-matsuzakaya-2026-締切前-src1",
+     "sched-2026-12-20-sidem-daimaru-matsuzakaya-2026-締切前-src2",
+     "sched-2026-12-20-sidem-daimaru-matsuzakaya-popup-2026-締切前",
+     "sched-2026-12-20-sidem-daimaru-matsuzakaya-popup-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-willer-cruise",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "WILLER ACROSSのMフェス2026クリスマスクルーズの横浜便が本日20日に、17時と19時の2便で実施される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "sidem-mfes-2026-willer-cruise",
+    "candidate_ids": [
+     "sched-2026-12-20-sidem-mfes-2026-willer-cruise-開幕"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-jr-kyushu-kumamoto-2027",
+    "reason": "既報",
+    "note": "衣装展示・ラリー対象スポット・きっぷ期間は12/17号の本文に既出。特設サイト公開も12/18号で既報。"
+   },
+   {
+    "dedup_key": "sidem-bookstore-collaboration-2027",
+    "reason": "既報",
+    "note": "12/18号「SideMと日販が書店コラボ、しおり全12種」と同じ施策。"
+   },
+   {
+    "dedup_key": "sidem-aji-project-cd-2027",
+    "reason": "既報",
+    "note": "3作の発売日は11/21号で既報。carriedの理由どおり、新しい事実も当日のトリガーも無い。"
+   },
+   {
+    "dedup_key": "sidem-aji-project-cd-release-2027",
+    "reason": "既報",
+    "note": "Sweetの発売日・価格・品番は11/21号と12/10号の本文に既出。"
+   },
+   {
+    "dedup_key": "sidem-episode-busy-winter-holiday-2026",
+    "reason": "既報",
+    "note": "12/19号「多忙な冬休み」と同じ更新の告知。12/20の投稿に新しい題名や内容は無い。"
+   },
+   {
+    "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+    "reason": "既報",
+    "note": "発売日は11/21号と12/18号で既報。carriedの理由が挙げた既報を適用。"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "reason": "既報",
+    "note": "12/16の配信終了とアーカイブ紹介で、新しい事実が無い。長野公演は6日後で、3日以内のトリガーに当たらない。"
+   },
+   {
+    "dedup_key": "sidem-nagamasu-collab-2026",
+    "reason": "既報",
+    "note": "申込開始の変更と名義の変更は12/16号・12/17号で既報。スポット一覧も12/12号と12/16号に既出。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

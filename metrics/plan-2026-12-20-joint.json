@@ -1,0 +1,269 @@
+{
+ "decisions": {
+  "sidem-shiny-taiban-live-2027": {
+   "action": "article",
+   "angle": "SideM×シャニマスの対バン生配信が2027年1月15日19時に決定、出演者が判明",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deremilli-clash-match-2027-radio-3rd-letters": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-19の記事と同内容。締切12/24は4日先でトリガー外"
+  },
+  "delemili-clash-match-2027-nobori": {
+   "action": "article",
+   "angle": "オリジナルのぼりの購入エントリーとデザイン提出が本日23時59分で締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "のぼり3主題を1記事に統合"
+  },
+  "sidem-shiny-sparkle-showdown-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "一般先行の内容は12-19の記事に既出。facts に変更前後の差分が無く、読者に関わる変更を確認できない"
+  },
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "article",
+   "angle": "S2弾ExのアップデートPVが解禁、黛冬優子と『SOS』の登場は12月22日7時から",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "PV解禁を新事実として、PV主題を統合"
+  },
+  "tours-prime-match-fes-round-4-2026": {
+   "action": "article",
+   "angle": "プライムマッチフェス第4回マッチングは本日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-s2-ex-update-pv-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じS2弾Exの施策"
+  },
+  "tours-christmas-commu-period-correction-2026": {
+   "action": "article",
+   "angle": "クリスマスコミュの再生期間を訂正、正しくは12月25日7時から31日25時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典元による記載の訂正"
+  },
+  "deremilli-flag-produce-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "delemili-clash-match-2027-nobori",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じのぼり企画"
+  },
+  "union-arena-producer-card-fes-2027": {
+   "action": "article",
+   "angle": "ユニアリ3on3「プロデューサーカードフェス」の事前応募がBANDAI TCG+で本日締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-mini-score-ranking-2026": {
+   "action": "article",
+   "angle": "第1回ミニスコアランキングのエントリー・プレイは本日25時59分まで、結果は21日12時発表",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ランキング-1の主題を統合"
+  },
+  "tours-mini-score-ranking-1-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-mini-score-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ大会"
+  },
+  "deremilli-original-flags-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "delemili-clash-match-2027-nobori",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じのぼり企画"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-sidem-shiny-taiban-live-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "SideM×シャニマスの対バン生配信が2027年1月15日19時に決定、出演者が判明",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "sidem-shiny-taiban-live-2027",
+    "candidate_ids": [
+     "202612192335-watch-15",
+     "202612200226-grok-132",
+     "202612200226-grok-133",
+     "202612200226-grok-134"
+    ]
+   },
+   {
+    "slug": "joint-delemili-clash-match-2027-nobori",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "オリジナルのぼりの購入エントリーとデザイン提出が本日23時59分で締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "delemili-clash-match-2027-nobori",
+    "candidate_ids": [
+     "202612192335-explore-21",
+     "202612200226-grok-76",
+     "202612200226-grok-85",
+     "202612200226-grok-95",
+     "202612200226-grok-98",
+     "202612200226-grok-100",
+     "202612200226-grok-137",
+     "sched-2026-12-20-delemili-clash-match-2027-nobori-締切",
+     "sched-2026-12-20-deremilli-flag-produce-2027-締切",
+     "sched-2026-12-20-deremilli-flag-produce-2027-締切-src1",
+     "sched-2026-12-20-deremilli-flag-produce-2027-締切-src2",
+     "sched-2026-12-20-deremilli-original-flags-2027-締切",
+     "sched-2026-12-20-deremilli-original-flags-2027-締切-src1",
+     "sched-2026-12-20-deremilli-original-flags-2027-締切-src2"
+    ]
+   },
+   {
+    "slug": "joint-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "S2弾ExのアップデートPVが解禁、黛冬優子と『SOS』の登場は12月22日7時から",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "candidate_ids": [
+     "202612200226-grok-73",
+     "202612200226-grok-135",
+     "202612200226-grok-78"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-round-4-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "プライムマッチフェス第4回マッチングは本日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "tours-prime-match-fes-round-4-2026",
+    "candidate_ids": [
+     "202612200226-grok-74"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-commu-period-correction-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "クリスマスコミュの再生期間を訂正、正しくは12月25日7時から31日25時59分まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "tours-christmas-commu-period-correction-2026",
+    "candidate_ids": [
+     "202612200226-grok-79"
+    ]
+   },
+   {
+    "slug": "joint-union-arena-producer-card-fes-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ユニアリ3on3「プロデューサーカードフェス」の事前応募がBANDAI TCG+で本日締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "union-arena-producer-card-fes-2027",
+    "candidate_ids": [
+     "sched-2026-12-20-union-arena-producer-card-fes-2027-締切"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-ranking-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "第1回ミニスコアランキングのエントリー・プレイは本日25時59分まで、結果は21日12時発表",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "tours-mini-score-ranking-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-tours-mini-score-ranking-2026-締切",
+     "sched-2026-12-20-tours-mini-score-ranking-2026-締切-src1",
+     "sched-2026-12-20-tours-mini-score-ranking-2026-終了",
+     "sched-2026-12-20-tours-mini-score-ranking-1-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deremilli-clash-match-2027-radio-3rd-letters",
+    "reason": "既報",
+    "note": "12-19の記事と同内容。締切12/24は4日先でトリガー外"
+   },
+   {
+    "dedup_key": "sidem-shiny-sparkle-showdown-2027",
+    "reason": "既報",
+    "note": "一般先行の内容は12-19の記事に既出。facts に変更前後の差分が無く、読者に関わる変更を確認できない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

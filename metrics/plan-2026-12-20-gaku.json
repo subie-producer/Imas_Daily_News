@@ -1,0 +1,252 @@
+{
+ "decisions": {
+  "gakuen-hr-2026-december-live": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/9に出演者・内容とも報道済み。新事実なし、配信は明日で当日のトリガーでもない"
+  },
+  "gaku-gearbeat-concerto-usage-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concerto の出典ページで商品の種類数と購入上限の記載が「全13種・各3点」から「全1種・3点まで」に変わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更。どの商品の記載かは執筆時に出典で確認"
+  },
+  "gaku-hif-implementation-radio-clip-2026-12": {
+   "action": "article",
+   "angle": "初星学園放送部がH.I.F実装を振り返る切り抜き動画をYouTubeで公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup は3件に満たないため単独の small"
+  },
+  "gaku-metamorphose-mv-3m-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ショップ別特典とイベント応募シリアル。同じ応募締切の記事に統合"
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "article",
+   "angle": "秦谷美鈴の生誕記念配信に向けたお祝いメッセージ・懺悔の募集は明日12月21日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日に迫る"
+  },
+  "gaku-metamorphose-9m-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/19に900万再生を記事化済み"
+  },
+  "gaku-fan-nui-fugu-visit-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン活動(culture)は general 面。個人のSNS投稿でもある"
+  },
+  "gaku-kitamura-anata-ni-todoku-nengajo-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kitamura-gakuen-new-year-cards-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ年賀状企画の申込締切"
+  },
+  "kitamura-gakuen-new-year-cards-2027": {
+   "action": "article",
+   "angle": "学マス×カメラのキタムラ年賀状の注文・支払いは本日23時59分が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)"
+  },
+  "gaku-hiwatari-kanae-single-release-event-2026": {
+   "action": "article",
+   "angle": "氷渡香名江 1st Single のリリース記念イベント応募は本日23時59分が最終日。アニメイトでの予約でシリアルを得られる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベント応募の主題(1st-release-event・kananae-single-campaign・metamorphose-mv-3m)を統合。抽選プレゼントは3/2開始で従属"
+  },
+  "gaku-hiwatari-kanae-1st-release-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ応募締切"
+  },
+  "gaku-hatsuboshi-antique-doll-store-2026": {
+   "action": "article",
+   "angle": "ハツボシストアのweb整理券限定入店は本日13時30分まで、以降の入店条件は公式で確認",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。13:30以降の条件は公式確認が必要"
+  },
+  "gaku-kananae-single-campaign-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiwatari-kanae-single-release-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アニメイト通販のシリアル対象予約締切。応募締切と同じ行動なので統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gearbeat-concerto-usage-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concerto の出典ページで商品の種類数と購入上限の記載が「全13種・各3点」から「全1種・3点まで」に変わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-gearbeat-concerto-usage-2026",
+    "candidate_ids": [
+     "update-71b4c98d5e98"
+    ]
+   },
+   {
+    "slug": "gaku-hif-implementation-radio-clip-2026-12",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部がH.I.F実装を振り返る切り抜き動画をYouTubeで公開した",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-hif-implementation-radio-clip-2026-12",
+    "candidate_ids": [
+     "202612200226-grok-65"
+    ]
+   },
+   {
+    "slug": "gaku-misuzu-birthday-messages-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴の生誕記念配信に向けたお祝いメッセージ・懺悔の募集は明日12月21日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "candidate_ids": [
+     "202612200226-grok-67",
+     "202612200226-grok-130"
+    ]
+   },
+   {
+    "slug": "gaku-kitamura-gakuen-new-year-cards-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス×カメラのキタムラ年賀状の注文・支払いは本日23時59分が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "kitamura-gakuen-new-year-cards-2027",
+    "candidate_ids": [
+     "202612200226-grok-83",
+     "sched-2026-12-20-kitamura-gakuen-new-year-cards-2027-締切",
+     "202612200226-grok-70"
+    ]
+   },
+   {
+    "slug": "gaku-hiwatari-kanae-single-release-event-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "氷渡香名江 1st Single のリリース記念イベント応募は本日23時59分が最終日。アニメイトでの予約でシリアルを得られる",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "gaku-hiwatari-kanae-single-release-event-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-gaku-hiwatari-kanae-single-release-event-2026-締切",
+     "sched-2026-12-20-gaku-hiwatari-kanae-single-release-event-2026-締切-src1",
+     "202612200226-grok-66",
+     "202612200226-grok-129",
+     "sched-2026-12-20-gaku-hiwatari-kanae-1st-release-event-2026-締切",
+     "sched-2026-12-20-gaku-kananae-single-campaign-2027-締切",
+     "sched-2026-12-20-gaku-kananae-single-campaign-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-antique-doll-store-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアのweb整理券限定入店は本日13時30分まで、以降の入店条件は公式で確認",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-hatsuboshi-antique-doll-store-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-gaku-hatsuboshi-antique-doll-store-2026-終了",
+     "sched-2026-12-20-gaku-hatsuboshi-antique-doll-store-2026-終了-src1",
+     "sched-2026-12-20-gaku-hatsuboshi-antique-doll-store-2026-終了-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "reason": "既報",
+    "note": "12/9に出演者・内容とも報道済み。新事実なし、配信は明日で当日のトリガーでもない"
+   },
+   {
+    "dedup_key": "gaku-metamorphose-9m-views-2026",
+    "reason": "既報",
+    "note": "12/19に900万再生を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-fan-nui-fugu-visit-2026-12",
+    "reason": "面違い",
+    "note": "ファン活動(culture)は general 面。個人のSNS投稿でもある"
+   }
+  ],
+  "cross_brand": []
+ }
+}

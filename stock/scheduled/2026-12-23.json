@@ -828,5 +828,30 @@
   "verify": "unconfirmed",
   "deadline": "2026-12-23",
   "src_candidate_id": "202612180220-grok-16"
+ },
+ {
+  "id": "sched-2026-12-23-shiny-sonic-heart-enza-debut-2026-その他",
+  "dedup_key": "shiny-sonic-heart-enza-debut-2026",
+  "brand": "shiny",
+  "subject": "Sonic Heart (and Signal) シャニマス登場の詳細生配信",
+  "kind": "その他",
+  "note": "生配信でSonic Heartのシャニマス登場の詳細を見られる",
+  "reserved_on": "2026-12-20",
+  "occurs_on": "2026-12-23",
+  "title": "Sonic Heart (and Signal)のenza版シャニマス登場決定",
+  "url": "https://x.com/imassc_official/status/2134259297567801722",
+  "source_type": "公式",
+  "facts": [
+   "PJ:REFRAC7IONSのユニットが",
+   "enza対応ゲーム「シャニマス」に登場！",
+   "第3弾はSonic Heart (and Signal)の皆さんです！",
+   "詳細は12月23日(水) の生配信で紹介します♪",
+   "ぜひチェックしてくださいね～",
+   "#シャニマス_リフラクションズライブ",
+   "#シャニマス_リフラクションズライブ_day1"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612200226-grok-108"
  }
 ]

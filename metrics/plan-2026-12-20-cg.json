@@ -1,0 +1,269 @@
+{
+ "decisions": {
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "article",
+   "angle": "10thライブBlu-ray BOXのアソビストア予約が本日締切。PV第1弾も公開され、以降は数量限定販売になる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "BD系4主題(本件・starlight-stage-bd-2027・live-bluray-kanagawa・bd-box-2027)を統合"
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/19の記事に一般販売期間(1/3 23:59まで)が既出。新しい事実なし"
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更はストア全体の代引終了の告知と商品一覧の表示で、記事の本文と同じ品目。締切・条件の変更なし"
+  },
+  "cg-15th-party-goods-2026": {
+   "action": "article",
+   "angle": "15th PARTY開催記念グッズのASOBI STORE受注が本日12月20日で最終日、品目と価格を伝え直す",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注系3主題(本件・cinderella-15th-party-goods-2026・cg-15th-anniv-party-goods-for-your-one)を統合"
+  },
+  "cg-fan-yamanashi-collab-visit-2026-12-19": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で、単体では記事にしない"
+  },
+  "cg-popn-toybox-archive-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14に再販売、12/16に視聴期限(1/10)を記事化済み。新しい事実なし"
+  },
+  "cg-10th-memorial-starlight-stage-bd-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-10th-tour-final-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-ray BOXの予約締切"
+  },
+  "cg-10th-memorial-live-bluray-kanagawa-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-10th-tour-final-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-ray BOXの予約締切"
+  },
+  "cg-marine-tower-2026-event": {
+   "action": "article",
+   "angle": "シンデレラガールズ×横浜マリンタワーのコラボが本日最終日。展望台・謎解きラリーとオンライン通販の受注は23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cinderella-girls-yokohama-marine-tower-2026 を統合"
+  },
+  "cg-motomachidoria-momopeaberry-2026": {
+   "action": "article",
+   "angle": "元町ドリアコラボが本日最終日。グッズ販売は終了日で、オンライン受注は23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cg-motomachi-doria-collab-2026 を統合"
+  },
+  "cinderella-girls-yokohama-marine-tower-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-marine-tower-2026-event",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  },
+  "cg-motomachi-doria-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-motomachidoria-momopeaberry-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボの最終日"
+  },
+  "cinderella-15th-party-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催記念グッズの受注締切"
+  },
+  "cg-15th-anniv-party-goods-for-your-one": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-party-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催記念グッズの受注締切"
+  },
+  "cg-10th-starlight-stage-bd-box-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-10th-tour-final-bd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBlu-ray BOXの予約締切"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-deresute-10th-tour-final-bd-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "10thライブBlu-ray BOXのアソビストア予約が本日締切。PV第1弾も公開され、以降は数量限定販売になる",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "candidate_ids": [
+     "202612191232-explore-1",
+     "202612192335-explore-17",
+     "202612200226-grok-29",
+     "202612200226-grok-91",
+     "sched-2026-12-20-cg-10th-memorial-starlight-stage-bd-2027-締切",
+     "sched-2026-12-20-cg-10th-memorial-live-bluray-kanagawa-2026-締切",
+     "sched-2026-12-20-cg-10th-memorial-live-bluray-kanagawa-2026-締切-src1",
+     "sched-2026-12-20-cg-10th-starlight-stage-bd-box-2027-締切",
+     "sched-2026-12-20-cg-10th-starlight-stage-bd-box-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "cg-15th-party-goods-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "15th PARTY開催記念グッズのASOBI STORE受注が本日12月20日で最終日、品目と価格を伝え直す",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-15th-party-goods-2026",
+    "candidate_ids": [
+     "202612200226-grok-26",
+     "202612200226-grok-86",
+     "202612200226-grok-87",
+     "202612200226-grok-88",
+     "202612200226-grok-92",
+     "202612200226-grok-94",
+     "202612200226-grok-96",
+     "202612200226-grok-97",
+     "sched-2026-12-20-cg-15th-party-goods-2026-締切",
+     "sched-2026-12-20-cinderella-15th-party-goods-2026-締切",
+     "sched-2026-12-20-cinderella-15th-party-goods-2026-締切-src1",
+     "sched-2026-12-20-cg-15th-anniv-party-goods-for-your-one-締切",
+     "sched-2026-12-20-cg-15th-anniv-party-goods-for-your-one-締切-src1"
+    ]
+   },
+   {
+    "slug": "cg-marine-tower-2026-event",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "シンデレラガールズ×横浜マリンタワーのコラボが本日最終日。展望台・謎解きラリーとオンライン通販の受注は23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-marine-tower-2026-event",
+    "candidate_ids": [
+     "sched-2026-12-20-cg-marine-tower-2026-event-千秋楽",
+     "sched-2026-12-20-cinderella-girls-yokohama-marine-tower-2026-終了",
+     "sched-2026-12-20-cinderella-girls-yokohama-marine-tower-2026-終了-src1"
+    ]
+   },
+   {
+    "slug": "cg-motomachidoria-momopeaberry-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "元町ドリアコラボが本日最終日。グッズ販売は終了日で、オンライン受注は23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-motomachidoria-momopeaberry-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-cg-motomachidoria-momopeaberry-2026-締切",
+     "sched-2026-12-20-cg-motomachidoria-momopeaberry-2026-締切-src1",
+     "sched-2026-12-20-cg-motomachi-doria-collab-2026-終了",
+     "sched-2026-12-20-cg-motomachi-doria-collab-2026-終了-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-15th-orchestra-ticket-sales-2027",
+    "reason": "既報",
+    "note": "12/19の記事に一般販売期間(1/3 23:59まで)が既出。新しい事実なし"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "reason": "既報",
+    "note": "変更はストア全体の代引終了の告知と商品一覧の表示で、記事の本文と同じ品目。締切・条件の変更なし"
+   },
+   {
+    "dedup_key": "cg-fan-yamanashi-collab-visit-2026-12-19",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で、単体では記事にしない"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-revival-2026",
+    "reason": "既報",
+    "note": "12/14に再販売、12/16に視聴期限(1/10)を記事化済み。新しい事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

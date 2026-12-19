@@ -1,0 +1,673 @@
+{
+ "decisions": {
+  "shiny-still-blue-tickets": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-still-blue-2026-bakusute-talk": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY2後の生配信予約は千秋楽記事に統合"
+  },
+  "shiny-style-collection-desire-2026": {
+   "action": "article",
+   "angle": "「Σ Desire」グッズとポストカードブックの受注は本日20日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_changeはログイン表示のみの変化。締切当日で記事化"
+  },
+  "shiny-still-blue-ar-sticker-campaign": {
+   "action": "article",
+   "angle": "シャニソンARキャンペーンDAY2は12〜16時の最終日で、アイドル1名以上が写っていることが条件",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-prism-easy-costume-update-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(かんたん着せ替え更新)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-overlay-of-hopes-stage-pack-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(ステージパック販売)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-ar-sticker-day1-distribution-ended-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-ar-sticker-campaign",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-fourth-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cardfolio-vol3-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "受注期間は10月4日で終了済み。当日の新情報なし"
+  },
+  "shiny-refrac7ions-seven-songs-download-2026": {
+   "action": "article",
+   "angle": "REFRAC7IONSの新曲7曲のダウンロード配信が本日20日に始まった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "media-shiny-refrac7ions-day1-setlist-2026": {
+   "action": "article",
+   "angle": "「Still blue」DAY1は本編25曲とアンコール5曲の全30曲で、新曲も披露された",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY1の結果。メディア出典なので校閲で確認"
+  },
+  "shiny-carrier-payment-campaign-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(キャリア決済キャンペーン、1月12日まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-support-hazuki-package-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(Still blue記念パッケージ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-produce-hazuki-package-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(Still blue記念パッケージ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-support-ur-stepup-72h-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(有償ステップアップガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-produce-ur-stepup-72h-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(有償ステップアップガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-free-gacha-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(SSR8.5倍の無料ガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-prism-christmas-login-bonus-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(クリスマスログインボーナス)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-winter-cp-third-free-stamp-gacha-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(ウィンターCP第3弾の無料スタンプガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-get-over-2dmv-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(ストレイライト『GET OVER』2DMVが21日実装)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-enza-gacha-day1-2026": {
+   "action": "roundup",
+   "angle": "シャニマス運営情報まとめ(Still blue打ち上げガシャDAY1)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-prism-gacha-day1-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(Still blue打ち上げPアイドルガシャDAY1)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-sonic-heart-enza-debut-2026": {
+   "action": "article",
+   "angle": "Sonic Heart (and Signal)がenza版シャニマスに登場、詳細は23日の生配信で発表",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-whisper-voice-hana-suzuki-2026": {
+   "action": "article",
+   "angle": "シャニマスささやきボイス第8弾は鈴木羽那に決定、詳細は23日の生配信",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-halo-around-03-hokura-straylight-2026": {
+   "action": "article",
+   "angle": "シャニソン「円環」#03 放クラ×ストレイライトのガシャは21日11時59分で終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了まで3日以内"
+  },
+  "shiny-halo-04-pickup-2026": {
+   "action": "roundup",
+   "angle": "シャニソン運営情報まとめ(円環#04の開催中ピックアップ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-technical-challenge-cup-19-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済みで、結果発表も19日までに報じ済み"
+  },
+  "shiny-stillblue-asobipremium-lottery": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "先行販売は終了済み。千秋楽の予約のみ統合"
+  },
+  "refrac7ions-still-blue-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-first-refrac7ions-still-blue-2026-gift": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "メッセージBOXは11時から受付。千秋楽記事に統合"
+  },
+  "shiny-first-refrac7ions-2026-banpresto-truck": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-2026-banpresto-truck",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-monochrome-edge-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "受注締切は同じ。同じ施策"
+  },
+  "shiny-still-blue-2026-asahi-limit": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-still-blue-live-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月8日に既報。千秋楽記事で触れる程度"
+  },
+  "shiny-still-blue-2026-banpresto-truck": {
+   "action": "article",
+   "angle": "会場のBANPRESTO TRUCKでちびぐるみのクレーンゲームを遊べる最終日(11〜16時、抽選制)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-2026-venue-goods": {
+   "action": "article",
+   "angle": "「Still blue」会場物販は本日11〜17時が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-style-collection-vol4-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-style-collection-desire-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-cruise-2026": {
+   "action": "article",
+   "angle": "『Fumage』コラボクルーズは本日が最終日で、9時・11時・13時発の3便",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-ar-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-ar-sticker-campaign",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-still-blue-live-2026": {
+   "action": "article",
+   "angle": "「Still blue」DAY2(千秋楽)は本日16時開場・17時開演。配信アーカイブは21日18時から",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同公演の主題を統合。メッセージBOXは11時から"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-style-collection-desire-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Σ Desire」グッズとポストカードブックの受注は本日20日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-style-collection-desire-2026",
+    "candidate_ids": [
+     "update-c8b031b97552",
+     "sched-2026-12-20-shiny-style-collection-desire-2026-締切",
+     "sched-2026-12-20-shiny-style-collection-desire-2026-締切-src1",
+     "202612200226-grok-44",
+     "202612200226-grok-114",
+     "202612200226-grok-115",
+     "202612200226-grok-116",
+     "202612200226-grok-121",
+     "202612200226-grok-122",
+     "sched-2026-12-20-shiny-style-monochrome-edge-2026-締切",
+     "sched-2026-12-20-shiny-style-monochrome-edge-2026-締切-src1",
+     "sched-2026-12-20-shiny-style-collection-vol4-2026-締切",
+     "sched-2026-12-20-shiny-style-collection-vol4-2026-締切-src1",
+     "sched-2026-12-20-shiny-style-collection-vol4-2026-締切-src2"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-ar-sticker-campaign",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンARキャンペーンDAY2は12〜16時の最終日で、アイドル1名以上が写っていることが条件",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-ar-sticker-campaign",
+    "candidate_ids": [
+     "202612200226-grok-33",
+     "202612200226-grok-101",
+     "202612200226-grok-102",
+     "202612200226-grok-120",
+     "sched-2026-12-20-shiny-still-blue-ar-sticker-campaign-終了",
+     "sched-2026-12-20-shiny-still-blue-ar-sticker-campaign-終了-src1",
+     "sched-2026-12-20-shiny-still-blue-ar-sticker-campaign-終了-src2",
+     "sched-2026-12-20-shiny-still-blue-ar-sticker-campaign-千秋楽",
+     "sched-2026-12-20-shiny-still-blue-ar-sticker-campaign-千秋楽-src1",
+     "202612200226-grok-43",
+     "sched-2026-12-20-shiny-ar-2026-千秋楽",
+     "sched-2026-12-20-shiny-ar-2026-千秋楽-src1"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-seven-songs-download-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "REFRAC7IONSの新曲7曲のダウンロード配信が本日20日に始まった",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-refrac7ions-seven-songs-download-2026",
+    "candidate_ids": [
+     "202612200226-grok-46"
+    ]
+   },
+   {
+    "slug": "shiny-media-shiny-refrac7ions-day1-setlist-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "「Still blue」DAY1は本編25曲とアンコール5曲の全30曲で、新曲も披露された",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "media-shiny-refrac7ions-day1-setlist-2026",
+    "candidate_ids": [
+     "202612200226-grok-48"
+    ]
+   },
+   {
+    "slug": "shiny-sonic-heart-enza-debut-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Sonic Heart (and Signal)がenza版シャニマスに登場、詳細は23日の生配信で発表",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "shiny-sonic-heart-enza-debut-2026",
+    "candidate_ids": [
+     "202612200226-grok-108"
+    ]
+   },
+   {
+    "slug": "shiny-whisper-voice-hana-suzuki-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマスささやきボイス第8弾は鈴木羽那に決定、詳細は23日の生配信",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-whisper-voice-hana-suzuki-2026",
+    "candidate_ids": [
+     "202612200226-grok-109"
+    ]
+   },
+   {
+    "slug": "shiny-halo-around-03-hokura-straylight-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン「円環」#03 放クラ×ストレイライトのガシャは21日11時59分で終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-halo-around-03-hokura-straylight-2026",
+    "candidate_ids": [
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src2",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src3",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src4",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src5",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src6",
+     "sched-2026-12-18-shiny-halo-around-03-hokura-straylight-2026-締切前-src7"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-banpresto-truck",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "会場のBANPRESTO TRUCKでちびぐるみのクレーンゲームを遊べる最終日(11〜16時、抽選制)",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-still-blue-2026-banpresto-truck",
+    "candidate_ids": [
+     "sched-2026-12-20-shiny-still-blue-2026-banpresto-truck-千秋楽",
+     "sched-2026-12-20-shiny-still-blue-2026-banpresto-truck-千秋楽-src1",
+     "sched-2026-12-20-shiny-first-refrac7ions-2026-banpresto-truck-千秋楽"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-2026-venue-goods",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Still blue」会場物販は本日11〜17時が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-still-blue-2026-venue-goods",
+    "candidate_ids": [
+     "sched-2026-12-20-shiny-still-blue-2026-venue-goods-終了"
+    ]
+   },
+   {
+    "slug": "shiny-fumage-cruise-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『Fumage』コラボクルーズは本日が最終日で、9時・11時・13時発の3便",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-fumage-cruise-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-shiny-fumage-cruise-2026-千秋楽"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-still-blue-live-2026",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "「Still blue」DAY2(千秋楽)は本日16時開場・17時開演。配信アーカイブは21日18時から",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "shiny-refrac7ions-still-blue-live-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src1",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src2",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src3",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src4",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src5",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-live-2026-千秋楽-src6",
+     "202612190731-explore-0",
+     "202612191232-explore-3",
+     "202612200226-explore-23",
+     "202612200226-grok-42",
+     "202612200226-grok-107",
+     "202612200226-grok-110",
+     "202612200226-grok-111",
+     "202612200226-grok-112",
+     "202612200226-grok-113",
+     "202612200226-grok-117",
+     "202612200226-grok-119",
+     "202612200226-grok-123",
+     "sched-2026-12-20-shiny-still-blue-tickets-千秋楽",
+     "sched-2026-12-20-shiny-still-blue-tickets-千秋楽-src1",
+     "202612192335-watch-0",
+     "202612192335-watch-11",
+     "202612200226-grok-106",
+     "202612200226-grok-124",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-2026-bakusute-talk-開始",
+     "sched-2026-12-20-shiny-refrac7ions-still-blue-2026-bakusute-talk-開始-src1",
+     "sched-2026-12-20-shiny-stillblue-asobipremium-lottery-千秋楽",
+     "sched-2026-12-20-shiny-stillblue-asobipremium-lottery-千秋楽-src1",
+     "sched-2026-12-20-refrac7ions-still-blue-2026-千秋楽",
+     "sched-2026-12-20-shiny-first-refrac7ions-still-blue-2026-gift-千秋楽",
+     "sched-2026-12-20-shiny-first-refrac7ions-still-blue-2026-gift-開始",
+     "sched-2026-12-20-shiny-still-blue-2026-asahi-limit-千秋楽"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソン運営情報まとめ(かんたん着せ替え更新)",
+    "lead_score": 0,
+    "dedup_key": "shiny-prism-easy-costume-update-2026",
+    "candidate_ids": [
+     "202612200226-grok-40",
+     "202612200226-grok-41",
+     "202612200226-grok-53",
+     "202612200226-grok-54",
+     "202612200226-grok-55",
+     "202612200226-grok-56",
+     "202612200226-grok-57",
+     "202612200226-grok-58",
+     "202612200226-grok-59",
+     "202612200226-grok-60",
+     "202612200226-grok-103",
+     "202612200226-grok-104",
+     "202612200226-grok-105",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src1",
+     "sched-2026-12-18-shiny-halo-04-pickup-2026-締切前-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-cardfolio-vol3-2026",
+    "reason": "過年度",
+    "note": "受注期間は10月4日で終了済み。当日の新情報なし"
+   },
+   {
+    "dedup_key": "shiny-technical-challenge-cup-19-2026",
+    "reason": "既報",
+    "note": "終了済みで、結果発表も19日までに報じ済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

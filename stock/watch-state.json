@@ -937,6 +937,8 @@
   "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/news/20260824.html"
  ],
  "imasnews765": [
+  "https://imasnews765.com/?p=32778",
+  "https://imasnews765.com/?p=32775",
   "https://imasnews765.com/?p=32771",
   "https://imasnews765.com/?p=32769",
   "https://imasnews765.com/?p=32766",
@@ -1094,10 +1096,7 @@
   "https://imasnews765.com/?p=32178",
   "https://imasnews765.com/?p=32175"
  ],
- "_unreadable": {
-  "https://imasnews765.com/?p=32778": 1,
-  "https://imasnews765.com/?p=32775": 1
- },
+ "_unreadable": {},
  "pylonport-sidem": [
   "https://pylonport.bandainamcomusiclive.co.jp/more/987",
   "https://pylonport.bandainamcomusiclive.co.jp/more/986",
@@ -1238,24 +1237,7 @@
   "https://lantis.jp/sidem/extra/index.html#20260925",
   "https://lantis.jp/sidem/extra/index.html#20260912_2"
  ],
- "_pending": [
-  {
-   "source_id": "imasnews765",
-   "brand": "general",
-   "url": "https://imasnews765.com/?p=32778",
-   "title": "アイマスシャイニーカラーズ リフラクションズライブ day1 セットリスト公開",
-   "source_type": "ファン",
-   "csr": false
-  },
-  {
-   "source_id": "imasnews765",
-   "brand": "general",
-   "url": "https://imasnews765.com/?p=32775",
-   "title": "電撃マオウ2027年2月号は最終回となる『ぷちます!』が表紙&#038;付録&#038;巻頭コミック",
-   "source_type": "ファン",
-   "csr": false
-  }
- ],
+ "_pending": [],
  "_given_up": [
   {
    "source_id": "imasnews765",
@@ -1292,6 +1274,15 @@
    "source_type": "ファン",
    "csr": false,
    "given_up_at": "2026-12-16T02:01:09+09:00"
+  },
+  {
+   "source_id": "imasnews765",
+   "brand": "general",
+   "url": "https://imasnews765.com/?p=32775",
+   "title": "電撃マオウ2027年2月号は最終回となる『ぷちます!』が表紙&#038;付録&#038;巻頭コミック",
+   "source_type": "ファン",
+   "csr": false,
+   "given_up_at": "2026-12-20T02:02:19+09:00"
   }
  ]
 }

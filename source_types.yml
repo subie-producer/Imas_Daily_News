@@ -1654,6 +1654,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=t8UpZU8t2BQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20494(公式)。リンク元が「ばくすて！とーく」生配信の告知で、リンク先もその配信ページ
+  asobiticket2.asobistore.jp/receptions/cf809c65-fea7-404f-a9c6-d7fad2bc9f66: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20582(公式)。リンク元が同じ対バンライブの一般会員先行で、受付URLもこの公演のもの
   youtube.com/watch?v=_-YPOqO3YOE: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20557(公式)。リンク元と同じ公演の DAY1 冒頭無料配信ページで、告知の配信案内と一致する
   animate-onlineshop.jp/contents/fair_event/detail.php?id=116833: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2133487370498363599(公式)。リンク先は同じ『氷渡香名江 1st Single』リリース記念イベントの申込ペー
   youtube.com/watch?v=ntwVCf0dj5A: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2133517589892460915(公式)。リンク先は告知と同じ灯里愛夏の『Trees Hate You』配信の動画

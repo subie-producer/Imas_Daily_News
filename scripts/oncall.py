@@ -71,7 +71,7 @@ from pipelib import exit_on_term, run_group   # モデルのセッションは�
 from pipelib import CHECK_FLOOR_SEC, CHECK_MARGIN, check_limit, check_seconds, note_check_seconds
 
 ONCALL_MODEL = ENV.get("ONCALL_MODEL", "opus")
-AUDIT_MODEL = ENV.get("AUDIT_MODEL", "gpt-6.1-sol")
+AUDIT_MODEL = ENV.get("AUDIT_MODEL", "gpt-6.3-astra")     # 検品役(編集長 2026-12-21 に gpt-6.1-sol から切り替え)
 ONCALL_MAX_BUDGET_USD = ENV.get("ONCALL_MAX_BUDGET_USD", "15")
 MAX_ATTEMPTS = 2
 MAX_ROUNDS = 2                       # 当番の PR → 監査のレビュー、の往復の上限(2巡で未解決が残れば取り込まずに人へ)

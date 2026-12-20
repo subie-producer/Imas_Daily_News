@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pipelib import (CODEX_WRITE_MODEL, ENV, FETCH_RECORD_ENV, ROOT, fetched_urls, loads_strict, prompt_file,  # noqa: E402
                      run_group, save_raw, schema_ok)
 
-AUDIT_MODEL = ENV.get("AUDIT_MODEL", "gpt-6.1-sol")      # 読み比べの判定(当番の監査と同じモデル)
+AUDIT_MODEL = ENV.get("AUDIT_MODEL", "gpt-6.3-astra")    # 読み比べの判定(当番の監査と同じ検品役のモデル)
 
 CASES = ROOT / "bench" / "writer" / "cases"
 PASS_DIR = ROOT / "bench" / "writer"

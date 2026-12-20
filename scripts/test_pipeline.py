@@ -1454,6 +1454,7 @@ def test_grok_deep_retry(tmp: Path):
             pid = 0
             returncode = 0
             def wait(self, timeout=None): return 0
+            def poll(self): return 0
             def communicate(self, timeout=None): return None, None
 
         def fake_popen(args, cwd=None, **kw):
@@ -1670,6 +1671,100 @@ def test_lost_post_hidden_not_notified(tmp: Path):
           f"同じ投稿を2度問い合わせた・崩れた候補の投稿まで問い合わせた: {asked}")
 
 
+def test_grok_verify_chunks(tmp: Path):
+    """X の投稿の確かめは、面の投稿を VERIFY_CHUNK_POSTS 件までの塊に分けて塊ごとに1セッションで確かめ、同時に走らせるのは
+    VERIFY_PARALLEL 本まで(実測 2026-11-20〜12-21: 39〜92件の面を1セッションに渡し、一覧を読む途中で表示が切れる・途中でやめて
+    何も書かずに終わり、2026-12-21 は 183件を失った)。どの塊にも入らない投稿は無く、答えなかった塊の投稿は面ごとに1つの
+    確かめ直し(-again)へまとめ、深掘りの問いは塊をまたいで全部残す。締切までに起動できなかった塊は読み直しの列へ回す"""
+    import collect
+    posts = [f"https://x.com/imas_official/status/{1000 + i}" for i in range(25)]
+    text = "\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(posts))
+    parts = collect.chunk_posts(text, 10, 10 ** 6)
+    seen = [collect.post_url(b) for part in parts for b in collect.post_blocks(part)]
+    check(len(parts) == 3 and seen == posts, f"25件の投稿を10件ずつの3つの塊に、漏れも重なりもなく分けていない: {len(parts)} / {len(seen)}")
+    check(collect.chunk_posts("### 1\n- url: " + posts[0] + "\n- 本文: 短い") == ["### 1\n- url: " + posts[0] + "\n- 本文: 短い"],
+          "上限に収まる一覧を分けた(そのまま1つで渡す)")
+    check(len(collect.chunk_posts(text, 100, 300)) > 1, "大きさの上限(VERIFY_CHUNK_BYTES)で分けていない")
+    check(collect.chunk_posts("x" * 50000, 10, 1000) == ["x" * 50000], "投稿の塊に分けられない一覧を捨てた・分けた")
+
+    def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None):
+        root = tmp / name
+        root.mkdir(parents=True)
+        (root / "cg.md").write_text(text, encoding="utf-8")
+        state = {"live": 0, "peak": 0, "n": 0}
+        inputs, pending = [], []
+        class P:
+            pid = 0
+            returncode = 0
+            def __init__(self):
+                self.polls = 0
+            def wait(self, timeout=None):
+                return 0
+            def poll(self):
+                # 2回目の問い合わせで終わる(同時に走っている本数を数えられるように、すぐには終わらない)
+                self.polls += 1
+                if self.polls < 2:
+                    return None
+                if not getattr(self, "done", False):
+                    self.done = True
+                    state["live"] -= 1
+                return 0
+            def communicate(self, timeout=None):
+                return None, None
+            def kill(self):
+                pass
+        def fake_popen(args, cwd=None, **kw):
+            wd = Path(cwd)
+            urls = [collect.post_url(b) for b in collect.post_blocks((wd / "x-posts.md").read_text(encoding="utf-8"))]
+            idx = state["n"]
+            state["n"] += 1
+            state["live"] += 1
+            state["peak"] = max(state["peak"], state["live"])
+            inputs.append((wd.name, urls))
+            if "-again" not in wd.name and idx in silent_first:
+                return P()      # 何も書かずに終わる(2026-12-21 の型)
+            (wd / "items.json").write_text("[]", encoding="utf-8")
+            (wd / "posts.json").write_text(json.dumps([{"url": u, "status": "none", "item": ""} for u in urls]), encoding="utf-8")
+            (wd / "deep.json").write_text(json.dumps([{"question": f"問い{idx}", "why": "原本だけ"}], ensure_ascii=False), encoding="utf-8")
+            return P()
+        names = ("prompt_file", "save_raw", "explore_workdir", "notify", "VERIFY_PARALLEL", "keep_pending_posts", "deadline_passed")
+        saved = {n: getattr(collect, n) for n in names}
+        saved_popen, saved_sleep = collect.subprocess.Popen, collect.time.sleep
+        ledger = collect.lost_posts_ledger()
+        try:
+            collect.prompt_file = lambda date, name, prompt, base=None: "p"
+            collect.save_raw = lambda *a, **kw: None
+            collect.explore_workdir = lambda key: (root / "wd" / key).mkdir(parents=True, exist_ok=True) or root / "wd" / key
+            collect.notify = lambda job, msg, ok=True, require=False: True
+            collect.VERIFY_PARALLEL = parallel
+            collect.keep_pending_posts = lambda key, t: pending.extend(collect.post_url(b) for b in collect.post_blocks(t))
+            collect.deadline_passed = (lambda: state["n"] >= cut_after) if cut_after is not None else (lambda: False)
+            collect.subprocess.Popen = fake_popen
+            collect.time.sleep = lambda s: None
+            _, deep = collect.verify_grok_faces([{"key": "cg", "brand": "cg", "topic": "t"}], root, ledger=ledger)
+        finally:
+            for n, v in saved.items():
+                setattr(collect, n, v)
+            collect.subprocess.Popen, collect.time.sleep = saved_popen, saved_sleep
+        return inputs, deep, state, ledger, pending
+
+    inputs, deep, state, ledger, _ = run("silent", {1})
+    first = [u for n, us in inputs if "-again" not in n for u in us]
+    again = [(n, us) for n, us in inputs if "-again" in n]
+    check(len([n for n, _ in inputs if "-again" not in n]) == 3 and sorted(first) == sorted(posts),
+          f"面の25件を3つのセッションに分けて全部確かめていない: {[(n, len(us)) for n, us in inputs]}")
+    check(state["peak"] <= 2, f"同時に走らせた本数が VERIFY_PARALLEL(2)を超えた: {state['peak']}")
+    check(len(again) == 1 and sorted(again[0][1]) == sorted(posts[10:20]),
+          f"答えなかった塊の投稿だけを、1つの確かめ直しにまとめていない: {again}")
+    check(len(deep.get("cg", [])) == 3, f"塊をまたいだ深掘りの問いを全部残していない(上書きした): {deep}")
+    check(not ledger["lost"], f"確かめ直しで済んだ投稿を失ったとした: {ledger['lost']}")
+    # 締切: 2本起動したところで締切。起動しなかった塊の投稿は失わず、読み直しの列へ
+    inputs, _, _, ledger, pending = run("late", set(), cut_after=2)
+    started = [u for _, us in inputs for u in us]
+    check(sorted(started + pending) == sorted(posts) and len(pending) == 5,
+          f"締切までに起動できなかった塊の投稿を読み直しの列へ回していない: 起動 {len(started)} / 列 {len(pending)}")
+
+
 def test_lost_post_notified_once(tmp: Path):
     """X の投稿の喪失は、深掘りの確かめまで終えた最終結果で、投稿ごとに1度だけ通知する(当番の指摘 11fc3de74b。
     実測 2026-10-07: 通常の確かめで読めなかった投稿を深掘り前に通知し、深掘りでも読めずにもう一度通知した)。
@@ -1683,6 +1778,7 @@ def test_lost_post_notified_once(tmp: Path):
             pid = 0
             returncode = 0
             def wait(self, timeout=None): return 0
+            def poll(self): return 0
             def communicate(self, timeout=None): return None, None
         def fake_popen(args, cwd=None, **kw):
             wd = Path(cwd)
@@ -7431,6 +7527,7 @@ def test_grok_roles(tmp: Path):
         pid = 0
         returncode = 0
         def wait(self, timeout=None): return 0
+        def poll(self): return 0
         def communicate(self, timeout=None): return None, None
     def fake_popen(args, cwd=None, **kw):
         started.append(Path(cwd).name)
@@ -7440,14 +7537,17 @@ def test_grok_roles(tmp: Path):
                                                               "item": "https://x.com/a/status/1"}]), encoding="utf-8")
             (Path(cwd) / "deep.json").write_text(json.dumps([{"question": "元の告知", "why": "引用だけ"}]), encoding="utf-8")
         return P()
-    saved = (collect.subprocess.Popen, collect.notify, collect.prompt_file)
+    # save_raw も差し替える(本物は ROOT の metrics/work/<号>/raw に書く。運用のクローンで走ると、偽の投稿の記録が本番の生の出力に
+    # 混ざり、本番の記録の名前が -2 にずれた。2026-12-20 09:05)
+    saved = (collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.save_raw)
     try:
         collect.subprocess.Popen = fake_popen
         collect.notify = lambda job, msg, ok=True, require=False: notes.append((msg, ok)) or True
         collect.prompt_file = lambda date, name, prompt, base=None: "p"
+        collect.save_raw = lambda *a, **kw: None
         items, deep = collect.verify_grok_faces(qs, out)
     finally:
-        collect.subprocess.Popen, collect.notify, collect.prompt_file = saved
+        collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.save_raw = saved
     # 候補の読めない shiny だけ、もう1回確かめる
     check(sorted(re.sub(r"^explore-|-[^-]+$", "", s) for s in started) == ["verify-shiny", "verify-shiny-again", "verify-sidem"],
           f"確かめる段を起動した面: {started}")
@@ -7554,6 +7654,7 @@ def test_empty_answer_is_not_done(tmp: Path):
         pid = 0
         returncode = 0
         def wait(self, timeout=None): return 0
+        def poll(self): return 0
         def communicate(self, timeout=None): return None, None
     def fake_popen(args, cwd=None, **kw):
         inputs[re.sub(r"^explore-|-[^-]+$", "", Path(cwd).name)] = (Path(cwd) / "x-posts.md").read_text(encoding="utf-8")
@@ -8216,6 +8317,7 @@ def test_grok_repoint_uses_each_face_posts(tmp: Path):
         pid = 0
         returncode = 0
         def wait(self, timeout=None): return 0
+        def poll(self): return 0
         def communicate(self, timeout=None): return None, None
     def fake_popen(args, cwd=None, **kw):
         items = ([{"url": "https://www.youtube.com/shorts/YvB9Lkq5aOs", "brand": "dsva", "facts": ["クライヤ"]}]
@@ -8226,16 +8328,17 @@ def test_grok_repoint_uses_each_face_posts(tmp: Path):
         (Path(cwd) / "posts.json").write_text(json.dumps([{"url": u, "status": "extracted" if items else "none",
                                                           "item": items[0]["url"] if items else ""} for u in urls]), encoding="utf-8")
         return P()
-    saved = (collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.classify_source)
+    saved = (collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.classify_source, collect.save_raw)
     try:
         collect.subprocess.Popen = fake_popen
         collect.notify = lambda job, msg, ok=True, require=False: True
         collect.prompt_file = lambda date, name, prompt, base=None: "p"
+        collect.save_raw = lambda *a, **kw: None      # 本番の生の出力に偽の投稿を書かない(test_grok_roles と同じ)
         # 動画の種別は表に載ると変わるので、未確認に固定する
         collect.classify_source = lambda u, c=collect.classify_source: "未確認" if "youtube.com" in u else c(u)
         items, _ = collect.verify_grok_faces(qs, out)
     finally:
-        collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.classify_source = saved
+        collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.classify_source, collect.save_raw = saved
     check([x["url"] for x in items] == ["https://x.com/valiv_official/status/2106670673922064689"],
           f"末尾以外の面の動画 url を、その面の投稿に付け直さない: {items}")
 
@@ -8447,15 +8550,16 @@ def test_grok_face_retry(tmp: Path):
     check("run_grok_faces(missing, outdir, grok_errs, retry=True)" in src, "書けなかった面をやり直していない")
     # 起動引数に手数の上限を付けない
     argv = []
-    saved_popen = collect.subprocess.Popen
+    saved_popen, saved_raw = collect.subprocess.Popen, collect.save_raw
     class P:
         returncode = 0
         def communicate(self, timeout=None): return "", ""
     try:
         collect.subprocess.Popen = lambda args, **kw: argv.append(args) or P()
+        collect.save_raw = lambda *a, **kw: None      # 本番の生の出力の置き場に書かない(main の終わりの検査が見る)
         collect.run_grok_faces(qs[:1], out, {})
     finally:
-        collect.subprocess.Popen = saved_popen
+        collect.subprocess.Popen, collect.save_raw = saved_popen, saved_raw
     check(argv and "--max-turns" not in argv[0], f"Grok を手数で縛っている: {argv[:1]}")
     # 面ごとの X 検索の回数をセッション記録から数える
     home = tmp / "home"
@@ -24045,6 +24149,10 @@ def test_x_post_original(tmp: Path):
 
 
 def main() -> int:
+    global RAW_BEFORE
+    # 本物の生の出力の置き場にあるファイル(終わりに見比べ、テストが書き足したものがあれば失敗にする。2026-12-20 09:05 に
+    # 確かめの工程のテスト2つが偽の投稿の記録を本番の 12/21 号の raw に書き、本番の記録の名前が -2 にずれた)
+    RAW_BEFORE = set(map(str, (pipelib.ROOT / "metrics" / "work").glob("*/raw/*")))
     tmp = Path(tempfile.mkdtemp(prefix="imas-test-"))
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
     test_manual_run_needs_date(tmp / "needdate")
@@ -24141,6 +24249,7 @@ def main() -> int:
     test_companion_topic_survives_second_reservation(tmp / "ctsr")
     test_grok_verify_keeps_new_announcement_separate()
     test_restore_chained_reservation_facts(tmp / "rcf")
+    test_grok_verify_chunks(tmp / "gvc")
     test_lost_post_notified_once(tmp / "lpn")
     test_lost_post_hidden_not_notified(tmp / "lph")
     test_grok_verify_keeps_what_it_counts(tmp / "gvk")
@@ -24316,6 +24425,9 @@ def main() -> int:
     test_units_bound_memory_and_report_failure(tmp / "ubm")
     check(not STRAY_WRITES, "書式で決めたファイルを write_checked を通さずに書いた本番のコード(書く前に書式で検めること): "
           + "; ".join(sorted(set(STRAY_WRITES))[:10]))
+    leaked = sorted(set(map(str, (pipelib.ROOT / "metrics" / "work").glob("*/raw/*"))) - RAW_BEFORE)
+    check(not leaked, "テストが本物の生の出力の置き場(metrics/work/<号>/raw)に書いた(save_raw を差し替えること。運用のクローンで"
+          f"走ると本番の記録に偽の投稿が混ざる): {leaked[:5]}")
     for f in FAILS:
         print(f"  [FAIL] {f}")
     print(f"test_pipeline: {len(FAILS)} failures")

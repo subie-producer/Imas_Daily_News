@@ -131,6 +131,13 @@ GROK_WAVE = int(ENV.get("GROK_WAVE", "3"))
 X_VERIFY_SEC = int(ENV.get("X_VERIFY_SEC", "300"))
 X_DEEP_SEC = int(ENV.get("X_DEEP_SEC", "240"))
 X_DEEP_VERIFY_SEC = int(ENV.get("X_DEEP_VERIFY_SEC", "60"))
+# X の投稿の確かめで、1つのセッション(Luna)に渡す投稿の上限(件数と大きさ)と、同時に走らせる本数。
+# 面の投稿を全部1つのセッションに渡すと、一覧を読む途中で表示が切れる(「全件を確認できない」)、仕事の量に負けて書かずに終える
+# (「完了できませんでした」「書き込めない」と言って書こうとしていない)で、何も答えなかった(2026-11-20 から、12-17〜21 は毎日。
+# 39〜92件・15〜130KB の面)。仕事の量を投稿の数に比例させないため小分けにし、終わった枠から次を起動する
+VERIFY_CHUNK_POSTS = int(ENV.get("VERIFY_CHUNK_POSTS", "10"))
+VERIFY_CHUNK_BYTES = int(ENV.get("VERIFY_CHUNK_BYTES", "20000"))
+VERIFY_PARALLEL = int(ENV.get("VERIFY_PARALLEL", "12"))
 # 確かめを待つのを、深掘りを始める条件(X_DEEP_SEC が残っている)より何秒前で切るか(待ちの戻りと記録の合流の分。ちょうどで切ると、
 # 数ミリ秒の遅れで深掘りを始めずに終える)
 X_DEEP_GRACE_SEC = 5
@@ -1452,9 +1459,12 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
     wants_deep = "-deep" not in suffix
     deadline = time.time() + session_left(EXPLORE_TIMEOUT)    # 収集の締切も越えない
     jobs, waited = [], []
-    # 起動は1面ずつ一覧に足し、例外・中断で抜けても finally で起動済みの面を止めて回収する。収集の締切を過ぎたら起動しない
-    # (その面の投稿は未処理のまま残り、下でやり直し・名指しの喪失になる)
+    # 面の投稿は VERIFY_CHUNK_POSTS 件・VERIFY_CHUNK_BYTES までの塊に分け、塊ごとに1セッションで確かめる(tag は面の suffix に
+    # 塊の番号 -p2… を足したもの。生の出力・作業ディレクトリの名前に使う)。同時に走らせるのは VERIFY_PARALLEL 本までで、終わった枠から
+    # 次を起動する。起動したものは一覧に足し、例外・中断で抜けても finally で止めて回収する。締切を過ぎたら起動しない
+    # (その塊の投稿は下で読み直しの列へ)
     try:
+        queue = []
         for q in queries:
             text = read_written(outdir / f"{q['key']}{suffix}.md").strip()
             if not text or re.fullmatch(r"(なし|見つからない)[。\s]*", text):
@@ -1466,30 +1476,51 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                 ledger.setdefault("blocked", set()).add(q["key"])
                 keep_pending_posts(q["key"], text)
                 continue
-            wd = explore_workdir(f"verify-{q['key']}{suffix}")
-            (wd / "x-posts.md").write_text(text + "\n", encoding="utf-8")
-            if not deadline_passed():
-                prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
-                                       BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
-                                       RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
-                short = prompt_file(edition_date(), f"grok-verify-{q['key']}{suffix}", prompt, base=wd)
-                # 進行ログ(標準出力・エラー)は作業ディレクトリのファイルで受け、生の出力に残す(ファイルを書かずに終わった回の原因を追うため)
-                with open(wd / "session.log", "w", encoding="utf-8") as lf:
-                    if not deadline_passed():       # 準備のあいだに締切を過ぎることもあるので、起動の直前にも確かめる
-                        jobs.append((q, wd, text, start_group(explore_argv(short), cwd=wd, stdout=lf, stderr=subprocess.STDOUT)))
-                        continue
-            jobs.append((q, wd, text, None))
-        for q, wd, text, p in jobs:
-            waited.append((q, wd, text, p, p is not None and wait_session(p, deadline)))
+            parts = chunk_posts(text)
+            queue += [(q, suffix + (f"-p{i}" if len(parts) > 1 else ""), part) for i, part in enumerate(parts, 1)]
+        running = []
+        while queue or running:
+            while queue and len(running) < VERIFY_PARALLEL:
+                q, tag, part = queue.pop(0)
+                wd = explore_workdir(f"verify-{q['key']}{tag}")
+                (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
+                p = None
+                if not deadline_passed() and time.time() < deadline:
+                    prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
+                                           BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
+                                           RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
+                    short = prompt_file(edition_date(), f"grok-verify-{q['key']}{tag}", prompt, base=wd)
+                    # 進行ログ(標準出力・エラー)は作業ディレクトリのファイルで受け、生の出力に残す(ファイルを書かずに終わった回の原因を追うため)
+                    with open(wd / "session.log", "w", encoding="utf-8") as lf:
+                        if not deadline_passed() and time.time() < deadline:   # 準備のあいだに締切を過ぎることもあるので、起動の直前にも確かめる
+                            p = start_group(explore_argv(short), cwd=wd, stdout=lf, stderr=subprocess.STDOUT)
+                job = (q, tag, wd, part, p)
+                jobs.append(job)
+                if p is None:
+                    waited.append((*job, False))
+                else:
+                    running.append(job)
+            # 終わったもの(締切を過ぎたら全部)を回収する。締切を過ぎたものは wait_session がグループごと止める
+            done = [j for j in running if j[4].poll() is not None or time.time() >= deadline]
+            for j in done:
+                running.remove(j)
+                waited.append((*j, wait_session(j[4], deadline)))
+            if running and not done:
+                time.sleep(1)
     finally:
-        stop_groups([p for *_, p in jobs if p is not None])
+        stop_groups([j[4] for j in jobs if j[4] is not None])
     items, deep = [], {}
     final = suffix.endswith("-again")
     again: list[dict] = []
-    for q, wd, text, p, in_time in waited:
+    # 面ごとに合わせるもの: 確かめ直しへ回す投稿と、そのうち崩れた候補のために残した投稿の鍵(塊をまたいで1つの -again.md にする)
+    left_by_face: dict[str, tuple[dict, list[str], set]] = {}
+    # 確かめ直し(-again)では、1回目に崩れた候補のために残した投稿の鍵を面ごとに先に取り出す(塊が複数あっても全部の塊に効かせる)
+    prev_tied = ({k: ledger.setdefault("tied", {}).pop((k, suffix.removesuffix("-again")), set())
+                  for k in {j[0]["key"] for j in waited}} if final else {})
+    for q, tag, wd, text, p, in_time in waited:
         late = p is None      # 収集の締切を過ぎて起動しなかった
         # 何より先に、Luna が書いたものを生の出力として残す(このあとの処理で止まっても原因を追えるように)
-        save_raw(edition_date(), f"grok-verify-{q['key']}{suffix}", "", "収集の締切を過ぎたので起動しなかった" if late else "",
+        save_raw(edition_date(), f"grok-verify-{q['key']}{tag}", "", "収集の締切を過ぎたので起動しなかった" if late else "",
                  None if late else p.returncode,
                  files={n: read_for_raw(wd / n) for n in ("x-posts.md", "items.json", "posts.json", "deep.json", "session.log")})
         if late:
@@ -1501,7 +1532,7 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             shutil.rmtree(wd, ignore_errors=True)
             continue
         # 認証切れ・利用上限で答えなかった面は、投稿の確かめの失敗(やり直し・喪失の異常)に数えない(投稿は済み。当番に回さない)
-        if not late and cli_check("codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{suffix}",
+        if not late and cli_check("codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{tag}",
                                   p.returncode if in_time else None, read_for_raw(wd / "session.log") or ""):
             ledger.setdefault("blocked", set()).add(q["key"])
             keep_pending_posts(q["key"], text)      # 捨てずに読み直しの列へ(次の収集で確かめ直す)
@@ -1523,15 +1554,15 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         tied, stray = broken_items(text, got)
         # 確かめ直し(-again)では、1回目に崩れた候補のために残した投稿も崩れの喪失として数える(確かめ直しの答えが空でも、
         # 1回目の崩れた候補の中身は戻っていない。Sol 監査 r2)
-        tied |= ledger.setdefault("tied", {}).pop((q["key"], suffix.removesuffix("-again")), set()) if final else set()
+        tied |= prev_tied.get(q["key"], set())
         ledger.setdefault("stray", []).extend((q["key"], u) for u in stray)
         left_keys = {post_key(post_url(b)) for b in left}
         ledger["settled"] |= {k for k in map(post_key, map(post_url, post_blocks(text))) if k and k not in left_keys}
         if left and not final:
-            # 残った投稿だけを <key><suffix>-again.md に書き出し、もう1回だけ確かめさせる(下でまとめて)
-            (outdir / f"{q['key']}{suffix}-again.md").write_text("\n\n".join(left) + "\n", encoding="utf-8")
-            again.append(q)
-            ledger.setdefault("tied", {})[(q["key"], suffix)] = tied & left_keys
+            # 残った投稿は面ごとに集め、ループのあとで <key><suffix>-again.md に書き出して、もう1回だけ確かめさせる
+            face = left_by_face.setdefault(q["key"], (q, [], set()))
+            face[1].extend(left)
+            face[2].update(tied & left_keys)
         elif left:
             # 2回目でも残った投稿は、申告で終えない(当番のなぜなぜへ)。どの投稿を失うかを最後の段のあとで名指しする
             why = f"{'候補の一覧が読めない' if got is None else '投稿ごとの結果に無い・読めなかった'}、{ended}"
@@ -1553,10 +1584,14 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             notify("collect", f"Grok の {q['key']} 面: X の原本でしか確かめられない問いのうち {len(raw_asks) - len(asks)}件の形が崩れていて使えない"
                               "(深掘りの機会を失う)", ok=False)
         if asks and wants_deep:
-            deep[q["key"]] = asks
+            deep.setdefault(q["key"], []).extend(asks)
         stash_pages(wd)     # Luna がリンク先を読んだページの原本(素材に関わるものを、裏取りのあと ingest_spools が残す)
         shutil.rmtree(wd, ignore_errors=True)
-    print(f"grok: 確かめ{suffix or ''} {len(jobs)}面 → 候補 {len(items)}件、原本の問い {sum(len(v) for v in deep.values())}件", flush=True)
+    for key, (q, left, tied_left) in left_by_face.items():
+        (outdir / f"{key}{suffix}-again.md").write_text("\n\n".join(left) + "\n", encoding="utf-8")
+        again.append(q)
+        ledger.setdefault("tied", {})[(key, suffix)] = tied_left
+    print(f"grok: 確かめ{suffix or ''} {len({j[0]['key'] for j in jobs})}面({len(jobs)}セッション) → 候補 {len(items)}件、原本の問い {sum(len(v) for v in deep.values())}件", flush=True)
     if again:
         print(f"grok: 結果の無い投稿が残った面 {', '.join(q['key'] for q in again)} を、残った投稿だけでもう1回確かめる", flush=True)
         more, more_deep = verify_grok_faces(again, outdir, suffix=suffix + "-again", ledger=ledger)
@@ -1704,6 +1739,28 @@ def report_lost_posts(ledger: dict) -> None:
 POST_SPLIT_LINE = re.compile(r"(?m)^(?:[-*・][ \t]*)?url[ \t]*[:：]", re.I)
 POST_URL_LINE = re.compile(r"(?m)^(?:[-*・][ \t]*)?url[ \t]*[:：][ \t]*(https?://\S+)", re.I)
 X_STATUS = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/\w+/status/\d+")
+
+
+def chunk_posts(text: str, max_posts: int | None = None, max_bytes: int | None = None) -> list[str]:
+    """確かめに渡す投稿の一覧を、VERIFY_CHUNK_POSTS 件・VERIFY_CHUNK_BYTES までの塊に分ける(1つで上限を超える投稿はその1件で1塊)。
+    上限に収まる一覧はそのまま1つ(前置きの見出しも残す)。分けるときは post_blocks の投稿の塊で分け、どの投稿も1つの塊にだけ入る
+    (突き合わせ unaccounted_posts も同じ post_blocks で数えるので、分けても投稿の数は変わらない)。"""
+    max_posts = max_posts or VERIFY_CHUNK_POSTS
+    max_bytes = max_bytes or VERIFY_CHUNK_BYTES
+    blocks = post_blocks(text)
+    if len(blocks) <= 1 or (len(blocks) <= max_posts and len(text.encode("utf-8")) <= max_bytes):
+        return [text]       # 投稿の塊に分けられない一覧も、そのまま1つ(捨てない)
+    out, cur, size = [], [], 0
+    for b in blocks:
+        n = len(b.encode("utf-8")) + 2
+        if cur and (len(cur) >= max_posts or size + n > max_bytes):
+            out.append("\n\n".join(cur))
+            cur, size = [], 0
+        cur.append(b)
+        size += n
+    if cur:
+        out.append("\n\n".join(cur))
+    return out
 
 
 def post_blocks(text: str) -> list[str]:

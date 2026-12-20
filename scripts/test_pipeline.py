@@ -1764,6 +1764,73 @@ def test_grok_verify_chunks(tmp: Path):
     check(sorted(started + pending) == sorted(posts) and len(pending) == 5,
           f"締切までに起動できなかった塊の投稿を読み直しの列へ回していない: 起動 {len(started)} / 列 {len(pending)}")
 
+    # 本番の x_survey は面ごとに別のスレッドで確かめる。枠は収集全体で共有し、2面を同時に確かめても VERIFY_PARALLEL を超えない
+    # (Sol 監査 r1: 呼び出しごとに数えていて、上限2・2面で同時4セッションになった)
+    import threading as _th
+    lock = _th.Lock()
+    st = {"live": 0, "peak": 0, "n": 0}
+    class TP:
+        pid = 0
+        returncode = 0
+        def __init__(self):
+            self.polls, self.done = 0, False
+        def wait(self, timeout=None): return 0
+        def poll(self):
+            with lock:
+                self.polls += 1
+                if self.polls < 3:
+                    return None
+                if not self.done:
+                    self.done = True
+                    st["live"] -= 1
+                return 0
+        def communicate(self, timeout=None): return None, None
+        def kill(self): pass
+    def tpopen(args, cwd=None, **kw):
+        wd = Path(cwd)
+        urls = [collect.post_url(b) for b in collect.post_blocks((wd / "x-posts.md").read_text(encoding="utf-8"))]
+        with lock:
+            st["n"] += 1
+            st["live"] += 1
+            st["peak"] = max(st["peak"], st["live"])
+        (wd / "items.json").write_text("[]", encoding="utf-8")
+        (wd / "posts.json").write_text(json.dumps([{"url": u, "status": "none", "item": ""} for u in urls]), encoding="utf-8")
+        (wd / "deep.json").write_text("[]", encoding="utf-8")
+        return TP()
+    troot = tmp / "threads"
+    for k in ("cg", "sidem"):
+        (troot / k).mkdir(parents=True)
+        (troot / k / f"{k}.md").write_text(text, encoding="utf-8")
+    names = ("prompt_file", "save_raw", "explore_workdir", "notify", "VERIFY_PARALLEL")
+    saved = {n: getattr(collect, n) for n in names}
+    saved_popen, saved_sleep = collect.subprocess.Popen, collect.time.sleep
+    results, errors = {}, []
+    try:
+        collect.prompt_file = lambda date, name, prompt, base=None: "p"
+        collect.save_raw = lambda *a, **kw: None
+        collect.explore_workdir = lambda key: (troot / "wd" / key).mkdir(parents=True, exist_ok=True) or troot / "wd" / key
+        collect.notify = lambda job, msg, ok=True, require=False: True
+        collect.VERIFY_PARALLEL = 2
+        collect.subprocess.Popen = tpopen
+        collect.time.sleep = lambda s: saved_sleep(0.001)
+        def one(k):
+            try:
+                results[k] = collect.verify_grok_faces([{"key": k, "brand": k, "topic": "t"}], troot / k, ledger=collect.lost_posts_ledger())
+            except Exception as e:      # noqa: BLE001
+                errors.append(repr(e))
+        ts = [_th.Thread(target=one, args=(k,)) for k in ("cg", "sidem")]
+        for t in ts:
+            t.start()
+        for t in ts:
+            t.join(30)
+    finally:
+        for n, v in saved.items():
+            setattr(collect, n, v)
+        collect.subprocess.Popen, collect.time.sleep = saved_popen, saved_sleep
+    check(not errors and st["n"] == 6 and st["peak"] <= 2 and collect._VERIFY_SLOTS["live"] == 0,
+          f"2面を別のスレッドで確かめたとき、収集全体の枠(2)を守っていない・枠を返していない: 起動 {st['n']} / 同時 {st['peak']} / "
+          f"残った枠 {collect._VERIFY_SLOTS['live']} / {errors}")
+
 
 def test_lost_post_notified_once(tmp: Path):
     """X の投稿の喪失は、深掘りの確かめまで終えた最終結果で、投稿ごとに1度だけ通知する(当番の指摘 11fc3de74b。

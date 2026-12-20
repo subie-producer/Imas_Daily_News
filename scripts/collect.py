@@ -29,6 +29,7 @@ import shutil
 import re
 import signal
 import subprocess
+import threading
 import sys
 import tempfile
 import time
@@ -138,6 +139,24 @@ X_DEEP_VERIFY_SEC = int(ENV.get("X_DEEP_VERIFY_SEC", "60"))
 VERIFY_CHUNK_POSTS = int(ENV.get("VERIFY_CHUNK_POSTS", "10"))
 VERIFY_CHUNK_BYTES = int(ENV.get("VERIFY_CHUNK_BYTES", "20000"))
 VERIFY_PARALLEL = int(ENV.get("VERIFY_PARALLEL", "12"))
+# 確かめのセッションの枠(収集全体で共有する。面ごとに別のスレッドから verify_grok_faces を呼ぶので、呼び出しごとの数えでは
+# 上限が面の数だけ増える。Sol 監査 r1)
+_VERIFY_SLOTS = {"live": 0}
+_VERIFY_SLOTS_LOCK = threading.Lock()
+
+
+def verify_slot_take() -> bool:
+    """確かめのセッションの枠を1つ取る(空いていなければ False。待たない)。"""
+    with _VERIFY_SLOTS_LOCK:
+        if _VERIFY_SLOTS["live"] >= VERIFY_PARALLEL:
+            return False
+        _VERIFY_SLOTS["live"] += 1
+        return True
+
+
+def verify_slot_give() -> None:
+    with _VERIFY_SLOTS_LOCK:
+        _VERIFY_SLOTS["live"] = max(0, _VERIFY_SLOTS["live"] - 1)
 # 確かめを待つのを、深掘りを始める条件(X_DEEP_SEC が残っている)より何秒前で切るか(待ちの戻りと記録の合流の分。ちょうどで切ると、
 # 数ミリ秒の遅れで深掘りを始めずに終える)
 X_DEEP_GRACE_SEC = 5
@@ -1480,23 +1499,33 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             queue += [(q, suffix + (f"-p{i}" if len(parts) > 1 else ""), part) for i, part in enumerate(parts, 1)]
         running = []
         while queue or running:
-            while queue and len(running) < VERIFY_PARALLEL:
+            # 枠は収集全体で共有する(verify_slot_take)。締切を過ぎたら枠を待たずに、残りの塊を起動しなかったものにする(下で読み直しの列へ)
+            closed = deadline_passed() or time.time() >= deadline
+            while queue and (closed or verify_slot_take()):
+                took = not closed       # この塊のために枠を取った
                 q, tag, part = queue.pop(0)
-                wd = explore_workdir(f"verify-{q['key']}{tag}")
-                (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
-                p = None
-                if not deadline_passed() and time.time() < deadline:
-                    prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
-                                           BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
-                                           RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
-                    short = prompt_file(edition_date(), f"grok-verify-{q['key']}{tag}", prompt, base=wd)
-                    # 進行ログ(標準出力・エラー)は作業ディレクトリのファイルで受け、生の出力に残す(ファイルを書かずに終わった回の原因を追うため)
-                    with open(wd / "session.log", "w", encoding="utf-8") as lf:
-                        if not deadline_passed() and time.time() < deadline:   # 準備のあいだに締切を過ぎることもあるので、起動の直前にも確かめる
-                            p = start_group(explore_argv(short), cwd=wd, stdout=lf, stderr=subprocess.STDOUT)
+                try:
+                    wd = explore_workdir(f"verify-{q['key']}{tag}")
+                    (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
+                    p = None
+                    if took and not deadline_passed() and time.time() < deadline:
+                        prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
+                                               BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
+                                               RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
+                        short = prompt_file(edition_date(), f"grok-verify-{q['key']}{tag}", prompt, base=wd)
+                        # 進行ログ(標準出力・エラー)は作業ディレクトリのファイルで受け、生の出力に残す(ファイルを書かずに終わった回の原因を追うため)
+                        with open(wd / "session.log", "w", encoding="utf-8") as lf:
+                            if not deadline_passed() and time.time() < deadline:   # 準備のあいだに締切を過ぎることもあるので、起動の直前にも確かめる
+                                p = start_group(explore_argv(short), cwd=wd, stdout=lf, stderr=subprocess.STDOUT)
+                except BaseException:
+                    if took:
+                        verify_slot_give()      # 起動の準備で落ちた塊の枠を返す(ほかの面の起動を止めない)
+                    raise
                 job = (q, tag, wd, part, p)
                 jobs.append(job)
                 if p is None:
+                    if took:
+                        verify_slot_give()
                     waited.append((*job, False))
                 else:
                     running.append(job)
@@ -1504,11 +1533,16 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             done = [j for j in running if j[4].poll() is not None or time.time() >= deadline]
             for j in done:
                 running.remove(j)
-                waited.append((*j, wait_session(j[4], deadline)))
-            if running and not done:
-                time.sleep(1)
+                try:
+                    waited.append((*j, wait_session(j[4], deadline)))
+                finally:
+                    verify_slot_give()
+            if (queue or running) and not done:
+                time.sleep(1)       # 走っているものの終わりか、ほかの面が使っている枠の空きを待つ
     finally:
         stop_groups([j[4] for j in jobs if j[4] is not None])
+        for _ in running:       # 例外・中断で回収しなかったものの枠を返す(止めて回収したのは上の stop_groups)
+            verify_slot_give()
     items, deep = [], {}
     final = suffix.endswith("-again")
     again: list[dict] = []

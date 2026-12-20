@@ -776,5 +776,60 @@
   "src_candidate_id": "202612190222-grok-61",
   "companion_of": "sched-2027-03-03-gaku-kananae-single-campaign-2027-発売",
   "src_dedup_key": "gaku-kananae-release-event-2027"
+ },
+ {
+  "id": "sched-2027-03-03-sidem-aji-project-cd-2027-発売",
+  "dedup_key": "sidem-aji-project-cd-2027",
+  "brand": "sidem",
+  "subject": "SideM「What's it taste like?」Spicy発売",
+  "kind": "発売",
+  "note": "Spicy(初回限定盤・通常盤)が発売され、購入できる",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2027-03-03",
+  "title": "SideM「What's it taste like?」Sweet／Spicy／Bitter CD情報",
+  "url": "https://x.com/SideM_lantis/status/2133880238790877321",
+  "source_type": "準公式",
+  "facts": [
+   "新ストーリーシリーズ「AJIプロジェクト」と連動した楽曲を収録するCD「THE IDOLM@STER SideM ～What's it taste like?～ Sweet / Spicy / Bitter」が発売される。",
+   "初回限定盤に付属するグッズのサンプルが公開された。",
+   "Sweetは初回限定盤・通常盤が2027年2月24日発売予定。",
+   "Spicyは初回限定盤・通常盤が2027年3月3日発売予定。",
+   "Bitterは初回限定盤・通常盤が2027年3月10日発売予定。",
+   "リンク: https://x.com/i/article/2133523225870995456",
+   "エンゲージメント: 中",
+   "新ストーリーシリーズ『AJIプロジェクト』と連動した楽曲を収録するCDの発売が告知された。",
+   "シリーズ名は『THE IDOLM@STER SideM ～What's it taste like?～ Sweet / Spicy / Bitter』。",
+   "リンク先のX記事はログイン画面に転送され、内容を確認できなかった。"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612200226-grok-64"
+ },
+ {
+  "id": "sched-2027-03-03-sidem-aji-project-cd-2027-発売-src1",
+  "dedup_key": "sidem-aji-project-cd-2027",
+  "brand": "sidem",
+  "subject": "SideM「What's it taste like?」Spicy発売",
+  "kind": "発売",
+  "note": "Spicy(初回限定盤・通常盤)が発売され、購入できる",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2027-03-03",
+  "title": "AJIプロジェクトCDの発売日告知",
+  "url": "https://x.com/SideM_lantis/status/2133880253118665057",
+  "source_type": "準公式",
+  "facts": [
+   "Sweetは2027年2月24日発売。初回限定盤・通常盤がある。",
+   "Spicyは2027年3月3日発売。初回限定盤・通常盤がある。",
+   "Bitterは2027年3月10日発売。本文では盤種の記載が確認できない。",
+   "SweetとSpicyのCD SHOPリンクが投稿に掲載されている。",
+   "リンク: https://lnk.to/LACA-35333_25333",
+   "リンク: https://lnk.to/LACA-35335_25335",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612190222-grok-19",
+  "companion_of": "sched-2027-03-03-sidem-aji-project-cd-2027-発売",
+  "src_dedup_key": "sidem-aji-project-cd-release-dates-2026"
  }
 ]

@@ -1,0 +1,75 @@
+{
+ "decisions": {
+  "yayoi-manhole-card-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月20日の記事「高槻やよいのマンホールカード、高槻市で配布」と同じ施策。配布日・場所・時間などに新しい事実なし。"
+  },
+  "imas-radio-episode-6-archive-2026-11-24": {
+   "action": "article",
+   "angle": "IM＠S RADIO次回の生放送は12月22日(火)20時から、ゲストは関根瞳さんで、パーソナリティは平田宏美さんと若林直美さん。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は第6回(11月)のアーカイブで別回。次回放送の告知は新しい事実。"
+  },
+  "hangetsu-revival-survey-2026": {
+   "action": "article",
+   "angle": "「はんげつ_REVIVAL」アンケートの回答受付は本日12月21日が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切日。当日のトリガーで、既報の期日・フォームを伝え直す。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-imas-radio-episode-6-archive-2026-11-24",
+    "brand": "765",
+    "rank": "small",
+    "angle": "IM＠S RADIO次回の生放送は12月22日(火)20時から、ゲストは関根瞳さんで、パーソナリティは平田宏美さんと若林直美さん。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "imas-radio-episode-6-archive-2026-11-24",
+    "candidate_ids": [
+     "202612210220-grok-8",
+     "202612210220-grok-24",
+     "202612210220-grok-25"
+    ]
+   },
+   {
+    "slug": "765-hangetsu-revival-survey-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "「はんげつ_REVIVAL」アンケートの回答受付は本日12月21日が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "hangetsu-revival-survey-2026",
+    "candidate_ids": [
+     "sched-2026-12-21-hangetsu-revival-survey-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "yayoi-manhole-card-2026",
+    "reason": "既報",
+    "note": "12月20日の記事「高槻やよいのマンホールカード、高槻市で配布」と同じ施策。配布日・場所・時間などに新しい事実なし。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "decisions": {
+  "sidem-mfes-label-cans-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "長野駅の販売開始12/22への変更は12/19号で既報。他に読者に関わる変更なし"
+  },
+  "jubilant-refrain-jupiter-trigger": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "Jupiter×TRIGGER共同名義。購入者特典は合同面の記事が扱う"
+  },
+  "sidem-jr-kyushu-kumamoto-2027": {
+   "action": "article",
+   "angle": "特設サイトで、アミュプラザくまもとの衣装展示(無料、2027年2月1日〜3月29日、Beit・FRAME・神速一魂の着用衣装)が明らかになった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文に衣装展示の詳細は無い"
+  },
+  "sidem-takeru-birthday-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes2026-gratte",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "誕生日当日の話題としてGratteブロマイド記事に統合"
+  },
+  "sidem-jubilant-refrain": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-jubilant-visiblive-fes-2027",
+   "reason": "",
+   "note": "Jupiter×TRIGGERコラボ曲のジャケット・特典デザイン。合同面の記事と同じ話題"
+  },
+  "sidem-315-episode-2026-12-20": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "更新したとあるだけで具体的な内容が無い"
+  },
+  "sidemix-vip-2026": {
+   "action": "article",
+   "angle": "SideMixのVIP席は完全抽選販売で、申込締切は12月27日23時59分、1席につき同行者8名まで登録できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-takeru-gratte-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes2026-gratte",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ大河タケルのバースデーブロマイド配布の話題"
+  },
+  "sidem-aji-project-cd-2027": {
+   "action": "article",
+   "angle": "「What's it taste like?」初回限定盤付属グッズのサンプルが公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日・予約案内は既報。新情報はグッズサンプル公開のみ"
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-aji-project-cd-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じAJIプロジェクトCDの話題。発売日は既報"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "article",
+   "angle": "アニメイトGratteで、本日12月21日から大河タケルのバースデーブロマイド配布が始まる(天峰秀・卯月巻緒分は配布終了)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。誕生日の公式投稿も統合"
+  },
+  "sidem-oyayubi-props-design": {
+   "action": "article",
+   "angle": "親指プロップスSideMデザイン全6種の受注販売受付が、本日10時に始まる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。23日締切は12/20号で既報"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-jr-kyushu-kumamoto-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "特設サイトで、アミュプラザくまもとの衣装展示(無料、2027年2月1日〜3月29日、Beit・FRAME・神速一魂の着用衣装)が明らかになった",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-jr-kyushu-kumamoto-2027",
+    "candidate_ids": [
+     "202612201833-explore-10"
+    ]
+   },
+   {
+    "slug": "sidem-sidemix-vip-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMixのVIP席は完全抽選販売で、申込締切は12月27日23時59分、1席につき同行者8名まで登録できる",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidemix-vip-2026",
+    "candidate_ids": [
+     "202612210220-grok-13"
+    ]
+   },
+   {
+    "slug": "sidem-aji-project-cd-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like?」初回限定盤付属グッズのサンプルが公開された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-aji-project-cd-2027",
+    "candidate_ids": [
+     "202612200226-grok-64",
+     "202612200226-grok-127",
+     "202612190222-grok-19"
+    ]
+   },
+   {
+    "slug": "sidem-mfes2026-gratte",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトGratteで、本日12月21日から大河タケルのバースデーブロマイド配布が始まる(天峰秀・卯月巻緒分は配布終了)",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes2026-gratte",
+    "candidate_ids": [
+     "sched-2026-12-21-sidem-mfes2026-gratte-開始",
+     "202612210220-grok-10",
+     "202612210220-grok-15"
+    ]
+   },
+   {
+    "slug": "sidem-oyayubi-props-design",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "親指プロップスSideMデザイン全6種の受注販売受付が、本日10時に始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-oyayubi-props-design",
+    "candidate_ids": [
+     "sched-2026-12-21-sidem-oyayubi-props-design-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "reason": "既報",
+    "note": "長野駅の販売開始12/22への変更は12/19号で既報。他に読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-315-episode-2026-12-20",
+    "reason": "出典不足",
+    "note": "更新したとあるだけで具体的な内容が無い"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "jubilant-refrain-jupiter-trigger",
+    "note": "Jupiter×TRIGGER共同名義。購入者特典は合同面の記事が扱う"
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "dedup_key": "sidem-jubilant-refrain",
+    "note": "Jupiter×TRIGGERコラボ曲のジャケット・特典デザイン。合同面の記事と同じ話題"
+   }
+  ]
+ }
+}

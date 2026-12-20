@@ -1,0 +1,351 @@
+{
+ "decisions": {
+  "hatsuboshi-store-antique-doll-goods-2026": {
+   "action": "article",
+   "angle": "ハツボシストアの「アンティークドール」グッズの出典ページが12月20日朝時点で「売り切れ」表示に変わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakuen-hr-2026-december-live": {
+   "action": "article",
+   "angle": "「初星学園HR 2026年末SP」が本日19時から生配信。ガラクタロード、年末年始のゲーム情報、3rdライブ続報を発表予定",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kanae-metamorphose-release-event": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "申込・予約特典の期限は12/20で終了済み。既報の範囲"
+  },
+  "gaku-shinosawa-hiro-birthday-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiro-birthday-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hiro-birthday-set-2026": {
+   "action": "article",
+   "angle": "ASOBI STORE限定「篠澤広誕生日記念セット2026」(アクリルスタンド等4点、4,900円)が登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hiro-birthday-stream-2026": {
+   "action": "article",
+   "angle": "篠澤広の生誕記念配信が12月21日0時から公開され、YouTubeで視聴できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公開報告(public)と12/20プレミア公開も統合"
+  },
+  "gaku-hiro-birthday-stream-public-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hiro-birthday-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-year-end-hatsuboshi-quiz-2026": {
+   "action": "article",
+   "angle": "「どやっと☆年末初星クイズ」の回答締切は本日19時29分。第一問〜第三問をゲーム内で回答でき、正解は19時の生配信で発表",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "第三問の主題も統合"
+  },
+  "fan-hiro-birthday-altars-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿はgaku面ではculture対象外(general面)"
+  },
+  "fan-hiro-birthday-celebrations-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿はgaku面ではculture対象外(general面)"
+  },
+  "fan-hiro-birthday-art-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿はgaku面ではculture対象外(general面)"
+  },
+  "gaku-sendai-geestore-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "店舗の「好評発売中」案内のみで新しい発表・期日が無い"
+  },
+  "gaku-kananae-single-shop-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "事実は応募明日まで・試聴公開など既報と終了済みの内容。当日のトリガー無し"
+  },
+  "gaku-seibu-chichibu-collab-goods-2026": {
+   "action": "article",
+   "angle": "学マス×祭の湯コラボ商品のChugaionline予約は12月24日23時59分まで、締切まであと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "misuzu-birthday-messages-2027": {
+   "action": "article",
+   "angle": "秦谷美鈴の生誕記念配信向けお祝いメッセージ・懺悔の募集が本日12月21日(予定)で締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同内容の4主題を統合"
+  },
+  "gakuen-matsurinoyu-seibu-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-seibu-chichibu-collab-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-misuzu-birthday-stream-submissions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "misuzu-birthday-messages-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-yearend-hoshikuzu-quiz-2026-q3": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-year-end-hatsuboshi-quiz-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-misuzu-birthday-message-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "misuzu-birthday-messages-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-hatsuboshi-store-antique-doll-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアの「アンティークドール」グッズの出典ページが12月20日朝時点で「売り切れ」表示に変わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "hatsuboshi-store-antique-doll-goods-2026",
+    "candidate_ids": [
+     "update-22344794d234"
+    ]
+   },
+   {
+    "slug": "gaku-gakuen-hr-2026-december-live",
+    "brand": "gaku",
+    "rank": "large",
+    "angle": "「初星学園HR 2026年末SP」が本日19時から生配信。ガラクタロード、年末年始のゲーム情報、3rdライブ続報を発表予定",
+    "purpose": "期日の知らせ",
+    "lead_score": 90,
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "candidate_ids": [
+     "202612201232-explore-2",
+     "sched-2026-12-21-gakuen-hr-2026-december-live-開始",
+     "sched-2026-12-21-gakuen-hr-2026-december-live-開始-src1"
+    ]
+   },
+   {
+    "slug": "gaku-hiro-birthday-set-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ASOBI STORE限定「篠澤広誕生日記念セット2026」(アクリルスタンド等4点、4,900円)が登場",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-hiro-birthday-set-2026",
+    "candidate_ids": [
+     "202612210220-grok-16",
+     "202612210220-grok-26"
+    ]
+   },
+   {
+    "slug": "gaku-hiro-birthday-stream-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "篠澤広の生誕記念配信が12月21日0時から公開され、YouTubeで視聴できる",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-hiro-birthday-stream-2026",
+    "candidate_ids": [
+     "202612210220-grok-17",
+     "202612210220-grok-27",
+     "202612210220-grok-28",
+     "202612210220-grok-29",
+     "202612210220-grok-30",
+     "202612210220-grok-31",
+     "202612202338-watch-40",
+     "202612210220-grok-18"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-hatsuboshi-quiz-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "「どやっと☆年末初星クイズ」の回答締切は本日19時29分。第一問〜第三問をゲーム内で回答でき、正解は19時の生配信で発表",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-2026",
+    "candidate_ids": [
+     "202612210220-grok-19",
+     "sched-2026-12-21-gaku-year-end-hatsuboshi-quiz-2026-締切",
+     "sched-2026-12-21-gaku-yearend-hoshikuzu-quiz-2026-q3-締切"
+    ]
+   },
+   {
+    "slug": "gaku-seibu-chichibu-collab-goods-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス×祭の湯コラボ商品のChugaionline予約は12月24日23時59分まで、締切まであと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-seibu-chichibu-collab-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-21-gaku-seibu-chichibu-collab-goods-2026-締切前",
+     "sched-2026-12-21-gakuen-matsurinoyu-seibu-goods-2027-締切前",
+     "sched-2026-12-21-gakuen-matsurinoyu-seibu-goods-2027-締切前-src1"
+    ]
+   },
+   {
+    "slug": "gaku-misuzu-birthday-messages-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴の生誕記念配信向けお祝いメッセージ・懺悔の募集が本日12月21日(予定)で締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "misuzu-birthday-messages-2027",
+    "candidate_ids": [
+     "sched-2026-12-21-misuzu-birthday-messages-2027-締切",
+     "sched-2026-12-21-gaku-misuzu-birthday-stream-submissions-2026-締切",
+     "sched-2026-12-21-gaku-misuzu-birthday-message-2027-締切",
+     "sched-2026-12-21-gaku-misuzu-birthday-message-2027-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-kanae-metamorphose-release-event",
+    "reason": "その他",
+    "note": "申込・予約特典の期限は12/20で終了済み。既報の範囲"
+   },
+   {
+    "dedup_key": "fan-hiro-birthday-altars-2026",
+    "reason": "面違い",
+    "note": "ファン投稿はgaku面ではculture対象外(general面)"
+   },
+   {
+    "dedup_key": "fan-hiro-birthday-celebrations-2026",
+    "reason": "面違い",
+    "note": "ファン投稿はgaku面ではculture対象外(general面)"
+   },
+   {
+    "dedup_key": "fan-hiro-birthday-art-2026",
+    "reason": "面違い",
+    "note": "ファン投稿はgaku面ではculture対象外(general面)"
+   },
+   {
+    "dedup_key": "gaku-sendai-geestore-goods-2026",
+    "reason": "その他",
+    "note": "店舗の「好評発売中」案内のみで新しい発表・期日が無い"
+   },
+   {
+    "dedup_key": "gaku-kananae-single-shop-bonus-2026",
+    "reason": "既報",
+    "note": "事実は応募明日まで・試聴公開など既報と終了済みの内容。当日のトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

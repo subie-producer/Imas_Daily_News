@@ -853,5 +853,58 @@
   "via": "grok",
   "verify": "confirmed",
   "src_candidate_id": "202612200226-grok-108"
+ },
+ {
+  "id": "sched-2026-12-23-million-gradation-event-2026-終了",
+  "dedup_key": "million-gradation-event-2026",
+  "brand": "million",
+  "subject": "ミリシタ「Gradation」終了",
+  "kind": "終了",
+  "note": "20時59分の終了までイベントptランキングや累積報酬を狙える最終日",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2026-12-23",
+  "title": "ミリシタ「Gradation」イベント開催中",
+  "url": "https://idolmaster-official.jp/news/01_20610",
+  "source_type": "公式",
+  "facts": [
+   "開催中～2026/12/23（水）20:59",
+   "イベント楽曲は「Gradation」で、イベントタイプはFairyタイプ。",
+   "イベントptランキング報酬はSR「#滲んだ色の私 北沢志保」（CV：雨宮天）。",
+   "累積イベントpt報酬はSR「#滲んだ色の私 舞浜歩」（CV：戸田めぐみ）。",
+   "イベントptランキング報酬のカードには専用衣装が付き、マスターランク4のカードを獲得するとアナザー衣装も獲得できる。",
+   "2026/12/20（日）15:00より公演折り返し。ツアー準備の消費コストは元気で最大2倍、「イチオシ動画」で最大3倍にできる。",
+   "元気の消費ボーナス対象は獲得イベントpt、進捗度、ビンゴ抽選回数。「イチオシ動画」の消費ボーナス対象は獲得イベントpt、ビンゴ抽選回数。",
+   "ボーナスライブで獲得できる追加イベントptは3000pt固定。",
+   "エンゲージメント: 高",
+   "言及アイドル: 北沢志保、舞浜歩"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "deadline": "2026-12-23",
+  "src_candidate_id": "202612201833-explore-1"
+ },
+ {
+  "id": "sched-2026-12-23-shiny-whisper-voice-hana-suzuki-2026-その他",
+  "dedup_key": "shiny-whisper-voice-hana-suzuki-2026",
+  "brand": "shiny",
+  "subject": "ささやきボイス第8弾の生配信",
+  "kind": "その他",
+  "note": "生配信で第8弾(鈴木羽那)の詳細が紹介される",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2026-12-23",
+  "title": "シャニマスささやきボイス第8弾は鈴木羽那",
+  "url": "https://x.com/imassc_official/status/2134259137030828342",
+  "source_type": "公式",
+  "facts": [
+   "#シャニマスささやきボイス",
+   "第8弾のアイドルが鈴木 羽那さんに決定！",
+   "詳細は12月23日(水) の生配信で紹介します♪",
+   "ぜひチェックしてくださいね～",
+   "#シャニマス_リフラクションズライブ",
+   "#シャニマス_リフラクションズライブ_day1"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612200226-grok-109"
  }
 ]

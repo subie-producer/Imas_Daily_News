@@ -1,0 +1,89 @@
+{
+ "decisions": {
+  "cg-15th-party-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12月20日で終了済み。facts は12/17〜12/20の既報と同じで新事実なし"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・収録内容・販売店は12/19・12/20の記事に掲載済み。アソビストア予約も12/20で終了"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "山梨周遊イベントのグッズ・フードの対象品目に、特製トリュフドレッシング(シンデレラガールズ パッケージ)が加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更(12/16→12/20)で品目追加。既報にトリュフドレッシングの記載なし"
+  },
+  "cg-motomachidoria-momopeaberry-2026": {
+   "action": "article",
+   "angle": "的場梨沙LEDライトアップアートの印刷不備品の良品交換は、12月24日到着分まで。不良品は着払いで送れる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。24日到着期限が3日以内。コラボ自体は12/20終了だが交換手続きは続く"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "山梨周遊イベントのグッズ・フードの対象品目に、特製トリュフドレッシング(シンデレラガールズ パッケージ)が加わった",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-3c62a138423f"
+    ]
+   },
+   {
+    "slug": "cg-motomachidoria-momopeaberry-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "的場梨沙LEDライトアップアートの印刷不備品の良品交換は、12月24日到着分まで。不良品は着払いで送れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-motomachidoria-momopeaberry-2026",
+    "candidate_ids": [
+     "sched-2026-12-21-cg-motomachidoria-momopeaberry-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-15th-party-goods-2026",
+    "reason": "既報",
+    "note": "受注は12月20日で終了済み。facts は12/17〜12/20の既報と同じで新事実なし"
+   },
+   {
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "reason": "既報",
+    "note": "価格・収録内容・販売店は12/19・12/20の記事に掲載済み。アソビストア予約も12/20で終了"
+   }
+  ],
+  "cross_brand": []
+ }
+}

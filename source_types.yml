@@ -806,6 +806,9 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - ya_ya_moderate      # 合議で追加: 個人アカウントによる生誕祭のファンアート投稿
+    - haru3yosi           # 合議で追加: 個人アカウントによる篠澤広の誕生日祭壇の投稿
+    - gakuma_p            # 合議で追加: 個人アカウントによる篠澤広生誕祭の投稿
     - n1i0g1t9            # 合議で追加: 個人アカウントによるぬいぐるみ・店訪問などのファン活動
     - May_eire            # 合議で追加: 個人アカウントによる山梨コラボスポット巡りの投稿
     - JINGUO1568          # 合議で追加: 個人アカウントによるライブ参加の感想投稿
@@ -1403,6 +1406,9 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - side_mix            # 合議で追加: VIP席抽選は主催・チケット販売側の発信と見られる
+    - geestore_sendai     # 合議で追加: ジーストア仙台の店舗。学園アイマスグッズの販売元
+    - ani_yokohama        # 合議で追加: アニメイト横浜の店舗。特典配布を行う販売元
     - iwasaki0806         # 合議で追加: 岩崎本舗のコラボ商品の製造・販売元の発信と推定。角煮まんじゅう発売告知
     - animatetoyota       # 合議で追加: アニメイト豊田の販売元。氷渡香名江シングルの抽選キャンペーンを実施
     - netkeiba            # 合議で追加: 有馬記念のアイマスコラボ予告。コラボ先の競馬情報サイト
@@ -1658,6 +1664,12 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=n4g0uexbz9o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20485(公式)。告知のIM＠S RADIO次回放送(12/22)の配信URL
+  youtube.com/watch?v=DkYXjrClO18: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2133849765226156053(公式)。告知された上水流宇宙らのSignalize!踊ってみた動画
+  youtube.com/watch?v=9mq0EsoFzWM: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2133858921484087432(公式)。告知された灯里愛夏の踊ってみた動画そのもの
+  neppatix.jp/events/sidemix08_vip: 当事者        # リンク元から引き継ぎ(合議で関係を確認): https://x.com/side_mix/status/2134637820153327792(当事者)。告知のSide:Mix! vol.8のVIP席抽選申込ページで一致
+  shop.asobistore.jp/products/detail/241201-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134680232011628786(公式)。リンク先は告知の篠澤広生誕記念グッズセットの販売ページ
+  youtube.com/watch?v=yDKgHEyanGs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134559437599719804(公式)。リンク先は告知の篠澤広生誕記念配信の動画ページ
   youtube.com/watch?v=YkVnnTVed28: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TOURS_imas/status/2134257689316429912(公式)。リンク先はS2弾ExのPVで、告知と同じ企画・楽曲の内容
   youtube.com/watch?v=9_aPqal6h84: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2133887507494228130(公式)。告知がプレミア公開を知らせるデレステ10thツアー千秋楽PV①の動画そのもの
   shop.asobistore.jp/products/detail/250894-00-00-t_as_sp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2133887507494228130(公式)。告知のシンデレラガールズ10thライブBlu-ray BOXの予約先(アソビスト

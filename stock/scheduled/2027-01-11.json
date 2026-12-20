@@ -1822,5 +1822,50 @@
   "src_candidate_id": "202612200226-grok-131",
   "companion_of": "sched-2027-01-11-va-liv-situation-voice-2026-12-締切",
   "src_dedup_key": "valiv-situation-voice-dec-2026"
+ },
+ {
+  "id": "sched-2027-01-11-sidemix-vip-2026-開幕",
+  "dedup_key": "sidemix-vip-2026",
+  "brand": "sidem",
+  "subject": "Side:Mix! vol.8 開催",
+  "kind": "開幕",
+  "note": "R Loungeで12時開演のSide:Mix! vol.8に参加できる",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2027-01-11",
+  "title": "SideMix VIP席抽選",
+  "url": "https://x.com/side_mix/status/2134637820153327792",
+  "source_type": "当事者",
+  "facts": [
+   "完全抽選販売。",
+   "抽選申込締切：12/27(日)23:59。",
+   "1席につき、合計8名まで同行者登録可能。",
+   "リンク: https://neppatix.jp/events/sidemix08_vip",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-27",
+  "src_candidate_id": "202612210220-grok-13"
+ },
+ {
+  "id": "sched-2027-01-11-sidemix-vip-2026-開幕-src1",
+  "dedup_key": "sidemix-vip-2026",
+  "brand": "sidem",
+  "subject": "Side:Mix! vol.8 開催",
+  "kind": "開幕",
+  "note": "R Loungeで12時開演のSide:Mix! vol.8に参加できる",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2027-01-11",
+  "title": "NEPPA「Side:Mix! vol.8 VIP席抽選ページ」",
+  "url": "https://neppatix.jp/events/sidemix08_vip",
+  "source_type": "当事者",
+  "facts": [
+   "Side:Mix! vol.8は2027年1月11日（月）に開催。開演12時、終演17時45分。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612210220-grok-13",
+  "companion_of": "sched-2027-01-11-sidemix-vip-2026-開幕",
+  "src_dedup_key": "sidemix-vip-2026"
  }
 ]

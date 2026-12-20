@@ -1,0 +1,157 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-21T02:21:04+09:00",
+   "edition": "2026-12-21",
+   "started_at": "2026-12-21T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 1,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 359,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 1,
+    "facted": 1,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 0,
+    "explore:million": 0,
+    "explore:shiny": 6,
+    "explore:sidem": 0,
+    "explore:gakuen": 0,
+    "explore:dsva": 0,
+    "explore:joint-other": 0,
+    "explore:trend": 1,
+    "grok:765as": 3,
+    "grok:cinderella": 0,
+    "grok:million": 2,
+    "grok:shiny": 0,
+    "grok:sidem": 4,
+    "grok:gakuen": 11,
+    "grok:dsva": 0,
+    "grok:joint-other": 0,
+    "grok:trend": 5,
+    "grok_searches:million": 7,
+    "grok_searches:cg": 6,
+    "grok_searches:sidem": 5,
+    "grok_searches:joint": 9,
+    "grok_searches:765": 6,
+    "grok_searches:gaku": 8,
+    "grok_searches:general": 6,
+    "grok_searches:dsva": 7,
+    "grok_searches:shiny": 14
+   },
+   "normalized": 33,
+   "added": 25,
+   "verify": {
+    "confirmed": 25,
+    "unconfirmed": 8,
+    "failed": 0
+   },
+   "duration_s": 1244
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-21T02:22:22+09:00",
+   "edition": "2026-12-21",
+   "started_at": "2026-12-21T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1436,
+   "elapsed_s": 78
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-21T03:32:21+09:00",
+   "edition": "2026-12-21",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 38,
+   "written": 36,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 87,
+    "covered": 87,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "sidem-mfes2026-gratte"
+   ],
+   "stages_min": {
+    "選定": 1.327123260498047,
+    "執筆": 7.8708806792895,
+    "出典の判定": 1.0175174037615458,
+    "組版": 1.1454891602198283,
+    "校閲": 0.633863377571106,
+    "校閲1波": 0.633863377571106
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "dsva-manaka-koi-hajimemashita-short-2026"
+   ],
+   "duration_s": 1920
+  }
+ ]
+}

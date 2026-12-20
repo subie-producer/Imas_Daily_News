@@ -1,0 +1,155 @@
+{
+ "decisions": {
+  "delemili-clash-match-2027-nobori": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "のぼり受付は12/20 23:59に終了済み。12/20号が締切日の記事を出していて、新しい事実も無い"
+  },
+  "shiny-refrac7ions-still-blue-live-2026": {
+   "action": "article",
+   "angle": "「Still blue」の配信アーカイブ視聴が本日12月21日18時に始まり、12月28日23時59分まで見られる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "SideM×シャニマス対バン生配信(1/15)は12/20号で記事化済みなので、この記事には入れない"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "article",
+   "angle": "Jupiter×TRIGGERのコラボ曲「Jubilant Refrain」の購入者特典のデザインが12月20日に決定した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新。特典の決定は読者に関わる変更"
+  },
+  "deremili-clash-match-2027-nobori": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "のぼりの購入・デザイン提出は12/20 23:59に終了済み。12/20号の記事と同じ内容で、新しい事実も無い"
+  },
+  "tours-mini-score-ranking-2026": {
+   "action": "article",
+   "angle": "ツアマスのR以下限定ミニスコアランキングの最終結果が、本日12時に公開される",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の結果発表。結果は生配信と公式Xでも紹介される"
+  },
+  "tours-mini-score-ranking-1-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-mini-score-ranking-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ大会の結果発表。1記事にまとめる"
+  },
+  "deremilli-clash-match-2027-radio-3rd-letters": {
+   "action": "article",
+   "angle": "「CLASH M@TCH!!」第3回「れいともラジオ」のおたより募集は、12月24日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切3日前。出演は小関麗奈さんと天空橋朋花さん。デレミリ合同ライブの企画で、共同名義なので joint"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-shiny-refrac7ions-still-blue-live-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "「Still blue」の配信アーカイブ視聴が本日12月21日18時に始まり、12月28日23時59分まで見られる",
+    "purpose": "期日の知らせ",
+    "lead_score": 50,
+    "dedup_key": "shiny-refrac7ions-still-blue-live-2026",
+    "candidate_ids": [
+     "202612200733-explore-3",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src1",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src2",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src3",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src4",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src5",
+     "sched-2026-12-21-shiny-refrac7ions-still-blue-live-2026-開始-src6"
+    ]
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "Jupiter×TRIGGERのコラボ曲「Jubilant Refrain」の購入者特典のデザインが12月20日に決定した",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "candidate_ids": [
+     "update-ae97d794ef9b"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-ranking-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのR以下限定ミニスコアランキングの最終結果が、本日12時に公開される",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tours-mini-score-ranking-2026",
+    "candidate_ids": [
+     "sched-2026-12-21-tours-mini-score-ranking-2026-結果",
+     "sched-2026-12-21-tours-mini-score-ranking-2026-結果-src1",
+     "sched-2026-12-21-tours-mini-score-ranking-1-2026-結果"
+    ]
+   },
+   {
+    "slug": "joint-deremilli-clash-match-2027-radio-3rd-letters",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "「CLASH M@TCH!!」第3回「れいともラジオ」のおたより募集は、12月24日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "deremilli-clash-match-2027-radio-3rd-letters",
+    "candidate_ids": [
+     "sched-2026-12-21-deremilli-clash-match-2027-radio-3rd-letters-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "delemili-clash-match-2027-nobori",
+    "reason": "既報",
+    "note": "のぼり受付は12/20 23:59に終了済み。12/20号が締切日の記事を出していて、新しい事実も無い"
+   },
+   {
+    "dedup_key": "deremili-clash-match-2027-nobori",
+    "reason": "既報",
+    "note": "のぼりの購入・デザイン提出は12/20 23:59に終了済み。12/20号の記事と同じ内容で、新しい事実も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

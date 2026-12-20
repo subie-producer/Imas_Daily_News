@@ -1657,5 +1657,29 @@
   "src_candidate_id": "sched-2026-12-19-sidem-fanfes-nagano-general-2026-締切-src1",
   "companion_of": "sched-2026-12-27-sidem-fanfes-nagano-general-2026-その他",
   "src_dedup_key": "sidem-fanfes-nagano-general-2026"
+ },
+ {
+  "id": "sched-2026-12-27-sidemix-vip-2026-締切",
+  "dedup_key": "sidemix-vip-2026",
+  "brand": "sidem",
+  "subject": "Side:Mix! vol.8 VIP席抽選申込 締切",
+  "kind": "締切",
+  "note": "VIP席抽選に23時59分まで申し込める最終日",
+  "reserved_on": "2026-12-21",
+  "occurs_on": "2026-12-27",
+  "title": "SideMix VIP席抽選",
+  "url": "https://x.com/side_mix/status/2134637820153327792",
+  "source_type": "当事者",
+  "facts": [
+   "完全抽選販売。",
+   "抽選申込締切：12/27(日)23:59。",
+   "1席につき、合計8名まで同行者登録可能。",
+   "リンク: https://neppatix.jp/events/sidemix08_vip",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2026-12-27",
+  "src_candidate_id": "202612210220-grok-13"
  }
 ]

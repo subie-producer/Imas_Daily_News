@@ -1,0 +1,68 @@
+{
+ "decisions": {
+  "million-criminally-dinner-gacha-2026-12": {
+   "action": "article",
+   "angle": "ミリシタ「Gradation」イベントは12月23日20時59分まで。折り返し後のツアー準備2倍・3倍消費と、ランキング報酬SR北沢志保・累積報酬SR舞浜歩の期限を伝える",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が2日後で当日のトリガーあり。facts はGradationイベントの内容(dedup_keyはガシャ名だが別施策)。ガシャは12/18号で既報"
+  },
+  "cyber-planet-popup-general-order-2026": {
+   "action": "article",
+   "angle": "Cyber Planet POP UP SHOP商品のMEDICOS ONLINE SHOP受注は12月23日まで(特典なし)。締切が2日後に迫っている",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガーあり。商品・価格は既報なので新事実扱いにしない。もう1主題を統合"
+  },
+  "million-cyber-planet-pop-up-goods-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cyber-planet-popup-general-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注・同じ締切(12/23)の別URL"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-criminally-dinner-gacha-2026-12",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタ「Gradation」イベントは12月23日20時59分まで。折り返し後のツアー準備2倍・3倍消費と、ランキング報酬SR北沢志保・累積報酬SR舞浜歩の期限を伝える",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-criminally-dinner-gacha-2026-12",
+    "candidate_ids": [
+     "202612201833-explore-1"
+    ]
+   },
+   {
+    "slug": "million-cyber-planet-popup-general-order-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Cyber Planet POP UP SHOP商品のMEDICOS ONLINE SHOP受注は12月23日まで(特典なし)。締切が2日後に迫っている",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cyber-planet-popup-general-order-2026",
+    "candidate_ids": [
+     "sched-2026-12-20-cyber-planet-popup-general-order-2026-締切前",
+     "sched-2026-12-20-million-cyber-planet-pop-up-goods-order-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

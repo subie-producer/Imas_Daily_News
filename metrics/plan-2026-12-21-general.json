@@ -1,0 +1,45 @@
+{
+ "decisions": {
+  "fan-re-rainbow-ensemble-2026": {
+   "action": "article",
+   "angle": "THE虎牙道Pによる「Re RAINBOW」アンサンブル動画の公開と、REFRAC7IONS DAY1参加者の感想など、ファンの盛り上がりをまとめる",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。DAY1感想を統合"
+  },
+  "fan-impressions-refrac7ions-day1-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "fan-re-rainbow-ensemble-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人投稿は単体にせず、ファン面の記事へ統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-fan-re-rainbow-ensemble-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "THE虎牙道Pによる「Re RAINBOW」アンサンブル動画の公開と、REFRAC7IONS DAY1参加者の感想など、ファンの盛り上がりをまとめる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "fan-re-rainbow-ensemble-2026",
+    "candidate_ids": [
+     "202612210220-grok-14",
+     "202612200226-grok-47"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

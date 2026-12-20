@@ -15,7 +15,7 @@
 
 1. **当番(Opus)** が、止まった原因を1つ直し、PR として出す: origin/main から切った使い捨ての作業ツリーで修正と
    回帰テストを書き、selfcheck を通し、PR の説明を JSON で返す(schema/oncall-fix.schema.json)
-2. 変更はその場で **commit して内容を固定**し、**監査(Sol)** がその commit の差分にコメントを付ける
+2. 変更はその場で **commit して内容を固定**し、**監査(検品役。AUDIT_MODEL)** がその commit の差分にコメントを付ける
    (schema/oncall-review.schema.json)。blocking は「原因に当たっていない・ほかを壊す・してはいけない直し方」の3つだけ。
    それ以外は nit で、往復を止めない
 3. 当番は blocking の1件ずつに fixed / disagree を返す(schema/oncall-integrate.schema.json)。監査の2巡目は前の巡の
@@ -666,10 +666,10 @@ def remove_worktree(aw: Path, cwd: Path) -> None:
 
 
 def run_codex(prompt: str, schema_file: Path, cwd: Path, timeout: int = 1800) -> dict:
-    """監査(Sol)を走らせる。監査する commit(cwd の HEAD)から**使い捨ての作業ツリー**を切り出し、そこで書き込みのできる
+    """監査(検品役。AUDIT_MODEL)を走らせる。監査する commit(cwd の HEAD)から**使い捨ての作業ツリー**を切り出し、そこで書き込みのできる
     サンドボックス(workspace-write)で動かす: テストの全体・selfcheck・lint を実際に走らせ、再現のテストを書けるように。
     読み取り専用では何も走らせられず、走らせないまま承認していた(2026-10-14: 承認済みの変更が素材ファイルの書式に無い欄を
-    書いて発行前の検査で号が止まった。編集長「ずさんな承認は全部ゴミ」)。当番の作業ツリーでは書かせない(Sol の一時ファイルが
+    書いて発行前の検査で号が止まった。編集長「ずさんな承認は全部ゴミ」)。当番の作業ツリーでは書かせない(検品役の一時ファイルが
     次の往復の修正に紛れる)。"""
     # 答えのファイル・使い捨ての作業ツリー・監査中の一時ファイル(TMPDIR)は全部 /home 側の置き場に作り、終わったら消す
     # (2026-10-21: /tmp(3.8GB の tmpfs)が 100% になり、監査用の作業ツリーを作れずに当番が止まった)
@@ -796,7 +796,7 @@ def report_change(stage: str, date: str, fix: dict, transcript: list[dict], base
               f"診断: {fix.get('diagnosis') or ''}\n"
               f"原因: {fix.get('root_cause') or ''}\n"
               f"検証: {fix.get('test_evidence') or ''}\n"
-              f"監査(Sol): {verdict}\n"
+              f"監査(検品役 {AUDIT_MODEL}): {verdict}\n"
               f"{later_text(collect_later(transcript))}\n"
               f"リスク: {fix.get('risk') or ''}\n"
               f"変更:\n{stat}\n"

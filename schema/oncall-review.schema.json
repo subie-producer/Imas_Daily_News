@@ -1,6 +1,6 @@
 {
   "title": "oncall-review",
-  "description": "監査(Sol)の PR レビュー",
+  "description": "監査(検品役)の PR レビュー",
   "type": "object",
   "required": ["verdict", "verification", "comments", "resolutions", "notes"],
   "additionalProperties": false,

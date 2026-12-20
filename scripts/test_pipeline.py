@@ -122,7 +122,7 @@ def sched_row(i: str, reserved_on: str, **kw) -> dict:
     書式に合う形にする(pipelib.write_checked)。"""
     return {"id": i, "dedup_key": kw.pop("dedup_key", f"k-{i}"), "brand": kw.pop("brand", "cg"), "subject": kw.pop("subject", i),
             "kind": kw.pop("kind", "その他"), "reserved_on": reserved_on, "facts": kw.pop("facts", [f"{i} の事実"]), **kw}
-# 監査(Sol)の承認の偽の答えに付ける「実際に走らせた記録」。これの無い承認は承認にならない(oncall.audit_ran_checks)
+# 監査(検品役)の承認の偽の答えに付ける「実際に走らせた記録」。これの無い承認は承認にならない(oncall.audit_ran_checks)
 AUDIT_RAN = [{"command": "python3 scripts/test_pipeline.py", "exit_code": 0, "result": "test_pipeline: 0 failures"},
              {"command": "python3 scripts/selfcheck.py", "exit_code": 0, "result": "selfcheck: 0 errors"},
              {"command": "python3 scripts/lint.py --base origin/main", "exit_code": 0, "result": "lint: 0 errors"}]
@@ -140,7 +140,7 @@ def nit(i: str, claim: str) -> dict:
 
 def review_answer(verdict: str = "approve", comments: list | None = None, resolved: list | None = None,
                   unresolved: list | None = None, verification: list | None = None) -> dict:
-    """監査(Sol)の PR レビューの偽の答え(schema/oncall-review.schema.json の形)。"""
+    """監査(検品役)の PR レビューの偽の答え(schema/oncall-review.schema.json の形)。"""
     return {"verdict": verdict, "verification": AUDIT_RAN if verification is None else verification,
             "comments": list(comments or []),
             "resolutions": [{"id": i, "status": "resolved", "why": "w"} for i in resolved or []]
@@ -3392,6 +3392,9 @@ def test_oncall_report_text(tmp: Path):
         text2 = (tmp / "metrics" / "oncall-2026-09-12-compose-report.md").read_text(encoding="utf-8")
         check(ok2 and "取り込み後に追送" in text2 and "診断: d" in text2 and "検証: t" in text2, f"取り込み前の報告が不完全: {text2[:300]}")
         check("発行後に直す指摘(later): なし" in text2, "later が無いことが報告に出ない")
+        # 監査したモデルは AUDIT_MODEL の名前で書く(検品役を gpt-6.3-astra に替えたのに「監査(Sol)」と固定で書いていた。検品役の監査 2026-12-21)
+        check(f"監査(検品役 {oncall.AUDIT_MODEL})" in text2 and "監査(Sol)" not in text2,
+              f"報告に監査したモデルの名前が出ない・Sol と固定で書いた: {text2[:300]}")
         # 監査の nit は、前の試行から引き継いだ分も含めて報告に載る(差分の行つき)。blocking は載らない(往復で解決したもの)
         tr = [{"round": 0, "carried_later": [{"id": "l0", "claim": "前の試行の分", "evidence": "", "occurs": "月初の号で毎回"}]},
               {"round": 1, "review": review_answer(comments=[nit("l1", "堅牢化A"), blocking("b1", "解決済みの指摘")])}]
@@ -18963,7 +18966,7 @@ def test_cli_blocked_r9(tmp: Path):
 
 
 def test_scratch_not_tmp(tmp: Path):
-    """本番のコードが作る使い捨てのもの(当番の監査の作業ツリー・答えのファイル・Sol の一時ファイル、探索の作業ディレクトリ)は、
+    """本番のコードが作る使い捨てのもの(当番の監査の作業ツリー・答えのファイル・検品役の一時ファイル、探索の作業ディレクトリ)は、
     /tmp(3.8GB の tmpfs)でなく置き場(IMAS_SCRATCH、既定 ~/.cache/imas-news)に作り、終わったら消す。消し損ねは次に作るとき
     古い順に片付く。TMPDIR が /tmp か未設定なら置き場の tmp/ へ向ける(2026-10-21 に /tmp が 100% になり、当番の作業ツリー作成・
     描画・回帰テストが全部止まった)。"""

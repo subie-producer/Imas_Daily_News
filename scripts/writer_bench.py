@@ -9,7 +9,7 @@
   `--make <日付> <slug>…` で ops の記録(metrics/work/<日付>/write-<slug>-0.md)から作る
 - `--run <ラベル>` で、いまの依頼文(prompts/write-article*.md)と執筆モデルで全ケースを書かせ、
   metrics/work/bench/<ラベル>/<ケース>.json に答えを残す(本番と同じ codex exec・出力 schema・検算)
-- `--judge <ラベルA> <ラベルB>` で、監査モデル(Sol)にケースごとに2本を読み比べさせる(どちらが先かは伏せて入れ替える)。
+- `--judge <ラベルA> <ラベルB>` で、監査モデル(検品役。AUDIT_MODEL)にケースごとに2本を読み比べさせる(どちらが先かは伏せて入れ替える)。
   品質の判断はモデル。コードは形(検算・字数・素材の数値が本文に出たか)だけを数える
 - `--record <ラベル>` で、合格した結果を bench/writer/pass-<執筆モデル>.json と合格記事 bench/writer/results/<執筆モデル>/ に残す
   (次にモデルを替えたときの比較の相手)。合格記録の有無は selfcheck・watch・当番の検査に結びつけない(モデルの切り替えは止めず、

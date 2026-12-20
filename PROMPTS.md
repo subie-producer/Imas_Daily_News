@@ -39,9 +39,9 @@
 | classify-link(+ classify-debate) | リンク先がリンク元の告知と関係しているかの合議(`classify_sources.inherit_from_links`) | Claude haiku + Codex luna | 関係する / 関係しない JSON |
 | oncall-fix | 組版・発行が止まったときの当番の PR(止まった原因を1つ直す。`oncall.fix_prompt`) | Claude opus | PR の説明(schema `oncall-fix`) |
 | oncall-fix.objections | 監査の blocking への返事(1件ずつ fixed / disagree。oncall-fix に足す) | Claude opus | 返事(schema `oncall-integrate`) |
-| oncall-review | 当番の PR のレビュー(差分の行にコメント。blocking は3種だけ、ほかは nit。2巡目は resolved / unresolved。`oncall.review_prompt`) | Codex sol | レビュー(schema `oncall-review`) |
+| oncall-review | 当番の PR のレビュー(差分の行にコメント。blocking は3種だけ、ほかは nit。2巡目は resolved / unresolved。`oncall.review_prompt`) | Codex 検品役(AUDIT_MODEL) | レビュー(schema `oncall-review`) |
 | oncall-anomalies | 止まった工程が記録したほかの異常の一覧(参考。直す対象ではない。`pipelib.escalate_reason`) | — | — |
-| oncall-reformat | 当番・監査のセッションが正常に終わったのに答えが読めない・schema のとおりでないとき、同じセッションを続けて答えの形だけを直させる(`oncall.run_claude` / `run_codex`。1回) | Claude opus / Codex sol(同じセッション) | 答え(最初と同じ schema) |
+| oncall-reformat | 当番・監査のセッションが正常に終わったのに答えが読めない・schema のとおりでないとき、同じセッションを続けて答えの形だけを直させる(`oncall.run_claude` / `run_codex`。1回) | Claude opus / Codex 検品役(同じセッション) | 答え(最初と同じ schema) |
 | server-assess / server-assess-debate | 配信サーバー(Caddy・webapp の依存)の今の版に当たる脆弱性の評価と、割れたときの2巡目(`update_server.council`) | Codex sol + Claude opus | 重大か・上げるか・上げる先(schema `server-assess`) |
 | server-barrier / server-barrier-review | 上げられずに戻した更新の障壁の外し方の案と、その査読(`update_server.barrier_council`) | Codex sol(案)/ Claude opus(査読) | 外し方(schema `server-barrier`)/ 承認と指摘(schema `server-barrier-review`) |
 | oncall-parser | 持ち主を取るパーサが無い URL の種類について、当番へのパーサの依頼(`classify_sources.request_parsers` → oncall-fix の「何が起きたか」)。2026-11-06 から classify 工程では当番を起こさないので使われない | Claude opus(当番) | 修正(oncall-fix と同じ) |

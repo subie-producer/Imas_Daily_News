@@ -1,5 +1,5 @@
 [Unit]
-Description=毎朝 03:00 JST に紙面生成(06:00 発行まで3時間: 止まったら当番(Opus 修正→Sol 監査)が直して再実行する時間を残す)
+Description=毎朝 03:00 JST に紙面生成(06:00 発行まで3時間: 止まったら当番(Opus 修正→検品役の監査)が直して再実行する時間を残す)
 
 [Timer]
 OnCalendar=*-*-* 03:00:00 Asia/Tokyo

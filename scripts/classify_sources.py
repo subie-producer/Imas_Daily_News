@@ -788,7 +788,7 @@ PARSER_RETRY_DAYS = 3                 # 依頼してもパーサが入らない�
 
 
 def request_parsers(date: str, need: dict[str, str], escalate_fn=None) -> list[str]:
-    """パーサの無い URL について、**人に「決まらない」と言う前に、当番(Opus 修正 → Sol 査読)にパーサを書かせる依頼を出す**。
+    """パーサの無い URL について、**人に「決まらない」と言う前に、当番(Opus 修正 → 検品役の査読)にパーサを書かせる依頼を出す**。
 
     編集長 2026-09-26:「この手のやつが来たら『パースしろ』という判定をしろ」「なんでその設計判断なしにこっちに
     決まりませんなんて言ってんだ」「大体のエラー、申告前に診断しろ」。判定の単位を URL から取れないのは
@@ -814,7 +814,7 @@ def request_parsers(date: str, need: dict[str, str], escalate_fn=None) -> list[s
         for h in fresh:
             if sent:
                 record[h] = {"date": date, "urls": fresh[h][:10]}
-                status[h] = f"持ち主を取るパーサが無い。当番(Opus 修正 → Sol 査読)にパーサを書かせる依頼を {date} に出した"
+                status[h] = f"持ち主を取るパーサが無い。当番(Opus 修正 → 検品役の査読)にパーサを書かせる依頼を {date} に出した"
             else:
                 status[h] = "持ち主を取るパーサが無い。当番を呼べなかった(ONCALL=off か当番が無い)。人がパーサを書くこと"
         _save_parser_requests(record)

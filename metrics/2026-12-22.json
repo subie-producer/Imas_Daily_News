@@ -1,0 +1,167 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-22T02:25:59+09:00",
+   "edition": "2026-12-22",
+   "started_at": "2026-12-22T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 359,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 0,
+    "explore:million": 0,
+    "explore:shiny": 1,
+    "explore:sidem": 0,
+    "explore:gakuen": 1,
+    "explore:dsva": 0,
+    "explore:joint-other": 1,
+    "explore:trend": 0,
+    "grok_week_searches": 524,
+    "grok:765as": 2,
+    "grok:cinderella": 16,
+    "grok:million": 4,
+    "grok:shiny": 63,
+    "grok:sidem": 10,
+    "grok:gakuen": 59,
+    "grok:dsva": 16,
+    "grok:joint-other": 9,
+    "grok:trend": 26,
+    "grok_searches:million": 9,
+    "grok_searches:cg": 5,
+    "grok_searches:joint": 6,
+    "grok_searches:dsva": 12,
+    "grok_searches:shiny": 12,
+    "grok_searches:gaku": 14,
+    "grok_searches:765": 7,
+    "grok_searches:general": 7,
+    "grok_searches:sidem": 5
+   },
+   "normalized": 209,
+   "added": 148,
+   "verify": {
+    "confirmed": 160,
+    "unconfirmed": 45,
+    "failed": 4
+   },
+   "duration_s": 1538
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-22T02:29:20+09:00",
+   "edition": "2026-12-22",
+   "started_at": "2026-12-22T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1143,
+   "elapsed_s": 203
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-22T03:42:21+09:00",
+   "edition": "2026-12-22",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 59,
+   "written": 48,
+   "roundups": 2,
+   "dropped": 1,
+   "coverage": {
+    "subjects": 191,
+    "covered": 191,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "cg-cinderella-15th-orchestra-2027-venue-goods",
+    "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales"
+   ],
+   "stages_min": {
+    "選定": 2.725919195016225,
+    "執筆": 12.283810142676035,
+    "出典の判定": 0.6845856428146362,
+    "組版": 1.1427422682444255,
+    "校閲": 0.6625034809112549,
+    "校閲1波": 0.6625034809112549
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "joint-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "joint-im-s-radio-2026-12-22",
+    "gaku-gakuen-hatsuboshi-store-antique-doll-2026",
+    "shiny-sidem-shiny-sparkle-showdown-2027",
+    "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026",
+    "dsva-cosmo-dance-vtuber-article-2026",
+    "shiny-support-ur-stepup-72h-2026",
+    "sidem-takeru-gratte-2026",
+    "sidem-mfes-2026-winter"
+   ],
+   "duration_s": 2521
+  }
+ ]
+}

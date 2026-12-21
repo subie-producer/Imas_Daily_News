@@ -1,0 +1,425 @@
+{
+ "decisions": {
+  "tsujino-akari-implementation-anniversary-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "deresute-training-puzzle-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のプレイ報告で公式の新発表なし"
+  },
+  "cinderella-live-fan-experience-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿"
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/19号に価格・期間・枚数制限とも掲載済み。新事実・当日トリガーなし(締切は1/3)"
+  },
+  "cg-popn-toybox-archive-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/16号の「視聴は1月10日まで」と同じ施策。新事実なし"
+  },
+  "cg-aftershow-gacha-fan-post-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿"
+  },
+  "cg-yamanashi-collab-fan-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告"
+  },
+  "cg-asuka-mug-parfait-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。ファン面は general 面のみ"
+  },
+  "cg-asuka-craft-cola-dressing-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  "cg-asuka-fan-trip-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の旅行記。コラボ自体は12/17号で既報"
+  },
+  "cg-motomachi-doria-fan-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告。コラボは12/20に最終日で終了"
+  },
+  "cg-music-fan-reaction-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿"
+  },
+  "cg-koimv-fan-post-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の動画紹介"
+  },
+  "cg-15th-party-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12/20で終了。商品・価格は12/17〜12/20号に掲載済みで新事実なし"
+  },
+  "cinderella-15th-orchestra-2027-album": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートのライブCD(3枚組・7,700円・2027年5月下旬発売)が決定し、12月21日から予約受付を開始した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "CD予約の行動。会場物販とは別記事"
+  },
+  "cinderella-15th-orchestra-2027-venue-goods": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートの会場物販が1月11日・12日にパシフィコ横浜国立大ホール外で実施され、チケットがなくても利用できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "日時・場所・チケット有無の注意点"
+  },
+  "the-last-order-hub-collab-goods-ec": {
+   "action": "article",
+   "angle": "「-The Last Order-」×HUBコラボグッズのEC販売が12月21日18時から2027年1月11日23時59分まで実施される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発送は2027年3月下旬以降。facts内の開催期間表記に食い違いがあるため執筆時に出典で確認"
+  },
+  "cg-netkeiba-arima-2026-quiz": {
+   "action": "article",
+   "angle": "netkeibaとのコラボ企画が始まり、荒木比奈ら6人が登場する有馬記念の世代予想クイズとXキャンペーンの応募期間・賞品を伝える",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "クイズ・キャンペーン・コラボ開始の4主題を統合。応募は12/27(クイズ)と12/31(X投稿)で期間が異なる点に注意"
+  },
+  "netkeiba-arima-generation-quiz-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-netkeiba-arima-2026-quiz",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ世代予想クイズ"
+  },
+  "netkeiba-arima-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-netkeiba-arima-2026-quiz",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ企画のキャンペーン"
+  },
+  "netkeiba-cg-goods-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボグッズが12月25日から新宿マルイメンと有楽町マルイPOP UP SHOPで店舗先行販売され、オンライン販売は1月15日開始予定",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "クイズとは読者の行動が別(購入)。販売開始が3日後。出典は未確認のため執筆・校閲で確認"
+  },
+  "cg-netkeiba-arima-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-netkeiba-arima-2026-quiz",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ企画の開始報道"
+  },
+  "cg-horse-racing-im-s-fan-creation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の創作呼びかけ(ファン創作)"
+  },
+  "imas-fandom-ai-art-post-2026-12-20": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のAIイラスト投稿"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-cinderella-15th-orchestra-2027-album",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラコンサートのライブCD(3枚組・7,700円・2027年5月下旬発売)が決定し、12月21日から予約受付を開始した",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cinderella-15th-orchestra-2027-album",
+    "candidate_ids": [
+     "202612211234-watch-3",
+     "202612220223-grok-151",
+     "202612220223-grok-166"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-15th-orchestra-2027-venue-goods",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラコンサートの会場物販が1月11日・12日にパシフィコ横浜国立大ホール外で実施され、チケットがなくても利用できる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cinderella-15th-orchestra-2027-venue-goods",
+    "candidate_ids": [
+     "202612211234-watch-4",
+     "202612220223-grok-152",
+     "202612220223-grok-168"
+    ]
+   },
+   {
+    "slug": "cg-the-last-order-hub-collab-goods-ec",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「-The Last Order-」×HUBコラボグッズのEC販売が12月21日18時から2027年1月11日23時59分まで実施される",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "the-last-order-hub-collab-goods-ec",
+    "candidate_ids": [
+     "202612211234-watch-6",
+     "202612220223-grok-201"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-arima-2026-quiz",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "netkeibaとのコラボ企画が始まり、荒木比奈ら6人が登場する有馬記念の世代予想クイズとXキャンペーンの応募期間・賞品を伝える",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "cg-netkeiba-arima-2026-quiz",
+    "candidate_ids": [
+     "202612211833-watch-5",
+     "202612220223-grok-145",
+     "202612220223-grok-148",
+     "202612212336-watch-41",
+     "202612220223-grok-5",
+     "202612220223-grok-8"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cg-goods-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "netkeibaコラボグッズが12月25日から新宿マルイメンと有楽町マルイPOP UP SHOPで店舗先行販売され、オンライン販売は1月15日開始予定",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "netkeiba-cg-goods-2026",
+    "candidate_ids": [
+     "202612220223-grok-6"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tsujino-akari-implementation-anniversary-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "deresute-training-puzzle-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人のプレイ報告で公式の新発表なし"
+   },
+   {
+    "dedup_key": "cinderella-live-fan-experience-2026",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿"
+   },
+   {
+    "dedup_key": "cg-15th-orchestra-ticket-sales-2027",
+    "reason": "既報",
+    "note": "12/19号に価格・期間・枚数制限とも掲載済み。新事実・当日トリガーなし(締切は1/3)"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-rerun-2026",
+    "reason": "既報",
+    "note": "12/16号の「視聴は1月10日まで」と同じ施策。新事実なし"
+   },
+   {
+    "dedup_key": "cg-aftershow-gacha-fan-post-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿"
+   },
+   {
+    "dedup_key": "cg-yamanashi-collab-fan-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告"
+   },
+   {
+    "dedup_key": "cg-asuka-mug-parfait-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿。ファン面は general 面のみ"
+   },
+   {
+    "dedup_key": "cg-asuka-craft-cola-dressing-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿"
+   },
+   {
+    "dedup_key": "cg-asuka-fan-trip-report-2026",
+    "reason": "個人の話題",
+    "note": "個人の旅行記。コラボ自体は12/17号で既報"
+   },
+   {
+    "dedup_key": "cg-motomachi-doria-fan-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告。コラボは12/20に最終日で終了"
+   },
+   {
+    "dedup_key": "cg-music-fan-reaction-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿"
+   },
+   {
+    "dedup_key": "cg-koimv-fan-post-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の動画紹介"
+   },
+   {
+    "dedup_key": "cg-15th-party-goods-2026",
+    "reason": "既報",
+    "note": "受注は12/20で終了。商品・価格は12/17〜12/20号に掲載済みで新事実なし"
+   },
+   {
+    "dedup_key": "cg-horse-racing-im-s-fan-creation-2026",
+    "reason": "個人の話題",
+    "note": "個人の創作呼びかけ(ファン創作)"
+   },
+   {
+    "dedup_key": "imas-fandom-ai-art-post-2026-12-20",
+    "reason": "個人の話題",
+    "note": "個人のAIイラスト投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

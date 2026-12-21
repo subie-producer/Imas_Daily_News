@@ -486,5 +486,82 @@
   "src_candidate_id": "202612180220-grok-10",
   "companion_of": "sched-2027-01-04-cg-15th-orchestra-ticket-sales-2027-締切",
   "src_dedup_key": "cg-orchestra-tickets-2027"
+ },
+ {
+  "id": "sched-2027-01-04-gaku-garakuta-road-gacha-vol-9-開始",
+  "dedup_key": "gaku-garakuta-road-gacha-vol-9",
+  "brand": "gaku",
+  "subject": "ガラクタロードガシャ vol.9 開始",
+  "kind": "開始",
+  "note": "11時から、有村麻央・紫雲清夏のカードと新SSRサポートカードのガシャが引ける。",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-04",
+  "title": "初星フェス「ガラクタロードガシャ」vol.9",
+  "url": "https://x.com/gkmas_official/status/2134963692714512567",
+  "source_type": "公式",
+  "facts": [
+   "初星フェス「ガラクタロードガシャ」vol.9を開催予定。",
+   "「ガラクタロード」麻央・清夏ガシャにSSRサポートカード『上々の結果だ』が登場予定。",
+   "ガシャ開催期間: 2027/1/4(月) 11:00 ～ 2027/1/13(水) 9:59まで(予定)",
+   "エンゲージメント: 高",
+   "言及アイドル: 有村麻央、紫雲清夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-04",
+  "deadline": "2027-01-13",
+  "src_candidate_id": "202612220223-grok-71"
+ },
+ {
+  "id": "sched-2027-01-04-gaku-garakuta-road-gacha-vol-9-開始-src1",
+  "dedup_key": "gaku-garakuta-road-gacha-vol-9",
+  "brand": "gaku",
+  "subject": "ガラクタロードガシャ vol.9 開始",
+  "kind": "開始",
+  "note": "11時から、有村麻央・紫雲清夏のカードと新SSRサポートカードのガシャが引ける。",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-04",
+  "title": "紫雲清夏『ガラクタロード』ガシャ",
+  "url": "https://x.com/gkmas_official/status/2134967980996051051",
+  "source_type": "公式",
+  "facts": [
+   "【ガラクタロード】紫雲清夏のカード性能が紹介された。",
+   "ガシャ開催期間: 2027/1/4(月) 11:00 ～ 2027/1/13(水) 9:59まで(予定)",
+   "エンゲージメント: 中",
+   "言及アイドル: 紫雲清夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-04",
+  "deadline": "2027-01-13",
+  "src_candidate_id": "202612220223-grok-74",
+  "companion_of": "sched-2027-01-04-gaku-garakuta-road-gacha-vol-9-開始",
+  "src_dedup_key": "gaku-garukuta-road-gasha-2027"
+ },
+ {
+  "id": "sched-2027-01-04-gaku-garakuta-road-gacha-vol-9-開始-src2",
+  "dedup_key": "gaku-garakuta-road-gacha-vol-9",
+  "brand": "gaku",
+  "subject": "ガラクタロードガシャ vol.9 開始",
+  "kind": "開始",
+  "note": "11時から、有村麻央・紫雲清夏のカードと新SSRサポートカードのガシャが引ける。",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-04",
+  "title": "ガラクタロード有村麻央SSR Pアイドル登場予定",
+  "url": "https://x.com/gkmas_official/status/2134960996687151508",
+  "source_type": "公式",
+  "facts": [
+   "SSR Pアイドル【ガラクタロード】有村麻央が新登場予定。",
+   "ガシャ開催期間: 2027/1/4 11:00～2027/1/13 9:59まで（予定）",
+   "エンゲージメント: 高",
+   "言及アイドル: 有村麻央"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-04",
+  "deadline": "2027-01-13",
+  "src_candidate_id": "202612220223-grok-98",
+  "companion_of": "sched-2027-01-04-gaku-garakuta-road-gacha-vol-9-開始",
+  "src_dedup_key": "gaku-garakuta-mao-2027"
  }
 ]

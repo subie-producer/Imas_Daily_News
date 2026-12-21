@@ -522,5 +522,41 @@
   "src_candidate_id": "202612200226-grok-131",
   "companion_of": "sched-2027-01-08-va-liv-situation-voice-2026-12-締切前",
   "src_dedup_key": "valiv-situation-voice-dec-2026"
+ },
+ {
+  "id": "sched-2027-01-08-the-last-order-hub-collab-goods-ec-締切前",
+  "dedup_key": "the-last-order-hub-collab-goods-ec",
+  "brand": "cg",
+  "subject": "The Last Order ×HUB コラボグッズEC販売",
+  "kind": "締切前",
+  "note": "EC販売の締切3日前。pub-hub.shopでグッズを購入できる",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-11",
+  "title": "-The Last Order- ×HUB コラボグッズのEC販売",
+  "url": "https://idolmaster-official.jp/news/01_20630",
+  "source_type": "公式",
+  "facts": [
+   "見出し: 「-The Last Order-THE IDOLM@STER CINDERELLA GIRLS ×HUB」コラボグッズ EC販売が決定",
+   "本日18時より販売開始",
+   "コラボ開催: 2026年12月13日(日)まで開催",
+   "販売期間: 2026年12月21日（月）18:00 ～ 2027年1月11日（月・祝）23:59 迄",
+   "開催期間: 2026年12月21日（月）18:00 ～ 2027年1月11日（月・祝）23:59 迄",
+   "発送予定: 2027年3月下旬頃より順次",
+   "販売サイト: https://www.pub-hub.shop",
+   "お問い合わせ先: https://www.pub-hub.shop/ssl/contact/",
+   "EC販売でのご購入には店舗特典は付かない",
+   "一部商品はなくなり次第、受付を終了",
+   "商品一覧は本文に画像として掲載されており、テキストでは品目を確認できない",
+   "エンゲージメント: 中",
+   "2026年12月13日(日)まで開催された「-The Last Order-THE IDOLM@STER CINDERELLA GIRLS ×HUB」コラボグッズのEC販売が決定した。",
+   "販売期間: 2026年12月21日（月）18:00 ～ 2027年 1月11日（月・祝）23:59 迄",
+   "EC販売での購入には店舗特典は付かない。",
+   "一部商品はなくなり次第、受付を終了する。"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-01-11",
+  "link_from": "https://x.com/imas_official/status/2134846329302261832",
+  "src_candidate_id": "202612211234-watch-6"
  }
 ]

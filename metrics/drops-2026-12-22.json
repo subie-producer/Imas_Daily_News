@@ -1,0 +1,140 @@
+{
+ "joint-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+  "title": "ツアマスS2弾Exが本日7時に開始し、黛冬優子・『SOS』・新衣装2種・ツアーズレアカード全30種が登場する",
+  "stage": "執筆で見送り",
+  "why": "OTHER 記事を書く前提として指示された、素材URLの全件取得と一次資料の照合を完了できていません。素材の事実を確認済みとして扱えないため、記事を見送ります。",
+  "candidate_ids": [
+   "202612210740-grok-33",
+   "202612210740-grok-120",
+   "202612220223-grok-198",
+   "202612220223-grok-200",
+   "sched-2026-12-22-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12-開始",
+   "sched-2026-12-22-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12-開始-src1",
+   "202612220223-grok-128",
+   "sched-2026-12-22-tours-s2ex-2026-開始",
+   "sched-2026-12-22-tours-s2ex-2026-開始-src1",
+   "sched-2026-12-22-tours-s2ex-2026-開始-src2",
+   "sched-2026-12-22-tours-s2-ex-2026-開始",
+   "sched-2026-12-22-tours-s2-ex-2026-開始-src1"
+  ]
+ },
+ "joint-im-s-radio-2026-12-22": {
+  "title": "IM＠S RADIOが本日20時からYouTubeで放送され、ゲストは関根瞳さん",
+  "stage": "執筆で見送り",
+  "why": "OTHER 指定ファイルの指示に従うには .agents/skills/ibgs/SKILL.md を全文確認し、素材URLをすべて scripts/fetch_page.py で取得する必要があるが、ファイル全文の読み取り結果が途中で切れており、必要",
+  "candidate_ids": [
+   "sched-2026-12-22-im-s-radio-2026-12-22-開始",
+   "sched-2026-12-22-im-s-radio-2026-12-22-開始-src1",
+   "sched-2026-12-22-im-s-radio-2026-12-22-開始-src2",
+   "sched-2026-12-22-im-s-radio-2026-12-22-開始-src3",
+   "202612220223-grok-3",
+   "202612220223-grok-4",
+   "202612220223-grok-161",
+   "sched-2026-12-22-imas-radio-live-2026-12-22-開始",
+   "sched-2026-12-22-imas-radio-live-2026-12-22-開始-src1",
+   "sched-2026-12-22-imas-radio-live-2026-12-22-開始-src2"
+  ]
+ },
+ "gaku-gakuen-hatsuboshi-store-antique-doll-2026": {
+  "title": "ハツボシストアで2027年1月8日から、2,000円以上の購入ごとにおみくじを1枚プレゼントする",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 素材のURLは公式Xアカウントのプロフィールで、投稿本文を確認できなかった。公式告知ページも特定できず、2,000円以上の購入ごとにおみくじを配布する条件と開始日を原本で確認できなかったため、記事化を見送る。",
+  "candidate_ids": [
+   "202612212336-watch-23"
+  ]
+ },
+ "shiny-sidem-shiny-sparkle-showdown-2027": {
+  "title": "Still blue DAY2のセットリストが公開され、ノクチル『いつかのキミへ』の楽曲イベント予告も告知された",
+  "stage": "執筆で見送り",
+  "why": "OTHER 指定ファイルの全体を取得できず、本文の指示と素材を漏れなく確認できないため、指示どおりの記事を作成できない。",
+  "candidate_ids": [
+   "202612210740-grok-28",
+   "202612210740-grok-41",
+   "202612210740-grok-88",
+   "202612210740-grok-91",
+   "202612220223-explore-2",
+   "202612220223-grok-153",
+   "202612220223-grok-174",
+   "202612220223-grok-203",
+   "202612220223-grok-205",
+   "202612220223-grok-206",
+   "202612220223-grok-208"
+  ]
+ },
+ "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026": {
+  "title": "長野公演まであと5日、Café Paradeともふもふえんから応援メッセージ動画が届いた",
+  "stage": "執筆で落とした",
+  "why": "段落 0に残り日数の言い方「まで6日」がある。期日は日付で書く(「12月2日17時59分に販売終了」)",
+  "candidate_ids": [
+   "202612220223-grok-58",
+   "202612210740-grok-15"
+  ]
+ },
+ "dsva-cosmo-dance-vtuber-article-2026": {
+  "title": "上水流宇宙、ダンス動画で広げた認知",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 発行日時点で新しく発表・発生した事実は前日のReal Sound記事の掲載のみであり、記事の中核にできる新しい話題がない。素材は2024年8月から2026年3月までの上水流宇宙の活動を振り返る内容で、ニュース記事として成立しない。",
+  "candidate_ids": [
+   "202612220223-grok-117"
+  ]
+ },
+ "shiny-support-ur-stepup-72h-2026": {
+  "title": "シャニマスのS-UR・P-UR確定ガシャ、本日が最終日",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 72時間限定の両ガシャは、公式投稿時点から72時間以内に終了したとみられる。終了時刻の明記がなく、2026年12月22日を締切として扱う根拠もないため、06:00配信時点で引けるかのように伝える記事は成立しない。",
+  "candidate_ids": [
+   "sched-2026-12-22-shiny-support-ur-stepup-72h-2026-締切",
+   "sched-2026-12-22-shiny-support-ur-stepup-72h-2026-締切-src1",
+   "sched-2026-12-22-shiny-support-ur-stepup-72h-2026-締切-src2",
+   "sched-2026-12-22-shiny-support-ur-stepup-72h-2026-締切-src3",
+   "sched-2026-12-22-shiny-support-ur-stepup-72h-2026-締切-src4",
+   "sched-2026-12-22-shiny-produce-ur-stepup-72h-2026-締切",
+   "sched-2026-12-22-shiny-produce-ur-stepup-72h-2026-締切-src1",
+   "sched-2026-12-22-shiny-produce-ur-stepup-72h-2026-締切-src2",
+   "sched-2026-12-22-shiny-produce-ur-stepup-72h-2026-締切-src3",
+   "sched-2026-12-22-shiny-produce-ur-stepup-72h-2026-締切-src4"
+  ]
+ },
+ "sidem-takeru-gratte-2026": {
+  "title": "SideM大河タケルの誕生日ブロマイド配布開始",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE アニメイトの告知ページ（https://www.animate.co.jp/gratte/52856/）を読みましたが、fetch_page.py の出典の種別は「当事者」でした。公式・準公式の出典として扱えるページは確認できませんでした。公式発表を報じた記事として確認した http",
+  "candidate_ids": [
+   "202612210220-grok-15",
+   "202612220223-grok-55"
+  ]
+ },
+ "sidem-mfes-2026-winter": {
+  "title": "SideM Mフェスの共通ブロマイド、12月25日まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I1の指摘に基づき、本記事は同じ告知の内容を扱う別記事との重複を理由に取り下げる。",
+  "candidate_ids": [
+   "sched-2026-12-22-sidem-mfes-2026-winter-締切前",
+   "sched-2026-12-22-sidem-mfes-2026-winter-締切前-src1"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "sidem-mfes-2026-winter-wonderland-315shop"
+   ]
+  }
+ },
+ "cg-cinderella-15th-orchestra-2027-venue-goods": {
+  "title": "シンデレラの演奏会、会場物販はチケット不要",
+  "stage": "校閲ブロック",
+  "why": "R16 見どころの企画パートの団体名が出典と違う。出典（公式ニュース）は「ワンダーフィルハーモニックオーケストラ」で、記事は「ワンダーフルフィルハーモニック」と書いている。前回の校閲で引かれた文は正しい表記だったので、今回の修正で入った誤記。明白な",
+  "candidate_ids": [
+   "202612211234-watch-4",
+   "202612220223-grok-152",
+   "202612220223-grok-168"
+  ]
+ },
+ "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+  "title": "SideM長野物販、整理券の当落は本日13時",
+  "stage": "校閲ブロック",
+  "why": "R4 公式トレーディングブロマイドの種数が、出典の現在の版と食い違う。出典ページは収集後に更新されており(原本の照合で「収集時点の原本から内容が変わっている」)、いまの版は A(全10種)・B(全10種)・C(全16種)・D(全12種)。記事は変",
+  "candidate_ids": [
+   "sched-2026-12-22-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-結果"
+  ]
+ }
+}

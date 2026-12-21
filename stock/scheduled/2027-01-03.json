@@ -523,5 +523,41 @@
   "src_candidate_id": "202612202338-watch-11",
   "companion_of": "sched-2027-01-03-shiny-10-1th-live-2027-締切",
   "src_dedup_key": "shiny-10-1th-live-2027"
+ },
+ {
+  "id": "sched-2027-01-03-shiny-10-1th-premium-ticket-2027-締切",
+  "dedup_key": "shiny-10-1th-premium-ticket-2027",
+  "brand": "other",
+  "subject": "10-1th LIVE アソビストアプレミアム会員先行",
+  "kind": "締切",
+  "note": "23:59まで先行受付に申し込める最終日",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-03",
+  "title": "10-1th LIVEアソビストアプレミアム会員先行",
+  "url": "https://asobiticket2.asobistore.jp/receptions/ca5f5213-13c5-4a47-bd67-da2e9ecd276b",
+  "source_type": "公式",
+  "facts": [
+   "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場のアソビストアプレミアム会員先行。",
+   "アソビストアプレミアム12か月会員のみ申込可能。1か月会員は対象外。",
+   "受付期間: 2026年12月20日（日）20:00～2027年1月3日（日）23:59",
+   "結果発表: 2027年1月15日（金）13:00",
+   "入金期間: 2027年1月15日（金）13:00～1月20日（水）23:59",
+   "指定席: 14,000円（税込）。",
+   "未就学児入場不可。",
+   "お一人様1公演につき2枚まで（複数公演申込可）。",
+   "当落確認期間／支払い期間: 2027年1月15日（金）13:00～1月20日（水）23:59",
+   "決済方法: クレジットカード、コンビニエンスストア、ペイジー。",
+   "システム利用料: 1枚につき220円（税込）。",
+   "決済サービス料: 1枚につき550円（税込）。",
+   "2027年4月17日(土) 東京体育館 OPEN 17:00 / START 18:00。",
+   "2027年4月18日(日) 東京体育館 OPEN 16:00 / START 17:00。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-04-17",
+  "deadline": "2027-01-03",
+  "link_from": "https://x.com/shinyc_official/status/2134613189698699285",
+  "src_candidate_id": "202612220223-grok-42"
  }
 ]

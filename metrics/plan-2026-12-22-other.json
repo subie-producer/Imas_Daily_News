@@ -1,0 +1,33 @@
+{
+ "decisions": {
+  "shiny-10-1th-premium-ticket-2027": {
+   "action": "article",
+   "angle": "シャイニーカラーズ10-1th LIVE(2027年4月17日)のアソビストアプレミアム会員先行が12月20日から1月3日23時59分まで受付、対象は12か月会員のみで指定席14,000円、結果発表は1月15日13時",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報・prior無し。他面の記事と別施策(傘グッズとは別)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "other-shiny-10-1th-premium-ticket-2027",
+    "brand": "other",
+    "rank": "small",
+    "angle": "シャイニーカラーズ10-1th LIVE(2027年4月17日)のアソビストアプレミアム会員先行が12月20日から1月3日23時59分まで受付、対象は12か月会員のみで指定席14,000円、結果発表は1月15日13時",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-10-1th-premium-ticket-2027",
+    "candidate_ids": [
+     "202612220223-grok-42"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

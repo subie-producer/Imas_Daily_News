@@ -1,0 +1,188 @@
+{
+ "decisions": {
+  "shiny-live-fan-exchanges-2026": {
+   "action": "article",
+   "angle": "Still blue/リフラクションズのライブ後、ファンが名刺交換やグッズの受け渡し、感想の共有で盛り上がった",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-fan-meetup-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-fan-exchanges-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-merch-arrival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-fan-exchanges-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refractions-live-day2-fan-reactions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-fan-exchanges-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-fan-exchange-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-fan-exchanges-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "yamanashi-collaboration-fan-visit-2026": {
+   "action": "article",
+   "angle": "各地のコラボ先を訪ねたファンの声と、ファンが楽しむ創作・プレイリスト・コスプレなど界隈の様子",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tokaido-collab-fan-visit-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-asuka-fan-visit-community-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-store-visit-2026-12-20": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-deremiri-playlist-2026-12-22": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-reaction-kananae-outfit-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-live-year-reflection-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-tomoka-tours-style-cosplay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yamanashi-collaboration-fan-visit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-yamanashi-collaboration-fan-visit-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "各地のコラボ先を訪ねたファンの声と、ファンが楽しむ創作・プレイリスト・コスプレなど界隈の様子",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "yamanashi-collaboration-fan-visit-2026",
+    "candidate_ids": [
+     "202612210740-grok-8",
+     "202612210740-grok-35",
+     "202612210740-grok-67",
+     "202612220223-grok-12",
+     "202612220223-grok-78",
+     "202612220223-grok-99",
+     "202612220223-grok-134",
+     "202612220223-grok-135"
+    ]
+   },
+   {
+    "slug": "general-shiny-live-fan-exchanges-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "Still blue/リフラクションズのライブ後、ファンが名刺交換やグッズの受け渡し、感想の共有で盛り上がった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-live-fan-exchanges-2026",
+    "candidate_ids": [
+     "202612210740-grok-11",
+     "202612210740-grok-12",
+     "202612210740-grok-13",
+     "202612210740-grok-14",
+     "202612220223-grok-19"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

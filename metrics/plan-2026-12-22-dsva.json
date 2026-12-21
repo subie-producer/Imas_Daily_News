@@ -1,0 +1,274 @@
+{
+ "decisions": {
+  "snack-retora-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "視聴者個人のSNS反応で単体では記事にしない"
+  },
+  "valiv-weekly-schedule-2026-12-20": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-party-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "週間告知の合同パーティ(24日)は同じ出来事。他の項目は終了済みか個人の投稿"
+  },
+  "kamizuru-poppy-dance-2026-12-20": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cosmo-poppy-dance-short-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「POPPY」ダンス動画"
+  },
+  "valiv-party-stream-2026": {
+   "action": "article",
+   "angle": "ヴイアラ3人の合同パーティー配信が12月24日21時からヴイアラ公式Chで行われる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "週間告知にあるケーキの灯火企画の予告も添える"
+  },
+  "cosmo-poppy-dance-short-2026": {
+   "action": "article",
+   "angle": "上水流宇宙がSTAYC「POPPY」を踊ったショート動画をYouTubeとTikTokで公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "MVに寄せた編集との説明あり"
+  },
+  "valiv-asobinotes-stream-2026": {
+   "action": "article",
+   "angle": "「ASOBINOTESお知らせ配信」が12月26日19時からヴイアラ公式chで行われ、新情報の発表が予告されている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出演はバンダイナムコエンターテインメントの勝股春樹・矢野圭将"
+  },
+  "letora-muscle-soreness-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "tomori-pukey-goddess-shot-trick-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "配信は12/21に終了済み。予告の記事にならない"
+  },
+  "vialiv-how-to-fish-collab-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "配信は12/21に終了済み"
+  },
+  "cosmo-dance-vtuber-article-2026": {
+   "action": "article",
+   "angle": "Real Soundがダンス動画で名を広めたVTuberの一人として上水流宇宙の活動を紹介した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "報道。登録者10万人突破やShorts毎日投稿など過去の実績の紹介"
+  },
+  "manaka-pukey-goddess-shot-trick-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "配信は終了済み。開始報告の投稿"
+  },
+  "manaka-pukey-goddess-shot-trick-wrap-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "終了済み配信への個人の礼の投稿"
+  },
+  "valiv-night-streams-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/21夜の配信で終了済み"
+  },
+  "va-liv-situation-voice-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20号の記事と同内容。新事実も当日のトリガーも無い(販売は1/11まで)"
+  },
+  "tomori-pukey-stream-followup-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "終了済み配信への個人の礼の投稿。アーカイブのURLも示されていない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-party-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアラ3人の合同パーティー配信が12月24日21時からヴイアラ公式Chで行われる",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-party-stream-2026",
+    "candidate_ids": [
+     "202612210740-grok-30",
+     "202612210740-grok-21"
+    ]
+   },
+   {
+    "slug": "dsva-cosmo-poppy-dance-short-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙がSTAYC「POPPY」を踊ったショート動画をYouTubeとTikTokで公開した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cosmo-poppy-dance-short-2026",
+    "candidate_ids": [
+     "202612210740-grok-31",
+     "202612210740-grok-117",
+     "202612210740-grok-118",
+     "202612210740-grok-119",
+     "202612210740-grok-22"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-asobinotes-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「ASOBINOTESお知らせ配信」が12月26日19時からヴイアラ公式chで行われ、新情報の発表が予告されている",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "valiv-asobinotes-stream-2026",
+    "candidate_ids": [
+     "202612210740-grok-32"
+    ]
+   },
+   {
+    "slug": "dsva-cosmo-dance-vtuber-article-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "Real Soundがダンス動画で名を広めたVTuberの一人として上水流宇宙の活動を紹介した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cosmo-dance-vtuber-article-2026",
+    "candidate_ids": [
+     "202612220223-grok-117"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "snack-retora-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "視聴者個人のSNS反応で単体では記事にしない"
+   },
+   {
+    "dedup_key": "letora-muscle-soreness-2026-12-21",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "tomori-pukey-goddess-shot-trick-2026-12-21",
+    "reason": "その他",
+    "note": "配信は12/21に終了済み。予告の記事にならない"
+   },
+   {
+    "dedup_key": "vialiv-how-to-fish-collab-2026-12-21",
+    "reason": "その他",
+    "note": "配信は12/21に終了済み"
+   },
+   {
+    "dedup_key": "manaka-pukey-goddess-shot-trick-2026",
+    "reason": "その他",
+    "note": "配信は終了済み。開始報告の投稿"
+   },
+   {
+    "dedup_key": "manaka-pukey-goddess-shot-trick-wrap-2026",
+    "reason": "個人の話題",
+    "note": "終了済み配信への個人の礼の投稿"
+   },
+   {
+    "dedup_key": "valiv-night-streams-2026-12-21",
+    "reason": "その他",
+    "note": "12/21夜の配信で終了済み"
+   },
+   {
+    "dedup_key": "va-liv-situation-voice-2026-12",
+    "reason": "既報",
+    "note": "12/20号の記事と同内容。新事実も当日のトリガーも無い(販売は1/11まで)"
+   },
+   {
+    "dedup_key": "tomori-pukey-stream-followup-2026-12-21",
+    "reason": "個人の話題",
+    "note": "終了済み配信への個人の礼の投稿。アーカイブのURLも示されていない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

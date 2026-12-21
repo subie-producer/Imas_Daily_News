@@ -1,0 +1,259 @@
+{
+ "decisions": {
+  "sidem-shiny-taiban-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20の記事に配信日時・出演6人が既出。新事実なし"
+  },
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "article",
+   "angle": "ツアマスS2弾Exが本日7時に開始し、黛冬優子・『SOS』・新衣装2種・ツアーズレアカード全30種が登場する",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "S2弾Ex系4主題をここへ統合"
+  },
+  "tours-mini-score-ranking-1-results-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-mini-score-ranking-1-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第1回ミニスコアランキングの結果"
+  },
+  "delemili-clash-match-2027-nobori": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20締切で終了済み。新事実なし"
+  },
+  "tourmas-s2-card-price-adjustment-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "中古・販売店の価格調整の投稿で公式の発表ではない"
+  },
+  "tours-s2ex-launch-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じS2弾Ex開始"
+  },
+  "tours-mini-score-ranking-1-2026": {
+   "action": "article",
+   "angle": "ツアマス第1回ミニスコアランキングの最終結果が発表され、1位はコウP、2位ティマP、3位ひなみP",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は結果公開の予告のみ。順位は新事実"
+  },
+  "tours-mypage-maintenance-2026-12-22": {
+   "action": "article",
+   "angle": "ツアマスのマイページが本日2時から15時ごろまでメンテナンスで利用できない",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "S2弾Ex開始とは別の行動(マイページ利用)に関わる"
+  },
+  "tours-sidem-lottery-sold-out-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "販売元の完売報告で、発行日時点の新しい発表ではない"
+  },
+  "fan-iwsf-hokuto-keyholder-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の購入報告。ファン面(general)の話題"
+  },
+  "fan-tours-prime-festival-rankings-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で単体では記事にならない"
+  },
+  "im-s-radio-2026-12-22": {
+   "action": "article",
+   "angle": "IM＠S RADIOが本日20時からYouTubeで放送され、ゲストは関根瞳さん",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "メンバーシップ限定アフタートークあり"
+  },
+  "tours-s2ex-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じS2弾Ex開始"
+  },
+  "tours-s2-ex-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じS2弾Ex開始"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "ツアマスS2弾Exが本日7時に開始し、黛冬優子・『SOS』・新衣装2種・ツアーズレアカード全30種が登場する",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "candidate_ids": [
+     "202612210740-grok-33",
+     "202612210740-grok-120",
+     "202612220223-grok-198",
+     "202612220223-grok-200",
+     "sched-2026-12-22-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12-開始",
+     "sched-2026-12-22-tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12-開始-src1",
+     "202612220223-grok-128",
+     "sched-2026-12-22-tours-s2ex-2026-開始",
+     "sched-2026-12-22-tours-s2ex-2026-開始-src1",
+     "sched-2026-12-22-tours-s2ex-2026-開始-src2",
+     "sched-2026-12-22-tours-s2-ex-2026-開始",
+     "sched-2026-12-22-tours-s2-ex-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-ranking-1-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス第1回ミニスコアランキングの最終結果が発表され、1位はコウP、2位ティマP、3位ひなみP",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-mini-score-ranking-1-2026",
+    "candidate_ids": [
+     "202612220223-grok-130",
+     "202612220223-grok-199",
+     "202612210740-grok-34"
+    ]
+   },
+   {
+    "slug": "joint-tours-mypage-maintenance-2026-12-22",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのマイページが本日2時から15時ごろまでメンテナンスで利用できない",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "tours-mypage-maintenance-2026-12-22",
+    "candidate_ids": [
+     "202612220223-grok-131"
+    ]
+   },
+   {
+    "slug": "joint-im-s-radio-2026-12-22",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "IM＠S RADIOが本日20時からYouTubeで放送され、ゲストは関根瞳さん",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "im-s-radio-2026-12-22",
+    "candidate_ids": [
+     "sched-2026-12-22-im-s-radio-2026-12-22-開始",
+     "sched-2026-12-22-im-s-radio-2026-12-22-開始-src1",
+     "sched-2026-12-22-im-s-radio-2026-12-22-開始-src2",
+     "sched-2026-12-22-im-s-radio-2026-12-22-開始-src3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-shiny-taiban-live-2027",
+    "reason": "既報",
+    "note": "12/20の記事に配信日時・出演6人が既出。新事実なし"
+   },
+   {
+    "dedup_key": "delemili-clash-match-2027-nobori",
+    "reason": "既報",
+    "note": "12/20締切で終了済み。新事実なし"
+   },
+   {
+    "dedup_key": "tourmas-s2-card-price-adjustment-2026-12",
+    "reason": "その他",
+    "note": "中古・販売店の価格調整の投稿で公式の発表ではない"
+   },
+   {
+    "dedup_key": "tours-sidem-lottery-sold-out-2026",
+    "reason": "その他",
+    "note": "販売元の完売報告で、発行日時点の新しい発表ではない"
+   },
+   {
+    "dedup_key": "fan-iwsf-hokuto-keyholder-2026",
+    "reason": "個人の話題",
+    "note": "個人の購入報告。ファン面(general)の話題"
+   },
+   {
+    "dedup_key": "fan-tours-prime-festival-rankings-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で単体では記事にならない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

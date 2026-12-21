@@ -1,0 +1,831 @@
+{
+ "decisions": {
+  "gaku-hiro-birthday-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21号で配信公開を記事化済み、新事実なし"
+  },
+  "gakuen-hr-2026-december-live": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信は12/21に終了、既報と同内容"
+  },
+  "gakuen-galakuta-road-vol8-kotone-meu-2026": {
+   "action": "article",
+   "angle": "12/26からガラクタロードvol.8のことね・佑芽ガシャが始まり、SSR出現率1.5倍、新SSRサポート『いたずらチャンス♪』が登場する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakuen-hatsuboshi-store-antique-doll-2026": {
+   "action": "article",
+   "angle": "ハツボシストアで2027年1月8日から、2,000円以上の購入ごとにおみくじを1枚プレゼントする",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文を未確認。おみくじ・全28種を新事実とみなした"
+  },
+  "gakuen-hatsuboshi-hr-2026-signed-card-campaign": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "応募は12/21 23:59で終了済み"
+  },
+  "gakuen-3rd-period-becoming-2027": {
+   "action": "article",
+   "angle": "学マス3rdライブ「The 3rd Period BeComing;」が2027年6月12・13日にKアリーナ横浜で開催決定、総勢15名で届ける",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "lalaport-collab-2027": {
+   "action": "article",
+   "angle": "ららぽーと名古屋・福岡・TOKYO-BAYで2027年1月から学マスコラボを順次開催する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-wafer-5": {
+   "action": "article",
+   "angle": "学マスウエハース5が2027年4月に160円で発売、全35種のメタリックプラカードで新規描き下ろし14種を収録",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-christmas-login-bonus-2026": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション(クリスマスLB、お正月LB、ステップ・セレクトガシャ、福袋など)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/24開始のクリスマスLB"
+  },
+  "gaku-shiuna-memory-outfit": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "1/4開始の清夏思い出衣装"
+  },
+  "gaku-garakuta-road-gacha-vol-9": {
+   "action": "article",
+   "angle": "1月4日からガラクタロードガシャvol.9が始まり、麻央・清夏のSSR Pアイドルと新SSRサポート『上々の結果だ』が登場する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "麻央・清夏の2主題を統合"
+  },
+  "gaku-3rd-period-becoming-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakuen-3rd-period-becoming-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-shofuku-event-2027": {
+   "action": "article",
+   "angle": "ストーリーイベント『謹んで笑福、招福♪』が1月13日に開始、報酬SSRは姫崎莉波、アナザーアイドル'27正月ガシャも同時開催",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "正月施策の主題と統合"
+  },
+  "gaku-garukuta-road-gasha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-garakuta-road-gacha-vol-9",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kitchou-hare-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-shofuku-event-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hiro-birthday-fan-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "chinalive-kiccho-hare-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gravure-gacha-kiccho-hare-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gravure-gacha-kiccho-hare-2027": {
+   "action": "article",
+   "angle": "倉本千奈の新曲「吉兆全開ハレの日です！！」がグラビアガシャで1月13日登場、MVは同日22時プレミア公開、14日にサブスク配信",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ライブシーン紹介・MV・配信を統合"
+  },
+  "new-year-panel-mission-2027": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fukubukuro-pack-2027": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "new-year-unit-select-gacha-2027": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "new-year-login-bonus-cm-coin-2027": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "new-year-login-bonus-jewels-2027": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fluffy-roomwear-2026": {
+   "action": "article",
+   "angle": "400万ダウンロード記念として、12/26からふわもこルームウェア衣装の販売と公式WEB SHOP限定ジュエルセールが始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "400万DL記念ジュエルセールを統合"
+  },
+  "gaku-tour-limited-ssr50-2026": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/26開始"
+  },
+  "gaku-step3-select-pickup-2026": {
+   "action": "roundup",
+   "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/26開始"
+  },
+  "gaku-4m-download-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fluffy-roomwear-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcm-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvcm-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcm-webshop-jewel-gift-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvcm-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcm-coin-gacha-campaign-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvcm-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcm-unlimited-gacha-2026": {
+   "action": "article",
+   "angle": "TVCM放送記念キャンペーンが12/26から始まり、引き放題ガシャ・コインガシャ・ログインボーナス・ジュエルセール・WEB SHOP1,000ジュエル配布が並ぶ",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "TVCM施策5主題を統合"
+  },
+  "gaku-tvcm-login-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvcm-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-garakuta-mao-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-garakuta-road-gacha-vol-9",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kaihou-1st-single-unbalance-special-edition": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号で価格・品番・予約期限を記事化済み、新事実・当日トリガー無し"
+  },
+  "gaku-metamorphose-mv-3m-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kanae-1st-single",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-gravure-solo-collection-vol-3-2027": {
+   "action": "article",
+   "angle": "Gravure Solo Collection Vol.3「吉兆全開ハレの日です！！」が4月14日発売、全16曲で予約は2月21日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kiccho-hare-no-hi-mv-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gravure-gacha-kiccho-hare-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kiccho-hare-no-hi-digital-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gravure-gacha-kiccho-hare-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hif-selection-screening-2026": {
+   "action": "article",
+   "angle": "H.I.F選抜試験の上映会が12/26・27の21時から行われる(アーカイブ無し)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tops-logic-pickup-2027": {
+   "action": "article",
+   "angle": "1月16日にTOPSへロジックプランが追加され、初回10連無料とロジックPアイドルセレクトピックアップガシャが始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-platinum-gacha-ssr-pieces-2027": {
+   "action": "article",
+   "angle": "1月13日からプラチナガシャでSSR Pアイドルの才能開花に使えるピースを獲得できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-long-hr-2027": {
+   "action": "article",
+   "angle": "初星学園ロングHRが2027年2月17日に開催、現地観覧の申込は1月19日まで(アソビストア会員)で無料生配信もある",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-mitenui-kanae-rinwa-2026": {
+   "action": "article",
+   "angle": "公式ぬいぐるみ「みてぬい」に氷渡香名江と賀陽燐羽が登場、各3,900円",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakumasu-third-period-becoming": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakuen-3rd-period-becoming-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakuen-misuzu-cosplay-post-2026-12-21": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-kananae-single-shop-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kanae-1st-single",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kanae-1st-single": {
+   "action": "article",
+   "angle": "氷渡香名江1st Singleの予約締切は12月25日、あと3日でASOBI STORE特典のスマホステッカー付きなどで申し込める",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。予約案内・店舗別特典を統合"
+  },
+  "gaku-gearbeat-concerto-program-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concerto紹介番組が本日22時から配信、伊藤舞音さん・川村玲奈さんが出演",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gakuen-galakuta-road-vol8-kotone-meu-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "12/26からガラクタロードvol.8のことね・佑芽ガシャが始まり、SSR出現率1.5倍、新SSRサポート『いたずらチャンス♪』が登場する",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gakuen-galakuta-road-vol8-kotone-meu-2026",
+    "candidate_ids": [
+     "202612212336-watch-0",
+     "202612220223-grok-143"
+    ]
+   },
+   {
+    "slug": "gaku-gakuen-hatsuboshi-store-antique-doll-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアで2027年1月8日から、2,000円以上の購入ごとにおみくじを1枚プレゼントする",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gakuen-hatsuboshi-store-antique-doll-2026",
+    "candidate_ids": [
+     "202612212336-watch-23"
+    ]
+   },
+   {
+    "slug": "gaku-gakuen-3rd-period-becoming-2027",
+    "brand": "gaku",
+    "rank": "large",
+    "angle": "学マス3rdライブ「The 3rd Period BeComing;」が2027年6月12・13日にKアリーナ横浜で開催決定、総勢15名で届ける",
+    "purpose": "新情報",
+    "lead_score": 90,
+    "dedup_key": "gakuen-3rd-period-becoming-2027",
+    "candidate_ids": [
+     "202612212336-watch-40",
+     "202612220223-grok-72",
+     "202612220223-grok-76",
+     "202612220223-grok-185",
+     "202612220223-grok-144"
+    ]
+   },
+   {
+    "slug": "gaku-lalaport-collab-2027",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "ららぽーと名古屋・福岡・TOKYO-BAYで2027年1月から学マスコラボを順次開催する",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "lalaport-collab-2027",
+    "candidate_ids": [
+     "202612220223-grok-109",
+     "202612220223-grok-189"
+    ]
+   },
+   {
+    "slug": "gaku-wafer-5",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マスウエハース5が2027年4月に160円で発売、全35種のメタリックプラカードで新規描き下ろし14種を収録",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-wafer-5",
+    "candidate_ids": [
+     "202612220223-grok-68",
+     "202612220223-grok-188"
+    ]
+   },
+   {
+    "slug": "gaku-garakuta-road-gacha-vol-9",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "1月4日からガラクタロードガシャvol.9が始まり、麻央・清夏のSSR Pアイドルと新SSRサポート『上々の結果だ』が登場する",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-garakuta-road-gacha-vol-9",
+    "candidate_ids": [
+     "202612220223-grok-71",
+     "202612220223-grok-74",
+     "202612220223-grok-98"
+    ]
+   },
+   {
+    "slug": "gaku-shofuku-event-2027",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "ストーリーイベント『謹んで笑福、招福♪』が1月13日に開始、報酬SSRは姫崎莉波、アナザーアイドル'27正月ガシャも同時開催",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-shofuku-event-2027",
+    "candidate_ids": [
+     "202612220223-grok-73",
+     "202612220223-grok-75"
+    ]
+   },
+   {
+    "slug": "gaku-gravure-gacha-kiccho-hare-2027",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "倉本千奈の新曲「吉兆全開ハレの日です！！」がグラビアガシャで1月13日登場、MVは同日22時プレミア公開、14日にサブスク配信",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gravure-gacha-kiccho-hare-2027",
+    "candidate_ids": [
+     "202612220223-grok-80",
+     "202612220223-grok-79",
+     "202612220223-grok-193",
+     "202612220223-grok-103",
+     "202612220223-grok-104",
+     "202612220223-grok-192"
+    ]
+   },
+   {
+    "slug": "gaku-fluffy-roomwear-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "400万ダウンロード記念として、12/26からふわもこルームウェア衣装の販売と公式WEB SHOP限定ジュエルセールが始まる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-fluffy-roomwear-2026",
+    "candidate_ids": [
+     "202612220223-grok-87",
+     "202612220223-grok-90"
+    ]
+   },
+   {
+    "slug": "gaku-tvcm-unlimited-gacha-2026",
+    "brand": "gaku",
+    "rank": "large",
+    "angle": "TVCM放送記念キャンペーンが12/26から始まり、引き放題ガシャ・コインガシャ・ログインボーナス・ジュエルセール・WEB SHOP1,000ジュエル配布が並ぶ",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-tvcm-unlimited-gacha-2026",
+    "candidate_ids": [
+     "202612220223-grok-94",
+     "202612220223-grok-91",
+     "202612220223-grok-92",
+     "202612220223-grok-93",
+     "202612220223-grok-95"
+    ]
+   },
+   {
+    "slug": "gaku-gravure-solo-collection-vol-3-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gravure Solo Collection Vol.3「吉兆全開ハレの日です！！」が4月14日発売、全16曲で予約は2月21日まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-gravure-solo-collection-vol-3-2027",
+    "candidate_ids": [
+     "202612220223-grok-102",
+     "202612220223-grok-191"
+    ]
+   },
+   {
+    "slug": "gaku-hif-selection-screening-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "H.I.F選抜試験の上映会が12/26・27の21時から行われる(アーカイブ無し)",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-hif-selection-screening-2026",
+    "candidate_ids": [
+     "202612220223-grok-105"
+    ]
+   },
+   {
+    "slug": "gaku-tops-logic-pickup-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "1月16日にTOPSへロジックプランが追加され、初回10連無料とロジックPアイドルセレクトピックアップガシャが始まる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-tops-logic-pickup-2027",
+    "candidate_ids": [
+     "202612220223-grok-107"
+    ]
+   },
+   {
+    "slug": "gaku-platinum-gacha-ssr-pieces-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "1月13日からプラチナガシャでSSR Pアイドルの才能開花に使えるピースを獲得できる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-platinum-gacha-ssr-pieces-2027",
+    "candidate_ids": [
+     "202612220223-grok-108"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-long-hr-2027",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "初星学園ロングHRが2027年2月17日に開催、現地観覧の申込は1月19日まで(アソビストア会員)で無料生配信もある",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-hatsuboshi-long-hr-2027",
+    "candidate_ids": [
+     "202612220223-grok-111",
+     "202612220223-grok-186"
+    ]
+   },
+   {
+    "slug": "gaku-mitenui-kanae-rinwa-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "公式ぬいぐるみ「みてぬい」に氷渡香名江と賀陽燐羽が登場、各3,900円",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-mitenui-kanae-rinwa-2026",
+    "candidate_ids": [
+     "202612220223-grok-113",
+     "202612220223-grok-187"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-1st-single",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1st Singleの予約締切は12月25日、あと3日でASOBI STORE特典のスマホステッカー付きなどで申し込める",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-kanae-1st-single",
+    "candidate_ids": [
+     "sched-2026-12-22-gaku-kanae-1st-single-締切前",
+     "sched-2026-12-22-gaku-kanae-1st-single-締切前-src1",
+     "sched-2026-12-22-gaku-kanae-1st-single-締切前-src2",
+     "202612220223-grok-101",
+     "202612200226-grok-129"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-program-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concerto紹介番組が本日22時から配信、伊藤舞音さん・川村玲奈さんが出演",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-gearbeat-concerto-program-2026",
+    "candidate_ids": [
+     "sched-2026-12-22-gaku-gearbeat-concerto-program-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "開催中・開始予定のログインボーナスとガシャ・ミッション(クリスマスLB、お正月LB、ステップ・セレクトガシャ、福袋など)",
+    "lead_score": 0,
+    "dedup_key": "gaku-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "202612220223-grok-69",
+     "202612220223-grok-70",
+     "202612220223-grok-81",
+     "202612220223-grok-82",
+     "202612220223-grok-83",
+     "202612220223-grok-84",
+     "202612220223-grok-85",
+     "202612220223-grok-88",
+     "202612220223-grok-89"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-hiro-birthday-stream-2026",
+    "reason": "既報",
+    "note": "12/21号で配信公開を記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "gakuen-hr-2026-december-live",
+    "reason": "既報",
+    "note": "配信は12/21に終了、既報と同内容"
+   },
+   {
+    "dedup_key": "gakuen-hatsuboshi-hr-2026-signed-card-campaign",
+    "reason": "その他",
+    "note": "応募は12/21 23:59で終了済み"
+   },
+   {
+    "dedup_key": "gaku-hiro-birthday-fan-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-kaihou-1st-single-unbalance-special-edition",
+    "reason": "既報",
+    "note": "12/5号で価格・品番・予約期限を記事化済み、新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "gakuen-misuzu-cosplay-post-2026-12-21",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

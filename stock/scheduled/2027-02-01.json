@@ -231,5 +231,52 @@
   "via": "explore",
   "verify": "confirmed",
   "src_candidate_id": "202612201833-explore-10"
+ },
+ {
+  "id": "sched-2027-02-01-gaku-fluffy-roomwear-2026-終了",
+  "dedup_key": "gaku-fluffy-roomwear-2026",
+  "brand": "gaku",
+  "subject": "学マス ふわもこルームウェア衣装販売",
+  "kind": "終了",
+  "note": "衣装販売の最終日(10:59まで)。衣装を購入できる",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-02-01",
+  "title": "ふわもこルームウェア衣装販売",
+  "url": "https://x.com/gkmas_official/status/2134965399712367002",
+  "source_type": "公式",
+  "facts": [
+   "400万ダウンロード記念のふわもこルームウェア衣装の販売が決定",
+   "開催期間: 2026/12/26(土) 11:00 ～ 2027/2/1(月) 10:59まで(予定)",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-02-01",
+  "src_candidate_id": "202612220223-grok-87"
+ },
+ {
+  "id": "sched-2027-02-01-gaku-fluffy-roomwear-2026-終了-src1",
+  "dedup_key": "gaku-fluffy-roomwear-2026",
+  "brand": "gaku",
+  "subject": "学マス ふわもこルームウェア衣装販売",
+  "kind": "終了",
+  "note": "衣装販売の最終日(10:59まで)。衣装を購入できる",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-02-01",
+  "title": "400万ダウンロード記念ジュエルセール",
+  "url": "https://x.com/gkmas_official/status/2134964951466852418",
+  "source_type": "公式",
+  "facts": [
+   "公式WEB SHOP限定のお得なジュエルセール",
+   "480円で1,000個のジュエルが手に入る",
+   "開催期間: 2026/12/26(土) 11:00 ～ 2027/1/25(月) 10:59まで(予定)",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-25",
+  "src_candidate_id": "202612220223-grok-90",
+  "companion_of": "sched-2027-02-01-gaku-fluffy-roomwear-2026-終了",
+  "src_dedup_key": "gaku-4m-download-jewel-sale-2026"
  }
 ]

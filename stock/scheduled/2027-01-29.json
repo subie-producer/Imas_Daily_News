@@ -174,5 +174,35 @@
   "src_candidate_id": "202609170735-watch-1",
   "event_date": "2026-11-20",
   "deadline": "2027-02-28"
+ },
+ {
+  "id": "sched-2027-01-29-shiny-cutie-finder-popup-yurakucho-2027-開幕",
+  "dedup_key": "shiny-cutie-finder-popup-yurakucho-2027",
+  "brand": "shiny",
+  "subject": "I'm a Cutie Finder POPUP SHOP in有楽町マルイ",
+  "kind": "開幕",
+  "note": "有楽町マルイ8F SPACE3で開幕し、ケモミミ描き下ろしのグッズを見に行ける",
+  "reserved_on": "2026-12-22",
+  "occurs_on": "2027-01-29",
+  "title": "シャイニーカラーズ I'm a Cutie Finder POPUP SHOP in有楽町マルイ",
+  "url": "https://idolmaster-official.jp/news/01_20604",
+  "source_type": "公式",
+  "facts": [
+   "見出し: 「アイドルマスター シャイニーカラーズ I'm a Cutie Finder POPUP SHOP in有楽町マルイ」の開催が決定",
+   "2027年1月29日（金）より開催",
+   "開催時期: 2027年1月29日（金）～2月7日（日）",
+   "開催場所: 有楽町マルイ8F SPACE3",
+   "ケモミミを付けた I'm a Cutie Finder の新規描き下ろしイラストを使用したグッズが多数登場",
+   "詳細: https://www.0101.co.jp/086/",
+   "エンゲージメント: 中",
+   "ケモミミを付けたI'm a Cutie Finderの新規描き下ろしイラストを使用したグッズが多数登場する。",
+   "「アイドルマスター シャイニーカラーズ I'm a Cutie Finder POPUP SHOP in有楽町マルイ」の開催が決定した。"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-29",
+  "deadline": "2027-02-07",
+  "link_from": "https://x.com/akuraiNSX/status/2134964881334182139",
+  "src_candidate_id": "202612211234-watch-7"
  }
 ]

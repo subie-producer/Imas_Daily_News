@@ -319,6 +319,10 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - shop.netkeiba.com     # 合議で追加: netkeiba運営会社の販売元。アイマス以外のコラボ先で、アイマス本体ではない
+  - gkms.remoment.jp      # 合議で追加: 催しの告知・整理券・販売情報。主催側の一次発信
+  - dir.netkeiba.com      # 合議で追加: コラボ先の競馬サイトが有馬記念キャンペーンを告知
+  - bandai.co.jp          # 合議で追加: ライセンス商品の販売元。キャンディ事業部の商品ページ
   - maron-no-kakurega.com # 合議で追加: 特商法表記の販売業者。ツアマス・クジを販売元として扱う小売店
   - city.takatsuki.osaka.jp # 合議で追加: 市の観光課が配布を告知。市主催で市管理公園で配布
   - prtimes.com           # 合議で追加: 一般の配信サービス。掲載元はJR九州の自社発表。二次情報の媒体ではない
@@ -806,6 +810,46 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yukino_tukiyana     # 合議で追加: 個人のガチャパーツのシェア投稿
+    - ume184              # 合議で追加: 個人の2026年ライブ参加の振り返り
+    - tottoko_mikinko     # 合議で追加: 個人による3D映像・台詞への反響投稿
+    - to_13_mi            # 合議で追加: 個人のツアマス風衣装コスプレ投稿
+    - rirerere            # 合議で追加: 個人のコスプレ投稿
+    - plumwstrawberry     # 合議で追加: 個人によるコラボセット到着報告
+    - phoenixsplash44     # 合議で追加: 個人のツアマス参加報告
+    - no_kan_ajikan       # 合議で追加: 個人による切り抜き動画。コラボを語る
+    - na_s8_rm            # 合議で追加: 個人による駅広告の目撃投稿
+    - mukha1010           # 合議で追加: 個人のライブ後の戦利品共有
+    - mmtt_mrz            # 合議で追加: 個人のファンアート描画投稿
+    - kion_0709_2         # 合議で追加: 個人のらくがきマッチ受け取り投稿
+    - ikunori_minami      # 合議で追加: 個人のハツボシストア訪問投稿
+    - gokosoro            # 合議で追加: 個人が作ったファンメイドプレイリスト
+    - bouuuuuu            # 合議で追加: 個人のIWSF購入報告
+    - asahi1000kyurau     # 合議で追加: ファンによる『半月のかけら』制作
+    - apache0302          # 合議で追加: 個人のライブ参加後の投稿
+    - akitoloid3127       # 合議で追加: 個人のライブ衣装投稿
+    - Toki_P_Seiran       # 合議で追加: 個人の誕生日投稿。ぬいぐるみ写真
+    - GoremusuP           # 合議で追加: 個人によるライブアーカイブ公開
+    - Eliseforever11      # 合議で追加: 個人によるAIイラスト投稿
+    - A_Z_blue            # 合議で追加: 個人の衣装への感想投稿
+    - 13kaiten            # 合議で追加: 個人による架空戦記創作の呼びかけ
+    - 1059kosame          # 合議で追加: 個人の着せ替えガチャ投稿。個人アカウント
+    - yomotchi            # 合議で追加: 個人の辻野あかり実装8周年を祝う投稿
+    - uccelf              # 合議で追加: 個人のライブに間に合わなかったグッズ到着報告
+    - shion2ji            # 合議で追加: 個人がデレステのコラボ楽曲MVを紹介
+    - misihiro144         # 合議で追加: 個人がライブ後にファン同士で交流した投稿
+    - idiosotaku          # 合議で追加: 個人のシンデレラガールズのライブ参加体験
+    - hey_yukiho          # 合議で追加: 個人がシャニマス新幹線コラボを訪問した報告
+    - hari_idlem          # 合議で追加: 個人が明日香村で商工会の人と交流した投稿
+    - gomadare_P          # 合議で追加: 個人のリフラクションズライブ day2への反応
+    - ee_and_enu          # 合議で追加: 個人の山梨コラボ体験のファン投稿
+    - bebemaru_kachio     # 合議で追加: 個人がシンデレラコラボ店を訪問した投稿
+    - SouthernCross78     # 合議で追加: 個人のデレステ特訓パズルのプレイ投稿
+    - Nonchi_imasP        # 合議で追加: 個人がライブで名刺やグッズを交換
+    - Natsumin_imas       # 合議で追加: 個人の打ち上げガシャについての投稿
+    - MetalBlossom        # 合議で追加: 個人のデレステ楽曲への感想投稿
+    - LibraSteel          # 合議で追加: 個人が山梨コラボを訪問したファン投稿
+    - ILR_Rimu            # 合議で追加: 個人の訪問者が明日香村コラボの商品を紹介
     - ya_ya_moderate      # 合議で追加: 個人アカウントによる生誕祭のファンアート投稿
     - haru3yosi           # 合議で追加: 個人アカウントによる篠澤広の誕生日祭壇の投稿
     - gakuma_p            # 合議で追加: 個人アカウントによる篠澤広生誕祭の投稿
@@ -1406,6 +1450,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - BushiM_info         # 合議で追加: 283PRODUCTION商品の販売元による事後通販告知と見て当事者
     - side_mix            # 合議で追加: VIP席抽選は主催・チケット販売側の発信と見られる
     - geestore_sendai     # 合議で追加: ジーストア仙台の店舗。学園アイマスグッズの販売元
     - ani_yokohama        # 合議で追加: アニメイト横浜の店舗。特典配布を行う販売元
@@ -1664,6 +1709,18 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=zeHuiCZ-n88: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2134574543641489572(公式)。告知された上水流宇宙のPOPPY踊ってみた動画
+  youtube.com/watch?v=TezmqIlFMTs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2134619827910156732(公式)。告知の合同配信そのものの視聴ページ
+  shop.asobistore.jp/products/detail/255365-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2134851438933414216(公式)。告知のライブCDの予約先となる商品ページ
+  www.bandai.co.jp/candy/products/2027/4570117936364000.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134972917813592414(公式)。告知の学マスウエハース5の商品ページで、同じ商品
+  shop.asobistore.jp/category/gkms_fy26_mite_nui: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134982220892852569(公式)。告知の公式ぬいぐるみ「みてぬい」の商品一覧で、同じ商品
+  gkms.remoment.jp: 公式                        # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134972798733070584(公式)。告知のららぽーと学マスコラボのポップアップ案内と同じ企画
+  gakuen-label.idolmaster-official.jp/news/gravure3: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134971346635694543(公式)。告知のGravure Solo Collection Vol.3の発売ページで、
+  asobiticket2.asobistore.jp/receptions/ca5f5213-13c5-4a47-bd67-da2e9ecd276b: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20611(公式)。告知の10-1th LIVEの受付URLで、申込ページと一致
+  shop.asobistore.jp/product/catalog/n/30/t/category/ca/sc8th_half_goods_ec/s/older: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2134536778254266629(公式)。告知と同じ Still blue 一部イベントグッズ追加販売のページ
+  shop.asobistore.jp/feature/sc_refrac7ions_still_blue_memorial: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2134610342265389214(公式)。告知と同じ Still blue 開催記念グッズの販売ページ
+  shop.asobistore.jp/feature/sc9th: 公式        # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2134613774174937283(公式)。告知と同じ公式グッズ事前販売(10-1th LIVE)の販売ページ
+  asobiticket2.asobistore.jp/receptions/df033b97-7a2c-4da3-a586-32ef2ac73469: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20397(公式)。同じ公演の一般販売(先着)の受付ページ。本文に公演名と受付期間が載る
   youtube.com/watch?v=n4g0uexbz9o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20485(公式)。告知のIM＠S RADIO次回放送(12/22)の配信URL
   youtube.com/watch?v=DkYXjrClO18: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2133849765226156053(公式)。告知された上水流宇宙らのSignalize!踊ってみた動画
   youtube.com/watch?v=9mq0EsoFzWM: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2133858921484087432(公式)。告知された灯里愛夏の踊ってみた動画そのもの

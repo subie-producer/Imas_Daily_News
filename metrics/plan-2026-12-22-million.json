@@ -1,0 +1,207 @@
+{
+ "decisions": {
+  "million-idol-grand-prix-support-gacha-2026": {
+   "action": "article",
+   "angle": "「アイドルグランプリ応援ガシャ」6種類が開催中で、各回にiGP引換券60枚が付き、3回目はSSR1枚確定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。roundupは3件に満たないため単独のsmall"
+  },
+  "million-aigura-unlock-player-discussion-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "プレイヤー個人の相談とSNS返信のまとめで、公式の新情報なし。未確認"
+  },
+  "million-shitass-10th-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "未確認の個人ブログのみで公式出典なし。factsに無関係な315 Production公演の記述が混在しており信頼できない"
+  },
+  "million-gradation-event-2026": {
+   "action": "article",
+   "angle": "「Gradation」は12月23日20時59分の終了まであと1日、ランキング報酬と累積報酬の受け取り漏れに注意",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内の当日トリガー。折り返しの話題もここへ統合"
+  },
+  "million-gradation-midpoint-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-gradation-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの話題で、既報(21日号)にも折り返し後の倍率が書かれている"
+  },
+  "fan-half-moon-fragment-version-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン個人の制作物の投稿。cultureはgeneral面のみ"
+  },
+  "million-igp-nakatani-iku-2026": {
+   "action": "article",
+   "angle": "中谷育のアイグラ追加記念ミッションが12月25日23時59分の終了まであと3日、全7件でiGP引換券210枚",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。素材は同じ施策の育ミッション主題を統合"
+  },
+  "million-criminally-dinner-gacha-2026-12": {
+   "action": "article",
+   "angle": "「Criminally Dinner」ガシャは12月25日14時59分の終了まであと3日、限定SSRは星井美希と中谷育",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。終了が3日以内の当日トリガー"
+  },
+  "million-christmas-login-bonus-2026": {
+   "action": "article",
+   "angle": "クリスマススペシャルログインボーナスは12月25日までで、期間中に計500ジュエルを受け取れる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。終了が3日以内の当日トリガー"
+  },
+  "million-iku-igra-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-igp-nakatani-iku-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ特別ミッションの知らせで、期限もiGP引換券210枚も同一"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-idol-grand-prix-support-gacha-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「アイドルグランプリ応援ガシャ」6種類が開催中で、各回にiGP引換券60枚が付き、3回目はSSR1枚確定",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "million-idol-grand-prix-support-gacha-2026",
+    "candidate_ids": [
+     "202612210740-explore-0",
+     "202612220223-grok-15"
+    ]
+   },
+   {
+    "slug": "million-gradation-event-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「Gradation」は12月23日20時59分の終了まであと1日、ランキング報酬と累積報酬の受け取り漏れに注意",
+    "purpose": "期日の知らせ",
+    "lead_score": 45,
+    "dedup_key": "million-gradation-event-2026",
+    "candidate_ids": [
+     "202612220223-grok-13",
+     "202612220223-grok-14"
+    ]
+   },
+   {
+    "slug": "million-igp-nakatani-iku-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "中谷育のアイグラ追加記念ミッションが12月25日23時59分の終了まであと3日、全7件でiGP引換券210枚",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-igp-nakatani-iku-2026",
+    "candidate_ids": [
+     "sched-2026-12-22-million-igp-nakatani-iku-2026-締切前",
+     "sched-2026-12-22-million-igp-nakatani-iku-2026-締切前-src1",
+     "sched-2026-12-22-million-igp-nakatani-iku-2026-締切前-src2",
+     "sched-2026-12-22-million-iku-igra-missions-2026-締切前"
+    ]
+   },
+   {
+    "slug": "million-criminally-dinner-gacha-2026-12",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "「Criminally Dinner」ガシャは12月25日14時59分の終了まであと3日、限定SSRは星井美希と中谷育",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-criminally-dinner-gacha-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src1",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src2",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src3",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src4",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src5",
+     "sched-2026-12-22-million-criminally-dinner-gacha-2026-12-締切前-src6"
+    ]
+   },
+   {
+    "slug": "million-christmas-login-bonus-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "クリスマススペシャルログインボーナスは12月25日までで、期間中に計500ジュエルを受け取れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "million-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "sched-2026-12-22-million-christmas-login-bonus-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-aigura-unlock-player-discussion-2026",
+    "reason": "個人の話題",
+    "note": "プレイヤー個人の相談とSNS返信のまとめで、公式の新情報なし。未確認"
+   },
+   {
+    "dedup_key": "million-shitass-10th-live-2027",
+    "reason": "出典不足",
+    "note": "未確認の個人ブログのみで公式出典なし。factsに無関係な315 Production公演の記述が混在しており信頼できない"
+   },
+   {
+    "dedup_key": "fan-half-moon-fragment-version-2-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン個人の制作物の投稿。cultureはgeneral面のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

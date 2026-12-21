@@ -1,0 +1,437 @@
+{
+ "decisions": {
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "もふもふえんのメッセージ動画は長野公演の応援動画として統合。配信チケット販売は既報。"
+  },
+  "sidem-jubilant-refrain-bonuses-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月20日更新の特典デザイン決定は12/21の合同面記事で既に伝えた。"
+  },
+  "sidem-taste-like-spicy-cd": {
+   "action": "article",
+   "angle": "「SideM ～What's it taste like?～ Spicy」が2027年3月3日に発売され、初回限定盤5,500円・通常盤1,320円の2形態になる",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式・confirmed。既報なし。"
+  },
+  "sidem-simeji-gacha-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿(未確認)のみ。"
+  },
+  "sidem-jr-kyushu-collab-clip-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優の切り抜き動画。JR九州コラボは12/17・12/18に既報。"
+  },
+  "sidem-goshoken-christmas-set-arrival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の到着報告のみ。"
+  },
+  "sidem-altessimo-panoramas-fanfare-100k-2026": {
+   "action": "article",
+   "angle": "Altessimo「Panorama's Fanfare」の2DMVが10万回再生を突破した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "準公式の告知。出典の足りるかは執筆・校閲で判断。"
+  },
+  "sidem-taiga-takeru-birthday-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-takeru-gratte-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日の話題。公式の祝福投稿を素材として統合。"
+  },
+  "fan-sidem-rakugaki-match-sora-kitazawa-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの個人投稿。"
+  },
+  "fan-sidem-rakugaki-match-pierre-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの個人投稿。"
+  },
+  "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026": {
+   "action": "article",
+   "angle": "長野公演まであと5日、Café Paradeともふもふえんから応援メッセージ動画が届いた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式。配信チケット販売中の案内も添える。"
+  },
+  "sidem-m-fes-2026-simeji-gacha-fan-share": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿のみ。"
+  },
+  "sidem-battle-fes-preshow-performance-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿。"
+  },
+  "sidem-battle-fes-preshow-kyouji-line-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿。"
+  },
+  "sidem-nagano-station-support-ads-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人の投稿のみで、未確認。"
+  },
+  "sidem-battle-fes-fan-goods-customization-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの個人投稿。"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1までに既報の内容と同じで、新しい事実も当日のトリガーも無い。"
+  },
+  "sidem-takeru-gratte-2026": {
+   "action": "article",
+   "angle": "大河タケルの誕生日を記念したバースデーブロマイドが12月21日からアニメイトGratteで配布されている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式の誕生日祝福投稿も素材に統合。出典が足りるかは執筆・校閲で判断。"
+  },
+  "sidem-mfes-2026-winter-wonderland-315shop": {
+   "action": "article",
+   "angle": "Mフェス2026の315!!!SHOP会期は12月25日まで、残り3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。購入1,100円ごとのブロマイドなど既知の内容を伝え直す。"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "article",
+   "angle": "長野公演の12月26日10時枠の物販整理券の当落が、本日13時から発表される",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。当落は12月22日13時から発表と既報の通り。"
+  },
+  "sidem-mfes-2026-winter": {
+   "action": "article",
+   "angle": "Mフェスの共通特典ブロマイドの配布は12月25日まで、終了まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。なくなり次第終了。"
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェスフェアは12月25日まで、対象商品の購入でブロマイドがもらえる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。1,100円ごとにブロマイド全12種から1枚。"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶が本日12月22日から長野電鉄長野駅で販売開始",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。12/19に日程変更を既報。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-taste-like-spicy-cd",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "「SideM ～What's it taste like?～ Spicy」が2027年3月3日に発売され、初回限定盤5,500円・通常盤1,320円の2形態になる",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-taste-like-spicy-cd",
+    "candidate_ids": [
+     "202612211833-watch-9",
+     "202612220223-grok-149"
+    ]
+   },
+   {
+    "slug": "sidem-altessimo-panoramas-fanfare-100k-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Altessimo「Panorama's Fanfare」の2DMVが10万回再生を突破した",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-altessimo-panoramas-fanfare-100k-2026",
+    "candidate_ids": [
+     "202612220223-grok-54"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演まであと5日、Café Paradeともふもふえんから応援メッセージ動画が届いた",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fantastic-battle-fes-nagano-cafe-parade-message-2026",
+    "candidate_ids": [
+     "202612220223-grok-58",
+     "202612210740-grok-15"
+    ]
+   },
+   {
+    "slug": "sidem-takeru-gratte-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "大河タケルの誕生日を記念したバースデーブロマイドが12月21日からアニメイトGratteで配布されている",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-takeru-gratte-2026",
+    "candidate_ids": [
+     "202612210220-grok-15",
+     "202612220223-grok-55"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-winter-wonderland-315shop",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェス2026の315!!!SHOP会期は12月25日まで、残り3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes-2026-winter-wonderland-315shop",
+    "candidate_ids": [
+     "sched-2026-12-22-sidem-mfes-2026-winter-wonderland-315shop-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "長野公演の12月26日10時枠の物販整理券の当落が、本日13時から発表される",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "candidate_ids": [
+     "sched-2026-12-22-sidem-fbfes-wanna-step-in-2026-nagano-venue-sales-結果"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-winter",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスの共通特典ブロマイドの配布は12月25日まで、終了まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes-2026-winter",
+    "candidate_ids": [
+     "sched-2026-12-22-sidem-mfes-2026-winter-締切前",
+     "sched-2026-12-22-sidem-mfes-2026-winter-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのMフェスフェアは12月25日まで、対象商品の購入でブロマイドがもらえる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "sched-2026-12-22-sidem-mfes-animate-winter-wonderland-2026-締切前",
+     "sched-2026-12-22-sidem-mfes-animate-winter-wonderland-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶が本日12月22日から長野電鉄長野駅で販売開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2026-12-22-sidem-mfes-label-cans-2026-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-jubilant-refrain-bonuses-2026",
+    "reason": "既報",
+    "note": "12月20日更新の特典デザイン決定は12/21の合同面記事で既に伝えた。"
+   },
+   {
+    "dedup_key": "sidem-simeji-gacha-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿(未確認)のみ。"
+   },
+   {
+    "dedup_key": "sidem-jr-kyushu-collab-clip-2026-12",
+    "reason": "個人の話題",
+    "note": "声優の切り抜き動画。JR九州コラボは12/17・12/18に既報。"
+   },
+   {
+    "dedup_key": "sidem-goshoken-christmas-set-arrival-2026",
+    "reason": "個人の話題",
+    "note": "個人の到着報告のみ。"
+   },
+   {
+    "dedup_key": "fan-sidem-rakugaki-match-sora-kitazawa-2026",
+    "reason": "個人の話題",
+    "note": "ファンの個人投稿。"
+   },
+   {
+    "dedup_key": "fan-sidem-rakugaki-match-pierre-2026",
+    "reason": "個人の話題",
+    "note": "ファンの個人投稿。"
+   },
+   {
+    "dedup_key": "sidem-m-fes-2026-simeji-gacha-fan-share",
+    "reason": "個人の話題",
+    "note": "個人の投稿のみ。"
+   },
+   {
+    "dedup_key": "sidem-battle-fes-preshow-performance-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿。"
+   },
+   {
+    "dedup_key": "sidem-battle-fes-preshow-kyouji-line-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿。"
+   },
+   {
+    "dedup_key": "sidem-nagano-station-support-ads-2026",
+    "reason": "出典不足",
+    "note": "個人の投稿のみで、未確認。"
+   },
+   {
+    "dedup_key": "sidem-battle-fes-fan-goods-customization-2026",
+    "reason": "個人の話題",
+    "note": "ファンの個人投稿。"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-gratte",
+    "reason": "既報",
+    "note": "12/1までに既報の内容と同じで、新しい事実も当日のトリガーも無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -472,8 +472,8 @@ def carry_late_candidates(date: str) -> list[str]:
     late = list(_late_facts(date))
     # まとめ記事(1ページに複数の告知)の候補は、同じ URL でも告知ごとに写す(収集の merge_into_day_file と同じ規則)。
     # 分ける URL は、この号のファイルと、写す元の号のファイルそれぞれで決める
-    splits = split_page_urls(rows, *(json.loads((ROOT / "candidates" / f"{p}.json").read_text(encoding="utf-8"))
-                                     for p in sorted({p for p, *_ in late})))
+    splits = split_page_urls(saved=[rows, *(json.loads((ROOT / "candidates" / f"{p}.json").read_text(encoding="utf-8"))
+                                            for p in sorted({p for p, *_ in late}))])
     for prev, c, unread, _never_read in late:
         tgt = same_page_candidate(c, rows, splits) or by_id.get(c["id"])
         if tgt is None:
@@ -664,15 +664,17 @@ def carry_dropped_candidates(date: str) -> list[str]:
         src = {c.get("id"): c for c in (json.loads(src_p.read_text(encoding="utf-8")) if src_p.exists() else []) if c.get("id")}
     except (OSError, ValueError):
         return [f"{prev}号の外れた記事の記録が読めない(素材を選定に戻せない)"]
+    prev_rows = list(src.values())      # 前の号の保存済みの候補ファイル(まとめ記事の判断に経路をまたいで数える)
     # 前の号の続報予約から選んだ記事の素材(sched-*)も戻す元にする。日付は前の号で使った値のまま(load_scheduled(前の号)。監査指摘)
-    src.update({s["id"]: c for s in load_scheduled(prev) if s.get("id") and (c := scheduled_as_candidate(s))})
+    sched = {s["id"]: c for s in load_scheduled(prev) if s.get("id") and (c := scheduled_as_candidate(s))}
+    src.update(sched)
     target = ROOT / "candidates" / f"{date}.json"
     rows = json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
     by_id = {c.get("id"): c for c in rows if c.get("id")}
     # 写す先(同じページ = 同じ URL、無ければ id)ごとに、外れた記事の素材を全部まとめる(同じ URL の素材が複数あっても、
     # 2件目以降の事実を落とさない。監査指摘)。まとめ記事(1ページに複数の告知)は告知(dedup_key)ごとにまとめる
     # (収集の merge_into_day_file と同じ規則。same_page_candidate)
-    splits = split_page_urls(rows, list(src.values()))
+    splits = split_page_urls(list(sched.values()), saved=[rows, prev_rows])
     page = lambda c, cid: (f"{c['url']}\n{page_topic(c)}" if c.get("url") in splits else c.get("url")) or f"id:{cid}"
     groups: dict[str, dict] = {}
     settled = settled_drops(prev, ROOT)

@@ -1688,7 +1688,8 @@ def test_grok_verify_chunks(tmp: Path):
     check(collect.chunk_posts("x" * 50000, 10, 1000) == ["x" * 50000], "投稿の塊に分けられない一覧を捨てた・分けた")
 
     def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None,
-            nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None):
+            nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None,
+            answer_only: int | None = None):
         root = tmp / name
         root.mkdir(parents=True)
         (root / "cg.md").write_text(body or text, encoding="utf-8")
@@ -1725,7 +1726,8 @@ def test_grok_verify_chunks(tmp: Path):
             if ("-again" not in wd.name and idx in silent_first) or ("-again" in wd.name and silent_again):
                 return P()      # 何も書かずに終わる(2026-12-21 の型)
             (wd / "items.json").write_text("[]", encoding="utf-8")
-            (wd / "posts.json").write_text(json.dumps([{"url": u, "status": "none", "item": ""} for u in urls]), encoding="utf-8")
+            answered = urls if answer_only is None or "-again" in wd.name else urls[:answer_only]
+            (wd / "posts.json").write_text(json.dumps([{"url": u, "status": "none", "item": ""} for u in answered]), encoding="utf-8")
             if "-again" not in wd.name and idx in nodeep_first:
                 return P()      # 投稿の判定は書いたが deep.json を書かずに終わる(2026-12-22 02:07 の cinderella 面の型)
             (wd / "deep.json").write_text(json.dumps([{"question": f"問い{idx}", "why": "原本だけ"}], ensure_ascii=False), encoding="utf-8")
@@ -1792,6 +1794,13 @@ def test_grok_verify_chunks(tmp: Path):
                                    body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
     check(sorted(pending) == sorted(fresh) and not ledger["lost"] and not [m for ok, m in run.notes if not ok and "deep.json" in m],
           f"全部を読み直しの列へ回した塊の問いを、失ったと通知した: {run.notes}")
+    # 判定の済んだ投稿と済んでいない投稿が混ざった塊が deep.json を書かず、確かめ直しも答えない: 済んでいない投稿だけ列へ回し、
+    # 済んだ投稿の問いは出し直す先が無いので失ったと1度通知する。済んだ投稿は失ったと名指ししない(検品役の監査 r3)
+    _, _, _, led_m, pend_m = run("mixed", set(), nodeep_first={0}, silent_again=True, answer_only=1,
+                                 body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
+    check(sorted(pend_m) == sorted(fresh[1:]) and not led_m["lost"]
+          and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
+          f"判定の済んだ投稿が混ざった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_m} / {led_m['lost']} / {run.notes}")
     # 読み直しの列へ回すのは、投稿の日時が過去 VERIFY_REQUEUE_DAYS 日以内のものだけ(未来の日時に戻る ID・日時の分からない書き出しは
     # 回さない。境目を含む。検品役の監査 r1・r2 later)
     t0 = collect.now_jst().replace(microsecond=0)
@@ -11380,6 +11389,11 @@ def test_split_page_candidates(tmp: Path):
         check(through("2027-01-01", [mk("a", "watch", "A1"), mk("a", "explore", "A2"), mk("b", "explore", "B")]) == [["A1", "A2"], ["B"]]
               and through("2027-01-02", [mk("a", "explore", "A2"), mk("b", "explore", "B"), mk("a", "watch", "A1")]) == [["A1", "A2"], ["B"]],
               "正規化から日別ファイルまで通すと、別の経路が同じ告知を拾った・入力の順で、まとめ記事の告知が1件にまとまった")
+        # 保存した日別ファイルへ次の収集が入れ直しても、どちらの順で保存したものでも告知ごとの事実が保たれる(検品役の監査 r3: 保存で
+        # 別の経路の同じ告知が合わさり、経路ごとの分ける根拠が消えて a に b の事実が混ざった)
+        for day in ("2027-01-01", "2027-01-02"):
+            check(through(day, [mk("a", "watch", "A3"), mk("b", "explore", "B2")]) == [["A1", "A2", "A3"], ["B", "B2"]],
+                  f"保存した日別ファイルへ入れ直すと、まとめ記事の別の告知の事実を混ぜた({day}): {[c['facts'] for c in rd(day)]}")
         split_day = [cand_row("s-a", u, dedup_key="a", via="watch", facts=["A"]), cand_row("s-c", u, dedup_key="c", via="watch", facts=["C"])]
         check(through("2027-01-03", [mk("a", "watch", "A3"), mk("b", "explore", "B")], before=split_day) == [["A", "A3"], ["B"], ["C"]],
               "既に分けたページへ入れ直すと、正規化で別の告知の事実を混ぜた")

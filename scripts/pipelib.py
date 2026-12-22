@@ -62,7 +62,7 @@ def candidate_misplaced(c: dict) -> bool:
 AUTO_DEDUP_KEY = re.compile(r"auto-\d+")     # 収集の正規化が dedup_key の無い候補に振る仮の鍵(collect.normalize)
 
 
-def split_page_urls(*lists) -> set[str]:
+def split_page_urls(*lists, saved=()) -> set[str]:
     """1つのページに複数の告知が載っている URL(まとめ記事)。どれか1つの一覧(取り込む束・既にある候補ファイル)の中で、同じ収集の
     経路(via)が同じ URL に dedup_key を2種類以上付けていれば、ページを読んだモデルが告知ごとの候補に分けたものとして、URL ではなく
     告知(dedup_key)で合わせる。一覧・経路をまたいで数えない(同じページを別の回・別の経路で拾い直して dedup_key の書き方が変わった
@@ -80,6 +80,15 @@ def split_page_urls(*lists) -> set[str]:
             if dk and c.get("url") and not x_status_time(c["url"]):
                 seen.setdefault((c["url"], c.get("via") or c.get("_via") or ""), set()).add(dk)
         out |= {u for (u, _), ks in seen.items() if len(ks) > 1}
+    # 保存済みの候補ファイル(saved)は経路をまたいで数える: 分けていないページは保存のときに URL で1件に合わさるので、同じ URL に
+    # 告知の違う候補が2件以上残っていれば分けたページ(保存で別の経路の同じ告知が合わさると、経路ごとの根拠は消える。検品役の監査 r3)
+    for rows in saved:
+        seen2: dict[str, set] = {}
+        for c in rows or []:
+            dk = page_topic(c) if isinstance(c, dict) and not candidate_misplaced(c) else ""
+            if dk and c.get("url") and not x_status_time(c["url"]):
+                seen2.setdefault(c["url"], set()).add(dk)
+        out |= {u for u, ks in seen2.items() if len(ks) > 1}
     return out
 
 

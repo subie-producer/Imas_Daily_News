@@ -1638,7 +1638,10 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                     ledger.setdefault("requeued", {}).setdefault(q["key"], []).extend(fresh)
                     keep_pending_posts(q["key"], "\n\n".join(fresh))
                     left = [b for b in left if b not in fresh]
-                    requeued_all = not left     # 問いも次の収集が出し直す(下で「失う」と通知しない)
+                    # 塊の投稿が全部次の収集へ回ったときだけ、問いも次の収集が出し直す(下で「失う」と通知しない)。判定の済んだ投稿
+                    # (deep_only)が残る塊は、その投稿の問いを出し直す先が無いので通知する(検品役の監査 r3)
+                    requeued_all = ({post_key(post_url(b)) for b in post_blocks(text)}
+                                    <= {post_key(post_url(b)) for b in fresh})
         if left and final:
             # 2回目でも残った投稿は、申告で終えない(当番のなぜなぜへ)。どの投稿を失うかを最後の段のあとで名指しする
             why = f"{'候補の一覧が読めない' if got is None else '投稿ごとの結果に無い・読めなかった'}、{ended}"
@@ -3117,7 +3120,7 @@ def merge_into_day_file(cands: list[dict], day: str) -> int:
     added = 0
     # 同じページの候補へ合わせる。まとめ記事(1ページに複数の告知)は告知ごとの候補のまま残す(same_page_candidate)。
     # 束の2件目以降が1件目と URL で合わさらないよう、分ける URL は束と既存のファイルを見て先に決める
-    splits = split_page_urls(cands, existing)
+    splits = split_page_urls(cands, saved=[existing])
     # 写しの照合で落ちた候補(URL の取り違え)は、事実がこのページのものではない。このページの候補へ混ぜない
     # (混ぜると「弱いほうを採る」でこのページの正しい候補まで failed になる。監査指摘)。正しい候補を先に入れ、
     # 落ちた候補は同じ URL の候補が無いときだけ記録として残す。既にあるのが落ちた候補なら、正しい候補で置き換える

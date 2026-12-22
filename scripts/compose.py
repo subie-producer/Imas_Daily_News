@@ -407,11 +407,13 @@ def record_candidates_read(date: str, cands: dict, hidden: set | frozenset = fro
     (監査指摘 late-facts-hidden-by-plan-index)。事実の識別だけで外すと、同じ文の事実(「エンゲージメント: 中」等)を持つ全候補で
     未読のまま残り、次の号が毎号それらの候補を丸ごと写し直した(2026-11-04: 候補 625件のうち 563件が前の号からの写しで、
     回数の上限を超えて落ち続けた素材が上限の印も無しに選定へ戻り、7本が同じ理由でまた外れた)。
-    unjudged(判定を得られなかった主題の dedup_key。coverage_gaps の missing_keys)の候補も読んだことにしない(次の号が引き継ぐ)。"""
+    unjudged(判定を得られなかった主題の dedup_key。coverage_gaps の missing_keys)の候補も読んだことにしない(次の号が引き継ぐ)。
+    topic(告知の鍵。page_topic)も残す: まとめ記事(1ページに複数の告知)では、同じ URL の別の告知を読んでも、この告知を読んだこと
+    にならない(_late_facts が告知ごとに照らす。検品役の監査 r6)。"""
     p = ROOT / "candidates" / f"{date}.json"
     file_ids = {c["id"] for c in json.loads(p.read_text(encoding="utf-8")) if c.get("id")} if p.exists() else set()
     read_record_path(date).write_text(json.dumps(
-        {"read": {i: {"url": cands[i].get("url"),
+        {"read": {i: {"url": cands[i].get("url"), "topic": page_topic(cands[i]),
                       "facts": [k for k in (fact_key(f) for f in cands[i].get("facts") or []) if (i, k) not in hidden]}
                   for i in sorted(cands) if i in file_ids and cands[i].get("dedup_key") not in unjudged}},
         ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
@@ -420,7 +422,10 @@ def record_candidates_read(date: str, cands: dict, hidden: set | frozenset = fro
 def _late_facts(date: str):
     """前の号 P(直近 LATE_LOOKBACK 号のうち選定記録のある号)の候補ごとに、P〜前日の号の選定記録のどれでも(同じ id でも
     同じ URL でも)読まれていない事実を (P, 候補, 未読の事実, 一度も読まれていない候補か) で返す。前の号のファイルと選定記録
-    だけで決まる(この号の候補ファイルを書き換えても変わらない)ので、引き継ぎと選定インデックスの並べ替えが同じ集合を見る。"""
+    だけで決まる(この号の候補ファイルを書き換えても変わらない)ので、引き継ぎと選定インデックスの並べ替えが同じ集合を見る。
+    まとめ記事(前の号のファイルで告知ごとに分けた URL。split_page_urls)の候補は、URL ではなく同じ告知(page_topic)の記録で照らす
+    (同じ URL の別の告知を読んでも、この告知を読んだことにしない。告知の分からない古い記録は従来どおり URL 全体で数える)。
+    5つ目の値は照合に使ったページの識別(まとめ記事は URL と告知、それ以外は URL)。"""
     d = datetime.date.fromisoformat(date)
     for k in range(LATE_LOOKBACK, 0, -1):
         prev = (d - datetime.timedelta(days=k)).isoformat()
@@ -429,6 +434,7 @@ def _late_facts(date: str):
             continue
         seen_id: dict[str, set] = {}
         seen_url: dict[str, set] = {}
+        seen_page: dict[str, set] = {}      # まとめ記事: "URL\n告知" → 読んだ事実(告知の分からない古い記録は "URL\n*")
         for j in range(k, 0, -1):
             rp = read_record_path((d - datetime.timedelta(days=j)).isoformat())
             if rp.exists():
@@ -436,22 +442,33 @@ def _late_facts(date: str):
                     seen_id.setdefault(i, set()).update(e.get("facts") or [])
                     if e.get("url"):
                         seen_url.setdefault(e["url"], set()).update(e.get("facts") or [])
-        for c in json.loads(src.read_text(encoding="utf-8")):
+                        seen_page.setdefault(f"{e['url']}\n{e['topic'] if 'topic' in e else '*'}", set()).update(e.get("facts") or [])
+        rows = json.loads(src.read_text(encoding="utf-8"))
+        splits = split_page_urls(saved=[rows])
+        for c in rows:
             if not c.get("id"):
                 continue
-            seen = seen_id.get(c["id"], set()) | seen_url.get(c.get("url"), set())
+            url = c.get("url")
+            if url in splits:
+                page = f"{url}\n{page_topic(c)}"
+                by_page = seen_page.get(page, set()) | seen_page.get(f"{url}\n*", set())
+                read_page = page in seen_page or f"{url}\n*" in seen_page
+            else:
+                page, by_page, read_page = url, seen_url.get(url, set()), url in seen_url
+            seen = seen_id.get(c["id"], set()) | by_page
             unread = [f for f in c.get("facts") or [] if fact_key(f) not in seen]
-            never_read = c["id"] not in seen_id and c.get("url") not in seen_url
+            never_read = c["id"] not in seen_id and not read_page
             if unread or never_read:
-                yield prev, c, unread, never_read
+                yield prev, c, unread, never_read, page
 
 
 def late_fact_keys(date: str) -> set[tuple[str, str]]:
     """前の号から引き継ぐ未読の事実の識別(選定インデックスで先に並べ、切れた分は選定記録に入れない)。候補ごと:
-    (候補 id, 事実の識別) と (候補の URL, 事実の識別)。引き継ぎは同じ id のまま写すか、この号の同じ URL(無ければ同じ id)の候補へ
+    (候補 id, 事実の識別) と (候補の URL, 事実の識別)(まとめ記事の候補は URL の代わりに "URL\n告知"。同じ URL の別の告知の
+    同じ文の事実まで未読に数えない)。引き継ぎは同じ id のまま写すか、この号の同じ URL(無ければ同じ id)の候補へ
     足すので、どちらかで当たる。事実の識別だけにすると、ある候補で未読の文と同じ文を持つ別の候補の事実まで未読に数える。"""
-    return {(ident, fact_key(f)) for _, c, unread, _ in _late_facts(date) for f in unread
-            for ident in (c["id"], c.get("url")) if ident}
+    return {(ident, fact_key(f)) for _, c, unread, _, page in _late_facts(date) for f in unread
+            for ident in (c["id"], page) if ident}
 
 
 def carry_late_candidates(date: str) -> list[str]:
@@ -474,7 +491,7 @@ def carry_late_candidates(date: str) -> list[str]:
     # 分ける URL は、この号のファイルと、写す元の号のファイルそれぞれで決める
     splits = split_page_urls(saved=[rows, *(json.loads((ROOT / "candidates" / f"{p}.json").read_text(encoding="utf-8"))
                                             for p in sorted({p for p, *_ in late}))])
-    for prev, c, unread, _never_read in late:
+    for prev, c, unread, _never_read, _page in late:
         tgt = same_page_candidate(c, rows, splits) or by_id.get(c["id"])
         if tgt is None:
             c = copy.deepcopy(c)
@@ -810,7 +827,8 @@ def write_plan_index(date: str, cands: dict, blocklist: dict,
             s["source_change"] = "発行済みの記事 " + "・".join(map(str, sc["articles"][:3])) + " の出典が変わった"
         for f in c.get("facts", []):
             k = fact_key(f)
-            is_late = (c.get("id"), k) in late or (c.get("url"), k) in late
+            is_late = ((c.get("id"), k) in late or (c.get("url"), k) in late
+                       or (f"{c.get('url')}\n{page_topic(c)}", k) in late)     # まとめ記事の候補は告知で当たる(late_fact_keys)
             pool.setdefault(dk, []).append((f if is_late else f[:PLAN_FACT_CHARS], c.get("id"), k, is_late))
     # 既報の照合はコードがする(選定のモデルに約1万行の台帳を読ませない。読み切れず、同じ知らせを新規として通していた)。
     # 候補の dedup_key は storylink.link で、同じ一次情報の過去の記事の話題につなぎ直してある

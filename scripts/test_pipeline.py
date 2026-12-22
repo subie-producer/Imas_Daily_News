@@ -1689,7 +1689,7 @@ def test_grok_verify_chunks(tmp: Path):
 
     def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None,
             nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None,
-            answer_only: int | None = None):
+            answer_only: int | None = None, use_deep: bool | None = None):
         root = tmp / name
         root.mkdir(parents=True)
         (root / "cg.md").write_text(body or text, encoding="utf-8")
@@ -1746,7 +1746,7 @@ def test_grok_verify_chunks(tmp: Path):
             collect.deadline_passed = (lambda: state["n"] >= cut_after) if cut_after is not None else (lambda: False)
             collect.subprocess.Popen = fake_popen
             collect.time.sleep = lambda s: None
-            _, deep = collect.verify_grok_faces([{"key": "cg", "brand": "cg", "topic": "t"}], root, ledger=ledger)
+            _, deep = collect.verify_grok_faces([{"key": "cg", "brand": "cg", "topic": "t"}], root, ledger=ledger, use_deep=use_deep)
         finally:
             for n, v in saved.items():
                 setattr(collect, n, v)
@@ -1810,6 +1810,22 @@ def test_grok_verify_chunks(tmp: Path):
     check(sorted(pend_l) == sorted(fresh[1:]) and late_l == sorted(fresh[1:]) and not led_l["lost"]
           and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
           f"確かめ直しが締切にかかった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_l} / 締切 {late_l} / {led_l['lost']} / {run.notes}")
+    # Grok を回さない回の読み直しの列の確かめ(use_deep=False)は問いを使わない: 判定が済み deep.json だけ無い塊は確かめ直さず
+    # 喪失も通知しない。判定の済んでいない投稿だけは従来どおり確かめ直す(検品役の監査 r6)
+    fresh_body = "\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh))
+    inputs_n, _, _, led_n, pend_n = run("pending-nodeep", set(), nodeep_first={0}, use_deep=False, body=fresh_body)
+    check(not [n for n, _ in inputs_n if "-again" in n] and not pend_n and not led_n["lost"]
+          and not [m for ok, m in run.notes if not ok and "deep.json" in m],
+          f"問いを使わない読み直しの回で、deep.json だけ無い塊を確かめ直した・喪失を通知した: {inputs_n} {pend_n} {run.notes}")
+    inputs_n, _, _, led_n, pend_n = run("pending-nodeep-mixed", set(), nodeep_first={0}, use_deep=False, answer_only=1,
+                                        body=fresh_body)
+    again_n = [us for n, us in inputs_n if "-again" in n]
+    check(len(again_n) == 1 and sorted(again_n[0]) == sorted(fresh[1:]) and not pend_n and not led_n["lost"]
+          and not [m for ok, m in run.notes if not ok and "deep.json" in m],
+          f"問いを使わない読み直しの回で、判定の済んでいない投稿だけを確かめ直していない・喪失を通知した: {again_n} {pend_n} {run.notes}")
+    import inspect
+    check('suffix="", ledger=ledger, use_deep=False)' in inspect.getsource(collect.run_explores),
+          "Grok を回さない回の読み直しの列の確かめが、問いを使わないこと(use_deep=False)を渡していない")
     # 読み直しの列へ回すのは、投稿の日時が過去 VERIFY_REQUEUE_DAYS 日以内のものだけ(未来の日時に戻る ID・日時の分からない書き出しは
     # 回さない。境目を含む。検品役の監査 r1・r2 later)
     t0 = collect.now_jst().replace(microsecond=0)
@@ -11435,6 +11451,24 @@ def test_split_page_candidates(tmp: Path):
         check(len(rows) == 3 and rows["gakuen-3rd-period-becoming-2027"].get("deadline") == "2027-01-03"
               and rows["gakuen-galakuta-road-vol8"]["facts"] == gacha["facts"] and not rows["gakuen-galakuta-road-vol8"].get("deadline"),
               f"遅れた候補の写しが、まとめ記事の別の告知の候補へ混ぜた: {[(k, v.get('deadline'), v['facts']) for k, v in rows.items()]}")
+        # 組版(遅れた候補の写し・選定インデックス): まとめ記事の告知 A を読み、同じ URL・同じ文の事実を持つ告知 B を判定できなかった
+        # (読んだ記録に入らない)とき、B を A の既読で消さず次の号へ引き継ぐ(検品役の監査 r6: 既読の照合が URL 単位で B が落ちた)
+        same = "予約受付は1月3日まで"
+        pa = cand_row("pa", u, dedup_key="goods-a", via="watch", brand="gaku", title="商品A", facts=[same, "商品Aの値段"])
+        pb = cand_row("pb", u, dedup_key="goods-b", via="watch", brand="gaku", title="商品B", facts=[same])
+        (tmp / "candidates" / "2027-01-05.json").write_text(json.dumps([pa, pb], ensure_ascii=False), encoding="utf-8")
+        compose.record_candidates_read("2027-01-05", {"pa": pa})
+        keys = compose.late_fact_keys("2027-01-06")
+        compose.carry_late_candidates("2027-01-06")
+        rows = {c["id"]: c for c in rd("2027-01-06")}
+        check(("pb", compose.fact_key(same)) in keys and ("pa", compose.fact_key(same)) not in keys
+              and set(rows) == {"pb"} and rows["pb"]["facts"] == [same],
+              f"まとめ記事の別の告知を読んだだけで、判定できなかった告知を既読にした(次の号へ引き継がない): {keys} {rows}")
+        # 告知の分からない古い記録(topic の無い選定記録)は、従来どおり URL 全体で読んだことにする(二度引き継がない)
+        (tmp / "metrics" / "candidates-read-2027-01-05.json").write_text(
+            json.dumps({"read": {"pa": {"url": u, "facts": [compose.fact_key(f) for f in pa["facts"]]}}}), encoding="utf-8")
+        check(not compose.late_fact_keys("2027-01-06"),
+              f"告知の分からない古い記録を、URL 全体で読んだことにしない: {compose.late_fact_keys('2027-01-06')}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
         d0, d1 = "2026-12-25", "2026-12-26"
         (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")
@@ -11677,7 +11711,8 @@ def test_carry_late_candidates(tmp: Path):
         compose.record_candidates_read("2026-10-10", {"a1": c("a1", "1"), "a2": c("a2", "2"), "a5": c("a5", "5", 3),
                                                       "sched-x": {"id": "sched-x"}})
         rec = json.loads(compose.read_record_path("2026-10-10").read_text(encoding="utf-8"))["read"]
-        check(sorted(rec) == ["a1", "a2", "a5"] and rec["a1"] == {"url": "https://e.example/1", "facts": [compose.fact_key("a1-0")]},
+        check(sorted(rec) == ["a1", "a2", "a5"] and rec["a1"] == {"url": "https://e.example/1", "topic": "k-a1",
+                                                                        "facts": [compose.fact_key("a1-0")]},
               f"選定記録が候補ファイルの id・URL・読んだ事実になっていない(予約を混ぜた・事実が無い): {rec}")
         # 選定が読んだ後: 新しい候補 a3、既存の a1 に事実が足された、10-11 で拾い直した URL の a4(事実は同じ)、
         # 10-11 で拾い直した URL の a5 に、10-11 の候補に無い事実が足された(10-11 の b5 は事実が少なく、裏取りは unconfirmed)

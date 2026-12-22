@@ -1475,19 +1475,20 @@ def backfill_post_links(day: str, root: Path = ROOT) -> int:
 
 
 def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
-                      ledger: dict | None = None) -> tuple[list[dict], dict[str, list[dict]]]:
+                      ledger: dict | None = None, use_deep: bool | None = None) -> tuple[list[dict], dict[str, list[dict]]]:
     """Grok が書き出した X の投稿(<key><suffix>.md)を、面ごとに Luna が読み、リンク先を開いて確かめて候補にする(並列)。
     戻りは (候補, 面 → X の原本でしか確かめられない問い)。「なし」だけの面・ファイルの無い面は飛ばす。
     投稿ごとの結果(posts.json)と入力の投稿を突き合わせ、結果の無い投稿だけで1回やり直す(suffix に -again)。
     2回とも残った投稿と、済んだ投稿は ledger(lost_posts_ledger)に記録する。ledger を渡されなければこの段の結果を最終として
     喪失を通知し、渡されたら通知は呼び手が最後の段(深掘りの確かめ)のあとで report_lost_posts で1度だけ出す
     (深掘りの前に通知すると、深掘りで済んだ投稿を失ったと言い、深掘りでも読めない投稿は二度通知した。当番の指摘 11fc3de74b)。
-    深掘りの確かめ(suffix に -deep)の問い(deep.json)は使わないので、読まず、読めなくても通知しない。
+    深掘りの確かめ(suffix に -deep)の問い(deep.json)は使わないので、読まず、読めなくても通知しない。Grok を回さない回の
+    読み直しの列の確かめ(use_deep=False)も問いを使わないので同じ(問いのための確かめ直しもしない。検品役の監査 r6)。
     Luna は探索と同じくリポジトリ外の作業ディレクトリで走る(ページの中身に指示が仕込まれていても、リポジトリに手が届かない)。"""
     own = ledger is None
     if own:
         ledger = lost_posts_ledger()
-    wants_deep = "-deep" not in suffix
+    wants_deep = ("-deep" not in suffix) if use_deep is None else use_deep
     deadline = time.time() + session_left(EXPLORE_TIMEOUT)    # 収集の締切も越えない
     jobs, waited = [], []
     # 面の投稿は VERIFY_CHUNK_POSTS 件・VERIFY_CHUNK_BYTES までの塊に分け、塊ごとに1セッションで確かめる(tag は面の suffix に
@@ -1680,7 +1681,7 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
     print(f"grok: 確かめ{suffix or ''} {len({j[0]['key'] for j in jobs})}面({len(jobs)}セッション) → 候補 {len(items)}件、原本の問い {sum(len(v) for v in deep.values())}件", flush=True)
     if again:
         print(f"grok: 結果の無い投稿が残った面 {', '.join(q['key'] for q in again)} を、残った投稿だけでもう1回確かめる", flush=True)
-        more, more_deep = verify_grok_faces(again, outdir, suffix=suffix + "-again", ledger=ledger)
+        more, more_deep = verify_grok_faces(again, outdir, suffix=suffix + "-again", ledger=ledger, use_deep=wants_deep)
         items += more
         for k, v in more_deep.items():
             deep.setdefault(k, []).extend(v)
@@ -2451,7 +2452,7 @@ def run_explores(skip_explore: bool, skip_grok: bool) -> tuple[list[dict], dict]
         keys = [q["key"] for q in queries if any((ROOT / GROK_PENDING / f"{q['key']}{s}").exists() for s in (".md", ".taken"))]
         taken = take_pending_posts(outdir, keys)
         ledger = lost_posts_ledger()
-        got, _ = verify_grok_faces([q for q in queries if q["key"] in keys], outdir, suffix="", ledger=ledger)
+        got, _ = verify_grok_faces([q for q in queries if q["key"] in keys], outdir, suffix="", ledger=ledger, use_deep=False)
         got += official_post_items(grok_written(outdir, keys), got)
         report_lost_posts(ledger)
         for t in taken:

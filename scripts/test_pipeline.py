@@ -1687,12 +1687,13 @@ def test_grok_verify_chunks(tmp: Path):
     check(len(collect.chunk_posts(text, 100, 300)) > 1, "大きさの上限(VERIFY_CHUNK_BYTES)で分けていない")
     check(collect.chunk_posts("x" * 50000, 10, 1000) == ["x" * 50000], "投稿の塊に分けられない一覧を捨てた・分けた")
 
-    def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None):
+    def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None,
+            nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None):
         root = tmp / name
         root.mkdir(parents=True)
-        (root / "cg.md").write_text(text, encoding="utf-8")
+        (root / "cg.md").write_text(body or text, encoding="utf-8")
         state = {"live": 0, "peak": 0, "n": 0}
-        inputs, pending = [], []
+        inputs, pending, notes = [], [], []
         class P:
             pid = 0
             returncode = 0
@@ -1721,10 +1722,12 @@ def test_grok_verify_chunks(tmp: Path):
             state["live"] += 1
             state["peak"] = max(state["peak"], state["live"])
             inputs.append((wd.name, urls))
-            if "-again" not in wd.name and idx in silent_first:
+            if ("-again" not in wd.name and idx in silent_first) or ("-again" in wd.name and silent_again):
                 return P()      # 何も書かずに終わる(2026-12-21 の型)
             (wd / "items.json").write_text("[]", encoding="utf-8")
             (wd / "posts.json").write_text(json.dumps([{"url": u, "status": "none", "item": ""} for u in urls]), encoding="utf-8")
+            if "-again" not in wd.name and idx in nodeep_first:
+                return P()      # 投稿の判定は書いたが deep.json を書かずに終わる(2026-12-22 02:07 の cinderella 面の型)
             (wd / "deep.json").write_text(json.dumps([{"question": f"問い{idx}", "why": "原本だけ"}], ensure_ascii=False), encoding="utf-8")
             return P()
         names = ("prompt_file", "save_raw", "explore_workdir", "notify", "VERIFY_PARALLEL", "keep_pending_posts", "deadline_passed")
@@ -1735,7 +1738,7 @@ def test_grok_verify_chunks(tmp: Path):
             collect.prompt_file = lambda date, name, prompt, base=None: "p"
             collect.save_raw = lambda *a, **kw: None
             collect.explore_workdir = lambda key: (root / "wd" / key).mkdir(parents=True, exist_ok=True) or root / "wd" / key
-            collect.notify = lambda job, msg, ok=True, require=False: True
+            collect.notify = lambda job, msg, ok=True, require=False: notes.append((ok, msg)) or True
             collect.VERIFY_PARALLEL = parallel
             collect.keep_pending_posts = lambda key, t: pending.extend(collect.post_url(b) for b in collect.post_blocks(t))
             collect.deadline_passed = (lambda: state["n"] >= cut_after) if cut_after is not None else (lambda: False)
@@ -1746,6 +1749,7 @@ def test_grok_verify_chunks(tmp: Path):
             for n, v in saved.items():
                 setattr(collect, n, v)
             collect.subprocess.Popen, collect.time.sleep = saved_popen, saved_sleep
+        run.notes = notes
         return inputs, deep, state, ledger, pending
 
     inputs, deep, state, ledger, _ = run("silent", {1})
@@ -1763,6 +1767,31 @@ def test_grok_verify_chunks(tmp: Path):
     started = [u for _, us in inputs for u in us]
     check(sorted(started + pending) == sorted(posts) and len(pending) == 5,
           f"締切までに起動できなかった塊の投稿を読み直しの列へ回していない: 起動 {len(started)} / 列 {len(pending)}")
+    # 投稿の判定は書いたのに deep.json を書かずに終えた塊: 問いを失ったと通知せず、塊の投稿を確かめ直しへ回して問いを出し直させる
+    # (2026-12-17〜22 に毎日「深掘りの機会を失う」と通知していた)
+    inputs, deep, _, ledger, _ = run("nodeep", set(), nodeep_first={0})
+    again = [(n, us) for n, us in inputs if "-again" in n]
+    check(len(again) == 1 and sorted(again[0][1]) == sorted(posts[:10]) and len(deep.get("cg", [])) == 3 and not ledger["lost"]
+          and not [m for ok, m in run.notes if not ok and "deep.json" in m],
+          f"deep.json を書かなかった塊を確かめ直しへ回さず、問いを失ったと通知した: {again} {deep} {run.notes}")
+    # 確かめ直しでも答えなかった投稿: 日の浅い投稿は失わず読み直しの列へ(問いも次の収集が出し直すので「失う」と通知しない)。
+    # 日の経った投稿は回し続けず、失ったと名指しする
+    now_id = lambda d: ((int((collect.now_jst() - collect.datetime.timedelta(days=d)).timestamp() * 1000) - 1288834974657) << 22) + 7
+    fresh = [f"https://x.com/imas_official/status/{now_id(0) + i}" for i in range(3)]
+    old = [f"https://x.com/imas_official/status/{now_id(5) + i}" for i in range(2)]
+    body = "\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh + old))
+    _, _, _, ledger, pending = run("requeue", {0}, silent_again=True, body=body)
+    lost = {collect.post_url(b) for v in ledger["lost"].values() for b, _ in v}
+    check(sorted(pending) == sorted(fresh) and lost == set(old),
+          f"確かめ直しでも答えなかった日の浅い投稿を読み直しの列へ回さない・日の経った投稿まで回した: 列 {pending} / 失った {lost}")
+    check(sorted(collect.post_url(b) for b in ledger.get("requeued", {}).get("cg", [])) == sorted(fresh)
+          and [m for ok, m in run.notes if not ok and "deep.json" in m],
+          f"読み直しの列へ回した投稿を記録しない(最後の名指しで伝えられない)・日の経った投稿の問いを失ったと通知しない: "
+          f"{ledger.get('requeued')} {run.notes}")
+    _, _, _, ledger, pending = run("requeue-all", {0}, silent_again=True,
+                                   body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
+    check(sorted(pending) == sorted(fresh) and not ledger["lost"] and not [m for ok, m in run.notes if not ok and "deep.json" in m],
+          f"全部を読み直しの列へ回した塊の問いを、失ったと通知した: {run.notes}")
 
     # 本番の x_survey は面ごとに別のスレッドで確かめる。枠は収集全体で共有し、2面を同時に確かめても VERIFY_PARALLEL を超えない
     # (Sol 監査 r1: 呼び出しごとに数えていて、上限2・2面で同時4セッションになった)

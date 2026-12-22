@@ -157,6 +157,17 @@ def verify_slot_take() -> bool:
 def verify_slot_give() -> None:
     with _VERIFY_SLOTS_LOCK:
         _VERIFY_SLOTS["live"] = max(0, _VERIFY_SLOTS["live"] - 1)
+
+
+# 確かめ直しでもセッションが答えなかった投稿を、読み直しの列(次の収集)へ回すのは、投稿から何日までか。いつも答えない投稿を
+# 回し続けない(日が経てば失ったと名指しする)。収集は日に4回なので、2日あれば別のセッションで何度か確かめ直せる
+VERIFY_REQUEUE_DAYS = int(ENV.get("VERIFY_REQUEUE_DAYS", "2"))
+
+
+def verify_requeue_ok(block: str) -> bool:
+    """投稿の書き出しを読み直しの列へ回してよいか(投稿の日時が投稿 ID から分かり、VERIFY_REQUEUE_DAYS 日以内)。"""
+    t = x_status_time(post_url(block) or "")
+    return bool(t) and now_jst() - t <= datetime.timedelta(days=VERIFY_REQUEUE_DAYS)
 # 確かめを待つのを、深掘りを始める条件(X_DEEP_SEC が残っている)より何秒前で切るか(待ちの戻りと記録の合流の分。ちょうどで切ると、
 # 数ミリ秒の遅れで深掘りを始めずに終える)
 X_DEEP_GRACE_SEC = 5
@@ -1580,7 +1591,15 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         # 投稿1件ずつの結果を、入力の投稿と突き合わせる。結果の無い・読めなかった投稿を黙って捨てない
         # (2026-10-06 の洗い出しで判明: 候補の配列だけを受けていたので、Luna が開けなかった・飛ばした投稿が記録なしに消えた。
         #  定点観測で新着を失ったのと同じ型)。候補そのものが読めなければ「候補にした」の申告も当てにならないので、全投稿が残り
-        left = (post_blocks(text) or [text]) if got is None else unaccounted_posts(text, read_json_list(wd / "posts.json"), got)
+        posts_ans = read_json_list(wd / "posts.json") if got is not None else None
+        requeued_all = False
+        left = (post_blocks(text) or [text]) if got is None else unaccounted_posts(text, posts_ans, got)
+        raw_asks = read_json_list(wd / "deep.json") if in_time and p.returncode == 0 else None
+        if wants_deep and raw_asks is None and got is not None and not final:
+            # 投稿の判定は書いたのに、原本の問い(deep.json)を書かずに終えたセッション(「deep.json は空配列にしてください」と言って
+            # 書かない・書き終える前にやめる)。問いの有無が分からないので、塊の投稿を全部確かめ直し(-again)へ回して問いを出し直させる
+            # (以前はやり直さずに「深掘りの機会を失う」と通知していた。2026-12-17〜22 に毎日)
+            left = post_blocks(text) or [text]
         # 候補にするのは、投稿を済みと数えるのと同じ判定(candidate_usable)を通ったものだけ。崩れた候補を欄を落として候補にしながら
         # 投稿は未処理と数えると、候補にした投稿を「失った」と通知する(2026-10-22 02:39 の gakuen 面)。崩れた候補の元の投稿は
         # 未処理として確かめ直し(-again)へ回り、どの投稿にも結び付かない崩れた候補は、確かめ直せないのでここで名指しする
@@ -1598,17 +1617,27 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             face[1].extend(left)
             face[2].update(tied & left_keys)
         elif left:
+            if got is None or posts_ans is None:
+                # 確かめ直しでもセッションが答えずに終えた(候補の一覧か投稿ごとの結果を書かない)。投稿を読んで判断した結果ではないので、
+                # 投稿から日が浅いものは失わずに読み直しの列へ回し、次の収集がもう一度確かめる(Luna が書かずにやめるのは1割ほどで、
+                # 同じ投稿でも次のセッションでは答える。2026-12-22 02:23 の gakuen 面の10件)。古い投稿・日時の分からない書き出しは
+                # 回し続けず、下で失ったと名指しする
+                fresh = [b for b in left if post_key(post_url(b)) not in tied and verify_requeue_ok(b)]
+                if fresh:
+                    ledger.setdefault("requeued", {}).setdefault(q["key"], []).extend(fresh)
+                    keep_pending_posts(q["key"], "\n\n".join(fresh))
+                    left = [b for b in left if b not in fresh]
+                    requeued_all = not left     # 問いも次の収集が出し直す(下で「失う」と通知しない)
+        if left and final:
             # 2回目でも残った投稿は、申告で終えない(当番のなぜなぜへ)。どの投稿を失うかを最後の段のあとで名指しする
             why = f"{'候補の一覧が読めない' if got is None else '投稿ごとの結果に無い・読めなかった'}、{ended}"
             ledger["lost"].setdefault(q["key"], []).extend(
                 (b, f"候補の形が崩れていた、{ended}" if post_key(post_url(b)) in tied else why) for b in left)
             # 崩れて候補にしなかった候補の中身は、ほかの段でこの投稿が済んでいても戻らない(その段の答えにしか無い)。済みで消さない
             ledger.setdefault("broken", set()).update(k for k in map(post_key, map(post_url, left)) if k in tied)
-        raw_asks = read_json_list(wd / "deep.json") if in_time and p.returncode == 0 else None
-        # 候補の一覧も読めなかった回は、全投稿を -again でもう1回確かめるので、問いもそこで出し直される(失っていない)。
-        # 以前はここでも「深掘りの機会を失う」と通知していた(2026-10-21 02:19 の sidem 面: /tmp が満杯で Luna が exit 101 で
-        # 落ちたが、-again が問いを書き、深掘りも回っていた)
-        if raw_asks is None and wants_deep and not (got is None and not final):
+        # 問い(deep.json)を書かなかった回は、確かめ直し(-again)で全投稿を確かめ直すので、問いもそこで出し直される(失っていない。
+        # 候補の一覧も読めなかった回も同じ。2026-10-21 02:19 の sidem 面)。通知するのは確かめ直しでも書かなかったときだけ
+        if raw_asks is None and wants_deep and final and not requeued_all:
             # 「問いなし([])」と「書けなかった」を分ける。原本の確かめを黙って失わない(監査指摘 r116)
             notify("collect", f"Grok の {q['key']} 面: X の原本でしか確かめられない問い(deep.json)が読めない"
                               f"({ended})。深掘りの機会を失う", ok=False)
@@ -1715,6 +1744,14 @@ def report_lost_posts(ledger: dict) -> None:
                           "確かめずに読み直しの列に残した(次の収集が確かめる。この回の素材には入らない):\n"
                           + "\n".join(f"- {u}" for u in urls[:10]) + (f"\n- ほか {len(urls) - 10}件" if len(urls) > 10 else ""),
                ok=False)
+    # 確かめ直しでもセッションが答えなかった日の浅い投稿(失ってはいない。読み直しの列から次の収集が確かめる)。後の段で済んだものは除く
+    requeued = {post_key(post_url(b)): post_url(b) for v in (ledger.get("requeued") or {}).values() for b in v}
+    requeued = {k: u for k, u in requeued.items() if k not in ledger["settled"]}
+    if requeued:
+        urls = list(requeued.values())
+        notify("collect", f"X の確かめ(Luna)が確かめ直しでも答えなかった投稿 {len(urls)}件を、読み直しの列に回した(次の収集が確かめる。"
+                          f"投稿から {VERIFY_REQUEUE_DAYS}日を過ぎたものは回さず、失ったと名指しする):\n"
+                          + "\n".join(f"- {u}" for u in urls[:10]) + (f"\n- ほか {len(urls) - 10}件" if len(urls) > 10 else ""))
     rows: dict[str, list] = {}  # 投稿 → [表示, 面の並び, 理由の並び](最初に現れた順)
     # 済んだ投稿は失っていない。ただし崩れた候補を候補にしなかった投稿(broken)は、ほかの段で済んでもその中身が戻らない
     done = ledger["settled"] - (ledger.get("broken") or set())

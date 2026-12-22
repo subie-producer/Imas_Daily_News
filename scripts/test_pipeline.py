@@ -11570,6 +11570,22 @@ def test_split_page_candidates(tmp: Path):
         check(set(rows10) == {"qb", "qa2"} and rows10["qb"]["facts"] == ["商品Bの締切は1月3日"] and not changed10
               and cands10["qb"]["dedup_key"] == "goods-qb",
               f"号をまたいだまとめ記事で、A の拾い直しを B に混ぜた・B を A の主題へ寄せた: {rows10} {changed10}")
+        # 次の号が引き継ぎの前に B だけを同じ事実で拾い直していても(写す事実が無くても)印を保存し、話題の照合と A の拾い直しで
+        # 混ぜない(検品役の監査 r11: 写すものが無いと保存せず、印が残らなかった)
+        collect.merge_into_day_file([dict(qa), dict(qb)], "2027-01-25")
+        compose.record_candidates_read("2027-01-25", {c["id"]: c for c in rd("2027-01-25") if c["id"] == "qa"})
+        (tmp / "candidates" / "2027-01-26.json").write_text(
+            json.dumps([{k: v for k, v in qb.items() if k != "split_page"} | {"id": "qb-again"}], ensure_ascii=False), encoding="utf-8")
+        compose.carry_late_candidates("2027-01-26")
+        rows26 = rd("2027-01-26")
+        check([c.get("split_page") for c in rows26] == [True], f"写す事実が無いとき、分けたページの印を保存しなかった: {rows26}")
+        collect.merge_into_day_file([cand_row("qa3", u, dedup_key="goods-qa", via="watch", brand="gaku", title="商品A",
+                                              facts=["商品Aの新しい事実"])], "2027-01-26")
+        rows26 = {c["id"]: c for c in rd("2027-01-26")}
+        cands26 = {i: dict(c) for i, c in rows26.items()}
+        changed26 = compose.storylink.link(cands26, "2027-01-26", tmp)
+        check(set(rows26) == {"qb-again", "qa3"} and rows26["qb-again"]["facts"] == ["商品Bの締切は1月3日"] and not changed26,
+              f"先に拾い直した B に、A の拾い直しを混ぜた・B を A の主題へ寄せた: {rows26} {changed26}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
         d0, d1 = "2026-12-25", "2026-12-26"
         (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")

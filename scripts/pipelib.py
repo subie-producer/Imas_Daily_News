@@ -96,12 +96,16 @@ def split_page_urls(*lists, saved=()) -> set[str]:
     return out
 
 
-def mark_split_pages(rows: list[dict], splits: set[str]) -> None:
+def mark_split_pages(rows: list[dict], splits: set[str]) -> bool:
     """分けたページ(splits)の候補に印(split_page: true)を付ける(候補が1件だけになった後の号でも、収集の入れ直し・組版の引き継ぎ・
-    話題の照合が告知で合わせるように。split_page_urls が読む)。写しの照合で落ちた候補・X の投稿には付けない。"""
+    話題の照合が告知で合わせるように。split_page_urls が読む)。写しの照合で落ちた候補・X の投稿には付けない。
+    新しく印を付けた候補があれば True(呼び手は、ほかに変更が無くても保存する。検品役の監査 r11)。"""
+    changed = False
     for c in rows:
-        if c.get("url") in splits and not candidate_misplaced(c) and not x_status_time(c["url"]):
+        if c.get("url") in splits and not candidate_misplaced(c) and not x_status_time(c["url"]) and not c.get("split_page"):
             c["split_page"] = True
+            changed = True
+    return changed
 
 
 def page_topic(c: dict) -> str:

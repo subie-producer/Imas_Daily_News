@@ -520,9 +520,11 @@ def carry_late_candidates(date: str) -> list[str]:
         if merged.get(prev):
             log.append(f"{prev}号の選定が読んだ後に足された事実を、この号の同じページの候補 {len(merged[prev])}件へ足した: "
                        + ", ".join(merged[prev][:10]))
-    if log:
+    # 写した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)。写す事実が無くても、印を新しく付けたら保存する(この号が
+    # 同じ告知を同じ事実で先に拾い直していると写すものが無く、印が残らなかった。検品役の監査 r11)
+    marked = mark_split_pages(rows, splits)
+    if log or marked:
         drop_misplaced_beside_good(rows)    # 写した正しい候補と同じ URL の落ちた候補を残さない(収集と同じ規則)
-        mark_split_pages(rows, splits)      # 写した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)
         write_checked(target, json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     return log
 
@@ -761,9 +763,9 @@ def carry_dropped_candidates(date: str) -> list[str]:
         if (tgt.get("carried") or {}).get("from") != prev:      # 印と回数は一度だけ(冪等)
             tgt["carried"] = tag
             changed = True
-    if changed:
+    # 戻した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)。ほかに変更が無くても、印を新しく付けたら保存する(r11)
+    if mark_split_pages(rows, splits) or changed:
         drop_misplaced_beside_good(rows)    # 戻した正しい候補と同じ URL の落ちた候補を残さない(収集と同じ規則)
-        mark_split_pages(rows, splits)      # 戻した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)
         write_checked(target, json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     return [f"{prev}号で記事にならなかった記事の素材 {len(carried)}件を、この号の選定に戻した: " + ", ".join(carried[:10])] if carried else []
 

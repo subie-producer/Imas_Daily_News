@@ -1573,8 +1573,20 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             # 締切で確かめを始められなかった投稿は、失ったことにせず読み直しの列へ(次の収集が確かめる。Grok の検索はやり直さない)。
             # 2026-11-06 02:00: 締切を過ぎて確かめを起動できず、調べ終えていた8面の投稿を「失う」と通知して捨てた。
             # 名指しは report_lost_posts が最後に1度(どの面の何件を次の収集へ回したか)
-            ledger.setdefault("late", {}).setdefault(q["key"], []).extend(post_blocks(text) or [text])
-            keep_pending_posts(q["key"], text)
+            blocks = post_blocks(text) or [text]
+            if final:
+                # 前の段で判定の済んだ投稿を問いの出し直しのためだけに回したもの(deep_only)は、未確認として列へ回さない(候補は前の段で
+                # 入っている。崩れた候補の投稿は中身が戻っていないので回す)。検品役の監査 r5
+                deep_only, tied_prev = ledger.get("deep_only") or set(), prev_tied.get(q["key"], set())
+                blocks = [b for b in blocks if post_key(post_url(b)) not in deep_only or post_key(post_url(b)) in tied_prev]
+            if blocks:
+                ledger.setdefault("late", {}).setdefault(q["key"], []).extend(blocks)
+                keep_pending_posts(q["key"], "\n\n".join(blocks))
+            if wants_deep and final:
+                # 最後の段が起動しなければ、この塊の問い(deep.json)は出ない。列の確かめ直しは問いを使わないので失ったと1度伝える(下の
+                # 「確かめ直しでも書かなかった」と同じ。検品役の監査 r5)
+                notify("collect", f"Grok の {q['key']} 面: X の原本でしか確かめられない問い(deep.json)が読めない"
+                                  "(収集の締切を過ぎて起動しなかった)。深掘りの機会を失う", ok=False)
             shutil.rmtree(wd, ignore_errors=True)
             continue
         # 認証切れ・利用上限で答えなかった面は、投稿の確かめの失敗(やり直し・喪失の異常)に数えない(投稿は済み。当番に回さない)

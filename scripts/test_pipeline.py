@@ -1802,6 +1802,14 @@ def test_grok_verify_chunks(tmp: Path):
     check(sorted(pend_m) == sorted(fresh[1:]) and not led_m["lost"]
           and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
           f"判定の済んだ投稿が混ざった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_m} / {led_m['lost']} / {run.notes}")
+    # 同じ塊で、確かめ直しが締切で起動できない: 判定の済んだ投稿は未確認として列へ回さず(済んでいない投稿だけ回す)、問いの喪失を
+    # 1度通知する(検品役の監査 r5)
+    _, _, _, led_l, pend_l = run("mixed-late", set(), nodeep_first={0}, answer_only=1, cut_after=1,
+                                 body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
+    late_l = sorted(collect.post_url(b) for b in led_l.get("late", {}).get("cg", []))
+    check(sorted(pend_l) == sorted(fresh[1:]) and late_l == sorted(fresh[1:]) and not led_l["lost"]
+          and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
+          f"確かめ直しが締切にかかった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_l} / 締切 {late_l} / {led_l['lost']} / {run.notes}")
     # 読み直しの列へ回すのは、投稿の日時が過去 VERIFY_REQUEUE_DAYS 日以内のものだけ(未来の日時に戻る ID・日時の分からない書き出しは
     # 回さない。境目を含む。検品役の監査 r1・r2 later)
     t0 = collect.now_jst().replace(microsecond=0)

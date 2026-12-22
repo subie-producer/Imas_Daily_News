@@ -11586,6 +11586,47 @@ def test_split_page_candidates(tmp: Path):
         changed26 = compose.storylink.link(cands26, "2027-01-26", tmp)
         check(set(rows26) == {"qb-again", "qa3"} and rows26["qb-again"]["facts"] == ["商品Bの締切は1月3日"] and not changed26,
               f"先に拾い直した B に、A の拾い直しを混ぜた・B を A の主題へ寄せた: {rows26} {changed26}")
+        # 前の号で A を掲載し、次の号の組版より前の別々の収集で B、A の順に1件ずつ拾っても、収集は前の号で分けたページと分かり
+        # 告知ごとに残す。B だけの段階の話題の照合も B を A の記事の主題へ寄せず、引き継ぎ・話題の照合・選定インデックスまで
+        # 事実と締切が分かれたまま(検品役の監査 r12: 収集は前の号の分割を知らず、B に A の事実を混ぜ、締切を変えた)
+        ra = cand_row("ra", u, dedup_key="goods-ra", via="watch", brand="gaku", title="商品A", facts=["商品Aの予約は2月21日まで"],
+                      deadline="2027-02-21")
+        rb = cand_row("rb", u, dedup_key="goods-rb", via="watch", brand="gaku", title="商品B", facts=["商品Bの受付は1月3日まで"],
+                      deadline="2027-01-03")
+        collect.merge_into_day_file([dict(ra), dict(rb)], "2027-02-01")
+        compose.record_candidates_read("2027-02-01", {c["id"]: c for c in rd("2027-02-01")})
+        (tmp / "metrics" / "plan-2027-02-01.json").write_text(json.dumps({"articles": [{"slug": "goods-ra-art", "dedup_key": "goods-ra",
+                                                                                        "candidate_ids": ["ra"]}]}), encoding="utf-8")
+        (tmp / "docs" / "_posts" / "2027-02-01-goods-ra-art.md").write_text(
+            f"---\ntitle: 商品A\nslug: goods-ra-art\nbrand: gaku\nsources:\n  - url: {u}\n---\n商品Aの予約は2月21日まで。\n", encoding="utf-8")
+
+        def collect_one(day, row):
+            try:
+                collect.load_idol_brands = lambda: {}
+                got = collect.normalize([{k: v for k, v in row.items() if k not in ("id", "found_at", "verify")}
+                                         | {"_via": row["via"]}])
+            finally:
+                collect.load_idol_brands = saved_idols
+            # 本番の別々の回は時刻の違う id になる(同じ分に続けて走らせるテストでは id が重なるので、回ごとに分ける)
+            collect.merge_into_day_file([dict(r, verify="confirmed", id=f"{row['id']}-{k}") for k, r in enumerate(got)], day)
+        collect_one("2027-02-02", rb)
+        only_b = {c["id"]: dict(c) for c in rd("2027-02-02")}
+        changed_b = compose.storylink.link(only_b, "2027-02-02", tmp)
+        check(not changed_b and [c["dedup_key"] for c in only_b.values()] == ["goods-rb"],
+              f"B だけの段階の話題の照合が、B を前の号の A の記事の主題へ寄せた: {changed_b}")
+        collect_one("2027-02-02", ra)
+        compose.carry_late_candidates("2027-02-02")
+        compose.carry_dropped_candidates("2027-02-02")
+        day2 = {c["dedup_key"]: c for c in rd("2027-02-02")}
+        cands2 = {c["id"]: dict(c) for c in rd("2027-02-02")}
+        compose.storylink.link(cands2, "2027-02-02", tmp)
+        by_brand2, _, _ = compose.write_plan_index("2027-02-02", cands2, {}, compose.late_fact_keys("2027-02-02"))
+        idx2 = {s["dedup_key"]: s["facts"] for s in by_brand2.get("gaku", [])}
+        check(set(day2) == {"goods-ra", "goods-rb"} and day2["goods-rb"]["facts"] == ["商品Bの受付は1月3日まで"]
+              and day2["goods-rb"].get("deadline") == "2027-01-03" and day2["goods-ra"].get("deadline") == "2027-02-21"
+              and "商品Bの受付は1月3日まで" in idx2.get("goods-rb", []) and "商品Bの受付は1月3日まで" not in idx2.get("goods-ra", []),
+              f"次の号で B・A を別々の回に拾うと、まとめ記事の告知を混ぜた・締切を変えた: "
+              f"{[(k, v['facts'], v.get('deadline')) for k, v in day2.items()]} / {idx2}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
         d0, d1 = "2026-12-25", "2026-12-26"
         (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")

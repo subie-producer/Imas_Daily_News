@@ -3149,10 +3149,29 @@ def archived_check(c: dict, why: str, base: dict | None = None) -> bool:
     return True
 
 
+SPLIT_LOOKBACK = 3      # 分けたページかを見るために遡る号の数(組版が遅れた候補を引き継ぐ号の数 compose.LATE_LOOKBACK と同じ)
+
+
+def recent_day_files(day: str) -> list[list[dict]]:
+    """直近 SPLIT_LOOKBACK 号の候補ファイル(読めないものは飛ばす)。分けたページ(まとめ記事)かを決めるためだけに読む。"""
+    d = datetime.date.fromisoformat(day)
+    out = []
+    for k in range(1, SPLIT_LOOKBACK + 1):
+        p = ROOT / "candidates" / f"{(d - datetime.timedelta(days=k)).isoformat()}.json"
+        try:
+            rows = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+        except (OSError, ValueError):
+            continue
+        if isinstance(rows, list):
+            out.append([c for c in rows if isinstance(c, dict)])
+    return out
+
+
 def merge_into_day_file(cands: list[dict], day: str) -> int:
     """candidates は号(edition)日付でキーする。1つの号の素材=1ファイルで、収集サイクル
     (07:30〜翌03:30)が暦日をまたいでも分割されない。パイプラインが前日以前の
-    ファイルを読む必要は無い(未来日程は stock/scheduled、既報判定は stock/stories.yml。選定が読んだ後にこのファイルへ
+    ファイルの候補を読む必要は無い(直近の号のファイルは、分けたページかを決めるためだけに読む: recent_day_files。
+    未来日程は stock/scheduled、既報判定は stock/stories.yml。選定が読んだ後にこのファイルへ
     入った候補は、次の号の組版が自分のファイルへ写す: compose.carry_late_candidates)。
     day は対象号(main で決めた date)を使う。壁時計から取り直すと、06:00 をまたいだ
     当番の拾い直しで checkout した号と別日のファイルへ書く(監査指摘 rerun-collect-ignores-target-edition)。"""
@@ -3160,8 +3179,10 @@ def merge_into_day_file(cands: list[dict], day: str) -> int:
     existing = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
     added = 0
     # 同じページの候補へ合わせる。まとめ記事(1ページに複数の告知)は告知ごとの候補のまま残す(same_page_candidate)。
-    # 束の2件目以降が1件目と URL で合わさらないよう、分ける URL は束と既存のファイルを見て先に決める
-    splits = split_page_urls(cands, saved=[existing])
+    # 束の2件目以降が1件目と URL で合わさらないよう、分ける URL は束と既存のファイルを見て先に決める。
+    # 直近の号のファイルで分けたページも分ける(この号の組版の引き継ぎより前に、別々の回で同じまとめ記事の告知を1件ずつ拾うと、
+    # この号のファイルだけでは分けたページと分からず、2件目を1件目へ混ぜた。検品役の監査 r12)
+    splits = split_page_urls(cands, saved=[existing, *recent_day_files(day)])
     # 写しの照合で落ちた候補(URL の取り違え)は、事実がこのページのものではない。このページの候補へ混ぜない
     # (混ぜると「弱いほうを採る」でこのページの正しい候補まで failed になる。監査指摘)。正しい候補を先に入れ、
     # 落ちた候補は同じ URL の候補が無いときだけ記録として残す。既にあるのが落ちた候補なら、正しい候補で置き換える

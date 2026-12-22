@@ -1689,7 +1689,7 @@ def test_grok_verify_chunks(tmp: Path):
 
     def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None,
             nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None,
-            answer_only: int | None = None, use_deep: bool | None = None):
+            answer_only: int | None = None, use_deep: bool | None = None, blocked_again: bool = False):
         root = tmp / name
         root.mkdir(parents=True)
         (root / "cg.md").write_text(body or text, encoding="utf-8")
@@ -1723,6 +1723,7 @@ def test_grok_verify_chunks(tmp: Path):
             state["live"] += 1
             state["peak"] = max(state["peak"], state["live"])
             inputs.append((wd.name, urls))
+            state.setdefault("orig", []).append((wd / "x-posts.md").read_text(encoding="utf-8").count(collect.X_ORIGINAL))
             if ("-again" not in wd.name and idx in silent_first) or ("-again" in wd.name and silent_again):
                 return P()      # 何も書かずに終わる(2026-12-21 の型)
             (wd / "items.json").write_text("[]", encoding="utf-8")
@@ -1732,7 +1733,8 @@ def test_grok_verify_chunks(tmp: Path):
                 return P()      # 投稿の判定は書いたが deep.json を書かずに終わる(2026-12-22 02:07 の cinderella 面の型)
             (wd / "deep.json").write_text(json.dumps([{"question": f"問い{idx}", "why": "原本だけ"}], ensure_ascii=False), encoding="utf-8")
             return P()
-        names = ("prompt_file", "save_raw", "explore_workdir", "notify", "VERIFY_PARALLEL", "keep_pending_posts", "deadline_passed")
+        names = ("prompt_file", "save_raw", "explore_workdir", "notify", "VERIFY_PARALLEL", "keep_pending_posts", "deadline_passed",
+                 "cli_check")
         saved = {n: getattr(collect, n) for n in names}
         saved_popen, saved_sleep = collect.subprocess.Popen, collect.time.sleep
         ledger = collect.lost_posts_ledger()
@@ -1744,6 +1746,10 @@ def test_grok_verify_chunks(tmp: Path):
             collect.VERIFY_PARALLEL = parallel
             collect.keep_pending_posts = lambda key, t: pending.extend(collect.post_url(b) for b in collect.post_blocks(t))
             collect.deadline_passed = (lambda: state["n"] >= cut_after) if cut_after is not None else (lambda: False)
+            if blocked_again:       # 確かめ直しだけ CLI の認証切れ・利用上限で止まる(cli_check が止まりを返す)
+                real_cli = saved["cli_check"]
+                collect.cli_check = lambda tool, job, where, rc, *t, **kw: ({"kind": "limit"} if "-again" in where
+                                                                           else real_cli(tool, job, where, rc, *t, **kw))
             collect.subprocess.Popen = fake_popen
             collect.time.sleep = lambda s: None
             _, deep = collect.verify_grok_faces([{"key": "cg", "brand": "cg", "topic": "t"}], root, ledger=ledger, use_deep=use_deep)
@@ -1764,6 +1770,18 @@ def test_grok_verify_chunks(tmp: Path):
           f"答えなかった塊の投稿だけを、1つの確かめ直しにまとめていない: {again}")
     check(len(deep.get("cg", [])) == 3, f"塊をまたいだ深掘りの問いを全部残していない(上書きした): {deep}")
     check(not ledger["lost"], f"確かめ直しで済んだ投稿を失ったとした: {ledger['lost']}")
+    # 原文(fxtwitter)は塊ごとに起動の直前に足し、どの塊の投稿にも付く(以前は収集全体 180秒で切れ、投稿の 21〜36% にしか
+    # 付かなかった。2026-12-23 02:16 の gakuen 面は原文 0件の塊で確かめ役が書かずに終えた)
+    saved_xp = collect.x_post
+    try:
+        collect.x_post = lambda u, **kw: {"kind": "ok", "text": f"原文 {u}"}
+        real = [f"https://x.com/gkmas_official/status/{2134969892231393711 + i}" for i in range(25)]
+        inputs_o, _, state_o, _, _ = run("originals", set(),
+                                         body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(real)))
+    finally:
+        collect.x_post = saved_xp
+    check([len(us) for _, us in inputs_o] == state_o.get("orig"),
+          f"塊の投稿に原文(fxtwitter)を付けて渡していない: {[(n, len(us)) for n, us in inputs_o]} / 原文 {state_o.get('orig')}")
     # 締切: 2本起動したところで締切。起動しなかった塊の投稿は失わず、読み直しの列へ
     inputs, _, _, ledger, pending = run("late", set(), cut_after=2)
     started = [u for _, us in inputs for u in us]
@@ -1810,6 +1828,13 @@ def test_grok_verify_chunks(tmp: Path):
     check(sorted(pend_l) == sorted(fresh[1:]) and late_l == sorted(fresh[1:]) and not led_l["lost"]
           and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
           f"確かめ直しが締切にかかった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_l} / 締切 {late_l} / {led_l['lost']} / {run.notes}")
+    # 同じ塊で、確かめ直しが CLI の認証切れ・利用上限で止まる: 締切と同じく判定の済んだ投稿は列へ回さず、問いの喪失を1度通知する
+    # (検品役の監査 r8)
+    _, _, _, led_b, pend_b = run("mixed-blocked", set(), nodeep_first={0}, answer_only=1, blocked_again=True,
+                                 body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
+    check(sorted(pend_b) == sorted(fresh[1:]) and not led_b["lost"] and "cg" in led_b.get("blocked", set())
+          and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
+          f"確かめ直しが認証切れ・利用上限で止まった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_b} / {led_b['lost']} / {run.notes}")
     # Grok を回さない回の読み直しの列の確かめ(use_deep=False)は問いを使わない: 判定が済み deep.json だけ無い塊は確かめ直さず
     # 喪失も通知しない。判定の済んでいない投稿だけは従来どおり確かめ直す(検品役の監査 r6)
     fresh_body = "\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh))
@@ -5910,7 +5935,7 @@ def test_x_post_date_is_jst(tmp: Path):
     check([c.get("published_date") for c in json.loads(day.read_text(encoding="utf-8"))] == ["2026-10-21", "2026-10-19"],
           f"再収集の書き込みで、保存済みの X の投稿の掲載日が揃わない: {day.read_text(encoding='utf-8')[:300]}")
     check(collect.JST_POST_TIME in collect.render_prompt("grok-verify", INPUT="i", OUT="o", DEEP="d", POSTS="p", BRAND="b",
-                                                                   TOPIC="t", TODAY="2026-10-21", RULES="", ITEM=""),
+                                                                   TOPIC="t", TODAY="2026-10-21", SINCE="2026-10-19", RULES="", ITEM=""),
           "grok-verify の依頼文が、コードの足す行の名前で日付を指していない")
 
 
@@ -24417,8 +24442,14 @@ def test_x_post_original(tmp: Path):
     again = collect.with_jst_post_time(collect.with_x_originals(got, read))
     check(again == got, "やり直しの書き出しに原文・日時を二重に足した")
     check(collect.X_ORIGINAL in collect.render_prompt("grok-verify", INPUT="i", OUT="o", DEEP="d", POSTS="p", BRAND="b",
-                                                      TOPIC="t", TODAY="2026-11-26", RULES="", ITEM=""),
+                                                      TOPIC="t", TODAY="2026-11-26", SINCE="2026-11-24", RULES="", ITEM=""),
           "grok-verify の依頼文が、コードの足す原文の行の名前を指していない")
+    # 確かめ役の「対象期間外」は、Grok の検索と同じ期間で決める(期間を書かずに「対象期間」と言い、確かめ役が「対象期間が分からない」
+    # と問い返して何も書かずに終えた。2026-12-23 02:16 の gakuen 面の確かめ直し)
+    vp = collect.render_prompt("grok-verify", INPUT="i", OUT="o", DEEP="d", POSTS="p", BRAND="b", TOPIC="t", TODAY="2026-12-23",
+                               SINCE=collect.grok_since("gakuen"), RULES="", ITEM="")
+    check(f"対象期間: {collect.grok_since('gakuen')} 以降" in vp and "{SINCE}" not in vp,
+          "grok-verify の依頼文が、対象期間(Grok の検索と同じ始まりの日付)を示していない")
 
     # 収集の裏取り: 無い投稿は failed、写しが原文に無ければ取り違えで failed、読めればこれまでの判定、読めなければこれまでどおり
     saved_c = (collect.x_post, collect.keep_page, collect.x_post_author)

@@ -1290,6 +1290,12 @@ def claude_exec(prompt: str, timeout: int = 300, what: str = "定点観測の fa
     return got
 
 
+def grok_since(key: str) -> str:
+    """面の X 調査の対象期間の始まり(日付)。Grok の検索と、確かめ役の「対象期間外」の判断が同じ期間を見る。"""
+    days = 3 if key in ("trend", "fan-culture") else 2
+    return (now_jst() - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
+
+
 def write_grok_prompt(outdir: Path, q: dict, retry: bool = False) -> Path:
     """1面ぶんの基本の調べ(X の検索だけ)の指示を書き出す(面ごとに1セッション)。
 
@@ -1299,8 +1305,7 @@ def write_grok_prompt(outdir: Path, q: dict, retry: bool = False) -> Path:
     面ごと0件になっていた(9/15〜10/3 の171セッション中20本が打ち切り・7本が0件)。
     """
     out = outdir / f"{q['key']}.md"
-    days = 3 if q["key"] in ("trend", "fan-culture") else 2
-    since = (now_jst() - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
+    since = grok_since(q["key"])
     accounts = q.get("accounts") or []
     at = "、".join(f"@{a}" for a in accounts)
     froms = " OR ".join(f"from:{a}" for a in accounts)
@@ -1502,7 +1507,8 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             if not text or re.fullmatch(r"(なし|見つからない)[。\s]*", text):
                 continue
             text = dedupe_posts(text)   # 公式アカウントの遡りのページの境目で重なった投稿を1つにする
-            text = with_jst_post_time(with_x_originals(text))     # 日時の行が url の次(やり直しの書き出しで二重に足さない)
+            # 原文(fxtwitter)と日本時間の日時の行は、塊ごとに起動の直前に足す(下の起動。面の全投稿を先に読むと、読み終えるまで
+            # その面の確かめが始まらない)
             if "codex" in CLI_BLOCKED:
                 # この収集で確かめ役の CLI が止まっている: 起動せず読み直しの列へ(下の止まった面と同じ扱い。投稿は済み)
                 ledger.setdefault("blocked", set()).add(q["key"])
@@ -1519,12 +1525,18 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                 q, tag, part = queue.pop(0)
                 try:
                     wd = explore_workdir(f"verify-{q['key']}{tag}")
-                    (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
                     p = None
                     if took and not deadline_passed() and time.time() < deadline:
+                        # 投稿の原文(fxtwitter)を足してから渡す。日時の行は url の次(やり直しの書き出しには二重に足さない)。
+                        # 以前は収集全体で 180秒しか読まず、投稿の7〜8割は Grok の写した本文だけで確かめていた(2026-12-20〜23 に
+                        # 原文の付いた投稿は 21〜36%)。確かめ役は元の投稿・引用元の本文が無いと判断できずに書かずに終えた
+                        # (2026-12-23 02:16 の gakuen 面の確かめ直し: 原文 0件の10件で「元投稿の本文が一覧に無い」)
+                        part = with_jst_post_time(with_x_originals(part))
+                    (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
+                    if p is None and took and not deadline_passed() and time.time() < deadline:
                         prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
                                                BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
-                                               RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
+                                               SINCE=grok_since(q["key"]), RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
                         short = prompt_file(edition_date(), f"grok-verify-{q['key']}{tag}", prompt, base=wd)
                         # 進行ログ(標準出力・エラー)は作業ディレクトリのファイルで受け、生の出力に残す(ファイルを書かずに終わった回の原因を追うため)
                         with open(wd / "session.log", "w", encoding="utf-8") as lf:
@@ -1570,10 +1582,18 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         save_raw(edition_date(), f"grok-verify-{q['key']}{tag}", "", "収集の締切を過ぎたので起動しなかった" if late else "",
                  None if late else p.returncode,
                  files={n: read_for_raw(wd / n) for n in ("x-posts.md", "items.json", "posts.json", "deep.json", "session.log")})
-        if late:
-            # 締切で確かめを始められなかった投稿は、失ったことにせず読み直しの列へ(次の収集が確かめる。Grok の検索はやり直さない)。
-            # 2026-11-06 02:00: 締切を過ぎて確かめを起動できず、調べ終えていた8面の投稿を「失う」と通知して捨てた。
-            # 名指しは report_lost_posts が最後に1度(どの面の何件を次の収集へ回したか)
+        # 認証切れ・利用上限で答えなかった面は、投稿の確かめの失敗(やり直し・喪失の異常)に数えない(投稿は済み。当番に回さない)
+        blocked = not late and cli_check("codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{tag}",
+                                         p.returncode if in_time else None, read_for_raw(wd / "session.log") or "")
+        if late or blocked:
+            # 締切で確かめを始められなかった・認証切れや利用上限で答えなかった投稿は、失ったことにせず読み直しの列へ(次の収集が
+            # 確かめる。Grok の検索はやり直さない)。2026-11-06 02:00: 締切を過ぎて確かめを起動できず、調べ終えていた8面の投稿を
+            # 「失う」と通知して捨てた。名指しは report_lost_posts が最後に1度(どの面の何件を次の収集へ回したか)。
+            # 2つの止まり方で同じ扱いにする(認証切れ・利用上限の分岐だけ判定の済んだ投稿まで列へ戻し、問いの喪失も伝えなかった。
+            # 検品役の監査 r8)
+            why = "収集の締切を過ぎて起動しなかった" if late else "CLI の認証切れ・利用上限で答えなかった"
+            if blocked:
+                ledger.setdefault("blocked", set()).add(q["key"])
             blocks = post_blocks(text) or [text]
             if final:
                 # 前の段で判定の済んだ投稿を問いの出し直しのためだけに回したもの(deep_only)は、未確認として列へ回さない(候補は前の段で
@@ -1581,20 +1601,14 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                 deep_only, tied_prev = ledger.get("deep_only") or set(), prev_tied.get(q["key"], set())
                 blocks = [b for b in blocks if post_key(post_url(b)) not in deep_only or post_key(post_url(b)) in tied_prev]
             if blocks:
-                ledger.setdefault("late", {}).setdefault(q["key"], []).extend(blocks)
+                if late:
+                    ledger.setdefault("late", {}).setdefault(q["key"], []).extend(blocks)
                 keep_pending_posts(q["key"], "\n\n".join(blocks))
             if wants_deep and final:
-                # 最後の段が起動しなければ、この塊の問い(deep.json)は出ない。列の確かめ直しは問いを使わないので失ったと1度伝える(下の
-                # 「確かめ直しでも書かなかった」と同じ。検品役の監査 r5)
+                # 最後の段が答えなければ、この塊の問い(deep.json)は出ない。列の確かめ直しは問いを使わないので失ったと1度伝える(下の
+                # 「確かめ直しでも書かなかった」と同じ。検品役の監査 r5・r8)
                 notify("collect", f"Grok の {q['key']} 面: X の原本でしか確かめられない問い(deep.json)が読めない"
-                                  "(収集の締切を過ぎて起動しなかった)。深掘りの機会を失う", ok=False)
-            shutil.rmtree(wd, ignore_errors=True)
-            continue
-        # 認証切れ・利用上限で答えなかった面は、投稿の確かめの失敗(やり直し・喪失の異常)に数えない(投稿は済み。当番に回さない)
-        if not late and cli_check("codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{tag}",
-                                  p.returncode if in_time else None, read_for_raw(wd / "session.log") or ""):
-            ledger.setdefault("blocked", set()).add(q["key"])
-            keep_pending_posts(q["key"], text)      # 捨てずに読み直しの列へ(次の収集で確かめ直す)
+                                  f"({why})。深掘りの機会を失う", ok=False)
             shutil.rmtree(wd, ignore_errors=True)
             continue
         # 時間切れ・異常終了のセッションが書いたファイルは答えにしない(全投稿を未処理としてやり直し・異常へ。監査指摘)
@@ -2728,7 +2742,10 @@ def with_jst_post_time(text: str) -> str:
 X_ORIGINAL = "原文(fxtwitter で読んだ投稿そのもの)"
 
 
-X_ORIGINALS_SEC = 180      # 1回の収集で原文を読む持ち時間の合計(確かめ役の時間を食わない。超えた投稿はこれまでどおり Grok の本文で確かめる)
+# 1回の収集で原文を読む持ち時間の合計(fxtwitter が遅い・落ちた日に確かめ役の時間を食わない。超えた投稿は Grok の本文で確かめる)。
+# 原文は塊ごとに起動の直前に読み、確かめと並行して進むので、収集の全投稿(実測 1回 400〜600件、1件 1〜1.5秒)が収まる長さにする
+# (以前の 180秒では投稿の 21〜36% しか読めなかった。2026-12-20〜23)
+X_ORIGINALS_SEC = float(os.environ.get("X_ORIGINALS_SEC", "1200"))
 X_ORIGINALS_END: list[float] = []      # この収集の原文の持ち時間の終わり(最初に読むときに決める)
 
 

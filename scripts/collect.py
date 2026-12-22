@@ -45,7 +45,7 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
                      EXPLORE_MAX_BUDGET_USD, JST, JobLockTimeout, job_lock, prompt_file, clean_url, append_metric, classify_source,
                      extract_periods, decode_html, html_to_text, loads_strict, needs_render, partial_output, quote_on_page, read_for_raw, reap, save_raw, schema_ok,
                      RenderFailed, browser_only, render_page, candidate_misplaced, maintenance_http_error, maintenance_redirect, RENDER_FINAL, RENDER_STATUS,
-                     merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good, page_topic,
+                     merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good, page_topic, mark_split_pages,
                      set_quiet, unbacked_facts,
                      anomaly, anomaly_shape, http_status, whywhy_exempt_status, checkout_edition_branch, classify_retag_lint, collect_oncall_end, commit_and_push, diagnose_anomalies,
                      edition_date, mark_collect_oncall, write_checked, write_atomic, COLLECT_OUTPUTS, settle_collect_outputs,
@@ -1858,7 +1858,8 @@ def chunk_posts(text: str, max_posts: int | None = None, max_bytes: int | None =
     max_posts = max_posts or VERIFY_CHUNK_POSTS
     max_bytes = max_bytes or VERIFY_CHUNK_BYTES
     blocks = post_blocks(text)
-    if len(blocks) <= 1 or (len(blocks) <= max_posts and len(text.encode("utf-8")) <= max_bytes):
+    # 書き出すときに末尾の改行を1バイト足すので、それも含めて上限と比べる(検品役の監査 r10 later)
+    if len(blocks) <= 1 or (len(blocks) <= max_posts and len(text.encode("utf-8")) + 1 <= max_bytes):
         return [text]       # 投稿の塊に分けられない一覧も、そのまま1つ(捨てない)
     out, cur, size = [], [], 0
     for b in blocks:
@@ -2744,7 +2745,8 @@ X_ORIGINAL = "原文(fxtwitter で読んだ投稿そのもの)"
 
 
 # 1回の収集で原文を読む持ち時間の合計(fxtwitter が遅い・落ちた日に確かめ役の時間を食わない。超えた投稿は Grok の本文で確かめる)。
-# 原文は塊ごとに起動の直前に読み、確かめと並行して進むので、収集の全投稿(実測 1回 400〜600件、1件 1〜1.5秒)が収まる長さにする
+# 原文は面ごとに塊に分ける前に読み(面の確かめは Grok の調べが終わった面から順に始まるので、ほかの面の調べと並行して進む)、
+# 面の確かめの締切も越えない。収集の全投稿(実測 1回 400〜600件、1件 1〜1.5秒)が収まる長さにする
 # (以前の 180秒では投稿の 21〜36% しか読めなかった。2026-12-20〜23)
 X_ORIGINALS_SEC = float(os.environ.get("X_ORIGINALS_SEC", "1200"))
 X_ORIGINALS_END: list[float] = []      # この収集の原文の持ち時間の終わり(最初に読むときに決める)
@@ -3180,6 +3182,7 @@ def merge_into_day_file(cands: list[dict], day: str) -> int:
             added += 1
     # まとめ記事では、既にある落ちた候補が正しい候補の告知と違い置き換わらないので、正しい候補が入った URL の落ちた候補を取り除く
     drop_misplaced_beside_good(existing)
+    mark_split_pages(existing, splits)      # 分けたページの印(告知が1件だけ次の号へ渡っても分けたページと分かる。検品役の監査 r10)
     # 保存済みの候補(直す前に GMT の日付で入ったもの)も、X の投稿の掲載日を投稿 ID の日本時間に揃える(監査指摘: マージは
     # published_date を引き継がず、再収集しても 10/20 のまま選定・執筆へ渡った)
     for c in existing:

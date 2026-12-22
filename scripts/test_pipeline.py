@@ -11551,6 +11551,25 @@ def test_split_page_candidates(tmp: Path):
         check(rec[a_id]["topic"] == "goods-a2" and set(nxt) == {b_id} and nxt[b_id]["facts"] == [b_dead]
               and nxt[b_id].get("deadline") == "2027-01-03",
               f"選定記録の告知がつなぎ直した鍵になった・判定できなかった告知 B を次の号へ引き継がない: {rec} {list(nxt)}")
+        # 号をまたいでも分けたページと分かる: 告知 A だけ読み、B だけ次の号へ写したあと、次の号の話題の照合と A の拾い直しで、
+        # B を A の主題へ寄せず、A の事実を B に混ぜない(検品役の監査 r10: 写した号では同じ URL の候補が1件になり、数では分からなかった)
+        qa = cand_row("qa", u, dedup_key="goods-qa", via="watch", brand="gaku", title="商品A", facts=["商品Aの事実"])
+        qb = cand_row("qb", u, dedup_key="goods-qb", via="watch", brand="gaku", title="商品B", facts=["商品Bの締切は1月3日"],
+                      deadline="2027-01-03")
+        collect.merge_into_day_file([dict(qa), dict(qb)], "2027-01-20")
+        check(all(c.get("split_page") for c in rd("2027-01-20")), f"分けたページの候補に印を付けていない: {rd('2027-01-20')}")
+        compose.record_candidates_read("2027-01-20", {c["id"]: c for c in rd("2027-01-20") if c["id"] == "qa"})
+        compose.carry_late_candidates("2027-01-21")
+        rows10 = rd("2027-01-21")
+        check([c["id"] for c in rows10] == ["qb"] and rows10[0].get("split_page"), f"写した告知に分けたページの印が無い: {rows10}")
+        collect.merge_into_day_file([cand_row("qa2", u, dedup_key="goods-qa", via="watch", brand="gaku", title="商品A",
+                                              facts=["商品Aの新しい事実"])], "2027-01-21")
+        rows10 = {c["id"]: c for c in rd("2027-01-21")}
+        cands10 = {i: dict(c) for i, c in rows10.items()}
+        changed10 = compose.storylink.link(cands10, "2027-01-21", tmp)
+        check(set(rows10) == {"qb", "qa2"} and rows10["qb"]["facts"] == ["商品Bの締切は1月3日"] and not changed10
+              and cands10["qb"]["dedup_key"] == "goods-qb",
+              f"号をまたいだまとめ記事で、A の拾い直しを B に混ぜた・B を A の主題へ寄せた: {rows10} {changed10}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
         d0, d1 = "2026-12-25", "2026-12-26"
         (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")

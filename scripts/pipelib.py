@@ -89,7 +89,19 @@ def split_page_urls(*lists, saved=()) -> set[str]:
             if dk and c.get("url") and not x_status_time(c["url"]):
                 seen2.setdefault(c["url"], set()).add(dk)
         out |= {u for u, ks in seen2.items() if len(ks) > 1}
+    # 分けたページの印(split_page)の付いた候補の URL も分けたページ(告知を1件だけ次の号へ写すと、同じ URL の候補が1件になり
+    # 数では分からなくなる。検品役の監査 r10)
+    out |= {c["url"] for rows in (*lists, *saved) for c in rows or []
+            if isinstance(c, dict) and c.get("split_page") and c.get("url") and not candidate_misplaced(c)}
     return out
+
+
+def mark_split_pages(rows: list[dict], splits: set[str]) -> None:
+    """分けたページ(splits)の候補に印(split_page: true)を付ける(候補が1件だけになった後の号でも、収集の入れ直し・組版の引き継ぎ・
+    話題の照合が告知で合わせるように。split_page_urls が読む)。写しの照合で落ちた候補・X の投稿には付けない。"""
+    for c in rows:
+        if c.get("url") in splits and not candidate_misplaced(c) and not x_status_time(c["url"]):
+            c["split_page"] = True
 
 
 def page_topic(c: dict) -> str:

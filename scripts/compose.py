@@ -55,7 +55,7 @@ from pipelib import (ENV, ROOT, CLAUDE_MODEL, CODEX_WRITE_MODEL, COMPOSE_WAVE, E
                      notify, notify_crash, now_jst, render_prompt, PROMPTS, ANOMALIES, anomaly, anomaly_shape, diagnose_anomalies, save_raw,
                      collect_slot_gaps,
                      partial_output, reap, loads_strict, read_answer, schema_ok, read_for_raw, compose_lock_wait_min,
-                     collect_oncall_handover_pending, candidate_misplaced, merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good, page_topic,
+                     collect_oncall_handover_pending, candidate_misplaced, merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good, page_topic, mark_split_pages,
                      write_checked,
                      FETCH_RECORD_ENV, fetched_urls, failed_urls, maintenance_urls, maintenance_notice, maintenance_rules, site_host,
                      MAINTENANCE_LEGACY_NOTICES, MAINTENANCE_NOTICE_FROM, ARCHIVE_NOTICE_FROM, archived_reads, live_fetched_urls,
@@ -522,6 +522,7 @@ def carry_late_candidates(date: str) -> list[str]:
                        + ", ".join(merged[prev][:10]))
     if log:
         drop_misplaced_beside_good(rows)    # 写した正しい候補と同じ URL の落ちた候補を残さない(収集と同じ規則)
+        mark_split_pages(rows, splits)      # 写した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)
         write_checked(target, json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     return log
 
@@ -762,6 +763,7 @@ def carry_dropped_candidates(date: str) -> list[str]:
             changed = True
     if changed:
         drop_misplaced_beside_good(rows)    # 戻した正しい候補と同じ URL の落ちた候補を残さない(収集と同じ規則)
+        mark_split_pages(rows, splits)      # 戻した告知が1件だけでも分けたページと分かる印(検品役の監査 r10)
         write_checked(target, json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     return [f"{prev}号で記事にならなかった記事の素材 {len(carried)}件を、この号の選定に戻した: " + ", ".join(carried[:10])] if carried else []
 

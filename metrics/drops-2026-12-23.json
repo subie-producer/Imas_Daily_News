@@ -1,0 +1,68 @@
+{
+ "gaku-sense-produce-select-pickup-gacha-2026": {
+  "title": "センスPアイドルセレクトピックアップガシャが12月26日10時59分に終わる。初回10連無料",
+  "stage": "執筆で見送り",
+  "why": "OTHER 依頼された必須手順では `.agents/skills/ibgs/SKILL.md` と `python3 scripts/fetch_page.py <url>` の実行が必要だが、提供された実行環境にファイルシステムを読む・コマンドを実",
+  "candidate_ids": [
+   "sched-2026-12-23-gaku-sense-produce-select-pickup-gacha-2026-締切前"
+  ]
+ },
+ "shiny-283-popup-after-sale-2026": {
+  "title": "283PRODUCTION POP UP SHOPの事後通販が本日15時からブシロード オンラインストアで始まり、絵画モチーフの新商品を販売する",
+  "stage": "執筆で落とした",
+  "why": "fetch_page.py で本文を取れていないページを根拠にしている: https://bushiroad-creative.com/105358/(new_facts・sources の url は、素材の url か、python3 scripts/fetch_page.py で本文を取れたページだけ。そのページ",
+  "candidate_ids": [
+   "sched-2026-12-23-shiny-283-popup-after-sale-2026-発売"
+  ]
+ },
+ "cg-netkeiba-collaboration-goods-2026": {
+  "title": "シンデレラガールズのnetkeibaグッズ、25日から先行販売",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I1の指摘により、2026年12月22日号で同じ公式告知の内容を既報としており、本稿に新しい事実や当日のトリガーがないため、記事を掲載しない。",
+  "candidate_ids": [
+   "202612230220-explore-1"
+  ]
+ },
+ "gaku-battlespirits-sleeves-2027": {
+  "title": "学マスのバトスピ公式スリーブ、2月27日発売",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式の発売告知またはそれを報じた報道を確認できなかった。バトルスピリッツ公式サイトの商品ページ候補 https://www.battlespirits.com/product/supply/supply-2027-sleeve-gakuen-idolmaster.php を fetc",
+  "candidate_ids": [
+   "202612230220-grok-48"
+  ]
+ },
+ "shiny-overlay-of-hopes-single-2026": {
+  "title": "シャニマスの新CD、本日発売　店舗特典も",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 校閲指摘I1に従い、同じ商品を伝える記事が紙面に重複するため本記事を取り下げる。",
+  "candidate_ids": [
+   "sched-2026-12-23-shiny-overlay-of-hopes-single-2026-発売"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "shiny-song-for-prism-album-2026"
+   ]
+  }
+ },
+ "gaku-duet-song-collection-2": {
+  "title": "学マス「Duet Song Collection」予約は12月25日まで",
+  "stage": "校閲ブロック",
+  "why": "R4 R4: 本文第1段落が、公式Xは12月21日の投稿で予約終了日を12月25日と案内したと書いているが、開いた投稿(fetch_page.py で読んだ原文、2026-12-21 20:19)は「予約終了まであと4日」とだけ書いており、12月",
+  "candidate_ids": [
+   "202612222337-grok-13",
+   "202612230220-grok-56",
+   "202612230220-grok-59"
+  ]
+ },
+ "million-cyber-planet-popup-general-order-2026": {
+  "title": "ミリオン「Cyber Planet」受注は12月23日まで",
+  "stage": "校閲ブロック",
+  "why": "R1 本文の「描き下ろしミニフォトカード」の『描き下ろし』は、この段落が根拠にしている F19(素材 sched-2 の「ミニフォトカードはランダムで箔押しサイン入り」)にも、12月16日の投稿の原文(『ミニフォトカードはランダムで箔押しサイン入",
+  "candidate_ids": [
+   "sched-2026-12-23-cyber-planet-popup-general-order-2026-締切",
+   "202612230220-grok-19",
+   "sched-2026-12-23-million-cyber-planet-pop-up-goods-order-2026-締切"
+  ]
+ }
+}

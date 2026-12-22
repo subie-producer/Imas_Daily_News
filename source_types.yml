@@ -319,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - shop2.netkeiba.com    # 合議で追加: コラボグッズの販売元。netkeiba 自社ショップの告知で、運営は株式会社ネッ
   - shop.netkeiba.com     # 合議で追加: netkeiba運営会社の販売元。アイマス以外のコラボ先で、アイマス本体ではない
   - gkms.remoment.jp      # 合議で追加: 催しの告知・整理券・販売情報。主催側の一次発信
   - dir.netkeiba.com      # 合議で追加: コラボ先の競馬サイトが有馬記念キャンペーンを告知
@@ -810,6 +811,7 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - daiya01357          # 合議で追加: 個人名義の玩具・カード情報アカウント。Amazon提携タグも個人のもの
     - yukino_tukiyana     # 合議で追加: 個人のガチャパーツのシェア投稿
     - ume184              # 合議で追加: 個人の2026年ライブ参加の振り返り
     - tottoko_mikinko     # 合議で追加: 個人による3D映像・台詞への反響投稿
@@ -1709,6 +1711,12 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=rn2wZEugK_o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2135366093665693944(公式)。IM@S RADIO #8 の放送後・アフタートークのアーカイブ告知と同じ配信
+  youtube.com/watch?v=HfZSEqxjAhQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imassc_prism/status/2135208961339187594(公式)。「ハナムケのハナタバ」MV の告知と同じ動画
+  shop.asobistore.jp/products/detail/241050-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134972269894017395(公式)。2nd Period HIF Blu-ray の受注告知と同じ商品のページ
+  lnk.to/bpDWBQ: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2122283555006898345(公式)。1st Single 予約・壁紙の告知と同じ商品の予約ページ
+  asobiticket2.asobistore.jp/receptions/2a663e25-c20a-4fc2-ae3a-6f64c66c3747: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134983849696546989(公式)。3rd Period BeComing の先行受付ページで、告知と同じ申込
+  youtube.com/watch?v=Y-C8_2J6uvQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2134538371611623712(公式)。リンク先の番組名がリンク元と同じ『ASOBINOTES』のお知らせ配信で、12/
   youtube.com/watch?v=zeHuiCZ-n88: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2134574543641489572(公式)。告知された上水流宇宙のPOPPY踊ってみた動画
   youtube.com/watch?v=TezmqIlFMTs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2134619827910156732(公式)。告知の合同配信そのものの視聴ページ
   shop.asobistore.jp/products/detail/255365-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2134851438933414216(公式)。告知のライブCDの予約先となる商品ページ

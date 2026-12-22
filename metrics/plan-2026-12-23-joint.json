@@ -1,0 +1,122 @@
+{
+ "decisions": {
+  "kamizuru-cosmo-happiy-crescendo-2026": {
+   "action": "article",
+   "angle": "上水流宇宙がアイカツアカデミー！の和央パリン、真未夢メエと『ハッピィクレッシェンド』を踊るコラボショート動画を公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-s2ex-launch-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "S2弾Ex 12/22稼働は 12/16・17・20号で既報。新事実なし、開始日も昨日"
+  },
+  "tours-s2ex-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "黛冬優子・SOS・衣装など全て 12/16号の本文にある。新事実・当日トリガーなし"
+  },
+  "tours-s2-ex-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PV公開と12/22開始は 12/20号の本文にある。新事実なし"
+  },
+  "im-s-radio-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "放送は12/22でもう終わっている。告知として出す日が過ぎた"
+  },
+  "moiw2025-bluray-perfectbox-order-2026": {
+   "action": "article",
+   "angle": "MOIW2025 Blu-ray PERFECT BOXの受注分の届け日予定が本日12月23日になった",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-kamizuru-cosmo-happiy-crescendo-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "上水流宇宙がアイカツアカデミー！の和央パリン、真未夢メエと『ハッピィクレッシェンド』を踊るコラボショート動画を公開した",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "kamizuru-cosmo-happiy-crescendo-2026",
+    "candidate_ids": [
+     "202612230220-grok-99",
+     "202612230220-grok-142"
+    ]
+   },
+   {
+    "slug": "joint-moiw2025-bluray-perfectbox-order-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "MOIW2025 Blu-ray PERFECT BOXの受注分の届け日予定が本日12月23日になった",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "moiw2025-bluray-perfectbox-order-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-moiw2025-bluray-perfectbox-order-2026-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-s2ex-launch-2026",
+    "reason": "既報",
+    "note": "S2弾Ex 12/22稼働は 12/16・17・20号で既報。新事実なし、開始日も昨日"
+   },
+   {
+    "dedup_key": "tours-s2ex-2026",
+    "reason": "既報",
+    "note": "黛冬優子・SOS・衣装など全て 12/16号の本文にある。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "tours-s2-ex-2026",
+    "reason": "既報",
+    "note": "PV公開と12/22開始は 12/20号の本文にある。新事実なし"
+   },
+   {
+    "dedup_key": "im-s-radio-2026-12-22",
+    "reason": "その他",
+    "note": "放送は12/22でもう終わっている。告知として出す日が過ぎた"
+   }
+  ],
+  "cross_brand": []
+ }
+}

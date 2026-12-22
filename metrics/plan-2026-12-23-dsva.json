@@ -1,0 +1,160 @@
+{
+ "decisions": {
+  "valiv-asobinotes-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号が26日19時配信を記事化済み。新事実なく、当日トリガーも未到来"
+  },
+  "va-liv-3rd-live-nagoya-ticket-2027": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE名古屋公演の現地チケット一般発売(先着)が12月26日12時に始まり、1月24日23時59分まで申し込める",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "valiv-3rdlive-ticket-2026(東京3次先行の素材)を統合。同じ申込行動"
+  },
+  "valiv-3rd-live-qonnect-as-one-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典の変更はログイン等のページ表示文言のみで、読者に関わる変更なし"
+  },
+  "valiv-3rdlive-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-nagoya-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ26日12時のチケット発売の二次情報。東京3次先行の事実も統合先へ"
+  },
+  "cosmo-dance-profile-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "過去の活動を振り返る紹介記事で、新事実・当日トリガーなし(carried の理由を踏襲)"
+  },
+  "vliv-cosmo-christmas-drawing-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "配信は12/22に終了済み"
+  },
+  "vliv-cosmo-choir-costume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで単体記事にしない"
+  },
+  "vliv-cosmo-final-members-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "メンバー限定配信は12/22に終了済み"
+  },
+  "vliv-manaka-absolute-compliance-clip-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "切り抜き動画の紹介のみで、読者が取る行動や期日がない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-va-liv-3rd-live-nagoya-ticket-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE名古屋公演の現地チケット一般発売(先着)が12月26日12時に始まり、1月24日23時59分まで申し込める",
+    "purpose": "新情報",
+    "lead_score": 80,
+    "dedup_key": "va-liv-3rd-live-nagoya-ticket-2027",
+    "candidate_ids": [
+     "202612222337-watch-2",
+     "202612230220-grok-140",
+     "202612230220-grok-146",
+     "202612230220-explore-7"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-asobinotes-stream-2026",
+    "reason": "既報",
+    "note": "12/22号が26日19時配信を記事化済み。新事実なく、当日トリガーも未到来"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-qonnect-as-one-2027",
+    "reason": "その他",
+    "note": "出典の変更はログイン等のページ表示文言のみで、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "cosmo-dance-profile-2026",
+    "reason": "既報",
+    "note": "過去の活動を振り返る紹介記事で、新事実・当日トリガーなし(carried の理由を踏襲)"
+   },
+   {
+    "dedup_key": "vliv-cosmo-christmas-drawing-2026",
+    "reason": "その他",
+    "note": "配信は12/22に終了済み"
+   },
+   {
+    "dedup_key": "vliv-cosmo-choir-costume-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで単体記事にしない"
+   },
+   {
+    "dedup_key": "vliv-cosmo-final-members-stream-2026",
+    "reason": "その他",
+    "note": "メンバー限定配信は12/22に終了済み"
+   },
+   {
+    "dedup_key": "vliv-manaka-absolute-compliance-clip-2026-12-22",
+    "reason": "その他",
+    "note": "切り抜き動画の紹介のみで、読者が取る行動や期日がない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

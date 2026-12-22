@@ -1,0 +1,200 @@
+{
+ "decisions": {
+  "million-12th-live-bluray-2026": {
+   "action": "article",
+   "angle": "ミリオン12thLIVE Blu-rayが本日12月23日発売。アソビストア特装版の受注分が届き始め、Lantisの店舗別特典(アニメイトのミニフォト・缶バッジなど)も決まった",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日の記事。店舗特典は既報の本文に無い新事実"
+  },
+  "million-12th-bluray-order-extension-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-12th-live-bluray-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品の発売日(予約は11/12に締切済み)"
+  },
+  "million-battle-of-theater11-black-lips-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-12th-live-bluray-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "キーは BLACK LIPS だが中身は12thLIVE Blu-rayの店舗特典。prior は別商品の記事"
+  },
+  "million-glow-together-cd-2026": {
+   "action": "article",
+   "angle": "「Glow Together」CDが本日12月23日発売。税込1,870円、表題曲とCDのみのドラマパートを収録",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売日がトリガー。予約開始の既報(10/22)の本文と突き合わせて書く"
+  },
+  "million-battle-of-theater-glow-together-release": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-glow-together-cd-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じCDの発売"
+  },
+  "million-gradation-event-2026": {
+   "action": "article",
+   "angle": "ミリシタ「Gradation」は本日20時59分に終了。イベントptランキングと累積報酬を狙える最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了日がトリガー"
+  },
+  "million-gradation-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-gradation-event-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じイベントの告知。既報に新事実なし"
+  },
+  "cyber-planet-popup-general-order-2026": {
+   "action": "article",
+   "angle": "Cyber Planet POP UP SHOP商品のMEDICOS ONLINE SHOP受注は本日12月23日が最終日。特典は付かず、一般発売は2月後半",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切日がトリガー。続報予約あり"
+  },
+  "million-cyber-planet-medicos-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cyber-planet-popup-general-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注の締切"
+  },
+  "million-cyber-planet-pop-up-goods-order-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cyber-planet-popup-general-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受注の締切"
+  },
+  "million-x-stream-theater-radio-playlist-letters-2026": {
+   "action": "article",
+   "angle": "「ラジオ#プレイリスト」のお便り募集は本日23時59分が最終日。テーマは「お悩み相談」と「ふつおた」",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切日がトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-gradation-event-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタ「Gradation」は本日20時59分に終了。イベントptランキングと累積報酬を狙える最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-gradation-event-2026",
+    "candidate_ids": [
+     "202612230220-grok-17",
+     "sched-2026-12-23-million-gradation-event-2026-終了",
+     "202612230220-grok-18"
+    ]
+   },
+   {
+    "slug": "million-glow-together-cd-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「Glow Together」CDが本日12月23日発売。税込1,870円、表題曲とCDのみのドラマパートを収録",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-glow-together-cd-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-million-glow-together-cd-2026-発売",
+     "202612230220-explore-3"
+    ]
+   },
+   {
+    "slug": "million-12th-live-bluray-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリオン12thLIVE Blu-rayが本日12月23日発売。アソビストア特装版の受注分が届き始め、Lantisの店舗別特典(アニメイトのミニフォト・缶バッジなど)も決まった",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "million-12th-live-bluray-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-million-12th-live-bluray-2026-発売",
+     "sched-2026-12-23-million-12th-live-bluray-2026-発売-src1",
+     "sched-2026-12-23-million-12th-live-bluray-2026-発売-src2",
+     "202612221835-explore-12",
+     "sched-2026-12-23-million-12th-bluray-order-extension-2026-発売"
+    ]
+   },
+   {
+    "slug": "million-cyber-planet-popup-general-order-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "Cyber Planet POP UP SHOP商品のMEDICOS ONLINE SHOP受注は本日12月23日が最終日。特典は付かず、一般発売は2月後半",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cyber-planet-popup-general-order-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-cyber-planet-popup-general-order-2026-締切",
+     "202612230220-grok-19",
+     "sched-2026-12-23-million-cyber-planet-pop-up-goods-order-2026-締切"
+    ]
+   },
+   {
+    "slug": "million-x-stream-theater-radio-playlist-letters-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「ラジオ#プレイリスト」のお便り募集は本日23時59分が最終日。テーマは「お悩み相談」と「ふつおた」",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "million-x-stream-theater-radio-playlist-letters-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-million-x-stream-theater-radio-playlist-letters-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

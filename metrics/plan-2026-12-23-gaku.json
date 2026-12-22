@@ -1,0 +1,905 @@
+{
+ "decisions": {
+  "gaku-gravure-solo-collection-vol-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の記事に価格・発売日・予約期限まで既出"
+  },
+  "gakuen-galakuta-road-vol8-kotone-meu-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "素材は3rdライブ開催決定で12/22 に記事化済み"
+  },
+  "cheerful-diner-season-2027": {
+   "action": "article",
+   "angle": "ハツボシストアの次回シーズンテーマが「チアフルダイナー」に決まり、1月前半(8日予定)に登場する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "antique-doll-goods-2026 のシルエット公開を統合"
+  },
+  "hatsuboshi-store-new-year-lottery-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-store-new-year-omikuji-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じおみくじ企画"
+  },
+  "antique-doll-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/18・12/19 の記事で販売中・展示と入店条件が既出"
+  },
+  "gaku-hiro-birthday-set-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21 に価格・内容まで記事化済み"
+  },
+  "gaku-bluray-shirube-final-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/09 の記事に価格・内容が既出"
+  },
+  "gaku-2nd-period-hif-bluray": {
+   "action": "article",
+   "angle": "2ndライブ(H.I.F)のBlu-rayが29,700円で、3枚組・お届けは2027年5月中旬",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-season-solo-collection-order": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/08 に記事化済み、締切1/10でトリガー無し"
+  },
+  "duet-song-collection-2": {
+   "action": "article",
+   "angle": "Duet Song Collection 第2弾の予約が12月25日で終わる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "クロスファイアと特装盤3種セットを統合"
+  },
+  "gaku-3rd-period-becoming-2027-premium-lottery": {
+   "action": "article",
+   "angle": "3rdライブのアソビストアプレミアム12か月会員先行抽選が1月3日まで受付、席種と価格・結果発表日が判明",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "席種価格と入金期間を含む"
+  },
+  "gaku-year-end-hatsuboshi-quiz-fourth-answer-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "クイズは12/21 に終了済み、正解発表の投稿のみ"
+  },
+  "gaku-china-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の記事にガシャ期間・MV日程まで既出"
+  },
+  "new-year-panel-mission-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "fukubukuro-pack-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "new-year-unit-select-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "new-year-login-bonus-cm-coin-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "new-year-login-bonus-jewels-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "gaku-fluffy-roomwear-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の400万DL記念の記事に既出"
+  },
+  "gaku-tour-limited-ssr50-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "gaku-step3-select-pickup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の9施策の記事に既出"
+  },
+  "gaku-tvcm-unlimited-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 のTVCM記念5施策の記事に既出"
+  },
+  "gaku-gearbeat-concerto-introduction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/17・12/20・12/22 の記事に紹介番組・入店予約が既出、開始は明日"
+  },
+  "gaku-battlespirits-sleeves-2027": {
+   "action": "article",
+   "angle": "バトルスピリッツのオフィシャルコラボスリーブ学園アイドルマスター(2種セット)が2027年2月27日発売予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kicho-zenkai-live-scene-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-another-idol-new-year-gasha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "莉波のライブシーン紹介はアナザーアイドル正月ガシャの告知と同じ出来事"
+  },
+  "gaku-gearbeat-concerto-fan-reactions-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の感想"
+  },
+  "gaku-mao-birthday-postcard-2027": {
+   "action": "article",
+   "angle": "ハツボシストアが有村麻央のメッセージ入り誕生日ポストカードをプレゼントする",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "日付は出典が1月18日と案内"
+  },
+  "gaku-hatsuboshi-store-duty-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "日直の定例案内のみで読者の行動が無い"
+  },
+  "gaku-mitenui-kanae-rinwa-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に価格・法被まで記事化済み"
+  },
+  "gaku-duet-crossfire-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "duet-song-collection-2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ Duet Song Collection 第2弾"
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "duet-song-collection-2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ Duet Song Collection 第2弾の特装盤セット"
+  },
+  "gaku-hatsuboshi-store-new-year-omikuji-2027": {
+   "action": "article",
+   "angle": "ハツボシストアで1月8日から、2,000円(税込)ごとに全28種のおみくじを店頭限定で1枚配る",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "hatsuboshi-store-new-year-lottery-2027 を統合"
+  },
+  "gaku-wafer-5-2027": {
+   "action": "article",
+   "angle": "ウエハース5の描き下ろしイラスト全14種が公開され、キャラメルブーケ衣装がモチーフ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売・種類数は12/22 に既出、イラスト公開が新しい"
+  },
+  "gaku-lalaport-collaboration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 のららぽーと5会場の記事に既出"
+  },
+  "lalaport-collab-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に会場・期間まで記事化済み"
+  },
+  "gaku-wafer-5": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に価格・発売時期・全35種まで記事化済み"
+  },
+  "gakuen-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に開催決定を記事化済み"
+  },
+  "gaku-hatsuboshi-radio-2026-year-end": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-radio-2026-12-23",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/23 放送回"
+  },
+  "gaku-hatsuboshi-long-hr-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に申込期限まで記事化済み"
+  },
+  "gaku-garakuta-road-ume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 のガラクタロード vol.8 の記事に既出"
+  },
+  "gaku-hiro-birthday-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21 に配信公開を記事化済み"
+  },
+  "gaku-kanae-1st-single": {
+   "action": "article",
+   "angle": "氷渡香名江 1st Single の予約が12月25日で終わる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gravure-gacha-kiccho-hare-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 の記事にMV・配信日程まで既出"
+  },
+  "gaku-hif-selection-screening-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に上映日時まで記事化済み、開始は26日"
+  },
+  "gaku-tops-logic-pickup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に記事化済み"
+  },
+  "gaku-platinum-gacha-ssr-pieces-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22 に記事化済み"
+  },
+  "gaku-another-idol-new-year-gasha-2027": {
+   "action": "article",
+   "angle": "アナザーアイドル'27 正月ガシャの『吉兆全開ハレの日です！！』ライブシーンが公開され、莉波が歌う場面が360°ライブ対応で紹介された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "kicho-zenkai-live-scene を統合。ガシャ期間は1/13〜2/5"
+  },
+  "gaku-kaihou-1st-single-unbalance-special-edition": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/05 に特装盤・予約期限を記事化済み、締切は1/10"
+  },
+  "antique-doll-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cheerful-diner-season-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "内容は新テーマのシルエット公開(チアフルダイナー)"
+  },
+  "gakuen-hatsuboshi-store-antique-doll-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/18・12/19 の記事に既出、新しい事実も当日のトリガーも無い"
+  },
+  "gaku-sense-produce-select-pickup-gacha-2026": {
+   "action": "article",
+   "angle": "センスPアイドルセレクトピックアップガシャが12月26日10時59分に終わる。初回10連無料",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "gaku-radio-2026-12-23": {
+   "action": "article",
+   "angle": "初星学園放送部が本日、年内最後の回を放送。小鹿なお・春咲暖が2026年の学マスを振り返る",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。gaku-hatsuboshi-radio-2026-year-end を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-cheerful-diner-season-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアの次回シーズンテーマが「チアフルダイナー」に決まり、1月前半(8日予定)に登場する",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cheerful-diner-season-2027",
+    "candidate_ids": [
+     "202612222337-grok-6",
+     "202612230220-grok-126"
+    ]
+   },
+   {
+    "slug": "gaku-2nd-period-hif-bluray",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "2ndライブ(H.I.F)のBlu-rayが29,700円で、3枚組・お届けは2027年5月中旬",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-2nd-period-hif-bluray",
+    "candidate_ids": [
+     "202612222337-grok-11",
+     "202612222337-grok-18"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-2",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Duet Song Collection 第2弾の予約が12月25日で終わる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "duet-song-collection-2",
+    "candidate_ids": [
+     "202612222337-grok-13",
+     "202612230220-grok-56",
+     "202612230220-grok-59"
+    ]
+   },
+   {
+    "slug": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "3rdライブのアソビストアプレミアム12か月会員先行抽選が1月3日まで受付、席種と価格・結果発表日が判明",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "candidate_ids": [
+     "202612222337-grok-14",
+     "202612222337-grok-19"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-sleeves-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトルスピリッツのオフィシャルコラボスリーブ学園アイドルマスター(2種セット)が2027年2月27日発売予定",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-battlespirits-sleeves-2027",
+    "candidate_ids": [
+     "202612230220-grok-48"
+    ]
+   },
+   {
+    "slug": "gaku-mao-birthday-postcard-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアが有村麻央のメッセージ入り誕生日ポストカードをプレゼントする",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-mao-birthday-postcard-2027",
+    "candidate_ids": [
+     "202612230220-grok-51"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-store-new-year-omikuji-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストアで1月8日から、2,000円(税込)ごとに全28種のおみくじを店頭限定で1枚配る",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-hatsuboshi-store-new-year-omikuji-2027",
+    "candidate_ids": [
+     "202612230220-grok-61",
+     "202612222337-grok-7"
+    ]
+   },
+   {
+    "slug": "gaku-wafer-5-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ウエハース5の描き下ろしイラスト全14種が公開され、キャラメルブーケ衣装がモチーフ",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-wafer-5-2027",
+    "candidate_ids": [
+     "202612230220-grok-62"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-1st-single",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江 1st Single の予約が12月25日で終わる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-kanae-1st-single",
+    "candidate_ids": [
+     "202612230220-grok-84"
+    ]
+   },
+   {
+    "slug": "gaku-another-idol-new-year-gasha-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "アナザーアイドル'27 正月ガシャの『吉兆全開ハレの日です！！』ライブシーンが公開され、莉波が歌う場面が360°ライブ対応で紹介された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-another-idol-new-year-gasha-2027",
+    "candidate_ids": [
+     "202612230220-grok-92",
+     "202612230220-grok-49"
+    ]
+   },
+   {
+    "slug": "gaku-sense-produce-select-pickup-gacha-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "センスPアイドルセレクトピックアップガシャが12月26日10時59分に終わる。初回10連無料",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-sense-produce-select-pickup-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-gaku-sense-produce-select-pickup-gacha-2026-締切前"
+    ]
+   },
+   {
+    "slug": "gaku-radio-2026-12-23",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部が本日、年内最後の回を放送。小鹿なお・春咲暖が2026年の学マスを振り返る",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-radio-2026-12-23",
+    "candidate_ids": [
+     "sched-2026-12-23-gaku-radio-2026-12-23-その他",
+     "202612230220-grok-76"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-gravure-solo-collection-vol-3-2027",
+    "reason": "既報",
+    "note": "12/22 の記事に価格・発売日・予約期限まで既出"
+   },
+   {
+    "dedup_key": "gakuen-galakuta-road-vol8-kotone-meu-2026",
+    "reason": "既報",
+    "note": "素材は3rdライブ開催決定で12/22 に記事化済み"
+   },
+   {
+    "dedup_key": "antique-doll-goods",
+    "reason": "既報",
+    "note": "12/18・12/19 の記事で販売中・展示と入店条件が既出"
+   },
+   {
+    "dedup_key": "gaku-hiro-birthday-set-2026",
+    "reason": "既報",
+    "note": "12/21 に価格・内容まで記事化済み"
+   },
+   {
+    "dedup_key": "gaku-bluray-shirube-final-2026",
+    "reason": "既報",
+    "note": "11/09 の記事に価格・内容が既出"
+   },
+   {
+    "dedup_key": "gaku-season-solo-collection-order",
+    "reason": "既報",
+    "note": "11/08 に記事化済み、締切1/10でトリガー無し"
+   },
+   {
+    "dedup_key": "gaku-year-end-hatsuboshi-quiz-fourth-answer-2026",
+    "reason": "その他",
+    "note": "クイズは12/21 に終了済み、正解発表の投稿のみ"
+   },
+   {
+    "dedup_key": "gaku-china-gacha-2027",
+    "reason": "既報",
+    "note": "12/22 の記事にガシャ期間・MV日程まで既出"
+   },
+   {
+    "dedup_key": "new-year-panel-mission-2027",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "fukubukuro-pack-2027",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "new-year-unit-select-gacha-2027",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "new-year-login-bonus-cm-coin-2027",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "new-year-login-bonus-jewels-2027",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-fluffy-roomwear-2026",
+    "reason": "既報",
+    "note": "12/22 の400万DL記念の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-tour-limited-ssr50-2026",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-step3-select-pickup-2026",
+    "reason": "既報",
+    "note": "12/22 の9施策の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-tvcm-unlimited-gacha-2026",
+    "reason": "既報",
+    "note": "12/22 のTVCM記念5施策の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-introduction-2026",
+    "reason": "既報",
+    "note": "12/17・12/20・12/22 の記事に紹介番組・入店予約が既出、開始は明日"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-fan-reactions-2026-12-22",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の感想"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-store-duty-2026-12-23",
+    "reason": "その他",
+    "note": "日直の定例案内のみで読者の行動が無い"
+   },
+   {
+    "dedup_key": "gaku-mitenui-kanae-rinwa-2026",
+    "reason": "既報",
+    "note": "12/22 に価格・法被まで記事化済み"
+   },
+   {
+    "dedup_key": "gaku-lalaport-collaboration-2026",
+    "reason": "既報",
+    "note": "12/22 のららぽーと5会場の記事に既出"
+   },
+   {
+    "dedup_key": "lalaport-collab-2027",
+    "reason": "既報",
+    "note": "12/22 に会場・期間まで記事化済み"
+   },
+   {
+    "dedup_key": "gaku-wafer-5",
+    "reason": "既報",
+    "note": "12/22 に価格・発売時期・全35種まで記事化済み"
+   },
+   {
+    "dedup_key": "gakuen-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22 に開催決定を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-long-hr-2027",
+    "reason": "既報",
+    "note": "12/22 に申込期限まで記事化済み"
+   },
+   {
+    "dedup_key": "gaku-garakuta-road-ume-2026",
+    "reason": "既報",
+    "note": "12/22 のガラクタロード vol.8 の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-hiro-birthday-stream-2026",
+    "reason": "既報",
+    "note": "12/21 に配信公開を記事化済み"
+   },
+   {
+    "dedup_key": "gravure-gacha-kiccho-hare-2027",
+    "reason": "既報",
+    "note": "12/22 の記事にMV・配信日程まで既出"
+   },
+   {
+    "dedup_key": "gaku-hif-selection-screening-2026",
+    "reason": "既報",
+    "note": "12/22 に上映日時まで記事化済み、開始は26日"
+   },
+   {
+    "dedup_key": "gaku-tops-logic-pickup-2027",
+    "reason": "既報",
+    "note": "12/22 に記事化済み"
+   },
+   {
+    "dedup_key": "gaku-platinum-gacha-ssr-pieces-2027",
+    "reason": "既報",
+    "note": "12/22 に記事化済み"
+   },
+   {
+    "dedup_key": "gaku-kaihou-1st-single-unbalance-special-edition",
+    "reason": "既報",
+    "note": "12/05 に特装盤・予約期限を記事化済み、締切は1/10"
+   },
+   {
+    "dedup_key": "gakuen-hatsuboshi-store-antique-doll-2026",
+    "reason": "既報",
+    "note": "12/18・12/19 の記事に既出、新しい事実も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

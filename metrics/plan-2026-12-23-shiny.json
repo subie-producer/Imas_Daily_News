@@ -1,0 +1,363 @@
+{
+ "decisions": {
+  "sidem-shiny-sparkle-showdown-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "10-1th LIVE の日程・会場・先行は12/21・12/22号に掲載済み。物販は shiny-10-1th-live-goods-2027 で扱う"
+  },
+  "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "S2弾Ex・レアカードは12/16・12/17・12/20号で報じ済み。新事実なし、開始は昨日"
+  },
+  "shiny-marui-merch-trade-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の譲渡募集投稿"
+  },
+  "shiny-higanshoryu-collab-visit-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告"
+  },
+  "shiny-refractions-goods-arrival-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の到着報告"
+  },
+  "shiny-hanamuke-no-hanataba-million-views-2026": {
+   "action": "article",
+   "angle": "コメティック「ハナムケのハナタバ」のMVが100万再生を突破したとシャニソン公式が発表した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アーカイブ・配信チケットは12/21号で報道済み。終了は12/28で3日以内でない"
+  },
+  "shiny-mattari-hbtk-january-2027": {
+   "action": "article",
+   "angle": "『まったりHBTK』1月度のMCは関根瞳と小澤麗那、ゲストは礒部花凜と峯田茉優。おたよりは12/23頃まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-10-1th-live-goods-2027": {
+   "action": "article",
+   "angle": "10-1th LIVE の公式グッズ事前販売。コメティック考案のホログラムTシャツ5,000円、受注は1月17日まで、4月上旬お届け",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/21号にある受注期限・コンサートライト以外のT シャツ価格・サイズ・お届け時期が新事実"
+  },
+  "shiny-song-for-prism-ar-thanks-gift-2026": {
+   "action": "article",
+   "angle": "シャニソンARキャンペーン参加のお礼として、無償プリズムジュエル250個とドレスオーダーチケット100枚をゲーム内で配布する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-afterparty-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号「打ち上げガシャなど開催中」で報道済み、新事実なし"
+  },
+  "shiny-mikoto-dare-ga-tame-pickup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号「美琴の新ピックアップガシャ開始」で報道済み"
+  },
+  "shiny-song-for-prism-album-2026": {
+   "action": "article",
+   "angle": "シャニソン新アルバム「Song for Prism」が本日12月23日に発売。価格2,970円と各店舗特典",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。店舗特典は9/11号に既出、発売日のトリガーで記事化"
+  },
+  "shiny-overlay-of-hopes-single-2026": {
+   "action": "article",
+   "angle": "CD「OVERLAY OF HOPES / 泡沫に染まる」が本日12月23日に発売。対象店舗で店舗特典付きを購入できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。12/2号に収録曲・特典あり、発売日のトリガー"
+  },
+  "shiny-merry-shinysmas-sp-2026": {
+   "action": "article",
+   "angle": "本日19時から生配信「メリー シャニスマス SP」。流行語大賞の発表に加え、Sonic Heartの登場、ささやきボイス第8弾(鈴木羽那)、ノクチル楽曲イベント「いつかのキミへ」の詳細も紹介される",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ生配信で詳細が出る3主題を統合した記事"
+  },
+  "shiny-sonic-heart-enza-debut-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-merry-shinysmas-sp-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細は同じ23日の生配信で紹介"
+  },
+  "shiny-whisper-voice-hana-suzuki-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-merry-shinysmas-sp-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細は同じ23日の生配信で紹介"
+  },
+  "shiny-283-popup-after-sale-2026": {
+   "action": "article",
+   "angle": "283PRODUCTION POP UP SHOPの事後通販が本日15時からブシロード オンラインストアで始まり、絵画モチーフの新商品を販売する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。出典は未確認だが前日号に既報の公式告知"
+  },
+  "shiny-itsuka-no-kimie-song-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-merry-shinysmas-sp-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細は同日19時の生配信で紹介"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-hanamuke-no-hanataba-million-views-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "コメティック「ハナムケのハナタバ」のMVが100万再生を突破したとシャニソン公式が発表した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-hanamuke-no-hanataba-million-views-2026",
+    "candidate_ids": [
+     "202612230220-grok-24"
+    ]
+   },
+   {
+    "slug": "shiny-mattari-hbtk-january-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『まったりHBTK』1月度のMCは関根瞳と小澤麗那、ゲストは礒部花凜と峯田茉優。おたよりは12/23頃まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-mattari-hbtk-january-2027",
+    "candidate_ids": [
+     "202612230220-grok-26"
+    ]
+   },
+   {
+    "slug": "shiny-10-1th-live-goods-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "10-1th LIVE の公式グッズ事前販売。コメティック考案のホログラムTシャツ5,000円、受注は1月17日まで、4月上旬お届け",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-10-1th-live-goods-2027",
+    "candidate_ids": [
+     "202612230220-grok-27",
+     "202612230220-grok-118",
+     "202612230220-grok-119"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-ar-thanks-gift-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンARキャンペーン参加のお礼として、無償プリズムジュエル250個とドレスオーダーチケット100枚をゲーム内で配布する",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-song-for-prism-ar-thanks-gift-2026",
+    "candidate_ids": [
+     "202612230220-grok-28"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-album-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソン新アルバム「Song for Prism」が本日12月23日に発売。価格2,970円と各店舗特典",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "shiny-song-for-prism-album-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-shiny-song-for-prism-album-2026-発売",
+     "sched-2026-12-23-shiny-song-for-prism-album-2026-発売-src1"
+    ]
+   },
+   {
+    "slug": "shiny-overlay-of-hopes-single-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "CD「OVERLAY OF HOPES / 泡沫に染まる」が本日12月23日に発売。対象店舗で店舗特典付きを購入できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-overlay-of-hopes-single-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-shiny-overlay-of-hopes-single-2026-発売"
+    ]
+   },
+   {
+    "slug": "shiny-merry-shinysmas-sp-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "本日19時から生配信「メリー シャニスマス SP」。流行語大賞の発表に加え、Sonic Heartの登場、ささやきボイス第8弾(鈴木羽那)、ノクチル楽曲イベント「いつかのキミへ」の詳細も紹介される",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-merry-shinysmas-sp-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-shiny-merry-shinysmas-sp-2026-開始",
+     "sched-2026-12-23-shiny-merry-shinysmas-sp-2026-開始-src1",
+     "sched-2026-12-23-shiny-sonic-heart-enza-debut-2026-その他",
+     "sched-2026-12-23-shiny-whisper-voice-hana-suzuki-2026-その他",
+     "sched-2026-12-23-shiny-itsuka-no-kimie-song-event-2026-その他"
+    ]
+   },
+   {
+    "slug": "shiny-283-popup-after-sale-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "283PRODUCTION POP UP SHOPの事後通販が本日15時からブシロード オンラインストアで始まり、絵画モチーフの新商品を販売する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-283-popup-after-sale-2026",
+    "candidate_ids": [
+     "sched-2026-12-23-shiny-283-popup-after-sale-2026-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-shiny-sparkle-showdown-2027",
+    "reason": "既報",
+    "note": "10-1th LIVE の日程・会場・先行は12/21・12/22号に掲載済み。物販は shiny-10-1th-live-goods-2027 で扱う"
+   },
+   {
+    "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+    "reason": "既報",
+    "note": "S2弾Ex・レアカードは12/16・12/17・12/20号で報じ済み。新事実なし、開始は昨日"
+   },
+   {
+    "dedup_key": "shiny-marui-merch-trade-2026-12-23",
+    "reason": "個人の話題",
+    "note": "個人の譲渡募集投稿"
+   },
+   {
+    "dedup_key": "shiny-higanshoryu-collab-visit-2026-12-22",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告"
+   },
+   {
+    "dedup_key": "shiny-refractions-goods-arrival-2026-12-22",
+    "reason": "個人の話題",
+    "note": "個人の到着報告"
+   },
+   {
+    "dedup_key": "shiny-still-blue-tickets",
+    "reason": "既報",
+    "note": "アーカイブ・配信チケットは12/21号で報道済み。終了は12/28で3日以内でない"
+   },
+   {
+    "dedup_key": "shiny-still-blue-afterparty-gacha-2026",
+    "reason": "既報",
+    "note": "12/22号「打ち上げガシャなど開催中」で報道済み、新事実なし"
+   },
+   {
+    "dedup_key": "shiny-mikoto-dare-ga-tame-pickup-2026",
+    "reason": "既報",
+    "note": "12/22号「美琴の新ピックアップガシャ開始」で報道済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

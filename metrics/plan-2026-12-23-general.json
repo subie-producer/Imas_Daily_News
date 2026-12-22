@@ -1,0 +1,95 @@
+{
+ "decisions": {
+  "im-s-radio-newyear-live-2027": {
+   "action": "article",
+   "angle": "IM＠S RADIOの次回は2027年1月5日20時から、放送時間を拡大したお正月の映像付き生配信になる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "imas-radio-episode-6-archive-2026-11-24": {
+   "action": "article",
+   "angle": "12月22日放送のIM＠S RADIO第8回の本編アーカイブが公開され、関根瞳さんの放送後メッセージとメンバー限定アフタートークも視聴できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "dedup_key は第6回だが中身は第8回(12/22)。アフタートークを統合"
+  },
+  "imas-fan-merch-exchange-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件のみ・未確認。12/22にグッズ交換の記事が既にある"
+  },
+  "imas-radio-aftertalk-2026-12-22": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-radio-episode-6-archive-2026-11-24",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/22放送のアフタートーク"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-im-s-radio-newyear-live-2027",
+    "brand": "general",
+    "rank": "small",
+    "angle": "IM＠S RADIOの次回は2027年1月5日20時から、放送時間を拡大したお正月の映像付き生配信になる",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "im-s-radio-newyear-live-2027",
+    "candidate_ids": [
+     "202612222337-watch-0",
+     "202612230220-grok-115"
+    ]
+   },
+   {
+    "slug": "general-imas-radio-episode-6-archive-2026-11-24",
+    "brand": "general",
+    "rank": "small",
+    "angle": "12月22日放送のIM＠S RADIO第8回の本編アーカイブが公開され、関根瞳さんの放送後メッセージとメンバー限定アフタートークも視聴できる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-radio-episode-6-archive-2026-11-24",
+    "candidate_ids": [
+     "202612230220-grok-9",
+     "202612230220-grok-11",
+     "202612230220-grok-101",
+     "202612230220-grok-102",
+     "202612230220-grok-103",
+     "202612230220-grok-116",
+     "202612230220-grok-117",
+     "202612220223-grok-3",
+     "202612220223-grok-4",
+     "202612220223-grok-161",
+     "202612230220-grok-107"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-fan-merch-exchange-2026-12-22",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿1件のみ・未確認。12/22にグッズ交換の記事が既にある"
+   }
+  ],
+  "cross_brand": []
+ }
+}

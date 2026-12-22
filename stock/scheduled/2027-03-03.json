@@ -876,5 +876,32 @@
   "verify": "confirmed",
   "event_date": "2027-03-03",
   "src_candidate_id": "202612211833-watch-9"
+ },
+ {
+  "id": "sched-2027-03-03-kanae-first-single-metamorphose-2027-発売",
+  "dedup_key": "kanae-first-single-metamorphose-2027",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single『メタモルフォーゼ』発売",
+  "kind": "発売",
+  "note": "CDの発売日。店頭・通販で購入できる",
+  "reserved_on": "2026-12-23",
+  "occurs_on": "2027-03-03",
+  "title": "氷渡香名江 1st Single『メタモルフォーゼ』予約受付中",
+  "url": "https://x.com/gkmas_official/status/2134971504161153295",
+  "source_type": "公式",
+  "facts": [
+   "氷渡香名江 1st Single『メタモルフォーゼ』が2027年3月3日発売予定。",
+   "予約受付終了まであと4日と告知された（投稿日時は2026年12月21日）。",
+   "ジャケットイラストは完全新規描き下ろし。",
+   "『初』のソロ歌唱バージョンをCD限定収録。",
+   "『Campus mode!!』のソロ歌唱バージョンをCD限定収録。",
+   "リンク: https://lnk.to/bpDWBQ",
+   "エンゲージメント: 中",
+   "言及アイドル: 氷渡香名江"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-03-03",
+  "src_candidate_id": "202612230220-grok-84"
  }
 ]

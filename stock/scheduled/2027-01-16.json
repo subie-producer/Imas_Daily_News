@@ -606,5 +606,40 @@
   "src_candidate_id": "202612170222-grok-51",
   "companion_of": "sched-2027-01-16-tours-momoko-birthday-maintenance-2026-開幕",
   "src_dedup_key": "tours-rhythm-live-festival-final-2027"
+ },
+ {
+  "id": "sched-2027-01-16-cg-phantom-rose-marche-popup-2027-開幕",
+  "dedup_key": "cg-phantom-rose-marche-popup-2027",
+  "brand": "cg",
+  "subject": "Phantom Rose Marche POP UP SHOP",
+  "kind": "開幕",
+  "note": "コトブキヤ秋葉原館5Fで、Masque:Rade描き下ろしのPOP UPを見に行ける",
+  "reserved_on": "2026-12-23",
+  "occurs_on": "2027-01-16",
+  "title": "シンデレラ Phantom Rose Marche POP UP SHOP(コトブキヤ秋葉原館)",
+  "url": "https://idolmaster-official.jp/news/01_20646",
+  "source_type": "公式",
+  "facts": [
+   "見出し: 【シンデレラ】1月16日(土)よりコトブキヤ秋葉原館にて「Phantom Rose Marche」開催決定！",
+   "2027年1月16日(土)よりコトブキヤ秋葉原館 5Fイベントスペースにて、POP UP SHOP【Phantom Rose Marche】の開催が決定",
+   "会場: コトブキヤ秋葉原館 5Fイベントスペース",
+   "日程(原文の🗓️表記): 2027年1月16日（土）～1月31日（日）",
+   "Masque:Rade の5人が新規描き下ろしイラストで登場",
+   "赤い薔薇がよく映えるゴシック衣装に身を包んだアイドルたちが登場",
+   "今後の続報をお楽しみに(原文)",
+   "エンゲージメント: 中",
+   "言及アイドル: Masque:Rade",
+   "POP UP SHOP「Phantom Rose Marche」を開催する。",
+   "開催場所: コトブキヤ秋葉原館 5Fイベントスペース",
+   "開催期間: 2027年1月16日（土）～1月31日（日）",
+   "Masque:Radeの5人が新規描き下ろしイラストで登場する。",
+   "アイドルたちは赤い薔薇が映えるゴシック衣装を身にまとう。",
+   "コトブキヤ秋葉原館 5FイベントスペースでPOP UP SHOP「Phantom Rose Marche」を開催する。"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-16",
+  "deadline": "2027-01-31",
+  "src_candidate_id": "202612221232-watch-0"
  }
 ]

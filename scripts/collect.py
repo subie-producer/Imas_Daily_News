@@ -45,7 +45,7 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
                      EXPLORE_MAX_BUDGET_USD, JST, JobLockTimeout, job_lock, prompt_file, clean_url, append_metric, classify_source,
                      extract_periods, decode_html, html_to_text, loads_strict, needs_render, partial_output, quote_on_page, read_for_raw, reap, save_raw, schema_ok,
                      RenderFailed, browser_only, render_page, candidate_misplaced, maintenance_http_error, maintenance_redirect, RENDER_FINAL, RENDER_STATUS,
-                     merge_candidate_facts,
+                     merge_candidate_facts, same_page_candidate, split_page_urls, AUTO_DEDUP_KEY,
                      set_quiet, unbacked_facts,
                      anomaly, anomaly_shape, http_status, whywhy_exempt_status, checkout_edition_branch, classify_retag_lint, collect_oncall_end, commit_and_push, diagnose_anomalies,
                      edition_date, mark_collect_oncall, write_checked, write_atomic, COLLECT_OUTPUTS, settle_collect_outputs,
@@ -2610,7 +2610,12 @@ def normalize(items: list[dict]) -> list[dict]:
             lf = clean_url(it.get("link_from") or "")
             if lf and link_key(lf) and page_key(lf) != page_key(url):
                 c["link_from"] = lf
-            if url in seen_url and not c.get("quotes") and not seen_url[url].get("quotes"):  # URL 重複は facts をマージ
+            # URL 重複は facts をマージ。ただし同じ経路が同じページ(X の投稿でない)に別の告知(dedup_key)を付けた候補は、ページを
+            # 告知ごとに分けたもの(まとめ記事)なので混ぜない(pipelib.split_page_urls と同じ基準。2026-12-22号)
+            split = (url in seen_url and seen_url[url]["via"] == c["via"] and seen_url[url]["dedup_key"] != dk
+                     and not AUTO_DEDUP_KEY.fullmatch(dk) and not AUTO_DEDUP_KEY.fullmatch(seen_url[url]["dedup_key"])
+                     and not x_status_time(url))
+            if url in seen_url and not split and not c.get("quotes") and not seen_url[url].get("quotes"):
                 tgt = seen_url[url]
                 tgt["facts"] = list(dict.fromkeys(tgt["facts"] + c["facts"]))
                 if c.get("link_from") and not tgt.get("link_from"):     # 後から得たリンク元も落とさない(監査指摘 2026-10-21)
@@ -3062,25 +3067,27 @@ def merge_into_day_file(cands: list[dict], day: str) -> int:
     当番の拾い直しで checkout した号と別日のファイルへ書く(監査指摘 rerun-collect-ignores-target-edition)。"""
     p = ROOT / "candidates" / f"{day}.json"
     existing = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
-    by_url = {c["url"]: c for c in existing}
     added = 0
+    # 同じページの候補へ合わせる。まとめ記事(1ページに複数の告知)は告知ごとの候補のまま残す(same_page_candidate)。
+    # 束の2件目以降が1件目と URL で合わさらないよう、分ける URL は束と既存のファイルを見て先に決める
+    splits = split_page_urls(cands, existing)
     # 写しの照合で落ちた候補(URL の取り違え)は、事実がこのページのものではない。このページの候補へ混ぜない
     # (混ぜると「弱いほうを採る」でこのページの正しい候補まで failed になる。監査指摘)。正しい候補を先に入れ、
     # 落ちた候補は同じ URL の候補が無いときだけ記録として残す。既にあるのが落ちた候補なら、正しい候補で置き換える
     misplaced = candidate_misplaced
     for c in sorted(cands, key=misplaced):
-        if c["url"] in by_url:
-            tgt = by_url[c["url"]]
+        tgt = same_page_candidate(c, existing, splits)
+        if tgt is not None:
             if misplaced(c):
                 continue
             if misplaced(tgt):
                 existing[existing.index(tgt)] = c
-                by_url[c["url"]] = c
                 continue
             merge_candidate_facts(tgt, c)
+        elif misplaced(c) and any(r.get("url") == c["url"] for r in existing):
+            continue    # まとめ記事でも、落ちた候補は同じ URL の候補があれば残さない
         else:
             existing.append(c)
-            by_url[c["url"]] = c
             added += 1
     # 保存済みの候補(直す前に GMT の日付で入ったもの)も、X の投稿の掲載日を投稿 ID の日本時間に揃える(監査指摘: マージは
     # published_date を引き継がず、再収集しても 10/20 のまま選定・執筆へ渡った)

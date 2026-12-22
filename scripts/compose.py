@@ -55,7 +55,8 @@ from pipelib import (ENV, ROOT, CLAUDE_MODEL, CODEX_WRITE_MODEL, COMPOSE_WAVE, E
                      notify, notify_crash, now_jst, render_prompt, PROMPTS, ANOMALIES, anomaly, anomaly_shape, diagnose_anomalies, save_raw,
                      collect_slot_gaps,
                      partial_output, reap, loads_strict, read_answer, schema_ok, read_for_raw, compose_lock_wait_min,
-                     collect_oncall_handover_pending, candidate_misplaced, merge_candidate_facts, write_checked,
+                     collect_oncall_handover_pending, candidate_misplaced, merge_candidate_facts, same_page_candidate, split_page_urls,
+                     write_checked,
                      FETCH_RECORD_ENV, fetched_urls, failed_urls, maintenance_urls, maintenance_notice, maintenance_rules, site_host,
                      MAINTENANCE_LEGACY_NOTICES, MAINTENANCE_NOTICE_FROM, ARCHIVE_NOTICE_FROM, archived_reads, live_fetched_urls,
                      HOST_GAP_DIR_ENV, host_gap_dir,
@@ -458,23 +459,27 @@ def carry_late_candidates(date: str) -> list[str]:
     終わった、など)を、この号の候補ファイルへ写す。収集は 06:00 前の分を前の号へ入れ、組版は自分の号のファイルしか
     読まないので、写さなければどの号の選定にも掛からない。
     前の号 P の候補の事実のうち、P〜前日の号の選定記録のどれでも(同じ id でも同じ URL でも)読まれていないものを未読とする。
-    この号に同じ URL(または同じ id の写し)の候補があれば、未読の事実だけをその候補へ増分マージし、裏取りの結果も
+    この号に同じページ(同じ URL。まとめ記事は同じ告知: same_page_candidate)の候補か同じ id の写しがあれば、未読の事実だけをその候補へ増分マージし、裏取りの結果も
     収集と同じ規則で引き継ぐ(同じページを拾い直していても、読んだ後に足された事実がこの号の候補にあるとは限らない)。
     無ければ候補を同じ id のまま写す。写した候補・事実はこの号の選定記録に入るので二度は写らない。P の選定記録が無い号
     (組版が選定まで進まなかった・記録を始める前の号)は遡らない。冪等。"""
     import copy
     target = ROOT / "candidates" / f"{date}.json"
     rows = json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
-    by_url = {c.get("url"): c for c in rows if c.get("url")}
     by_id = {c.get("id"): c for c in rows if c.get("id")}
     added: dict[str, list] = {}
     merged: dict[str, list] = {}
-    for prev, c, unread, _never_read in _late_facts(date):
-        tgt = by_url.get(c.get("url")) or by_id.get(c["id"])
+    late = list(_late_facts(date))
+    # まとめ記事(1ページに複数の告知)の候補は、同じ URL でも告知ごとに写す(収集の merge_into_day_file と同じ規則)。
+    # 分ける URL は、この号のファイルと、写す元の号のファイルそれぞれで決める
+    splits = split_page_urls(rows, *(json.loads((ROOT / "candidates" / f"{p}.json").read_text(encoding="utf-8"))
+                                     for p in sorted({p for p, *_ in late})))
+    for prev, c, unread, _never_read in late:
+        tgt = same_page_candidate(c, rows, splits) or by_id.get(c["id"])
         if tgt is None:
             c = copy.deepcopy(c)
             rows.append(c)
-            by_url[c.get("url")], by_id[c["id"]] = c, c
+            by_id[c["id"]] = c
             added.setdefault(prev, []).append(c["id"])
         elif candidate_misplaced(c):
             continue
@@ -482,7 +487,7 @@ def carry_late_candidates(date: str) -> list[str]:
             # この号の候補が写しの照合で落ちたもの: 収集と同じく正しい候補で置き換える
             c = copy.deepcopy(c)
             rows[rows.index(tgt)] = c
-            by_url[c.get("url")], by_id[c["id"]] = c, c
+            by_id[c["id"]] = c
             added.setdefault(prev, []).append(c["id"])
         elif merge_candidate_facts(tgt, {**c, "facts": unread}):
             merged.setdefault(prev, []).append(tgt["id"])
@@ -662,10 +667,12 @@ def carry_dropped_candidates(date: str) -> list[str]:
     src.update({s["id"]: c for s in load_scheduled(prev) if s.get("id") and (c := scheduled_as_candidate(s))})
     target = ROOT / "candidates" / f"{date}.json"
     rows = json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
-    by_url = {c.get("url"): c for c in rows if c.get("url")}
     by_id = {c.get("id"): c for c in rows if c.get("id")}
     # 写す先(同じページ = 同じ URL、無ければ id)ごとに、外れた記事の素材を全部まとめる(同じ URL の素材が複数あっても、
-    # 2件目以降の事実を落とさない。監査指摘)
+    # 2件目以降の事実を落とさない。監査指摘)。まとめ記事(1ページに複数の告知)は告知(dedup_key)ごとにまとめる
+    # (収集の merge_into_day_file と同じ規則。same_page_candidate)
+    splits = split_page_urls(rows, list(src.values()))
+    page = lambda c, cid: (f"{c['url']}\n{c.get('dedup_key') or ''}" if c.get("url") in splits else c.get("url")) or f"id:{cid}"
     groups: dict[str, dict] = {}
     settled = settled_drops(prev, ROOT)
     for slug, d in drops.items():
@@ -677,20 +684,20 @@ def carry_dropped_candidates(date: str) -> list[str]:
         for cid in d.get("candidate_ids") or []:
             c = src.get(cid)
             if c:
-                g = groups.setdefault(c.get("url") or f"id:{cid}", {"srcs": {}, "why": why})
+                g = groups.setdefault(page(c, cid), {"srcs": {}, "why": why})
                 g["srcs"][cid] = c
     # 戻した素材を前の号の選定がまた選ばなかった(計画に入らなかった)ものも戻す。選定で外れると外れた記事の記録に載らず、次の号に
     # 戻る経路が無かった(2026-10-14: 戻したログボを選定が前の号の理由で外し、締切の 10/15 号に戻らなかった)。回数の上限で止まる
     plan, _ = read_record(ROOT / "metrics" / f"plan-{prev}.json")
     picked = {i for a in (plan if isinstance(plan, dict) else {}).get("articles") or [] for i in a.get("candidate_ids") or []}
-    picked_urls = {src[i].get("url") for i in picked if i in src}
+    picked_pages = {page(src[i], i) for i in picked if i in src}
     for cid, c in src.items():
-        if c.get("carried") and cid not in picked and c.get("url") not in picked_urls:
+        if c.get("carried") and cid not in picked and page(c, cid) not in picked_pages:
             # 既報と同じとして外れた理由は引き継ぐ(選定が外したのはその理由が成り立ったから。捨てると次の号の選定に既報が見えない)
             why = f"{prev}号の選定で選ばれなかった(戻した素材)"
             if carried_not_news(c["carried"]):
                 why += f" / {c['carried']['why']}"
-            g = groups.setdefault(c.get("url") or f"id:{cid}", {"srcs": {}, "why": why})
+            g = groups.setdefault(page(c, cid), {"srcs": {}, "why": why})
             g["srcs"][cid] = c
     # 締切を過ぎた素材は、どちらの経路でも戻さない(監査指摘: 外れた記事の経路だけ締切を見ていなかった)
     expired = lambda c: bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(c.get("deadline") or ""))) and c["deadline"] < date
@@ -704,7 +711,7 @@ def carry_dropped_candidates(date: str) -> list[str]:
         # (残さないと、毎号拾い直す素材の回数が 1→2→無し→1 と戻る。監査指摘)。写す(候補が無い)のは上限まで
         n = max(int((c.get("carried") or {}).get("count") or 0) for c in srcs) + 1
         tag = {"from": prev, "count": n, "why": g["why"]}
-        tgt = (by_url.get(key) if not key.startswith("id:") else None) or next(
+        tgt = (same_page_candidate((good or srcs)[0], rows, splits) if not key.startswith("id:") else None) or next(
             (by_id[c["id"]] for c in srcs if c.get("id") in by_id), None)
         if tgt is None:
             if n > CARRY_DROPPED_MAX or not good:
@@ -714,7 +721,7 @@ def carry_dropped_candidates(date: str) -> list[str]:
                 merge_candidate_facts(new, c)
             new["carried"] = tag
             rows.append(new)
-            by_url[new.get("url")], by_id[new.get("id")] = new, new
+            by_id[new.get("id")] = new
             carried.append(new.get("id"))
             changed = True
             continue
@@ -722,7 +729,7 @@ def carry_dropped_candidates(date: str) -> list[str]:
             # この号の候補が写しの照合で落ちたもの: 収集・late の引き継ぎと同じく正しい候補で置き換える
             new = copy.deepcopy(good[0])
             rows[rows.index(tgt)] = new
-            by_url[new.get("url")], by_id[new.get("id")] = new, new
+            by_id[new.get("id")] = new
             tgt, changed = new, True
         for c in good:      # 前の号の事実と裏取りを既存の規則で引き継ぐ(重なりは除かれるので、何度呼んでも同じ)
             changed = merge_candidate_facts(tgt, c) or changed

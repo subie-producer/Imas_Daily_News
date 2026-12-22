@@ -11211,6 +11211,111 @@ def test_carry_reservation_deadline(tmp: Path):
         compose.ROOT = saved_root
 
 
+def test_split_page_candidates(tmp: Path):
+    """1ページに複数の告知が載るまとめ記事は、収集が告知ごとに分けた候補のまま、告知ごとの締切で残す(収集の候補ファイル・組版の
+    遅れた候補の写し・外れた記事の素材の戻しの3か所)。2026-12-22号: 公式の配信の告知まとめから観測が分けた35件が URL で1件に
+    まとまり、3rd ライブの先行申込(受付 1/3 締切)が「ガラクタロード vol.8」の候補に埋もれ、締切は別商品の予約の 2/21 になって
+    一面に載らなかった。単独の告知のページ(拾い直し)は、これまでどおり同じ URL で1件に合わせる。"""
+    import collect
+    for sub in ("candidates", "metrics", "docs/_posts"):
+        (tmp / sub).mkdir(parents=True, exist_ok=True)
+    u = "https://idolmaster-official.jp/news/01_20507"
+    gacha = cand_row("w0", u, dedup_key="gakuen-galakuta-road-vol8", brand="gaku", title="ガラクタロード vol.8 ガシャ",
+                     facts=["12/26(土)より、SSRの出現率が1.5倍"], event_date="2026-12-26")
+    cd = cand_row("w11", u, dedup_key="gakuen-gravure-solo-collection-vol3", brand="gaku", title="Gravure Solo Collection Vol.3",
+                  facts=["ASOBI STOREでのご予約は2027年2月21日(日)まで"], deadline="2027-02-21")
+    live = cand_row("w16", u, dedup_key="gakuen-3rd-period-becoming-2027", brand="gaku", title="The 3rd Period BeComing; 開催決定",
+                    facts=["受付期間: 2026年12月21日(月) 21:00 〜 2027年1月3日(日) 23:59",
+                           "本チケットは「アソビストアプレミアム12か月会員」のみ申し込み可能"],
+                    event_date="2027-06-12", deadline="2027-01-03")
+    rd = lambda d: json.loads((tmp / "candidates" / f"{d}.json").read_text(encoding="utf-8"))
+    saved_c, saved_root, saved_log = collect.ROOT, compose.ROOT, dict(compose.DROP_LOG)
+    try:
+        collect.ROOT = compose.ROOT = tmp
+        # 収集: 同じ束の告知ごとの候補を1件にまとめない。告知ごとの締切が残り、別の告知の事実が混ざらない
+        collect.merge_into_day_file([dict(gacha), dict(cd), dict(live)], "2026-12-22")
+        day = {c["dedup_key"]: c for c in rd("2026-12-22")}
+        got = day.get("gakuen-3rd-period-becoming-2027") or {}
+        check(len(day) == 3 and got.get("deadline") == "2027-01-03" and got.get("id") == "w16"
+              and "ASOBI STOREでのご予約は2027年2月21日(日)まで" not in got.get("facts", [])
+              and not any("受付期間" in f for f in day.get("gakuen-galakuta-road-vol8", {}).get("facts", [])),
+              f"まとめ記事の告知ごとの候補を URL で1件にまとめた・締切を別の告知のものにした: "
+              f"{[(c['id'], c.get('deadline'), len(c['facts'])) for c in rd('2026-12-22')]}")
+        # 同じ告知の拾い直しは、その告知の候補へ合わせる(別の候補にしない)。後の回で1件だけ来ても、まとめ記事のまま告知で合わせる
+        collect.merge_into_day_file([dict(live, id="x9", facts=["当落発表: 2027年1月20日(水) 13:00"])], "2026-12-22")
+        collect.merge_into_day_file([dict(cd, id="x8", dedup_key="gakuen-new-topic", facts=["新しい告知"])], "2026-12-22")
+        day = {c["dedup_key"]: c for c in rd("2026-12-22")}
+        check(len(day) == 4 and "当落発表: 2027年1月20日(水) 13:00" in day["gakuen-3rd-period-becoming-2027"]["facts"]
+              and day["gakuen-new-topic"]["facts"] == ["新しい告知"] and day["gakuen-galakuta-road-vol8"]["facts"] == gacha["facts"],
+              f"まとめ記事の拾い直しを、同じ告知の候補へ合わせない・別の告知へ混ぜた: {sorted(day)}")
+        # 単独の告知のページは、拾い直しで dedup_key の書き方が変わっても同じ URL で1件に合わせる(これまでどおり)
+        one = "https://example.jp/news/single"
+        collect.merge_into_day_file([cand_row("s1", one, dedup_key="topic-a", facts=["事実1"], deadline="2027-01-05")], "2026-12-23")
+        collect.merge_into_day_file([cand_row("s2", one, dedup_key="topic-a-2026", facts=["事実2"], deadline="2027-01-10")], "2026-12-23")
+        rows = rd("2026-12-23")
+        check(len(rows) == 1 and rows[0]["facts"] == ["事実1", "事実2"] and rows[0]["deadline"] == "2027-01-10",
+              f"単独の告知のページの拾い直しを、同じ URL で合わせなくなった: {rows}")
+        # 同じ回でも、別の経路(観測と探索)が同じページを拾って dedup_key の書き方が違うだけなら1件に合わせる(同じ知らせを二重にしない)。
+        # X の投稿は1つの投稿なので、同じ経路が別の dedup_key を付けても分けない
+        two = "https://example.jp/news/two-paths"
+        xu = "https://x.com/gkmas_official/status/2134991723059458282"
+        collect.merge_into_day_file([cand_row("v1", two, dedup_key="a", via="watch", facts=["観測"]),
+                                     cand_row("v2", two, dedup_key="a-2026", via="explore", facts=["探索"]),
+                                     cand_row("x1", xu, dedup_key="hr", via="grok", facts=["HR"]),
+                                     cand_row("x2", xu, dedup_key="hr-sp", via="grok", facts=["先行"]),
+                                     cand_row("n1", "https://a.example/nokey", dedup_key="auto-0", via="explore", facts=["f1"]),
+                                     cand_row("n2", "https://a.example/nokey", dedup_key="auto-1", via="explore", facts=["f2"])], "2026-12-27")
+        rows = {c["url"]: c for c in rd("2026-12-27")}
+        check(len(rd("2026-12-27")) == 3 and rows[two]["facts"] == ["観測", "探索"] and rows[xu]["facts"] == ["HR", "先行"]
+              and rows["https://a.example/nokey"]["facts"] == ["f1", "f2"],
+              f"別の経路の拾い直し・X の投稿・dedup_key の無い候補(仮の鍵)を、まとめ記事として分けた: "
+              f"{[(c['id'], c['facts']) for c in rd('2026-12-27')]}")
+        # 正規化(写しの無い候補の URL での合わせ)も、同じ経路が告知ごとに分けたページは混ぜない
+        saved_idols = collect.load_idol_brands
+        try:
+            collect.load_idol_brands = lambda: {}
+            got = collect.normalize([{"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha", "facts": ["ガシャ"], "_via": "watch"},
+                                     {"url": u, "title": "先行", "brand": "gaku", "dedup_key": "live", "facts": ["先行"],
+                                      "deadline": "2027-01-03", "_via": "watch"},
+                                     {"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha-2026", "facts": ["拾い直し"],
+                                      "_via": "explore"}])
+        finally:
+            collect.load_idol_brands = saved_idols
+        check([(c["dedup_key"], c["facts"], c.get("deadline")) for c in got]
+              == [("gacha", ["ガシャ", "拾い直し"], None), ("live", ["先行"], "2027-01-03")],
+              f"正規化が、まとめ記事の告知ごとの候補を URL で混ぜた・別の経路の拾い直しを合わせない: "
+              f"{[(c['dedup_key'], c['facts'], c.get('deadline')) for c in got]}")
+        # 組版(遅れた候補の写し): 前の号の告知ごとの候補を、この号の同じ URL の別の告知の候補へ混ぜない
+        (tmp / "candidates" / "2026-12-21.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")
+        compose.record_candidates_read("2026-12-21", {})
+        (tmp / "candidates" / "2026-12-24.json").write_text(json.dumps([dict(gacha, id="g2")], ensure_ascii=False), encoding="utf-8")
+        compose.carry_late_candidates("2026-12-24")
+        rows = {c["dedup_key"]: c for c in rd("2026-12-24")}
+        check(len(rows) == 3 and rows["gakuen-3rd-period-becoming-2027"].get("deadline") == "2027-01-03"
+              and rows["gakuen-galakuta-road-vol8"]["facts"] == gacha["facts"] and not rows["gakuen-galakuta-road-vol8"].get("deadline"),
+              f"遅れた候補の写しが、まとめ記事の別の告知の候補へ混ぜた: {[(k, v.get('deadline'), v['facts']) for k, v in rows.items()]}")
+        # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
+        d0, d1 = "2026-12-25", "2026-12-26"
+        (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")
+        (tmp / "metrics" / f"plan-{d0}.json").write_text(json.dumps({"articles": [{"slug": "live", "candidate_ids": ["w16"]},
+                                                                                 {"slug": "gacha", "candidate_ids": ["w0"]}]}),
+                                                         encoding="utf-8")
+        compose.DROP_LOG.clear()
+        compose.DROP_LOG[d0] = {"live": ("3rd ライブ", "執筆で見送り", "NO_PRIMARY_SOURCE")}
+        compose.persist_drops(d0)
+        (tmp / "candidates" / f"{d1}.json").write_text(json.dumps([dict(gacha, id="g3")], ensure_ascii=False), encoding="utf-8")
+        compose.carry_dropped_candidates(d1)
+        rows = {c["dedup_key"]: c for c in rd(d1)}
+        back = rows.get("gakuen-3rd-period-becoming-2027") or {}
+        check(len(rows) == 2 and back.get("id") == "w16" and back.get("deadline") == "2027-01-03" and back.get("carried")
+              and not rows["gakuen-galakuta-road-vol8"].get("carried") and rows["gakuen-galakuta-road-vol8"]["facts"] == gacha["facts"],
+              f"外れた告知の素材を、まとめ記事の別の告知の候補へ混ぜた・戻さない: {[(k, v.get('deadline'), v.get('carried')) for k, v in rows.items()]}")
+    finally:
+        collect.ROOT, compose.ROOT = saved_c, saved_root
+        compose.DROP_LOG.clear()
+        compose.DROP_LOG.update(saved_log)
+
+
 def test_carry_dropped_candidates(tmp: Path):
     """前の号の計画に入ったのに紙面に載らなかった記事の素材を、次の号の選定に戻す(2026-10-13: 報道を出典にしてよいと決めたログボが、
     翌号の選定に戻る経路が無かった)。組み直しで戻った記事は写さない。同じ素材は CARRY_DROPPED_MAX 回まで。冪等。選定に理由が見える。"""
@@ -24398,6 +24503,7 @@ def main() -> int:
     test_carry_not_news_reason(tmp / "cnn")
     test_carry_reservation_deadline(tmp / "crd")
     test_carry_dropped_candidates_schema(tmp / "cdcs")
+    test_split_page_candidates(tmp / "spc")
     test_late_facts_reach_plan_index(tmp / "lfpi")
     test_late_facts_hidden_per_candidate(tmp / "lfhpc")
     test_release_reads_latest_run(tmp / "rlr")

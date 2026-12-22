@@ -59,6 +59,41 @@ def candidate_misplaced(c: dict) -> bool:
     return bool(c.get("quotes")) and str(c.get("verify_note") or "").startswith("写しが出典の本文に無い")
 
 
+AUTO_DEDUP_KEY = re.compile(r"auto-\d+")     # 収集の正規化が dedup_key の無い候補に振る仮の鍵(collect.normalize)
+
+
+def split_page_urls(*lists) -> set[str]:
+    """1つのページに複数の告知が載っている URL(まとめ記事)。どれか1つの一覧(取り込む束・既にある候補ファイル)の中で、同じ収集の
+    経路(via)が同じ URL に dedup_key を2種類以上付けていれば、ページを読んだモデルが告知ごとの候補に分けたものとして、URL ではなく
+    告知(dedup_key)で合わせる。一覧・経路をまたいで数えない(同じページを別の回・別の経路で拾い直して dedup_key の書き方が変わった
+    だけのものを、別の告知と取り違えて同じ知らせの候補を二重にしない)。X の投稿は1つの投稿なので分けない。
+    2026-12-22号: 公式のまとめ記事(配信の告知まとめ)から観測が告知ごとに分けた34件が、URL が同じなので1件にまとまり、
+    3rd ライブの先行申込(締切 1/3)が別商品の予約締切(2/21)の「ガラクタロード vol.8」の候補に埋もれて一面に載らなかった。"""
+    out: set[str] = set()
+    for rows in lists:
+        seen: dict[tuple, set] = {}
+        for c in rows or []:
+            # モデルが付けた dedup_key だけを数える(付けなかった候補に正規化が振る仮の鍵 auto-<番号> は候補ごとに違うので、数えると
+            # 同じページの拾い直しを別の告知に分ける)
+            dk = str(c.get("dedup_key") or "") if isinstance(c, dict) else ""
+            if dk and not AUTO_DEDUP_KEY.fullmatch(dk) and c.get("url") and not x_status_time(c["url"]):
+                seen.setdefault((c["url"], c.get("via") or c.get("_via") or ""), set()).add(dk)
+        out |= {u for (u, _), ks in seen.items() if len(ks) > 1}
+    return out
+
+
+def same_page_candidate(c: dict, rows: list[dict], splits: set[str]) -> dict | None:
+    """候補 c を合わせる先(同じページの候補)を rows から選ぶ。無ければ None(別の候補として足す)。まとめ記事の URL(splits)は
+    同じ告知(dedup_key)の候補だけ、それ以外は同じ URL の候補(収集の拾い直し・組版の引き継ぎの共通)。"""
+    u = c.get("url")
+    if not u:
+        return None
+    same = [r for r in rows if r.get("url") == u]
+    if u in splits:
+        return next((r for r in same if r.get("dedup_key") == c.get("dedup_key")), None)
+    return same[0] if same else None
+
+
 def merge_candidate_facts(tgt: dict, c: dict) -> bool:
     """同じページの候補 c の facts を tgt へ増分マージする(収集の再検出と、組版が前の号の未読の事実を引き継ぐときの共通)。
     足したら裏取りの結果も引き継ぎ、弱いほうを採る。締切(deadline)は遅いほうを採る。facts か締切かリンク元か原本の時刻が変わったら True。"""

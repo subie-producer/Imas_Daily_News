@@ -1507,13 +1507,16 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             if not text or re.fullmatch(r"(なし|見つからない)[。\s]*", text):
                 continue
             text = dedupe_posts(text)   # 公式アカウントの遡りのページの境目で重なった投稿を1つにする
-            # 原文(fxtwitter)と日本時間の日時の行は、塊ごとに起動の直前に足す(下の起動。面の全投稿を先に読むと、読み終えるまで
-            # その面の確かめが始まらない)
-            if "codex" in CLI_BLOCKED:
-                # この収集で確かめ役の CLI が止まっている: 起動せず読み直しの列へ(下の止まった面と同じ扱い。投稿は済み)
-                ledger.setdefault("blocked", set()).add(q["key"])
-                keep_pending_posts(q["key"], text)
-                continue
+            # 投稿の原文(fxtwitter)を足してから塊に分ける(塊の大きさは渡す一覧そのもので決める。検品役の監査 r9)。原文の読みも
+            # この確かめの締切を越えない(読むのはどの塊も起動する前なので、起動したセッションの回収を待たせない)。日時の行は url の次
+            # (やり直しの書き出しには二重に足さない)。以前は収集全体で 180秒しか読まず、投稿の7〜8割は Grok の写した本文だけで
+            # 確かめていた(2026-12-20〜23 に原文の付いた投稿は 21〜36%)。確かめ役は元の投稿・引用元の本文が無いと判断できずに
+            # 書かずに終えた(2026-12-23 02:16 の gakuen 面の確かめ直し: 原文 0件の10件で「元投稿の本文が一覧に無い」)
+            if "codex" not in CLI_BLOCKED and not deadline_passed() and time.time() < deadline:
+                text = with_x_originals(text, until=deadline)
+            text = with_jst_post_time(text)
+            # 確かめ役の CLI が止まっている収集でも塊にして、起動せずに下の止まった塊と同じ扱いにする(判定の済んだ投稿を列へ戻さない・
+            # 問いの喪失を伝える。検品役の監査 r9)
             parts = chunk_posts(text)
             queue += [(q, suffix + (f"-p{i}" if len(parts) > 1 else ""), part) for i, part in enumerate(parts, 1)]
         running = []
@@ -1525,15 +1528,9 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                 q, tag, part = queue.pop(0)
                 try:
                     wd = explore_workdir(f"verify-{q['key']}{tag}")
-                    p = None
-                    if took and not deadline_passed() and time.time() < deadline:
-                        # 投稿の原文(fxtwitter)を足してから渡す。日時の行は url の次(やり直しの書き出しには二重に足さない)。
-                        # 以前は収集全体で 180秒しか読まず、投稿の7〜8割は Grok の写した本文だけで確かめていた(2026-12-20〜23 に
-                        # 原文の付いた投稿は 21〜36%)。確かめ役は元の投稿・引用元の本文が無いと判断できずに書かずに終えた
-                        # (2026-12-23 02:16 の gakuen 面の確かめ直し: 原文 0件の10件で「元投稿の本文が一覧に無い」)
-                        part = with_jst_post_time(with_x_originals(part))
                     (wd / "x-posts.md").write_text(part + "\n", encoding="utf-8")
-                    if p is None and took and not deadline_passed() and time.time() < deadline:
+                    p = None
+                    if took and "codex" not in CLI_BLOCKED and not deadline_passed() and time.time() < deadline:
                         prompt = render_prompt("grok-verify", INPUT=wd / "x-posts.md", OUT=wd / "items.json", DEEP=wd / "deep.json", POSTS=wd / "posts.json",
                                                BRAND=q["brand"], TOPIC=q["topic"], TODAY=now_jst().strftime("%Y-%m-%d"),
                                                SINCE=grok_since(q["key"]), RULES=COLLECT_RULES, ITEM=COLLECT_ITEM)
@@ -1577,14 +1574,18 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
     prev_tied = ({k: ledger.setdefault("tied", {}).pop((k, suffix.removesuffix("-again")), set())
                   for k in {j[0]["key"] for j in waited}} if final else {})
     for q, tag, wd, text, p, in_time in waited:
-        late = p is None      # 収集の締切を過ぎて起動しなかった
+        # 起動しなかった塊: この収集で確かめ役の CLI が先に止まっていた(別の塊・面が認証切れ・利用上限で止めた)か、収集の締切を過ぎた
+        cli_stopped = p is None and "codex" in CLI_BLOCKED
+        late = p is None and not cli_stopped
         # 何より先に、Luna が書いたものを生の出力として残す(このあとの処理で止まっても原因を追えるように)
-        save_raw(edition_date(), f"grok-verify-{q['key']}{tag}", "", "収集の締切を過ぎたので起動しなかった" if late else "",
-                 None if late else p.returncode,
+        save_raw(edition_date(), f"grok-verify-{q['key']}{tag}", "",
+                 "収集の締切を過ぎたので起動しなかった" if late else "確かめ役の CLI が止まっていたので起動しなかった" if cli_stopped else "",
+                 None if p is None else p.returncode,
                  files={n: read_for_raw(wd / n) for n in ("x-posts.md", "items.json", "posts.json", "deep.json", "session.log")})
         # 認証切れ・利用上限で答えなかった面は、投稿の確かめの失敗(やり直し・喪失の異常)に数えない(投稿は済み。当番に回さない)
-        blocked = not late and cli_check("codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{tag}",
-                                         p.returncode if in_time else None, read_for_raw(wd / "session.log") or "")
+        blocked = cli_stopped or (p is not None and cli_check(
+            "codex", "collect", f"{now_jst():%H:%M} の収集 X の投稿の確かめ {q['key']} 面{tag}",
+            p.returncode if in_time else None, read_for_raw(wd / "session.log") or ""))
         if late or blocked:
             # 締切で確かめを始められなかった・認証切れや利用上限で答えなかった投稿は、失ったことにせず読み直しの列へ(次の収集が
             # 確かめる。Grok の検索はやり直さない)。2026-11-06 02:00: 締切を過ぎて確かめを起動できず、調べ終えていた8面の投稿を
@@ -2789,26 +2790,37 @@ def x_originals_deadline() -> float:
     return min(X_ORIGINALS_END[0], DEADLINE) if DEADLINE else X_ORIGINALS_END[0]
 
 
-def with_x_originals(text: str, read=None) -> str:
+def with_x_originals(text: str, read=None, until: float | None = None) -> str:
     """Grok の書き出しの X の投稿ごとに、fxtwitter で読んだ原文を url の行の次に足す(read はテスト用の差し替え。既定は x_post)。
     2026-11-25 号: Grok が書いた投稿 ID が存在せず、確かめ役は Grok の書いた本文を投稿の中身として候補にした。
     無い投稿には「無い」と書く。読めなかった投稿には何も足さない(これまでどおり Grok の本文で確かめる)。
     原文の行は「  > 」で字下げする(投稿の url の行と取り違えて、投稿ごとの結果の突き合わせに数えない)。
-    持ち時間(x_originals_deadline)を過ぎたら残りは読まない(fxtwitter が遅い・落ちた日に確かめ役の時間を食わない。Sol 監査 must_fix)"""
-    read = read or (lambda u: x_post(u, timeout=15, deadline=x_originals_deadline()))
+    持ち時間(x_originals_deadline)を過ぎたら残りは読まない(fxtwitter が遅い・落ちた日に確かめ役の時間を食わない。Sol 監査 must_fix)。
+    until(時刻)を渡されたら、それも越えない(確かめの締切。検品役の監査 r9)。
+    日本時間の日時の行が url の次に既にある投稿(前の回で原文が読めなかった書き出しの確かめ直し・読み直しの列)は、その行の後ろに
+    足す(url の次に足すと、日時の行が url の次でなくなり with_jst_post_time がもう1行足した。検品役の監査 r9 later)"""
+    def limit() -> float:
+        d = x_originals_deadline()
+        return min(d, until) if until is not None else d
+    read = read or (lambda u: x_post(u, timeout=15, deadline=limit()))
     lines = text.split("\n")
     out = []
-    for i, line in enumerate(lines):
+    i = 0
+    while i < len(lines):
+        line = lines[i]
         out.append(line)
+        i += 1
         m = POST_URL_LINE.match(line)
-        if not m or not x_status_id(m.group(1)) or any(X_ORIGINAL in ln for ln in lines[i + 1:i + 3]) or deadline_passed():
+        if (not m or not x_status_id(m.group(1)) or any(X_ORIGINAL in ln for ln in lines[i:i + 2]) or deadline_passed()
+                or (until is not None and time.time() >= until)):
             continue
         r = read(m.group(1))
-        if r["kind"] == "gone":
-            out.append(f"- {X_ORIGINAL}: この投稿は無い({r['why']})")
-        elif r["kind"] == "ok":
-            out.append(f"- {X_ORIGINAL}:")
-            out += [f"  > {ln}" for ln in r["text"].split("\n")]
+        add = ([f"- {X_ORIGINAL}: この投稿は無い({r['why']})"] if r["kind"] == "gone"
+               else [f"- {X_ORIGINAL}:", *(f"  > {ln}" for ln in r["text"].split("\n"))] if r["kind"] == "ok" else [])
+        if add and i < len(lines) and JST_POST_TIME in lines[i]:
+            out.append(lines[i])        # 日時の行を url の次に保ったまま、その後ろに原文
+            i += 1
+        out += add
     return "\n".join(out)
 
 

@@ -1689,7 +1689,8 @@ def test_grok_verify_chunks(tmp: Path):
 
     def run(name: str, silent_first: set[int], parallel: int = 2, cut_after: int | None = None,
             nodeep_first: set[int] = frozenset(), silent_again: bool = False, body: str | None = None,
-            answer_only: int | None = None, use_deep: bool | None = None, blocked_again: bool = False):
+            answer_only: int | None = None, use_deep: bool | None = None, blocked_again: bool = False,
+            stop_cli_after_first: bool = False):
         root = tmp / name
         root.mkdir(parents=True)
         (root / "cg.md").write_text(body or text, encoding="utf-8")
@@ -1724,6 +1725,9 @@ def test_grok_verify_chunks(tmp: Path):
             state["peak"] = max(state["peak"], state["live"])
             inputs.append((wd.name, urls))
             state.setdefault("orig", []).append((wd / "x-posts.md").read_text(encoding="utf-8").count(collect.X_ORIGINAL))
+            state.setdefault("bytes", []).append(len((wd / "x-posts.md").read_bytes()))
+            if stop_cli_after_first:        # 最初の塊のあと、別の塊が確かめ役の CLI を利用上限で止めた(この収集では以後起動しない)
+                collect.CLI_BLOCKED["codex"] = {"kind": "limit"}
             if ("-again" not in wd.name and idx in silent_first) or ("-again" in wd.name and silent_again):
                 return P()      # 何も書かずに終わる(2026-12-21 の型)
             (wd / "items.json").write_text("[]", encoding="utf-8")
@@ -1757,6 +1761,8 @@ def test_grok_verify_chunks(tmp: Path):
             for n, v in saved.items():
                 setattr(collect, n, v)
             collect.subprocess.Popen, collect.time.sleep = saved_popen, saved_sleep
+            if stop_cli_after_first:
+                collect.CLI_BLOCKED.pop("codex", None)
         run.notes = notes
         return inputs, deep, state, ledger, pending
 
@@ -1774,14 +1780,28 @@ def test_grok_verify_chunks(tmp: Path):
     # 付かなかった。2026-12-23 02:16 の gakuen 面は原文 0件の塊で確かめ役が書かずに終えた)
     saved_xp = collect.x_post
     try:
-        collect.x_post = lambda u, **kw: {"kind": "ok", "text": f"原文 {u}"}
+        collect.x_post = lambda u, **kw: {"kind": "ok", "text": f"原文 {u}\n" + "長い日本語の原文。" * 80}
         real = [f"https://x.com/gkmas_official/status/{2134969892231393711 + i}" for i in range(25)]
         inputs_o, _, state_o, _, _ = run("originals", set(),
                                          body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(real)))
     finally:
         collect.x_post = saved_xp
-    check([len(us) for _, us in inputs_o] == state_o.get("orig"),
+    check([len(us) for _, us in inputs_o] == state_o.get("orig") and sum(state_o.get("orig") or []) == 25,
           f"塊の投稿に原文(fxtwitter)を付けて渡していない: {[(n, len(us)) for n, us in inputs_o]} / 原文 {state_o.get('orig')}")
+    # 塊の大きさは原文を付けた後の一覧で決める(付ける前に分けると、渡す一覧が VERIFY_CHUNK_BYTES を超えた。検品役の監査 r9)
+    check(max(state_o.get("bytes") or [0]) <= collect.VERIFY_CHUNK_BYTES and len(set(n for n, _ in inputs_o)) == len(inputs_o),
+          f"原文を付けた一覧が塊の上限を超えた・塊の名前が重なった: {state_o.get('bytes')} / 上限 {collect.VERIFY_CHUNK_BYTES} "
+          f"{[n for n, _ in inputs_o]}")
+    # 原文の読みは確かめの締切(until)を越えない。前の回で原文が読めず日時の行だけある投稿には、日時の行の後ろに足す(日時を二重に
+    # しない。検品役の監査 r9 later)
+    one = f"### 1\n- url: {real[0]}\n- 本文: 告知"
+    ok_read = lambda u: {"kind": "ok", "text": "原文"}
+    check(collect.with_x_originals(one, ok_read, until=collect.time.time() - 1) == one, "確かめの締切を過ぎても原文を読んだ")
+    first = collect.with_jst_post_time(one)         # 1回目は原文が読めなかった
+    again2 = collect.with_jst_post_time(collect.with_x_originals(first, ok_read))
+    ls2 = again2.split("\n")
+    check(again2.count(collect.JST_POST_TIME) == 1 and collect.JST_POST_TIME in ls2[2] and ls2[3] == f"- {collect.X_ORIGINAL}:",
+          f"日時の行がある投稿に、原文を url の次に足した・日時を二重に足した: {again2}")
     # 締切: 2本起動したところで締切。起動しなかった塊の投稿は失わず、読み直しの列へ
     inputs, _, _, ledger, pending = run("late", set(), cut_after=2)
     started = [u for _, us in inputs for u in us]
@@ -1835,6 +1855,13 @@ def test_grok_verify_chunks(tmp: Path):
     check(sorted(pend_b) == sorted(fresh[1:]) and not led_b["lost"] and "cg" in led_b.get("blocked", set())
           and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
           f"確かめ直しが認証切れ・利用上限で止まった塊で、列へ回す投稿・問いの喪失の通知が違う: 列 {pend_b} / {led_b['lost']} / {run.notes}")
+    # 同じ塊で、別の塊が先に確かめ役の CLI を止めていて確かめ直しを起動しない: 判定の済んだ投稿は列へ回さず、問いの喪失を1度通知する
+    # (検品役の監査 r9)
+    inputs_c, _, _, led_c, pend_c = run("mixed-cli-stopped", set(), nodeep_first={0}, answer_only=1, stop_cli_after_first=True,
+                                        body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
+    check(not [n for n, _ in inputs_c if "-again" in n] and sorted(pend_c) == sorted(fresh[1:]) and not led_c["lost"]
+          and "cg" in led_c.get("blocked", set()) and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
+          f"CLI が先に止まった収集の確かめ直しで、列へ回す投稿・問いの喪失の通知が違う: {inputs_c} 列 {pend_c} / {led_c['lost']} / {run.notes}")
     # Grok を回さない回の読み直しの列の確かめ(use_deep=False)は問いを使わない: 判定が済み deep.json だけ無い塊は確かめ直さず
     # 喪失も通知しない。判定の済んでいない投稿だけは従来どおり確かめ直す(検品役の監査 r6)
     fresh_body = "\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh))

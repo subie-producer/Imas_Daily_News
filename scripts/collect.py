@@ -1593,7 +1593,6 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         # (2026-10-06 の洗い出しで判明: 候補の配列だけを受けていたので、Luna が開けなかった・飛ばした投稿が記録なしに消えた。
         #  定点観測で新着を失ったのと同じ型)。候補そのものが読めなければ「候補にした」の申告も当てにならないので、全投稿が残り
         posts_ans = read_json_list(wd / "posts.json") if got is not None else None
-        requeued_all = False
         left = (post_blocks(text) or [text]) if got is None else unaccounted_posts(text, posts_ans, got)
         raw_asks = read_json_list(wd / "deep.json") if in_time and p.returncode == 0 else None
         retry = left    # 確かめ直し(-again)へ回す投稿(済んだかどうかの記録は left で付ける)
@@ -1638,10 +1637,6 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
                     ledger.setdefault("requeued", {}).setdefault(q["key"], []).extend(fresh)
                     keep_pending_posts(q["key"], "\n\n".join(fresh))
                     left = [b for b in left if b not in fresh]
-                    # 塊の投稿が全部次の収集へ回ったときだけ、問いも次の収集が出し直す(下で「失う」と通知しない)。判定の済んだ投稿
-                    # (deep_only)が残る塊は、その投稿の問いを出し直す先が無いので通知する(検品役の監査 r3)
-                    requeued_all = ({post_key(post_url(b)) for b in post_blocks(text)}
-                                    <= {post_key(post_url(b)) for b in fresh})
         if left and final:
             # 2回目でも残った投稿は、申告で終えない(当番のなぜなぜへ)。どの投稿を失うかを最後の段のあとで名指しする
             why = f"{'候補の一覧が読めない' if got is None else '投稿ごとの結果に無い・読めなかった'}、{ended}"
@@ -1650,8 +1645,10 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
             # 崩れて候補にしなかった候補の中身は、ほかの段でこの投稿が済んでいても戻らない(その段の答えにしか無い)。済みで消さない
             ledger.setdefault("broken", set()).update(k for k in map(post_key, map(post_url, left)) if k in tied)
         # 問い(deep.json)を書かなかった回は、確かめ直し(-again)で全投稿を確かめ直すので、問いもそこで出し直される(失っていない。
-        # 候補の一覧も読めなかった回も同じ。2026-10-21 02:19 の sidem 面)。通知するのは確かめ直しでも書かなかったときだけ
-        if raw_asks is None and wants_deep and final and not requeued_all:
+        # 候補の一覧も読めなかった回も同じ。2026-10-21 02:19 の sidem 面)。通知するのは確かめ直しでも書かなかったときだけ。
+        # 投稿を読み直しの列へ回しても、次の収集はふつう Grok の深掘りをしない回(GROK_HOURS)で問いを使わないので、問いは失う
+        # (列へ回したことを理由に省かない。検品役の監査 r4)
+        if raw_asks is None and wants_deep and final:
             # 「問いなし([])」と「書けなかった」を分ける。原本の確かめを黙って失わない(監査指摘 r116)
             notify("collect", f"Grok の {q['key']} 面: X の原本でしか確かめられない問い(deep.json)が読めない"
                               f"({ended})。深掘りの機会を失う", ok=False)

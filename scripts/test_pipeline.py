@@ -1776,8 +1776,8 @@ def test_grok_verify_chunks(tmp: Path):
     check(len(again) == 1 and sorted(again[0][1]) == sorted(posts[:10]) and len(deep.get("cg", [])) == 3 and not ledger["lost"]
           and not [m for ok, m in run.notes if not ok and "deep.json" in m],
           f"deep.json を書かなかった塊を確かめ直しへ回さず、問いを失ったと通知した: {again} {deep} {run.notes}")
-    # 確かめ直しでも答えなかった投稿: 日の浅い投稿は失わず読み直しの列へ(問いも次の収集が出し直すので「失う」と通知しない)。
-    # 日の経った投稿は回し続けず、失ったと名指しする
+    # 確かめ直しでも答えなかった投稿: 日の浅い投稿は失わず読み直しの列へ。日の経った投稿は回し続けず、失ったと名指しする。
+    # 問い(deep.json)は次の収集がふつう出し直さない(深掘りは Grok の回だけ)ので、列へ回しても失ったと1度通知する(検品役の監査 r4)
     now_id = lambda d: ((int((collect.now_jst() - collect.datetime.timedelta(days=d)).timestamp() * 1000) - 1288834974657) << 22) + 7
     fresh = [f"https://x.com/imas_official/status/{now_id(0) + i}" for i in range(3)]
     old = [f"https://x.com/imas_official/status/{now_id(5) + i}" for i in range(2)]
@@ -1792,8 +1792,9 @@ def test_grok_verify_chunks(tmp: Path):
           f"{ledger.get('requeued')} {run.notes}")
     _, _, _, ledger, pending = run("requeue-all", {0}, silent_again=True,
                                    body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
-    check(sorted(pending) == sorted(fresh) and not ledger["lost"] and not [m for ok, m in run.notes if not ok and "deep.json" in m],
-          f"全部を読み直しの列へ回した塊の問いを、失ったと通知した: {run.notes}")
+    check(sorted(pending) == sorted(fresh) and not ledger["lost"]
+          and len([m for ok, m in run.notes if not ok and "deep.json" in m]) == 1,
+          f"全部を読み直しの列へ回した塊で、問いの喪失を1度だけ通知しない(次の収集は問いを出し直さない): {run.notes}")
     # 判定の済んだ投稿と済んでいない投稿が混ざった塊が deep.json を書かず、確かめ直しも答えない: 済んでいない投稿だけ列へ回し、
     # 済んだ投稿の問いは出し直す先が無いので失ったと1度通知する。済んだ投稿は失ったと名指ししない(検品役の監査 r3)
     _, _, _, led_m, pend_m = run("mixed", set(), nodeep_first={0}, silent_again=True, answer_only=1,

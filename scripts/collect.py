@@ -45,7 +45,7 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
                      EXPLORE_MAX_BUDGET_USD, JST, JobLockTimeout, job_lock, prompt_file, clean_url, append_metric, classify_source,
                      extract_periods, decode_html, html_to_text, loads_strict, needs_render, partial_output, quote_on_page, read_for_raw, reap, save_raw, schema_ok,
                      RenderFailed, browser_only, render_page, candidate_misplaced, maintenance_http_error, maintenance_redirect, RENDER_FINAL, RENDER_STATUS,
-                     merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good,
+                     merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good, page_topic,
                      set_quiet, unbacked_facts,
                      anomaly, anomaly_shape, http_status, whywhy_exempt_status, checkout_edition_branch, classify_retag_lint, collect_oncall_end, commit_and_push, diagnose_anomalies,
                      edition_date, mark_collect_oncall, write_checked, write_atomic, COLLECT_OUTPUTS, settle_collect_outputs,
@@ -1596,11 +1596,16 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         requeued_all = False
         left = (post_blocks(text) or [text]) if got is None else unaccounted_posts(text, posts_ans, got)
         raw_asks = read_json_list(wd / "deep.json") if in_time and p.returncode == 0 else None
+        retry = left    # 確かめ直し(-again)へ回す投稿(済んだかどうかの記録は left で付ける)
         if wants_deep and raw_asks is None and got is not None and not final:
             # 投稿の判定は書いたのに、原本の問い(deep.json)を書かずに終えたセッション(「deep.json は空配列にしてください」と言って
             # 書かない・書き終える前にやめる)。問いの有無が分からないので、塊の投稿を全部確かめ直し(-again)へ回して問いを出し直させる
-            # (以前はやり直さずに「深掘りの機会を失う」と通知していた。2026-12-17〜22 に毎日)
-            left = post_blocks(text) or [text]
+            # (以前はやり直さずに「深掘りの機会を失う」と通知していた。2026-12-17〜22 に毎日)。判定の済んだ投稿は済んだまま記録し、
+            # 確かめ直しが落ちても失ったと名指ししない(検品役の監査 r2)
+            retry = post_blocks(text) or [text]
+            left_now = {post_key(post_url(b)) for b in left}
+            ledger.setdefault("deep_only", set()).update(
+                k for k in map(post_key, map(post_url, retry)) if k and k not in left_now)
         # 候補にするのは、投稿を済みと数えるのと同じ判定(candidate_usable)を通ったものだけ。崩れた候補を欄を落として候補にしながら
         # 投稿は未処理と数えると、候補にした投稿を「失った」と通知する(2026-10-22 02:39 の gakuen 面)。崩れた候補の元の投稿は
         # 未処理として確かめ直し(-again)へ回り、どの投稿にも結び付かない崩れた候補は、確かめ直せないのでここで名指しする
@@ -1612,12 +1617,17 @@ def verify_grok_faces(queries: list[dict], outdir: Path, suffix: str = "",
         ledger.setdefault("stray", []).extend((q["key"], u) for u in stray)
         left_keys = {post_key(post_url(b)) for b in left}
         ledger["settled"] |= {k for k in map(post_key, map(post_url, post_blocks(text))) if k and k not in left_keys}
-        if left and not final:
+        if final:
+            # 前の段で判定の済んだ投稿を、問いを出し直すためだけに確かめ直したもの(deep_only)は、ここで答えが無くても失っていない・
+            # 回さない(崩れた候補の投稿は、ほかの段で済んでいても中身が戻らないので従来どおり名指しする)
+            deep_only = ledger.get("deep_only") or set()
+            left = [b for b in left if post_key(post_url(b)) not in deep_only or post_key(post_url(b)) in tied]
+        if retry and not final:
             # 残った投稿は面ごとに集め、ループのあとで <key><suffix>-again.md に書き出して、もう1回だけ確かめさせる
             face = left_by_face.setdefault(q["key"], (q, [], set()))
-            face[1].extend(left)
+            face[1].extend(retry)
             face[2].update(tied & left_keys)
-        elif left:
+        elif left and final:
             if got is None or posts_ans is None:
                 # 確かめ直しでもセッションが答えずに終えた(候補の一覧か投稿ごとの結果を書かない)。投稿を読んで判断した結果ではないので、
                 # 投稿から日が浅いものは失わずに読み直しの列へ回し、次の収集がもう一度確かめる(Luna が書かずにやめるのは1割ほどで、
@@ -2654,14 +2664,16 @@ def normalize(items: list[dict]) -> list[dict]:
             print(f"候補を正規化できずに捨てた({type(e).__name__}: {e}): {it.get('url')[:80]!r}", flush=True)
             anomaly("collect", f"候補を正規化できずに捨てた({type(e).__name__}: {e}): {it.get('url')}")
             continue
-    # 同じページの写しの無い候補どうしは facts をマージする。写しのある候補は、裏取り(写しの照合)の**前に**混ぜない(取り違えた
-    # 候補の事実と写しを混ぜると、このページの正しい候補まで failed になる。監査指摘。別の候補として裏取りし、日別ファイルへ
-    # 入れるときに結合する)。まとめ記事(同じ経路が1ページを告知ごとに分けた)は同じ告知どうしだけ。分ける URL は一覧の全体から
-    # 先に決める(入力の順で1件目と比べると、別の経路・仮の鍵の候補が先に来たときにまた1件にまとまる。検品役の監査 r1)
-    splits = split_page_urls(out)
+    # 同じページ・同じ経路・同じ告知(page_topic)の写しの無い候補どうしだけ facts をマージする。写しのある候補は、裏取り(写しの照合)
+    # の**前に**混ぜない(取り違えた候補の事実と写しを混ぜると、このページの正しい候補まで failed になる。監査指摘。別の候補として
+    # 裏取りし、日別ファイルへ入れるときに結合する)。経路・告知をまたいだ同じ URL の結合と、まとめ記事かどうか(split_page_urls)の
+    # 判断は、既にある日別ファイルも見られる merge_into_day_file に任せる(ここで経路をまたいで合わせると、同じ経路が告知を分けた
+    # 根拠が消えて日別ファイルでまた1件にまとまり、束だけでは既に分けたページだと分からない。検品役の監査 r1・r2)
     merged: list[dict] = []
     for c in out:
-        tgt = None if c.get("quotes") else same_page_candidate(c, [m for m in merged if not m.get("quotes")], splits)
+        tgt = None if c.get("quotes") else next(
+            (m for m in merged if not m.get("quotes") and m["url"] == c["url"] and m["via"] == c["via"]
+             and page_topic(m) == page_topic(c)), None)
         if tgt is None:
             merged.append(c)
             continue

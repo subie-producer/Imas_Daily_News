@@ -1792,6 +1792,22 @@ def test_grok_verify_chunks(tmp: Path):
                                    body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
     check(sorted(pending) == sorted(fresh) and not ledger["lost"] and not [m for ok, m in run.notes if not ok and "deep.json" in m],
           f"全部を読み直しの列へ回した塊の問いを、失ったと通知した: {run.notes}")
+    # 読み直しの列へ回すのは、投稿の日時が過去 VERIFY_REQUEUE_DAYS 日以内のものだけ(未来の日時に戻る ID・日時の分からない書き出しは
+    # 回さない。境目を含む。検品役の監査 r1・r2 later)
+    t0 = collect.now_jst().replace(microsecond=0)
+    sid = lambda t: ((int(t.timestamp() * 1000) - 1288834974657) << 22)
+    blk = lambda t: f"### 1\n- url: https://x.com/imas_official/status/{sid(t)}\n- 本文: 告知"
+    saved_now = collect.now_jst
+    try:
+        collect.now_jst = lambda: t0
+        d = collect.datetime.timedelta
+        got_ok = [collect.verify_requeue_ok(blk(t0 + d(seconds=1))), collect.verify_requeue_ok(blk(t0)),
+                  collect.verify_requeue_ok(blk(t0 - d(days=collect.VERIFY_REQUEUE_DAYS))),
+                  collect.verify_requeue_ok(blk(t0 - d(days=collect.VERIFY_REQUEUE_DAYS, seconds=1))),
+                  collect.verify_requeue_ok("### 1\n- 本文: URL の無い書き出し")]
+    finally:
+        collect.now_jst = saved_now
+    check(got_ok == [False, True, True, False, False], f"読み直しの列へ回す投稿の日時の境目が違う(未来・今・ちょうど・過ぎた・不明): {got_ok}")
     # 本番は面ごとの記録を merge_ledger で1つにまとめてから最後に1度だけ名指しする。回した投稿もまとめに入り、後の段で済んだ投稿を
     # 除いて1度だけ伝える(検品役の監査 r1: まとめる欄に無く、通知が欠けた)
     total = collect.lost_posts_ledger()
@@ -7757,9 +7773,11 @@ def test_verify_crash_reasks_deep(tmp: Path):
     check(deep == {"sidem": ask} and not lost("nodeep_recover"),
           f"deep.json を書かなかった1回目を確かめ直さない・確かめ直しで問いが出たのに通知した: {deep} {lost('nodeep_recover')}")
     for mode, ended in (("nodeep_twice", "締切内に終わった"), ("again_nodeep", "締切内に終わった"), ("nodeep", "異常終了(exit 101)")):
-        _, deep = run(mode)
-        check(deep == {} and len(lost(mode)) == 1 and ended in lost(mode)[0],
-              f"確かめ直しでも deep.json が無い喪失を、確かめ直しの終わり方を添えて1度だけ通知しない({mode}): {lost(mode)}")
+        items, deep = run(mode)
+        bad = [m for c, m, ok in notes if c == mode and not ok]
+        check(deep == {} and len(lost(mode)) == 1 and ended in lost(mode)[0] and len(bad) == 1 and len(items) >= 1,
+              f"確かめ直しでも deep.json が無い喪失を、確かめ直しの終わり方を添えて1度だけ通知しない・1回目に判定の済んだ投稿を"
+              f"失ったと通知した・候補を捨てた({mode}): {bad} {items}")
 
 
 def test_empty_answer_is_not_done(tmp: Path):
@@ -11347,10 +11365,29 @@ def test_split_page_candidates(tmp: Path):
         check(sorted(c["facts"][0] for c in ord1) == ["A", "B", "C"] and sorted(c["facts"][0] for c in ord2) == ["A", "B", "N"],
               f"正規化が、入力の順(別の経路・仮の鍵が先)によって、まとめ記事の告知を1件にまとめた: "
               f"{[c['facts'] for c in ord1]} / {[c['facts'] for c in ord2]}")
-        # 分けたページでは告知の鍵で合わせる: 別の経路でも同じ鍵なら合わせ、違う鍵は(言い換えか別の告知かをコードは見分けられない
-        # ので)別の告知の事実を混ぜないよう別の候補に残す(どれを採るかは選定が本文で決める)
+        # 正規化から日別ファイルまで通しても、別の経路が同じ告知を拾った・入力の順を変えた・既に分けたページへ入れ直したで、
+        # 告知ごとの事実が保たれる(検品役の監査 r2: 正規化が経路をまたいで合わせ、分ける根拠が消えて日別ファイルで1件になった)
+        def through(day, seq, before=None):
+            if before is not None:
+                (tmp / "candidates" / f"{day}.json").write_text(json.dumps(before, ensure_ascii=False), encoding="utf-8")
+            try:
+                collect.load_idol_brands = lambda: {}
+                rows = collect.normalize(seq)
+            finally:
+                collect.load_idol_brands = saved_idols
+            collect.merge_into_day_file([dict(r, verify="confirmed") for r in rows], day)
+            return sorted(sorted(c["facts"]) for c in rd(day))
+        check(through("2027-01-01", [mk("a", "watch", "A1"), mk("a", "explore", "A2"), mk("b", "explore", "B")]) == [["A1", "A2"], ["B"]]
+              and through("2027-01-02", [mk("a", "explore", "A2"), mk("b", "explore", "B"), mk("a", "watch", "A1")]) == [["A1", "A2"], ["B"]],
+              "正規化から日別ファイルまで通すと、別の経路が同じ告知を拾った・入力の順で、まとめ記事の告知が1件にまとまった")
+        split_day = [cand_row("s-a", u, dedup_key="a", via="watch", facts=["A"]), cand_row("s-c", u, dedup_key="c", via="watch", facts=["C"])]
+        check(through("2027-01-03", [mk("a", "watch", "A3"), mk("b", "explore", "B")], before=split_day) == [["A", "A3"], ["B"], ["C"]],
+              "既に分けたページへ入れ直すと、正規化で別の告知の事実を混ぜた")
+        # 正規化は同じ経路・同じ告知だけ合わせ、別の告知を混ぜない(経路をまたいだ同じ告知の結合は日別ファイルが行う: 上の through)。
+        # 分けたページで別の経路の鍵の言い換えは、別の告知かをコードは見分けられないので別の候補に残す(どれを採るかは選定が本文で決める)
         check([(c["dedup_key"], c["facts"], c.get("deadline")) for c in got]
-              == [("gacha", ["ガシャ", "拾い直し"], None), ("live", ["先行"], "2027-01-03"), ("gacha-2026", ["言い換え"], None)],
+              == [("gacha", ["ガシャ"], None), ("live", ["先行"], "2027-01-03"), ("gacha", ["拾い直し"], None),
+                  ("gacha-2026", ["言い換え"], None)],
               f"正規化が、まとめ記事の告知ごとの候補を URL で混ぜた・同じ告知の拾い直しを合わせない: "
               f"{[(c['dedup_key'], c['facts'], c.get('deadline')) for c in got]}")
         # 写しの照合で落ちた候補が先にあっても、正しい告知の候補が入ったら残さない(分ける根拠にも数えない)。仮の鍵の候補は

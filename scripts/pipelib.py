@@ -75,23 +75,43 @@ def split_page_urls(*lists) -> set[str]:
         for c in rows or []:
             # モデルが付けた dedup_key だけを数える(付けなかった候補に正規化が振る仮の鍵 auto-<番号> は候補ごとに違うので、数えると
             # 同じページの拾い直しを別の告知に分ける)
-            dk = str(c.get("dedup_key") or "") if isinstance(c, dict) else ""
-            if dk and not AUTO_DEDUP_KEY.fullmatch(dk) and c.get("url") and not x_status_time(c["url"]):
+            # 写しの照合で落ちた候補(URL の取り違え)は、事実がこのページのものではないので数えない
+            dk = page_topic(c) if isinstance(c, dict) and not candidate_misplaced(c) else ""
+            if dk and c.get("url") and not x_status_time(c["url"]):
                 seen.setdefault((c["url"], c.get("via") or c.get("_via") or ""), set()).add(dk)
         out |= {u for (u, _), ks in seen.items() if len(ks) > 1}
     return out
 
 
+def page_topic(c: dict) -> str:
+    """まとめ記事の中の告知の鍵: モデルが付けた dedup_key。付けなかった候補(仮の鍵 auto-<番号>)は ""(告知の分からない候補。
+    仮の鍵は回ごと・候補ごとに違うので、そのまま鍵にすると入れ直すたびに別の候補が増える。検品役の監査 r1)。"""
+    dk = str(c.get("dedup_key") or "")
+    return "" if AUTO_DEDUP_KEY.fullmatch(dk) else dk
+
+
 def same_page_candidate(c: dict, rows: list[dict], splits: set[str]) -> dict | None:
     """候補 c を合わせる先(同じページの候補)を rows から選ぶ。無ければ None(別の候補として足す)。まとめ記事の URL(splits)は
-    同じ告知(dedup_key)の候補だけ、それ以外は同じ URL の候補(収集の拾い直し・組版の引き継ぎの共通)。"""
+    同じ告知(page_topic)の候補だけ、それ以外は同じ URL の候補(収集の正規化・候補ファイル・組版の引き継ぎの共通)。
+    どちらも、写しの照合で落ちた候補より正しい候補を先に選ぶ。"""
     u = c.get("url")
     if not u:
         return None
-    same = [r for r in rows if r.get("url") == u]
+    same = sorted((r for r in rows if r.get("url") == u), key=candidate_misplaced)
     if u in splits:
-        return next((r for r in same if r.get("dedup_key") == c.get("dedup_key")), None)
+        return next((r for r in same if page_topic(r) == page_topic(c)), None)
     return same[0] if same else None
+
+
+def drop_misplaced_beside_good(rows: list[dict]) -> bool:
+    """同じ URL に正しい候補がある、写しの照合で落ちた候補(URL の取り違え)を取り除く(落ちた候補は、同じ URL の候補が無いときだけ
+    記録として残す。まとめ記事では落ちた候補と正しい候補の告知が違い、置き換えの相手にならないので、ここで揃える)。変えたら True。"""
+    good = {r.get("url") for r in rows if not candidate_misplaced(r)}
+    keep = [r for r in rows if not (candidate_misplaced(r) and r.get("url") in good)]
+    if len(keep) == len(rows):
+        return False
+    rows[:] = keep
+    return True
 
 
 def merge_candidate_facts(tgt: dict, c: dict) -> bool:

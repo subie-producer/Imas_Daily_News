@@ -1792,6 +1792,23 @@ def test_grok_verify_chunks(tmp: Path):
                                    body="\n\n".join(f"### {i + 1}\n- url: {u}\n- 本文: 告知{i}" for i, u in enumerate(fresh)))
     check(sorted(pending) == sorted(fresh) and not ledger["lost"] and not [m for ok, m in run.notes if not ok and "deep.json" in m],
           f"全部を読み直しの列へ回した塊の問いを、失ったと通知した: {run.notes}")
+    # 本番は面ごとの記録を merge_ledger で1つにまとめてから最後に1度だけ名指しする。回した投稿もまとめに入り、後の段で済んだ投稿を
+    # 除いて1度だけ伝える(検品役の監査 r1: まとめる欄に無く、通知が欠けた)
+    total = collect.lost_posts_ledger()
+    other = collect.lost_posts_ledger()
+    other.setdefault("requeued", {})["sidem"] = [f"### 1\n- url: {fresh[0]}\n- 本文: 別の面"]
+    collect.merge_ledger(total, ledger)
+    collect.merge_ledger(total, other)
+    total["settled"].add(collect.post_key(fresh[1]))     # 後の段(深掘り)で済んだ
+    sent, saved_notify = [], collect.notify
+    try:
+        collect.notify = lambda job, msg, ok=True, require=False: sent.append((ok, msg)) or True
+        collect.report_lost_posts(total)
+    finally:
+        collect.notify = saved_notify
+    back = [m for ok, m in sent if "読み直しの列に回した" in m]
+    check(len(back) == 1 and fresh[0] in back[0] and fresh[2] in back[0] and fresh[1] not in back[0] and "投稿 2件" in back[0],
+          f"面ごとの記録をまとめると、読み直しの列へ回した投稿を伝えない・済んだ投稿まで伝える・重ねて伝える: {sent}")
 
     # 本番の x_survey は面ごとに別のスレッドで確かめる。枠は収集全体で共有し、2面を同時に確かめても VERIFY_PARALLEL を超えない
     # (Sol 監査 r1: 呼び出しごとに数えていて、上限2・2面で同時4セッションになった)
@@ -7681,7 +7698,9 @@ def test_verify_crash_reasks_deep(tmp: Path):
 
     def run(mode: str):
         """mode: recover = 1回目が落ち -again が答える / crash2 = 2回とも落ちる /
-        nodeep = 1回目が正常に終わり候補は読めるが deep.json が無い / again_nodeep = 1回目が落ち -again は正常だが deep.json が無い"""
+        nodeep = 1回目が正常に終わり候補は読めるが deep.json が無く、-again は落ちる /
+        nodeep_twice = 1回目も -again も正常に終わるが deep.json が無い / nodeep_recover = 1回目は deep.json が無く -again が問いを書く /
+        again_nodeep = 1回目が落ち -again は正常だが deep.json が無い"""
         out = tmp / mode
         out.mkdir()
         (out / "sidem.md").write_text("### 1\n- url: https://x.com/a/status/1\n- 本文: 本文", encoding="utf-8")
@@ -7706,13 +7725,14 @@ def test_verify_crash_reasks_deep(tmp: Path):
 
         def fake_popen(args, cwd=None, **kw):
             again = "-again" in Path(cwd).name
-            ok = (again and mode in ("recover", "again_nodeep")) or (not again and mode == "nodeep")
+            ok = ((again and mode in ("recover", "again_nodeep", "nodeep_twice", "nodeep_recover"))
+                  or (not again and mode in ("nodeep", "nodeep_twice", "nodeep_recover")))
             # 落ちる回も正しい形のファイルを書いてから exit 101 で終える(異常終了の答えは、形が正しくても採らない)
             (Path(cwd) / "items.json").write_text(json.dumps([{"url": "https://x.com/a/status/1", "brand": "sidem", "facts": ["f"]}]),
                                                   encoding="utf-8")
             (Path(cwd) / "posts.json").write_text(json.dumps([{"url": "https://x.com/a/status/1", "status": "extracted",
                                                                "item": "https://x.com/a/status/1"}]), encoding="utf-8")
-            if not ok or mode == "recover":
+            if not ok or mode == "recover" or (again and mode == "nodeep_recover"):
                 (Path(cwd) / "deep.json").write_text(json.dumps(ask), encoding="utf-8")
             return P(0 if ok else 101)      # 101: 落ちた(/tmp が満杯で exit 101)
         saved = (collect.subprocess.Popen, collect.notify, collect.prompt_file, collect.save_raw)
@@ -7731,11 +7751,15 @@ def test_verify_crash_reasks_deep(tmp: Path):
     items, deep = run("crash2")
     check(items == [] and deep == {} and len(lost("crash2")) == 1 and "異常終了(exit 101)" in lost("crash2")[0],
           f"確かめ直しでも落ちた面の問いの喪失を、終わり方を添えて1度だけ通知しない: {lost('crash2')}")
-    # 正常に終わり候補は読めるのに deep.json が無い: 確かめ直さないので、問いは本当に失う。どの段でも通知する
-    for mode in ("nodeep", "again_nodeep"):
+    # 正常に終わり候補は読めるのに deep.json が無い: 1回目なら確かめ直し(-again)で問いを出し直させ、そこで出れば通知しない。
+    # 確かめ直しでも書かなければ、確かめ直しの終わり方を添えて1度だけ通知する(2026-12-17〜22: 確かめ直さずに毎日通知していた)
+    items, deep = run("nodeep_recover")
+    check(deep == {"sidem": ask} and not lost("nodeep_recover"),
+          f"deep.json を書かなかった1回目を確かめ直さない・確かめ直しで問いが出たのに通知した: {deep} {lost('nodeep_recover')}")
+    for mode, ended in (("nodeep_twice", "締切内に終わった"), ("again_nodeep", "締切内に終わった"), ("nodeep", "異常終了(exit 101)")):
         _, deep = run(mode)
-        check(deep == {} and len(lost(mode)) == 1 and "締切内に終わった" in lost(mode)[0],
-              f"正常に終わった段の deep.json の喪失を通知しない({mode}): {lost(mode)}")
+        check(deep == {} and len(lost(mode)) == 1 and ended in lost(mode)[0],
+              f"確かめ直しでも deep.json が無い喪失を、確かめ直しの終わり方を添えて1度だけ通知しない({mode}): {lost(mode)}")
 
 
 def test_empty_answer_is_not_done(tmp: Path):
@@ -11306,14 +11330,42 @@ def test_split_page_candidates(tmp: Path):
             got = collect.normalize([{"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha", "facts": ["ガシャ"], "_via": "watch"},
                                      {"url": u, "title": "先行", "brand": "gaku", "dedup_key": "live", "facts": ["先行"],
                                       "deadline": "2027-01-03", "_via": "watch"},
-                                     {"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha-2026", "facts": ["拾い直し"],
+                                     {"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha", "facts": ["拾い直し"],
+                                      "_via": "explore"},
+                                     {"url": u, "title": "ガシャ", "brand": "gaku", "dedup_key": "gacha-2026", "facts": ["言い換え"],
                                       "_via": "explore"}])
         finally:
             collect.load_idol_brands = saved_idols
+        # 入力の順に依らない(検品役の監査 r1: 先頭の候補とだけ比べていたので、別の経路・仮の鍵の候補が先に来るとまた1件になった)
+        try:
+            collect.load_idol_brands = lambda: {}
+            mk = lambda dk, via, f: {"url": u, "title": f, "brand": "gaku", "dedup_key": dk, "facts": [f], "_via": via}
+            ord1 = collect.normalize([mk("a", "watch", "A"), mk("b", "explore", "B"), mk("c", "explore", "C")])
+            ord2 = collect.normalize([mk("", "watch", "N"), mk("a", "watch", "A"), mk("b", "watch", "B")])
+        finally:
+            collect.load_idol_brands = saved_idols
+        check(sorted(c["facts"][0] for c in ord1) == ["A", "B", "C"] and sorted(c["facts"][0] for c in ord2) == ["A", "B", "N"],
+              f"正規化が、入力の順(別の経路・仮の鍵が先)によって、まとめ記事の告知を1件にまとめた: "
+              f"{[c['facts'] for c in ord1]} / {[c['facts'] for c in ord2]}")
+        # 分けたページでは告知の鍵で合わせる: 別の経路でも同じ鍵なら合わせ、違う鍵は(言い換えか別の告知かをコードは見分けられない
+        # ので)別の告知の事実を混ぜないよう別の候補に残す(どれを採るかは選定が本文で決める)
         check([(c["dedup_key"], c["facts"], c.get("deadline")) for c in got]
-              == [("gacha", ["ガシャ", "拾い直し"], None), ("live", ["先行"], "2027-01-03")],
-              f"正規化が、まとめ記事の告知ごとの候補を URL で混ぜた・別の経路の拾い直しを合わせない: "
+              == [("gacha", ["ガシャ", "拾い直し"], None), ("live", ["先行"], "2027-01-03"), ("gacha-2026", ["言い換え"], None)],
+              f"正規化が、まとめ記事の告知ごとの候補を URL で混ぜた・同じ告知の拾い直しを合わせない: "
               f"{[(c['dedup_key'], c['facts'], c.get('deadline')) for c in got]}")
+        # 写しの照合で落ちた候補が先にあっても、正しい告知の候補が入ったら残さない(分ける根拠にも数えない)。仮の鍵の候補は
+        # 告知の分からない候補として1つにまとめ、入れ直しても増えない(冪等。検品役の監査 r1)
+        mis = cand_row("m0", u, dedup_key="wrong-topic", via="watch", facts=["別ページの事実"], verify="failed",
+                       quotes=["別ページの文"], verify_note="写しが出典の本文に無い(URL の取り違えの疑い): 別ページの文")
+        collect.merge_into_day_file([mis], "2026-12-28")
+        collect.merge_into_day_file([dict(gacha, via="watch"), dict(live, via="watch")], "2026-12-28")
+        rows = rd("2026-12-28")
+        check(sorted(c["id"] for c in rows) == ["w0", "w16"], f"正しい告知の候補が入っても、落ちた候補が残った: {[c['id'] for c in rows]}")
+        for k in (1, 2):
+            collect.merge_into_day_file([cand_row(f"n{k}", u, dedup_key=f"auto-{k}", via="watch", facts=[f"不明{k}"])], "2026-12-28")
+        rows = rd("2026-12-28")
+        check(len(rows) == 3 and sorted(f for c in rows if c["id"] == "n1" for f in c["facts"]) == ["不明1", "不明2"],
+              f"まとめ記事の仮の鍵の候補が、入れ直すたびに増えた: {[(c['id'], c['facts']) for c in rows]}")
         # 組版(遅れた候補の写し): 前の号の告知ごとの候補を、この号の同じ URL の別の告知の候補へ混ぜない
         (tmp / "candidates" / "2026-12-21.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")
         compose.record_candidates_read("2026-12-21", {})

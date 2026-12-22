@@ -45,7 +45,7 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
                      EXPLORE_MAX_BUDGET_USD, JST, JobLockTimeout, job_lock, prompt_file, clean_url, append_metric, classify_source,
                      extract_periods, decode_html, html_to_text, loads_strict, needs_render, partial_output, quote_on_page, read_for_raw, reap, save_raw, schema_ok,
                      RenderFailed, browser_only, render_page, candidate_misplaced, maintenance_http_error, maintenance_redirect, RENDER_FINAL, RENDER_STATUS,
-                     merge_candidate_facts, same_page_candidate, split_page_urls, AUTO_DEDUP_KEY,
+                     merge_candidate_facts, same_page_candidate, split_page_urls, drop_misplaced_beside_good,
                      set_quiet, unbacked_facts,
                      anomaly, anomaly_shape, http_status, whywhy_exempt_status, checkout_edition_branch, classify_retag_lint, collect_oncall_end, commit_and_push, diagnose_anomalies,
                      edition_date, mark_collect_oncall, write_checked, write_atomic, COLLECT_OUTPUTS, settle_collect_outputs,
@@ -165,9 +165,10 @@ VERIFY_REQUEUE_DAYS = int(ENV.get("VERIFY_REQUEUE_DAYS", "2"))
 
 
 def verify_requeue_ok(block: str) -> bool:
-    """投稿の書き出しを読み直しの列へ回してよいか(投稿の日時が投稿 ID から分かり、VERIFY_REQUEUE_DAYS 日以内)。"""
+    """投稿の書き出しを読み直しの列へ回してよいか(投稿の日時が投稿 ID から分かり、過去 VERIFY_REQUEUE_DAYS 日以内。未来の日時に
+    戻る不正な ID は回さない。回し続けないため。検品役の監査 r1 later)。"""
     t = x_status_time(post_url(block) or "")
-    return bool(t) and now_jst() - t <= datetime.timedelta(days=VERIFY_REQUEUE_DAYS)
+    return bool(t) and datetime.timedelta(0) <= now_jst() - t <= datetime.timedelta(days=VERIFY_REQUEUE_DAYS)
 # 確かめを待つのを、深掘りを始める条件(X_DEEP_SEC が残っている)より何秒前で切るか(待ちの戻りと記録の合流の分。ちょうどで切ると、
 # 数ミリ秒の遅れで深掘りを始めずに終える)
 X_DEEP_GRACE_SEC = 5
@@ -1678,7 +1679,7 @@ def lost_posts_ledger() -> dict:
 
 def merge_ledger(into: dict, part: dict) -> None:
     """面ごとに別々に確かめた記録(lost_posts_ledger)を1つにまとめる(面の流れは並列に走るので、記録は面ごとに分けて持つ)。"""
-    for k in ("lost", "late"):
+    for k in ("lost", "late", "requeued"):
         for face, rows in (part.get(k) or {}).items():
             into.setdefault(k, {}).setdefault(face, []).extend(rows)
     for k in ("settled", "blocked", "broken"):
@@ -2577,7 +2578,7 @@ def candidate_usable(it) -> bool:
 
 
 def normalize(items: list[dict]) -> list[dict]:
-    out, seen_url = [], {}
+    out = []
     ts = now_jst().isoformat(timespec="seconds")
     idols = load_idol_brands()
     for i, raw in enumerate(items):
@@ -2647,30 +2648,27 @@ def normalize(items: list[dict]) -> list[dict]:
             lf = clean_url(it.get("link_from") or "")
             if lf and link_key(lf) and page_key(lf) != page_key(url):
                 c["link_from"] = lf
-            # URL 重複は facts をマージ。ただし同じ経路が同じページ(X の投稿でない)に別の告知(dedup_key)を付けた候補は、ページを
-            # 告知ごとに分けたもの(まとめ記事)なので混ぜない(pipelib.split_page_urls と同じ基準。2026-12-22号)
-            split = (url in seen_url and seen_url[url]["via"] == c["via"] and seen_url[url]["dedup_key"] != dk
-                     and not AUTO_DEDUP_KEY.fullmatch(dk) and not AUTO_DEDUP_KEY.fullmatch(seen_url[url]["dedup_key"])
-                     and not x_status_time(url))
-            if url in seen_url and not split and not c.get("quotes") and not seen_url[url].get("quotes"):
-                tgt = seen_url[url]
-                tgt["facts"] = list(dict.fromkeys(tgt["facts"] + c["facts"]))
-                if c.get("link_from") and not tgt.get("link_from"):     # 後から得たリンク元も落とさない(監査指摘 2026-10-21)
-                    tgt["link_from"] = c["link_from"]
-                continue
-            if url in seen_url:
-                # 写しのある候補は、裏取り(写しの照合)の**前に**混ぜない。取り違えた候補の事実と写しを混ぜると、
-                # このページの正しい候補まで failed になる(監査指摘)。別の候補として裏取りし、日別ファイルへ入れるときに結合する
-                out.append(c)
-                continue
-            seen_url[url] = c
             out.append(c)
         except Exception as e:
             # 形は shape_item で揃えてあるので、ここに来るのはコードの欠陥。黙って捨てない
             print(f"候補を正規化できずに捨てた({type(e).__name__}: {e}): {it.get('url')[:80]!r}", flush=True)
             anomaly("collect", f"候補を正規化できずに捨てた({type(e).__name__}: {e}): {it.get('url')}")
             continue
-    return out
+    # 同じページの写しの無い候補どうしは facts をマージする。写しのある候補は、裏取り(写しの照合)の**前に**混ぜない(取り違えた
+    # 候補の事実と写しを混ぜると、このページの正しい候補まで failed になる。監査指摘。別の候補として裏取りし、日別ファイルへ
+    # 入れるときに結合する)。まとめ記事(同じ経路が1ページを告知ごとに分けた)は同じ告知どうしだけ。分ける URL は一覧の全体から
+    # 先に決める(入力の順で1件目と比べると、別の経路・仮の鍵の候補が先に来たときにまた1件にまとまる。検品役の監査 r1)
+    splits = split_page_urls(out)
+    merged: list[dict] = []
+    for c in out:
+        tgt = None if c.get("quotes") else same_page_candidate(c, [m for m in merged if not m.get("quotes")], splits)
+        if tgt is None:
+            merged.append(c)
+            continue
+        tgt["facts"] = list(dict.fromkeys(tgt["facts"] + c["facts"]))
+        if c.get("link_from") and not tgt.get("link_from"):     # 後から得たリンク元も落とさない(監査指摘 2026-10-21)
+            tgt["link_from"] = c["link_from"]
+    return merged
 
 
 STALE_DAYS = 14  # 収集窓は48〜72時間。これを大きく超えて古い情報は鮮度切れ(2025年告知を新報扱いした事故の再発防止)
@@ -3126,6 +3124,8 @@ def merge_into_day_file(cands: list[dict], day: str) -> int:
         else:
             existing.append(c)
             added += 1
+    # まとめ記事では、既にある落ちた候補が正しい候補の告知と違い置き換わらないので、正しい候補が入った URL の落ちた候補を取り除く
+    drop_misplaced_beside_good(existing)
     # 保存済みの候補(直す前に GMT の日付で入ったもの)も、X の投稿の掲載日を投稿 ID の日本時間に揃える(監査指摘: マージは
     # published_date を引き継がず、再収集しても 10/20 のまま選定・執筆へ渡った)
     for c in existing:

@@ -11624,7 +11624,7 @@ def test_split_page_candidates(tmp: Path):
         idx2 = {s["dedup_key"]: s["facts"] for s in by_brand2.get("gaku", [])}
         check(set(day2) == {"goods-ra", "goods-rb"} and day2["goods-rb"]["facts"] == ["商品Bの受付は1月3日まで"]
               and day2["goods-rb"].get("deadline") == "2027-01-03" and day2["goods-ra"].get("deadline") == "2027-02-21"
-              and "商品Bの受付は1月3日まで" in idx2.get("goods-rb", []) and "商品Bの受付は1月3日まで" not in idx2.get("goods-ra", []),
+              and idx2.get("goods-rb") == ["商品Bの受付は1月3日まで"] and idx2.get("goods-ra") == ["商品Aの予約は2月21日まで"],
               f"次の号で B・A を別々の回に拾うと、まとめ記事の告知を混ぜた・締切を変えた: "
               f"{[(k, v['facts'], v.get('deadline')) for k, v in day2.items()]} / {idx2}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す

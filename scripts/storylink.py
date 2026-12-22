@@ -178,7 +178,11 @@ def hub_urls(past: list[dict]) -> set[str]:
 
 def link(cands: dict, date: str, root: Path = ROOT) -> list[tuple[str, str, str, str]]:
     """候補(id → 候補)の dedup_key を、同じ一次情報の過去の記事・今日の他の候補の dedup_key へつなぎ直す(候補を書き換える)。
-    戻り値は (候補 id, 元の dedup_key, 新しい dedup_key, 理由) の一覧。続報予約(scheduled)は元から話題が決まっているので触らない。"""
+    戻り値は (候補 id, 元の dedup_key, 新しい dedup_key, 理由) の一覧。続報予約(scheduled)は元から話題が決まっているので触らない。
+    1ページに複数の告知が載るまとめ記事(収集が告知ごとに分けた URL。pipelib.split_page_urls)は、URL の一致では過去の記事にも
+    今日の他の候補にもつながない(別の告知を同じ主題に寄せると、選定には1つの告知の事実しか見えず、別の告知の締切が埋もれる。
+    2026-12-22号の 3rd ライブの先行申込。検品役の監査 r7)。"""
+    from pipelib import split_page_urls
     past = past_articles(date, root)
     hub = hub_urls(past)
     latest: dict[str, dict] = {}
@@ -195,6 +199,7 @@ def link(cands: dict, date: str, root: Path = ROOT) -> list[tuple[str, str, str,
     past_keys = {k for a in past for k in [a["dedup_key"], *(a.get("topic_of") or {}).values()] if k}
     live = [c for c in cands.values() if c.get("dedup_key") and c.get("origin") != "scheduled"
             and not str(c.get("id") or "").startswith("sched-")]
+    split = {url_key(u) for u in split_page_urls(saved=[live])} - {""}     # まとめ記事の URL(つなぎ直す前の告知で決める)
     # 1. 過去の記事と同じ一次情報。**話題ごと**つなぎ直す(候補1件だけ寄せると、同じ話題の別の URL の候補が元の話題に
     #    残って割れ、そちらがまた新規として通る)。1つの話題が複数の過去記事に当たれば、いちばん新しい記事の話題へ
     #    候補の url に加え、facts に書かれた url(投稿に貼られたリンク等)でも引く(告知の投稿と告知ページは url が違い、
@@ -204,7 +209,7 @@ def link(cands: dict, date: str, root: Path = ROOT) -> list[tuple[str, str, str,
         own = url_key(c.get("url"))
         # facts の url は候補が触れたページで、候補そのものではない。2つ以上の話題の記事に出るなら見分けない
         # (例: 催しのページを出典にした催しの記事とインタビューの記事)
-        hits = [a for u in cand_url_keys(c) if (a := latest.get(u)) and (u == own or len(topics_of[u]) < 2)]
+        hits = [a for u in cand_url_keys(c) if u not in split and (a := latest.get(u)) and (u == own or len(topics_of[u]) < 2)]
         if any(a["dedup_key"] == c["dedup_key"] for a in hits):
             continue                                # 既に過去の記事の話題にいる
         for a in hits:
@@ -224,7 +229,7 @@ def link(cands: dict, date: str, root: Path = ROOT) -> list[tuple[str, str, str,
     groups: dict[str, list[dict]] = collections.defaultdict(list)
     for c in live:
         k = url_key(c.get("url"))
-        if k and k not in hub:
+        if k and k not in hub and k not in split:
             groups[k].append(c)
     #    別の2つ以上の話題の候補の url を facts に持つ候補(各企画のリンクを並べた投稿)は、話題を橋渡しするので束ねない
     referrers: dict[str, list[dict]] = collections.defaultdict(list)

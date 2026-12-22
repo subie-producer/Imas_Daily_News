@@ -11469,6 +11469,36 @@ def test_split_page_candidates(tmp: Path):
             json.dumps({"read": {"pa": {"url": u, "facts": [compose.fact_key(f) for f in pa["facts"]]}}}), encoding="utf-8")
         check(not compose.late_fact_keys("2027-01-06"),
               f"告知の分からない古い記録を、URL 全体で読んだことにしない: {compose.late_fact_keys('2027-01-06')}")
+        # 発行の経路で通す: 正規化 → 日別ファイル → 話題の照合(storylink.link)→ 選定インデックス → 選定記録 → 次の号の引き継ぎ。
+        # 話題の照合が同じ URL の別の告知を同じ主題に寄せず、選定インデックスに告知 B の締切が見え、B を判定できなかったら次の号へ
+        # 引き継ぐ(検品役の監査 r7: storylink が B を A の主題へ寄せ、インデックスは A の8件だけ、B の締切まで A の告知で既読になった)
+        a_facts = [f"商品Aの事実{k}" for k in range(8)]
+        b_dead = "商品Bの予約は2027年1月3日(日)23:59まで"
+        try:
+            collect.load_idol_brands = lambda: {}
+            rows_n = collect.normalize([
+                {"url": u, "title": "商品A", "brand": "gaku", "dedup_key": "goods-a2", "facts": a_facts, "_via": "watch"},
+                {"url": u, "title": "商品B", "brand": "gaku", "dedup_key": "goods-b2", "facts": [b_dead], "deadline": "2027-01-03",
+                 "_via": "watch"}])
+        finally:
+            collect.load_idol_brands = saved_idols
+        collect.merge_into_day_file([dict(r, verify="confirmed") for r in rows_n], "2027-01-07")
+        cands_e = {c["id"]: c for c in rd("2027-01-07")}
+        changed = compose.storylink.link(cands_e, "2027-01-07", tmp)
+        by_brand, _, _ = compose.write_plan_index("2027-01-07", cands_e, {}, compose.late_fact_keys("2027-01-07"))
+        idx = {s["dedup_key"]: s["facts"] for s in by_brand.get("gaku", [])}
+        check(not changed and b_dead in idx.get("goods-b2", []) and not set(idx.get("goods-a2", [])) & {b_dead},
+              f"話題の照合が、まとめ記事の別の告知を同じ主題に寄せた(選定に告知 B の締切が見えない): {changed} {idx}")
+        a_id = next(i for i, c in cands_e.items() if c["dedup_key"] == "goods-a2")
+        b_id = next(i for i, c in cands_e.items() if c["dedup_key"] == "goods-b2")
+        compose.storylink.relink(cands_e[a_id], "past-topic")       # 別の経路でつなぎ直されても、記録は保存した告知で残す
+        compose.record_candidates_read("2027-01-07", {a_id: cands_e[a_id]})
+        rec = json.loads(compose.read_record_path("2027-01-07").read_text(encoding="utf-8"))["read"]
+        compose.carry_late_candidates("2027-01-08")
+        nxt = {c["id"]: c for c in rd("2027-01-08")}
+        check(rec[a_id]["topic"] == "goods-a2" and set(nxt) == {b_id} and nxt[b_id]["facts"] == [b_dead]
+              and nxt[b_id].get("deadline") == "2027-01-03",
+              f"選定記録の告知がつなぎ直した鍵になった・判定できなかった告知 B を次の号へ引き継がない: {rec} {list(nxt)}")
         # 組版(外れた記事の素材の戻し): 外れた告知の素材を、この号の同じ URL の別の告知の候補へ混ぜず、告知の候補として戻す
         d0, d1 = "2026-12-25", "2026-12-26"
         (tmp / "candidates" / f"{d0}.json").write_text(json.dumps([gacha, cd, live], ensure_ascii=False), encoding="utf-8")

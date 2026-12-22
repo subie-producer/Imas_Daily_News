@@ -411,9 +411,13 @@ def record_candidates_read(date: str, cands: dict, hidden: set | frozenset = fro
     topic(告知の鍵。page_topic)も残す: まとめ記事(1ページに複数の告知)では、同じ URL の別の告知を読んでも、この告知を読んだこと
     にならない(_late_facts が告知ごとに照らす。検品役の監査 r6)。"""
     p = ROOT / "candidates" / f"{date}.json"
-    file_ids = {c["id"] for c in json.loads(p.read_text(encoding="utf-8")) if c.get("id")} if p.exists() else set()
+    # 告知の鍵は候補ファイルに保存した値で残す(選定の前に storylink がつなぎ直した dedup_key ではない。_late_facts はファイルの
+    # 告知で照らす。検品役の監査 r7)
+    file_topic = ({c["id"]: page_topic(c) for c in json.loads(p.read_text(encoding="utf-8")) if c.get("id")}
+                  if p.exists() else {})
+    file_ids = set(file_topic)
     read_record_path(date).write_text(json.dumps(
-        {"read": {i: {"url": cands[i].get("url"), "topic": page_topic(cands[i]),
+        {"read": {i: {"url": cands[i].get("url"), "topic": file_topic[i],
                       "facts": [k for k in (fact_key(f) for f in cands[i].get("facts") or []) if (i, k) not in hidden]}
                   for i in sorted(cands) if i in file_ids and cands[i].get("dedup_key") not in unjudged}},
         ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
@@ -828,7 +832,8 @@ def write_plan_index(date: str, cands: dict, blocklist: dict,
         for f in c.get("facts", []):
             k = fact_key(f)
             is_late = ((c.get("id"), k) in late or (c.get("url"), k) in late
-                       or (f"{c.get('url')}\n{page_topic(c)}", k) in late)     # まとめ記事の候補は告知で当たる(late_fact_keys)
+                       # まとめ記事の候補は告知で当たる(late_fact_keys)。storylink がつなぎ直した候補は元の告知でも当てる
+                       or any((f"{c.get('url')}\n{t}", k) in late for t in [page_topic(c), *(c.get("linked_from") or [])]))
             pool.setdefault(dk, []).append((f if is_late else f[:PLAN_FACT_CHARS], c.get("id"), k, is_late))
     # 既報の照合はコードがする(選定のモデルに約1万行の台帳を読ませない。読み切れず、同じ知らせを新規として通していた)。
     # 候補の dedup_key は storylink.link で、同じ一次情報の過去の記事の話題につなぎ直してある

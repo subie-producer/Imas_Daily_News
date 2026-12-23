@@ -1,0 +1,258 @@
+{
+ "decisions": {
+  "miki-hoshii-animonium-2027-showcase": {
+   "action": "article",
+   "angle": "星井美希のバンコク公演の無料観覧は、12/25 14:00(日本時間)からGoogleフォームで事前登録が始まり、先着順で定員に達し次第終了する",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(11/11)は『チケット詳細は後日発表』。登録方法・先着順は新事実"
+  },
+  "miki-future-spotlight-animonium-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "miki-hoshii-animonium-2027-showcase",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ観覧事前登録の知らせ"
+  },
+  "miki-animonium-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "miki-hoshii-animonium-2027-showcase",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ観覧事前登録の知らせ(ANIMONIUM 2/13-14開催の記載を補う)"
+  },
+  "765-hagiwara-yukiho-birthday-2026": {
+   "action": "article",
+   "angle": "アイドルマスターチャンネルが12/24の萩原雪歩の誕生日を祝うショート動画を公開した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式発信。ツアマスの誕生日コミュ(合同面)とは別の施策"
+  },
+  "im-s-radio-newyear-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号の記事に同内容。新事実も当日のトリガーも無い(放送は1/5)"
+  },
+  "imas-radio-episode-6-archive-2026-11-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第8回の放送は12/21・12/23号で記事済み。終了済み"
+  },
+  "yukiho-birthday-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。765面は culture 対象外"
+  },
+  "hagiwara-yukiho-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。765面は culture 対象外"
+  },
+  "hagiwara-yukiho-birthday-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-song-list-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-fan-post-minta-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-song-list-fan-post-2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-fan-post-jagamusi-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-fan-post-sola-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "yukiho-birthday-fan-post-nisshin-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-miki-hoshii-animonium-2027-showcase",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "星井美希のバンコク公演の無料観覧は、12/25 14:00(日本時間)からGoogleフォームで事前登録が始まり、先着順で定員に達し次第終了する",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "miki-hoshii-animonium-2027-showcase",
+    "candidate_ids": [
+     "202612231834-watch-5",
+     "202612240222-grok-22",
+     "202612240222-grok-215",
+     "202612240222-grok-197"
+    ]
+   },
+   {
+    "slug": "765-hagiwara-yukiho-birthday-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "アイドルマスターチャンネルが12/24の萩原雪歩の誕生日を祝うショート動画を公開した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "765-hagiwara-yukiho-birthday-2026",
+    "candidate_ids": [
+     "202612240222-grok-16"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "im-s-radio-newyear-live-2027",
+    "reason": "既報",
+    "note": "12/23号の記事に同内容。新事実も当日のトリガーも無い(放送は1/5)"
+   },
+   {
+    "dedup_key": "imas-radio-episode-6-archive-2026-11-24",
+    "reason": "既報",
+    "note": "第8回の放送は12/21・12/23号で記事済み。終了済み"
+   },
+   {
+    "dedup_key": "yukiho-birthday-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。765面は culture 対象外"
+   },
+   {
+    "dedup_key": "hagiwara-yukiho-birthday-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。765面は culture 対象外"
+   },
+   {
+    "dedup_key": "hagiwara-yukiho-birthday-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-song-list-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-fan-post-minta-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-song-list-fan-post-2-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-fan-post-jagamusi-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-fan-post-sola-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "yukiho-birthday-fan-post-nisshin-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "decisions": {
+  "sidem-shiny-taiba-live-stream": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20の「SideM×シャニマス生配信、6人出演」と12/19の一般先行の記事で既出。新事実なし"
+  },
+  "sidem-fan-fes-wsi-nagano-onsite-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23の記事に展示・物販・無料配信の全項目が既出。開催は26日で当日のトリガーなし"
+  },
+  "imas-year-end-survey-2026": {
+   "action": "article",
+   "angle": "アイマス年末感謝祭「みんなで振り返りM@S」が本日19時から配信。YouTube LiveとニコニコでアンケートやWWアンケートも紹介される場合がある",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約3件(開始)をここに統合"
+  },
+  "imas-pop-up-taipei-2027": {
+   "action": "article",
+   "angle": "台北で2027年1月20〜26日に開く「アイドルマスターシリーズ POP-UP STORE in TAIPEI 2027 寶島紀行」の会場・グッズ・購入特典(6ブランド描き下ろし、学マス新商品)",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "6ブランド共同のため joint。同じ施策の3主題を統合"
+  },
+  "moiw2025-bluray-perfectbox-order-2026": {
+   "action": "article",
+   "angle": "MOIW2025 Blu-ray PERFECT BOXが12/23からASOBI STOREで数量限定の一般販売を開始(既報の受注分とは別の販売)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/23の記事は受注分の届け日。販売開始は新しい事実。価格・収録内容は既報なので短く"
+  },
+  "cardfolio-moiw2025-premium-pack-restock": {
+   "action": "article",
+   "angle": "カードフォリオ MOIW2025 プレミアムパックが12/23からASOBI STOREで数量限定で再販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再販の4主題を統合"
+  },
+  "tours-christmas-fes-2026-sapporo-stock-ended": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "出典が未確認で、1店舗の配布終了の告知。読者が取れる行動もない"
+  },
+  "tours-birthday-archive-2026": {
+   "action": "article",
+   "angle": "ツアマス公式にバースデーページのアーカイブが登場し、過去に公開した誕生日ページを見返せる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "掲載アイドルの列挙は長くせず、要点だけ"
+  },
+  "tours-nagoya-s2-stock-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "1店舗の在庫状況の告知で、読者が取れる行動がない。S2弾Exの稼働は既報"
+  },
+  "tours-yukiho-birthday-2026": {
+   "action": "article",
+   "angle": "萩原雪歩の誕生日に合わせ、ツアマスで本日7時から25時59分まで誕生日コミュを公開。バースデーライブで称号も獲得できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日のトリガー(期間は本日まで)"
+  },
+  "tours-mypage-maintenance-extension-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-mypage-maintenance-completed-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "延長(23日15時まで)は終了の記事に経緯として統合"
+  },
+  "tours-mypage-maintenance-completed-2026-12": {
+   "action": "article",
+   "angle": "ツアマスのマイページメンテナンスが延長を経て12/23に終了し、通常どおり利用できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22の記事(メンテナンス開始)の続報。延長の事実も含める"
+  },
+  "imas-taipei-popup-store-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-pop-up-taipei-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ台北POP-UPの別URL"
+  },
+  "moiw2025-bluray-perfect-box": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "moiw2025-bluray-perfectbox-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発売の別URL"
+  },
+  "moiw2025-cardfolio-premium-rerun": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cardfolio-moiw2025-premium-pack-restock",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再販の別URL"
+  },
+  "imas-taipei-popup-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-pop-up-taipei-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ台北POP-UPの別URL"
+  },
+  "moiw2025-bluray": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "moiw2025-bluray-perfectbox-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発売の別URL"
+  },
+  "cardfolio-moiw2025-restock": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cardfolio-moiw2025-premium-pack-restock",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再販の別URL"
+  },
+  "tours-s2ex-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "新衣装「ミッドナイトウィッチ」・稼働12/22は12/20の記事に既出。新事実も当日のトリガーも無い"
+  },
+  "tours-s2ex-launch-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "稼働開始12/22は12/20・12/17の記事に既出。新事実も当日のトリガーも無い"
+  },
+  "tours-s2-ex-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PV公開は12/20の記事で既出。新事実も当日のトリガーも無い"
+  },
+  "im-s-radio-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "放送は12/22で終了済み。新事実も当日のトリガーも無い"
+  },
+  "imas-year-end-livestream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-year-end-survey-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信の開始予約。統合"
+  },
+  "imas-year-end-thanks-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-year-end-survey-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新は12/12の記事で既出の配信先追記。開始予約は統合"
+  },
+  "deremilli-clash-match-2027-radio-3rd-letters": {
+   "action": "article",
+   "angle": "デレミリ合同ライブ「れいともラジオ」へのおたより募集が本日23時59分で締切",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日のトリガー(締切が今日)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-imas-year-end-survey-2026",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "アイマス年末感謝祭「みんなで振り返りM@S」が本日19時から配信。YouTube LiveとニコニコでアンケートやWWアンケートも紹介される場合がある",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "imas-year-end-survey-2026",
+    "candidate_ids": [
+     "202612240222-grok-18",
+     "202612240222-grok-26",
+     "202612240222-grok-58",
+     "202612240222-grok-226",
+     "sched-2026-12-24-imas-year-end-survey-2026-開始",
+     "sched-2026-12-24-imas-year-end-survey-2026-開始-src1",
+     "sched-2026-12-24-imas-year-end-livestream-2026-開始",
+     "sched-2026-12-24-imas-year-end-thanks-2026-開始"
+    ]
+   },
+   {
+    "slug": "joint-imas-pop-up-taipei-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "台北で2027年1月20〜26日に開く「アイドルマスターシリーズ POP-UP STORE in TAIPEI 2027 寶島紀行」の会場・グッズ・購入特典(6ブランド描き下ろし、学マス新商品)",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "imas-pop-up-taipei-2027",
+    "candidate_ids": [
+     "202612240222-grok-23",
+     "202612240222-grok-216",
+     "202612240222-grok-174",
+     "202612240222-grok-198"
+    ]
+   },
+   {
+    "slug": "joint-moiw2025-bluray-perfectbox-order-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "MOIW2025 Blu-ray PERFECT BOXが12/23からASOBI STOREで数量限定の一般販売を開始(既報の受注分とは別の販売)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "moiw2025-bluray-perfectbox-order-2026",
+    "candidate_ids": [
+     "202612240222-grok-24",
+     "202612240222-grok-217",
+     "202612240222-grok-219",
+     "202612240222-grok-220",
+     "202612240222-grok-175",
+     "202612240222-grok-199"
+    ]
+   },
+   {
+    "slug": "joint-cardfolio-moiw2025-premium-pack-restock",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "カードフォリオ MOIW2025 プレミアムパックが12/23からASOBI STOREで数量限定で再販売",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cardfolio-moiw2025-premium-pack-restock",
+    "candidate_ids": [
+     "202612240222-grok-25",
+     "202612240222-grok-176",
+     "202612240222-grok-200"
+    ]
+   },
+   {
+    "slug": "joint-tours-birthday-archive-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス公式にバースデーページのアーカイブが登場し、過去に公開した誕生日ページを見返せる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-birthday-archive-2026",
+    "candidate_ids": [
+     "202612240222-grok-169",
+     "202612240222-grok-245"
+    ]
+   },
+   {
+    "slug": "joint-tours-yukiho-birthday-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "萩原雪歩の誕生日に合わせ、ツアマスで本日7時から25時59分まで誕生日コミュを公開。バースデーライブで称号も獲得できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "tours-yukiho-birthday-2026",
+    "candidate_ids": [
+     "202612240222-grok-171"
+    ]
+   },
+   {
+    "slug": "joint-tours-mypage-maintenance-completed-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのマイページメンテナンスが延長を経て12/23に終了し、通常どおり利用できる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-mypage-maintenance-completed-2026-12",
+    "candidate_ids": [
+     "202612240222-grok-173",
+     "202612240222-grok-172"
+    ]
+   },
+   {
+    "slug": "joint-deremilli-clash-match-2027-radio-3rd-letters",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "デレミリ合同ライブ「れいともラジオ」へのおたより募集が本日23時59分で締切",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "deremilli-clash-match-2027-radio-3rd-letters",
+    "candidate_ids": [
+     "sched-2026-12-24-deremilli-clash-match-2027-radio-3rd-letters-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-shiny-taiba-live-stream",
+    "reason": "既報",
+    "note": "12/20の「SideM×シャニマス生配信、6人出演」と12/19の一般先行の記事で既出。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-fan-fes-wsi-nagano-onsite-2026",
+    "reason": "既報",
+    "note": "12/23の記事に展示・物販・無料配信の全項目が既出。開催は26日で当日のトリガーなし"
+   },
+   {
+    "dedup_key": "tours-christmas-fes-2026-sapporo-stock-ended",
+    "reason": "出典不足",
+    "note": "出典が未確認で、1店舗の配布終了の告知。読者が取れる行動もない"
+   },
+   {
+    "dedup_key": "tours-nagoya-s2-stock-2026",
+    "reason": "その他",
+    "note": "1店舗の在庫状況の告知で、読者が取れる行動がない。S2弾Exの稼働は既報"
+   },
+   {
+    "dedup_key": "tours-s2ex-2026",
+    "reason": "既報",
+    "note": "新衣装「ミッドナイトウィッチ」・稼働12/22は12/20の記事に既出。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "tours-s2ex-launch-2026",
+    "reason": "既報",
+    "note": "稼働開始12/22は12/20・12/17の記事に既出。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "tours-s2-ex-2026",
+    "reason": "既報",
+    "note": "PV公開は12/20の記事で既出。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "im-s-radio-2026-12-22",
+    "reason": "その他",
+    "note": "放送は12/22で終了済み。新事実も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

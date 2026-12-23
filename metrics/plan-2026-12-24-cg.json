@@ -1,0 +1,475 @@
+{
+ "decisions": {
+  "cg-memory-pict-10th-royal-whiteday-2026": {
+   "action": "article",
+   "angle": "Memory Pict.第10弾「ロイヤルホワイトデー」(二宮飛鳥・森久保乃々)の受注が12/23に始まり、1/12までの期間・価格・3月お届けを伝える",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ商品の6主題を集約"
+  },
+  "netkeiba-cinderella-special-race-day-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-netkeiba-arima-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコラボ企画(クイズ・SNS企画)"
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "article",
+   "angle": "Diva of Flores POP UP STOREの詳細解禁:登場9人と、3,000円ごとにポストカード全9種の購入特典",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/12の既報に無い対象アイドル・特典が新事実"
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "article",
+   "angle": "「Apple of my アイ」限定グッズのアソビストア商品一覧が9件から8件に変わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。どの品目が外れたか執筆時に確認"
+  },
+  "cg-phantom-rose-marche-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号の記事と同内容"
+  },
+  "cg-netkeiba-arima-2026-quiz": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-netkeiba-arima-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じクイズ企画"
+  },
+  "cg-15th-orchestra-stream-tickets-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートの配信チケット販売中(1/20まで)と、両日冒頭の無料生配信・アーカイブ視聴期間",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "現地販売は既報。配信チケットは新情報"
+  },
+  "cinderella-15th-orchestra-2027-album": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号の記事と同内容"
+  },
+  "the-last-order-hub-collab-goods-ec": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号の記事と同内容。締切は1/11でまだ先"
+  },
+  "cg-memory-pict-10th-pict": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-10th-royal-whiteday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-diva-of-flores-popup-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-diva-of-flores-popup-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-memory-pict-10th-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-10th-royal-whiteday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "eve-santa-claus-birthday-2026-fan-post": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "deresute-training-puzzle-score-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のプレイ結果投稿"
+  },
+  "reitoomo-radio-letter-recruitment-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-deremilli-clash-match-2027-radio-3rd-letters",
+   "reason": "",
+   "note": "デレミリ合同のおたより募集(本日締切)は合同面が記事化"
+  },
+  "chisato-kurose-clash-match-support-ad-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン主催の応援広告"
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-stream-tickets-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "現地一般販売は12/19の既報。同じ公演のチケット案内として統合"
+  },
+  "cg-memory-pict-10th-march-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-10th-royal-whiteday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "受注期間12/23〜1/12・発送3月上旬の素材"
+  },
+  "cg-popn-toybox-archive-rerun-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!の8月13・14日公演の配信アーカイブが再販売されている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "販売期限は出典で確認が必要"
+  },
+  "fan-yoshino-diva-of-flores-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンイラストの個人投稿(culture は general 面のみ)"
+  },
+  "memory-pict-10th-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-10th-royal-whiteday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-diva-of-flores-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-diva-of-flores-popup-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-memory-pict-march-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-memory-pict-10th-royal-whiteday-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-netkeiba-collaboration-goods-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボグッズが12/25に新宿マルイメン・有楽町マルイで先行販売開始。3,000円ごとのミニクリアチケット特典とオンライン1/15販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "クイズとは行動が別。12/22の既報と突き合わせ、特典・オンライン販売日が既報に無ければ記事化"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "やまなし WALK & WANDERは12月27日の最終日まであと3日、スタンプラリーに参加できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "cg-motomachidoria-momopeaberry-2026": {
+   "action": "article",
+   "angle": "元町ドリアコラボの的場梨沙LEDライトアップアート、印刷不備品の交換は本日12/24到着分が最終",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。当日が期限"
+  },
+  "cg-netkeiba-arima-2026": {
+   "action": "article",
+   "angle": "netkeiba×シンデレラ有馬記念世代予想クイズの応募は12/27 15時30分まで、X投稿企画は12/31まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。素材3件+統合2件"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-memory-pict-10th-royal-whiteday-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "Memory Pict.第10弾「ロイヤルホワイトデー」(二宮飛鳥・森久保乃々)の受注が12/23に始まり、1/12までの期間・価格・3月お届けを伝える",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cg-memory-pict-10th-royal-whiteday-2026",
+    "candidate_ids": [
+     "202612231233-watch-2",
+     "202612240222-explore-1",
+     "202612240222-grok-29",
+     "202612240222-grok-218",
+     "202612240222-grok-223",
+     "202612240222-grok-37",
+     "202612240222-grok-201",
+     "202612240222-grok-224"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-diva-of-flores-popup-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "Diva of Flores POP UP STOREの詳細解禁:登場9人と、3,000円ごとにポストカード全9種の購入特典",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "candidate_ids": [
+     "202612231834-watch-0",
+     "202612240222-grok-30",
+     "202612240222-grok-27",
+     "202612240222-grok-213",
+     "202612240222-grok-207"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」限定グッズのアソビストア商品一覧が9件から8件に変わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "candidate_ids": [
+     "update-f2721040dbdb"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-stream-tickets-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年オーケストラコンサートの配信チケット販売中(1/20まで)と、両日冒頭の無料生配信・アーカイブ視聴期間",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cg-15th-orchestra-stream-tickets-2026",
+    "candidate_ids": [
+     "202612232339-explore-73",
+     "202612240222-grok-35"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-archive-rerun-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!の8月13・14日公演の配信アーカイブが再販売されている",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-popn-toybox-archive-rerun-2026",
+    "candidate_ids": [
+     "202612240222-grok-38",
+     "202612240222-grok-225"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-collaboration-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaコラボグッズが12/25に新宿マルイメン・有楽町マルイで先行販売開始。3,000円ごとのミニクリアチケット特典とオンライン1/15販売",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-netkeiba-collaboration-goods-2026",
+    "candidate_ids": [
+     "202612230220-explore-1"
+    ]
+   },
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "やまなし WALK & WANDERは12月27日の最終日まであと3日、スタンプラリーに参加できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-cg-yamanashi-walk-wander-2026-締切前",
+     "sched-2026-12-24-cg-yamanashi-walk-wander-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-motomachidoria-momopeaberry-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "元町ドリアコラボの的場梨沙LEDライトアップアート、印刷不備品の交換は本日12/24到着分が最終",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-motomachidoria-momopeaberry-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-cg-motomachidoria-momopeaberry-2026-締切"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-arima-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "netkeiba×シンデレラ有馬記念世代予想クイズの応募は12/27 15時30分まで、X投稿企画は12/31まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-netkeiba-arima-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-cg-netkeiba-arima-2026-締切前",
+     "sched-2026-12-24-cg-netkeiba-arima-2026-締切前-src1",
+     "sched-2026-12-24-cg-netkeiba-arima-2026-締切前-src2",
+     "202612231233-explore-3",
+     "202612232339-explore-72"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-phantom-rose-marche-popup-2027",
+    "reason": "既報",
+    "note": "12/23号の記事と同内容"
+   },
+   {
+    "dedup_key": "cinderella-15th-orchestra-2027-album",
+    "reason": "既報",
+    "note": "12/22号の記事と同内容"
+   },
+   {
+    "dedup_key": "the-last-order-hub-collab-goods-ec",
+    "reason": "既報",
+    "note": "12/22号の記事と同内容。締切は1/11でまだ先"
+   },
+   {
+    "dedup_key": "eve-santa-claus-birthday-2026-fan-post",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "deresute-training-puzzle-score-2026-12-24",
+    "reason": "個人の話題",
+    "note": "個人のプレイ結果投稿"
+   },
+   {
+    "dedup_key": "chisato-kurose-clash-match-support-ad-2027",
+    "reason": "同人・ファン主催",
+    "note": "ファン主催の応援広告"
+   },
+   {
+    "dedup_key": "fan-yoshino-diva-of-flores-2026",
+    "reason": "個人の話題",
+    "note": "ファンイラストの個人投稿(culture は general 面のみ)"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-deremilli-clash-match-2027-radio-3rd-letters",
+    "dedup_key": "reitoomo-radio-letter-recruitment-2026",
+    "note": "デレミリ合同のおたより募集(本日締切)は合同面が記事化"
+   }
+  ]
+ }
+}

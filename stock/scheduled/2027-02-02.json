@@ -52,5 +52,81 @@
   "src_candidate_id": "202612190222-grok-72",
   "companion_of": "sched-2027-02-02-sidem-shisai-sanbonzakura-popup-2027-終了",
   "src_dedup_key": "sidem-shisai-sanbonzakura-pop-up-2027"
+ },
+ {
+  "id": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前",
+  "dedup_key": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+  "brand": "gaku",
+  "subject": "「吉兆全開ハレの日です!!」衣装ガシャ 終了前",
+  "kind": "締切前",
+  "note": "衣装・髪型のガシャが終了するまで3日。引くか決められる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-02-05",
+  "title": "【吉兆全開ハレの日です！！】紫雲清夏の衣装・髪型",
+  "url": "https://x.com/gkmas_official/status/2134967568960200887",
+  "source_type": "公式",
+  "facts": [
+   "【吉兆全開ハレの日です！！】紫雲清夏のアイドル衣装・髪型が紹介された。",
+   "ガシャ開催期間: 2027/1/25(月) 11:00 ～ 2027/2/5(金) 10:59まで(予定)",
+   "エンゲージメント: 高",
+   "言及アイドル: 紫雲清夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-25",
+  "deadline": "2027-02-05",
+  "src_candidate_id": "202612230734-grok-10"
+ },
+ {
+  "id": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前-src1",
+  "dedup_key": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+  "brand": "gaku",
+  "subject": "「吉兆全開ハレの日です!!」衣装ガシャ 終了前",
+  "kind": "締切前",
+  "note": "衣装・髪型のガシャが終了するまで3日。引くか決められる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-02-05",
+  "title": "【吉兆全開ハレの日です！！】紫雲清夏カードイラスト",
+  "url": "https://x.com/gkmas_official/status/2134967354710974752",
+  "source_type": "公式",
+  "facts": [
+   "【吉兆全開ハレの日です！！】紫雲清夏のカードイラストが紹介された。",
+   "ガシャ開催期間: 2027/1/25(月) 11:00 ～ 2027/2/5(金) 10:59まで(予定)",
+   "エンゲージメント: 高",
+   "言及アイドル: 紫雲清夏"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-25",
+  "deadline": "2027-02-05",
+  "src_candidate_id": "202612230734-grok-11",
+  "companion_of": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前",
+  "src_dedup_key": "gaku-shiun-hare-no-hi-card-art-2027"
+ },
+ {
+  "id": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前-src2",
+  "dedup_key": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+  "brand": "gaku",
+  "subject": "「吉兆全開ハレの日です!!」衣装ガシャ 終了前",
+  "kind": "締切前",
+  "note": "衣装・髪型のガシャが終了するまで3日。引くか決められる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-02-05",
+  "title": "「吉兆全開ハレの日です！！」SSRサポートカード",
+  "url": "https://x.com/gkmas_official/status/2134967148074447320",
+  "source_type": "公式",
+  "facts": [
+   "「吉兆全開ハレの日です！！」ガシャの新登場SSRサポートカードが紹介された。",
+   "SSRサポートカード: 『振袖、お守りしますわ』。",
+   "ガシャ開催期間: 2027/1/13(水) 11:00 ～ 2027/1/25(月) 10:59まで(予定)",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-13",
+  "deadline": "2027-01-25",
+  "src_candidate_id": "202612230734-grok-12",
+  "companion_of": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前",
+  "src_dedup_key": "gaku-furisode-omamori-support-card-2027"
  }
 ]

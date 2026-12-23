@@ -558,5 +558,34 @@
   "src_candidate_id": "202612190222-grok-19",
   "companion_of": "sched-2027-03-10-sidem-aji-project-cd-2027-発売",
   "src_dedup_key": "sidem-aji-project-cd-release-dates-2026"
+ },
+ {
+  "id": "sched-2027-03-10-sidem-whats-it-taste-like-bitter-2027-発売",
+  "dedup_key": "sidem-whats-it-taste-like-bitter-2027",
+  "brand": "sidem",
+  "subject": "SideM「What's it taste like?」Bitter 発売",
+  "kind": "発売",
+  "note": "CDの発売日(商品ページは3/11表記で日付に差異あり、要確認)",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-03-10",
+  "title": "What's it taste like? Bitterの試聴動画公開",
+  "url": "https://x.com/SideM_lantis/status/2135616402824532073",
+  "source_type": "準公式",
+  "facts": [
+   "ランティスが「THE IDOLM@STER SideM ～What's it taste like?～ Bitter」の試聴動画公開を告知した。",
+   "新ストーリーシリーズ「AJIプロジェクト」と連動した楽曲を収録するCD。",
+   "試聴動画: https://youtu.be/YpqYACsMPMA",
+   "CD SHOP: http://lnk.to/LACA-35337_25337",
+   "初回限定盤には各アイドルのソロVer.も収録。",
+   "各CDそれぞれに異なるグッズが付属し、パッケージは豪華仕様。",
+   "投稿記載の発売日は2027年3月10日。商品ページは2027.3.11 Release表記。日付に差異がある。",
+   "リンク: https://t.co/Ryz8W8gn51",
+   "リンク: https://t.co/bYnAVRxUSx",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2027-03-10",
+  "src_candidate_id": "202612240222-grok-132"
  }
 ]

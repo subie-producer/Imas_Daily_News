@@ -1,0 +1,681 @@
+{
+ "decisions": {
+  "gaku-gravure-solo-collection-vol-3-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号に価格・発売日・予約期限・収録を記事化済み。新事実なし"
+  },
+  "gaku-shofuku-event-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号に正月イベント・ガシャの日程を記事化済み"
+  },
+  "gaku-rinami-hare-no-hi-live-scene": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号に正月ガシャのライブシーン公開を記事化済み"
+  },
+  "gaku-shofuku-rinami-reward-card-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "報酬SSRは12/22号の記事に既出"
+  },
+  "gaku-garakuta-road-gacha-vol-9": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号にvol.9を記事化済み。開始は1/4でトリガーなし"
+  },
+  "gaku-shiun-hare-no-hi-outfit-gacha-2027": {
+   "action": "article",
+   "angle": "「吉兆全開ハレの日です!!」ガシャで、紫雲清夏の衣装・髪型・カードイラストと新SSRサポートカード『振袖、お守りしますわ』が判明した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カードイラスト・サポートカードの主題を統合"
+  },
+  "gaku-shiun-hare-no-hi-card-art-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ清夏カードの紹介"
+  },
+  "gaku-furisode-omamori-support-card-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「吉兆全開」ガシャのカード紹介"
+  },
+  "gravure-gacha-kiccho-hare-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "千奈の新曲は12/22号に記事化済み。クイズ正解発表は既に締切済み"
+  },
+  "gaku-gearbeat-concerto-introduction-video-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "紹介番組は12/22号に既報。開幕記事に素材として統合"
+  },
+  "gearbeat-concerto-taipei-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-imas-pop-up-taipei-2027",
+   "reason": "",
+   "note": "台北POP-UPの合同記事に移る"
+  },
+  "gakuen-popup-store-2026-manual-typo": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "取扱説明書のぬいぐるみ名の表記訂正を開幕記事に補足"
+  },
+  "hatsuboshi-broadcasting-club-119": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "年内最終回は12/23号に記事化済み"
+  },
+  "gaku-ribaraba-stock-update-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報の入荷検知で、公式の発表ではない"
+  },
+  "gaku-hatsuboshi-broadcast-next-2027-01-06": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-radio-2027-01-06",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "次回放送の同じ告知"
+  },
+  "gaku-machibouke3-stock-update-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報の入荷検知"
+  },
+  "gakumas-year-end-campaign-2026": {
+   "action": "roundup",
+   "angle": "クリスマス記念ログインボーナス(12/24 5:00開始)など年末年始の配布・ガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22号の9施策記事の続き。当日開始分を中心に"
+  },
+  "gaku-duet-song-collection-vol-2-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・セット特典・収録は12/15・12/17号に全て既出"
+  },
+  "gaku-kaihou-1st-single-unbalance-special-edition": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/5号に全事実が既出。予約期限は1/10でトリガーなし"
+  },
+  "gaku-hatsuboshi-radio-2026-final": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号に「本日放送」を記事化済み"
+  },
+  "gaku-hatsuboshi-radio-2027-01-06": {
+   "action": "article",
+   "angle": "初星学園放送部は年末年始休みを挟み、1月6日21時再開。ゲストは長月あおいさんと安倍彩野夏さんで、おたよりも募集中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "次回放送・アーカイブの主題を統合"
+  },
+  "gaku-contest-season-58": {
+   "action": "roundup",
+   "angle": "コンテストシーズン58の開催",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-jewel-wednesday-2026-12-23": {
+   "action": "roundup",
+   "angle": "学マ水曜日のジュエル250個配布(12/30 4:59まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-mao-birthday-postcard-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号に記事化済み"
+  },
+  "gakuen-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号に記事化済み"
+  },
+  "gaku-hif-selection-screening-2026": {
+   "action": "article",
+   "angle": "「H.I.F選抜試験」上映会が12/26・27の21時から。アーカイブは無く、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22号の続き。26日開始が近い"
+  },
+  "hatsuboshi-store-duty-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "日直の定例案内で記事にする新事実なし"
+  },
+  "gakuen-chibigurumi-mini-puppuku-sticker-vol-1-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "二次情報のクレーンゲーム景品の予告のみ"
+  },
+  "gaku-kananae-1st-single-metamorphose": {
+   "action": "article",
+   "angle": "氷渡香名江1st Single「メタモルフォーゼ」のASOBI STORE予約は明日12/25まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日に迫る。12/22・23号と同趣旨のため短く"
+  },
+  "gaku-sense-produce-select-pickup-gacha-2026": {
+   "action": "roundup",
+   "angle": "センスPアイドルセレクトピックアップガシャは12/26 10:59まで(初回10連無料)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了2日前"
+  },
+  "gaku-battlespirits-sleeves-2027": {
+   "action": "article",
+   "angle": "バトルスピリッツ オフィシャルコラボスリーブ 学園アイドルマスター(2種セット・計100枚)が2027年2月27日発売予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はAmazonの商品ページのみ。出典の可否は執筆・校閲で判断"
+  },
+  "duet-song-collection-2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "内容は12/15・12/17号に既出。予約終了日の記載が無くトリガー不明"
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/17号に価格・特典・収録まで全て既出"
+  },
+  "gakuen-hatsuboshi-store-antique-doll-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "販売は12/18・19・21号、おみくじは12/23号に記事化済み"
+  },
+  "gaku-steampunk-gearbeat-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ポップアップ開幕の続報予約。素材として統合"
+  },
+  "gaku-gearbeat-concerto-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "日本会場の開幕。同じ開幕に統合"
+  },
+  "gaku-gearbeat-concerto-program-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "各ショップ・上海の開幕。同じ開幕に統合"
+  },
+  "gaku-seibu-chichibu-collab-goods-2026": {
+   "action": "article",
+   "angle": "学マス×祭の湯コラボ商品のChugaionline予約は本日12/24 23:59が最終期限",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "祭の湯グッズ(2027年3月発売、商品ラインナップ)の主題を統合"
+  },
+  "gakuen-matsurinoyu-seibu-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-seibu-chichibu-collab-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ予約締切"
+  },
+  "gaku-gearbeat-concerto-usage-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-store-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "購入上限など利用案内を統合"
+  },
+  "gaku-gearbeat-concerto-store-2026": {
+   "action": "article",
+   "angle": "学マスのポップアップストア「Gearbeat Concerto」が本日12/24に開幕(〜1/11)。アトレ秋葉原店など日本の各店と上海で、購入上限・入店の案内もまとめる",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開幕の続報予約3件ほかを統合。台北は合同面"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「吉兆全開ハレの日です!!」ガシャで、紫雲清夏の衣装・髪型・カードイラストと新SSRサポートカード『振袖、お守りしますわ』が判明した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-shiun-hare-no-hi-outfit-gacha-2027",
+    "candidate_ids": [
+     "202612230734-grok-10",
+     "202612230734-grok-11",
+     "202612230734-grok-12"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-radio-2027-01-06",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部は年末年始休みを挟み、1月6日21時再開。ゲストは長月あおいさんと安倍彩野夏さんで、おたよりも募集中",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-hatsuboshi-radio-2027-01-06",
+    "candidate_ids": [
+     "202612240222-grok-147",
+     "202612240222-grok-137"
+    ]
+   },
+   {
+    "slug": "gaku-hif-selection-screening-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「H.I.F選抜試験」上映会が12/26・27の21時から。アーカイブは無く、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-hif-selection-screening-2026",
+    "candidate_ids": [
+     "202612240222-grok-183"
+    ]
+   },
+   {
+    "slug": "gaku-kananae-1st-single-metamorphose",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1st Single「メタモルフォーゼ」のASOBI STORE予約は明日12/25まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-kananae-1st-single-metamorphose",
+    "candidate_ids": [
+     "202612240222-grok-240"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-sleeves-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトルスピリッツ オフィシャルコラボスリーブ 学園アイドルマスター(2種セット・計100枚)が2027年2月27日発売予定",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-battlespirits-sleeves-2027",
+    "candidate_ids": [
+     "202612230220-grok-48"
+    ]
+   },
+   {
+    "slug": "gaku-seibu-chichibu-collab-goods-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "学マス×祭の湯コラボ商品のChugaionline予約は本日12/24 23:59が最終期限",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-seibu-chichibu-collab-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-gaku-seibu-chichibu-collab-goods-2026-締切",
+     "sched-2026-12-24-gakuen-matsurinoyu-seibu-goods-2027-締切",
+     "sched-2026-12-24-gakuen-matsurinoyu-seibu-goods-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-store-2026",
+    "brand": "gaku",
+    "rank": "large",
+    "angle": "学マスのポップアップストア「Gearbeat Concerto」が本日12/24に開幕(〜1/11)。アトレ秋葉原店など日本の各店と上海で、購入上限・入店の案内もまとめる",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "gaku-gearbeat-concerto-store-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-gaku-gearbeat-concerto-store-2026-開幕",
+     "202612231233-explore-7",
+     "202612240222-grok-140",
+     "202612240222-grok-143",
+     "202612240222-grok-241",
+     "202612232339-watch-66",
+     "202612240222-grok-212",
+     "sched-2026-12-24-gaku-steampunk-gearbeat-goods-2026-開幕",
+     "sched-2026-12-24-gaku-steampunk-gearbeat-goods-2026-開幕-src1",
+     "sched-2026-12-24-gaku-steampunk-gearbeat-goods-2026-開幕-src2",
+     "sched-2026-12-24-gaku-gearbeat-concerto-2026-開幕",
+     "sched-2026-12-24-gaku-gearbeat-concerto-2026-開幕-src1",
+     "sched-2026-12-24-gaku-gearbeat-concerto-2026-開幕-src2",
+     "sched-2026-12-24-gaku-gearbeat-concerto-program-2026-開幕",
+     "sched-2026-12-24-gaku-gearbeat-concerto-program-2026-開幕-src1",
+     "sched-2026-12-24-gaku-gearbeat-concerto-usage-2026-開幕"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "クリスマス記念ログインボーナス(12/24 5:00開始)など年末年始の配布・ガシャ",
+    "lead_score": 0,
+    "dedup_key": "gakumas-year-end-campaign-2026",
+    "candidate_ids": [
+     "202612240222-grok-142",
+     "202612240222-grok-149",
+     "202612240222-grok-150",
+     "sched-2026-12-23-gaku-sense-produce-select-pickup-gacha-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-gravure-solo-collection-vol-3-2027",
+    "reason": "既報",
+    "note": "12/22号に価格・発売日・予約期限・収録を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-shofuku-event-2027",
+    "reason": "既報",
+    "note": "12/22号に正月イベント・ガシャの日程を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-rinami-hare-no-hi-live-scene",
+    "reason": "既報",
+    "note": "12/23号に正月ガシャのライブシーン公開を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-shofuku-rinami-reward-card-2027",
+    "reason": "既報",
+    "note": "報酬SSRは12/22号の記事に既出"
+   },
+   {
+    "dedup_key": "gaku-garakuta-road-gacha-vol-9",
+    "reason": "既報",
+    "note": "12/22号にvol.9を記事化済み。開始は1/4でトリガーなし"
+   },
+   {
+    "dedup_key": "gravure-gacha-kiccho-hare-2027",
+    "reason": "既報",
+    "note": "千奈の新曲は12/22号に記事化済み。クイズ正解発表は既に締切済み"
+   },
+   {
+    "dedup_key": "hatsuboshi-broadcasting-club-119",
+    "reason": "既報",
+    "note": "年内最終回は12/23号に記事化済み"
+   },
+   {
+    "dedup_key": "gaku-ribaraba-stock-update-2026-12-23",
+    "reason": "出典不足",
+    "note": "二次情報の入荷検知で、公式の発表ではない"
+   },
+   {
+    "dedup_key": "gaku-machibouke3-stock-update-2026-12-23",
+    "reason": "出典不足",
+    "note": "二次情報の入荷検知"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-vol-2-2027",
+    "reason": "既報",
+    "note": "価格・セット特典・収録は12/15・12/17号に全て既出"
+   },
+   {
+    "dedup_key": "gaku-kaihou-1st-single-unbalance-special-edition",
+    "reason": "既報",
+    "note": "12/5号に全事実が既出。予約期限は1/10でトリガーなし"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-radio-2026-final",
+    "reason": "既報",
+    "note": "12/23号に「本日放送」を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-mao-birthday-postcard-2027",
+    "reason": "既報",
+    "note": "12/23号に記事化済み"
+   },
+   {
+    "dedup_key": "gakuen-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22号に記事化済み"
+   },
+   {
+    "dedup_key": "hatsuboshi-store-duty-2026-12-23",
+    "reason": "その他",
+    "note": "日直の定例案内で記事にする新事実なし"
+   },
+   {
+    "dedup_key": "gakuen-chibigurumi-mini-puppuku-sticker-vol-1-2027",
+    "reason": "出典不足",
+    "note": "二次情報のクレーンゲーム景品の予告のみ"
+   },
+   {
+    "dedup_key": "duet-song-collection-2",
+    "reason": "既報",
+    "note": "内容は12/15・12/17号に既出。予約終了日の記載が無くトリガー不明"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-special-edition-2027",
+    "reason": "既報",
+    "note": "12/17号に価格・特典・収録まで全て既出"
+   },
+   {
+    "dedup_key": "gakuen-hatsuboshi-store-antique-doll-2026",
+    "reason": "既報",
+    "note": "販売は12/18・19・21号、おみくじは12/23号に記事化済み"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-imas-pop-up-taipei-2027",
+    "dedup_key": "gearbeat-concerto-taipei-2027",
+    "note": "台北POP-UPの合同記事に移る"
+   }
+  ]
+ }
+}

@@ -319,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - netdreamers.co.jp     # 合議で追加: netkeibaとのコラボ企画を主催・発信するコラボ先の会社
   - site.nicovideo.jp     # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
   - shop2.netkeiba.com    # 合議で追加: コラボグッズの販売元。netkeiba 自社ショップの告知で、運営は株式会社ネッ
   - shop.netkeiba.com     # 合議で追加: netkeiba運営会社の販売元。アイマス以外のコラボ先で、アイマス本体ではない
@@ -799,6 +800,7 @@ x_accounts:
     - famitsu
     - GamerNeJp
   二次情報:
+    - Media__Trendy       # 合議で追加: 学マスの配布・ガシャ日程を他所の発表からまとめた媒体
     - appbank             # 合議で追加: メディアとして公式発表の受注情報を言い換えて伝達。販売元はアソビストア
     - imassc_gameo        # 合議で追加: 公式の試聴動画公開を伝える。自主取材の形跡なし
     - vtuberwire          # 合議で追加: VTuber配信を紹介する媒体。自ら取材の形跡は読み取れず
@@ -812,6 +814,34 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - wato315             # 合議で追加: 個人が新聞記事の紹介を投稿。報道主体ではない
+    - tukune_ki15         # 合議で追加: 個人がデミカツとヴイアライヴの歌枠リレーを紹介
+    - producer946         # 合議で追加: 個人による萩原雪歩の誕生日祝い投稿
+    - ponpom15            # 合議で追加: IM@S RADIOの回を感想として紹介する個人
+    - nksbr               # 合議で追加: ヴイアラのファン切り抜き動画を投稿する個人
+    - minta_law5678       # 合議で追加: 個人による萩原雪歩の誕生日祝いファン投稿
+    - massironekochan     # 合議で追加: シャニマス公演の概念コーデを投稿する個人
+    - makonosuke          # 合議で追加: 個人がニコニコ動画にミリシタMVを投稿
+    - kongu483837         # 合議で追加: 個人による萩原雪歩の誕生日祝いファン投稿
+    - kamo_ho0707         # 合議で追加: 個人による信玄誠司の誕生日祝い投稿
+    - jagamusi            # 合議で追加: 個人による萩原雪歩の誕生日祝いファン投稿
+    - ikxryu_73           # 合議で追加: 依田芳乃のファンイラスト投稿
+    - htm1216             # 合議で追加: デレステ特訓パズルのプレイ結果を投稿する個人
+    - hayahina_2003       # 合議で追加: 個人による年末感謝祭・ポップアップストアの振り返り
+    - gran_bow            # 合議で追加: ヴイアラへのファンアート投稿
+    - fumifukotan         # 合議で追加: 個人による信玄誠司の誕生日祝い投稿
+    - foreignidolmast     # 合議で追加: ナターリアたちの応援広告デザイン審査承認を伝える個人投稿
+    - fm_cosmos           # 合議で追加: SideMコラボ商品の売り切れを伝える個人投稿
+    - death_0r_pretty     # 合議で追加: SideM香芝市コラボの仕事での活用を語る個人投稿
+    - bknxyrg             # 合議で追加: 個人がファンとして上水流宇宙の配信を紹介
+    - T_zetukimi60        # 合議で追加: 個人によるSideM映画コラボのファン交流投稿
+    - P19181554           # 合議で追加: イヴ・サンタクロースの誕生日祝いの個人投稿
+    - Oos1812             # 合議で追加: 個人によるシャニソン緋田美琴の紹介
+    - Million_nisshin     # 合議で追加: 萩原雪歩の誕生日祝いファン投稿を繰り返し投稿
+    - KBNpofMs02CUzyy     # 合議で追加: 個人によるミリシタMILLION MIXのプレイ感想
+    - Fstand_chitose      # 合議で追加: 黒埼ちとせ応援広告の企画。運営が個人・サークルと読める(要確認)
+    - D1W4V5gQ8A87294     # 合議で追加: 個人アカウントによる萩原雪歩の誕生日祝いファン投稿
+    - 101s8101s           # 合議で追加: 個人アカウントによる萩原雪歩の誕生日祝い投稿
     - daiya01357          # 合議で追加: 個人名義の玩具・カード情報アカウント。Amazon提携タグも個人のもの
     - yukino_tukiyana     # 合議で追加: 個人のガチャパーツのシェア投稿
     - ume184              # 合議で追加: 個人の2026年ライブ参加の振り返り
@@ -1453,6 +1483,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - movic_pr            # 合議で追加: シャイニーカラーズPOPUP SHOPの企画販売元による発信
     - BushiM_info         # 合議で追加: 283PRODUCTION商品の販売元による事後通販告知と見て当事者
     - side_mix            # 合議で追加: VIP席抽選は主催・チケット販売側の発信と見られる
     - geestore_sendai     # 合議で追加: ジーストア仙台の店舗。学園アイマスグッズの販売元
@@ -1712,6 +1743,16 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=_leAUYA9Cms: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2135752289604514107(公式)。リンク先は萩原雪歩の誕生日を祝うショート動画で、告知と同じ内容
+  youtube.com/watch?v=YpqYACsMPMA: 準公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2135616402824532073(準公式)。リンク先はBitterの試聴動画で、告知の試聴動画公開と同じ
+  youtube.com/watch?v=UlMqBmeaQi0: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2135669240719937580(公式)。リンク先は告知された上水流宇宙のBASE BREAD実食レビュー切り抜き動画
+  www.team-e.co.jp/popup/cinderellagirls/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20590(公式)。リンク先はDiva of Flores POP UP STOREの特設ページで、
+  lnk.to/LACA-35337_25337: 準公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2120084310506287553(準公式)。リンク先はBitterのCD販売ページで、告知のBitter発売と同じ商品
+  forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FURjEzQU9VQUdaQ1lRNVAzWFVEUTIxUzEzOC4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2135676805428511025(公式)。リンク先は『れいともラジオ』おたより募集フォームで、告知の応募先と同じ
+  forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FUMkxHS0M4Vlc4WVg3MTVTUTZFR1RTN1BZQi4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2135707982856167520(公式)。リンク先はシャニマスライブ衣装リクエストのアンケートフォームで、告知と同じ企画
+  youtube.com/watch?v=me8oFHy8MH8: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2135721081432404447(公式)。リンク元の初星学園放送部の放送アーカイブで、同じ番組の動画
+  lantis.jp/imas/release_LACM-25292.html: 公式  # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2135608841698169331(公式)。リンク元の『Glow Together』CD発売告知と同じ作品の商品ページ
+  youtube.com/watch?v=dTemb2v-f1w: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2135260133039264139(公式)。リンク先は告知された『Gearbeat Concerto』紹介番組そのもの
   youtube.com/watch?v=rn2wZEugK_o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2135366093665693944(公式)。IM@S RADIO #8 の放送後・アフタートークのアーカイブ告知と同じ配信
   youtube.com/watch?v=HfZSEqxjAhQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imassc_prism/status/2135208961339187594(公式)。「ハナムケのハナタバ」MV の告知と同じ動画
   shop.asobistore.jp/products/detail/241050-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2134972269894017395(公式)。2nd Period HIF Blu-ray の受注告知と同じ商品のページ

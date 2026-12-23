@@ -1,0 +1,890 @@
+{
+ "articles": [
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「Still blue」ソロコレクションの事後物販が、12/21〜1/10の受注期間でアソビストアなどで始まっている",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-song-for-prism-album-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "シャニマスのライブ衣装リクエストを実施。ライブで見たい未着用のユニット衣装を1/3 23:59まで募集",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-live-costume-request"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "シャニマス流行語大賞2026の大賞・優秀賞が決まり、ゲーム内称号が贈られる",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-buzzword-award-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "デュエル・マスターズ プレイスとのコラボ第2弾の開催が決定。ユニットは後日発表",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "duel-masters-play-collab-2"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "流行語大賞を記念し、デュエプレで《ジョット・ガン・ジョラゴン》1枚と7周年記念パック5パックを全ユーザーにプレゼント",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-buzzword-award-2026-duel-gift"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "SHHis×Anidealコラボ香水の再販と、撮りおろしイラストのポップアップショップ開催が決定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shhis-anideal-popup-shop"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "Fumageのニューシングル「Monad / EN」が1月27日に発売決定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-fumage-monad-en-single"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "PJ:REFRAC7IONSの各ユニット新曲が各音楽配信サイトでダウンロード配信中",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "refrac7ions-new-songs-dl"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "放課後クライマックスガールズ新曲「After the glory days」が12/25 0時に配信、18時にMV公開",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-after-glory-days-mv"
+  },
+  {
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "シャニソンにSonic Heart (and Signal)が12/23 21:00に実装。S-SSR八宮めぐる・新曲「完全上昇DAYS」、復刻ガシャ、ログボパス、ジュエルセールなど",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "sonic-heart-and-signal-implementation"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "2027新春記念パス(160円)や謹賀新年ガシャ、お正月ログボ、「1/3」特別ミッションなど、年始のシャニソン施策",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-new-year-pass-2027"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "S-SSR三峰結華が登場するクリスマス限定ガシャが12/24〜27に開催。ピース付きパッケージやステップアップガシャも",
+   "purpose": "期日の知らせ",
+   "lead_score": 0,
+   "dedup_key": "shiny-christmas-gacha-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "12/24からクリスマス衣装アイテムを販売。真乃「ブランシアヴィアネージュ」、全員分ヘアアクセサリーパック、過去3年のクリスマス衣装の復刻",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-christmas-costume-items-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "大崎甜花・甘奈の誕生日限定ガシャが12/25〜26に開催。S-SSRの両名と誕生日企画",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-osaki-sisters-birthday-gacha-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "次回URアイドルはP-UR七草にちか「迎春!new WinD」、S-UR有栖川夏葉「行く年と来る年」",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-new-ur-nanakusa-arisugawa"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "異なるユニットの2人が共演する新コレクションシリーズ「レゾナンスコレクション」が2027年から順次登場",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-resonance-collection"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "1月中旬にアナザーイベント「CROSSOVER×BEEEEEAT!!」を開催。報酬は小宮果穂のアナザー衣装SSR",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-crossover-beeeeeat-another-event"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "次回シナリオイベント「count out」が2027年1月1日〜12日に開催予定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-scenario-count-out-2027"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "ノクチル「いつかのキミへ」の3DMVが12/31に実装。楽曲イベント「代弁はいらない」と報酬の浅倉透も",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-itsukanokimie-implementation"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "AXE8の復刻ガシャが12/28から開催。アンティーカのガシャは同日まで、新規イラスト5点も公開",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "relight-axe8-revival-gacha"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シャニマスささやきボイス第8弾に鈴木羽那が登場",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-whisper-voice-8"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "メルヘンライブラリのS-SSR「覗かないでと言ったのに」風野灯織が登場。グレフェスコインショップにも",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-marchen-library-kazano-touka"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "283ステージ報酬にクロマティックシフトシリーズ。斑鳩ルカ「ミッドナイトモンスター・CS」が追加予定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-283-stage-chromatic-shift-luka-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "10-1th LIVEの公式グッズ事前販売が1/17まで。9周年の新全体衣装28人のグッズなど",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-10-1th-live-goods-preorder"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "7th LIVE TOUR 螺旋のBlu-rayが1/11まで受注中。アソビストア特装版にライブ音源CDなどの特典",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-7th-live-blu-ray-preorder"
+  },
+  {
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "noctchill単独ライブの一般販売(先着)が12/27 12:00から。2027年3月27日の公演、1公演2枚まで",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-noctchill-live-2027-tickets"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「Still blue」同時視聴上映会を12/26・27に開催。キャスト生出演のオーディオコメンタリー付き",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "refrac7ions-still-blue-screening"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「Still blue」開催記念グッズが受注中。アナザー衣装28人の描きおろしを使用",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "refrac7ions-still-blue-goods"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シーズン39「緋の日ことほぐ」のシーズンパスが販売予定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-season-pass-39-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "フォトスタジオで28人まで撮影可能に。グループ機能とグループポーズを追加",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-photo-studio-update-2026"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "Fumageの復刻ガシャが開催中。復刻記念ジュエルセールは12/31 11:59まで",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-fumage-gacha-revival"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "緋田美琴の★3「誰が為の祈り」ピックアップガシャが開催中",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-hida-mikoto-3star-gacha"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シャニソンのゲーム内メンテナンスが12/24 11:00〜11:10。この間はログインできない",
+   "purpose": "期日の知らせ",
+   "lead_score": 0,
+   "dedup_key": "shiny-song-for-prism-maintenance-2026-12-24"
+  },
+  {
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「I'm a Cutie Finder」の新規描き下ろしイラストのグッズが並ぶPOPUP SHOPが有楽町マルイで開催決定",
+   "purpose": "新情報",
+   "lead_score": 0,
+   "dedup_key": "shiny-im-a-cutie-finder-popup-yurakucho-2026"
+  }
+ ],
+ "merge_into": [
+  {
+   "slug": "general-yukiho-birthday-fan-celebration-2026",
+   "dedup_key": "shiny-refractions-live-fan-concept-outfits-2026"
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "shiny-buzzword-award-2026-grand",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-buzzword-award-2026-excellent-crying-diamond",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-buzzword-award-2026-excellent-knight-pride",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-ryukogo-award-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-trending-words-award-2026-titles",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-words-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "5の流行語大賞の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-duel-masters-plays-collaboration-2-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "6の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-buzzword-award-2026-duel-scenario",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "7の記事に含める(コラボシナリオ一部公開は配信終了後)"
+  },
+  {
+   "dedup_key": "shiny-axe8-after-the-glory-days-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "14の記事に含める"
+  },
+  {
+   "dedup_key": "sonic-heart-and-signal-revival",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-sonic-heart-signal-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-soniha-login-bonus-pass-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-soniha-jewel-sale-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-soniha-gacha-tickets-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-soniha-gacha-rerun-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-kanzen-joushou-days",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-pj-refrac7ions-wave-3-meguru",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-meguru-piece-package-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-meguru-stamp-gasha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-kanzen-joushou-days-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-login-bonus-pass-sonic-heart",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "16の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-2027-new-year-pass",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-new-year-login-bonus",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-new-year-gacha",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-new-year-cp1-stamp-gacha",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-sanga-nichi-ssr-free-gacha",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-1-3-special-mission",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-1-3-missions-2027",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-new-year-gasha-2027",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-new-year-login-bonus-2027",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "109のお正月の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-christmas-yuika-ssr-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "44のクリスマスガシャの記事に含める"
+  },
+  {
+   "dedup_key": "shiny-mitsumine-package-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "44のクリスマスガシャの記事に含める"
+  },
+  {
+   "dedup_key": "shiny-mitsumine-pinup-gasha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "44のクリスマスガシャの記事に含める"
+  },
+  {
+   "dedup_key": "shiny-christmas-support-stepup-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "44のクリスマスガシャの記事に含める"
+  },
+  {
+   "dedup_key": "shiny-christmas-produce-stepup-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "44のクリスマスガシャの記事に含める"
+  },
+  {
+   "dedup_key": "shiny-hair-accessory-packs-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "34の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-mano-christmas-costume-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "34の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-christmas-costume-rerun-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "34の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-amana-birthday-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "45の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-tenka-birthday-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "45の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-card-osaki-amana-anata-no-tonari-ni-aru-shiawase-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "45の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-card-osaki-tenka-alc-ten-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "45の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-next-ur-features-2026-12",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "63の記事、または他の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-card-arisugawa-natsuha-iku-toshi-kuru-toshi-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "63の記事、または他の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-card-nanakusa-nichika-geishun-new-wind-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "63の記事、または他の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-december-game-updates-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "63の記事、または他の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-merry-shanismas-announcements-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "63の記事、または他の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-crossover-beeeeeat-another-event-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "29の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-count-out-scenario-event",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "87の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-itsuka-no-kimi-e-3dmv-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-noctchill-itsuka-no-kimi-e-3dmv-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-event-daiben-wa-iranai-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-daiben-wa-iranai-event",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-itsuka-no-kimi-e-special-mv-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-noctchill-palmiere-rain-view-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-asakura-toru-s-reward",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "53の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-axe8-rerun-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "51の記事に含める"
+  },
+  {
+   "dedup_key": "relight-axe8-antica-gacha",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "51の記事に含める"
+  },
+  {
+   "dedup_key": "relight-axe8-new-illustrations",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "51の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-axe8-new-illustrations-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "51の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-whisper-voice-vol-8-hana-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "46の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-grefes-coin-hiori-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "48の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-283-stage-reward",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "98の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-noctchill-general-sale-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "61の記事に含める"
+  },
+  {
+   "dedup_key": "refrac7ions-still-blue-another-illust",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "27の記事に含める"
+  },
+  {
+   "dedup_key": "refrac7ions-still-blue-timelapse-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "公演後の関連動画"
+  },
+  {
+   "dedup_key": "shiny-season-pass-web-store",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "79の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-photo-studio-update-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "40の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-fumage-rerun-pickup-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "41の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-fumage-jewel-sale-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "41の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-taga-tame-no-inori-mikoto-gacha-2026",
+   "brand": "shiny",
+   "reason": "重複",
+   "note": "43の記事に含める"
+  },
+  {
+   "dedup_key": "shiny-get-over-2dmv-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "終了済みの生配信・応募(12/23)"
+  },
+  {
+   "dedup_key": "shiny-merry-shanismas-sp-enza-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "終了済みの生配信・応募(12/23)"
+  },
+  {
+   "dedup_key": "shiny-live-stream-sign-card-giveaway-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "終了済みの生配信・応募(12/23)"
+  },
+  {
+   "dedup_key": "tours-s2-ex-mayuzumi-tuyuko-tour-rare-2026-12",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "ツアマスS2弾Exは12/16〜20の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-mattari-hbtk-ikyu-clip-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "出典の変更は再生数・表示のみ"
+  },
+  {
+   "dedup_key": "shiny-jr-tokai-tabimas-code-fix-2026",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/8・12/12の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-overlay-of-hopes-album",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/23の記事で発売を既報"
+  },
+  {
+   "dedup_key": "shiny-overlay-of-hopes-awa-ni-somaru-2026",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/23の記事で発売を既報"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-overlay-of-hopes-2026",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/23の記事で発売を既報"
+  },
+  {
+   "dedup_key": "refrac7ions-project-intro",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "PJの説明のみ"
+  },
+  {
+   "dedup_key": "refrac7ions-series-limited-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "refrac7ions-still-blue-afterparty-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-still-blue-afterparty-gacha-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-winter-campaign-3-stamp-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-prelude-collection-madoka-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-twilight-collection-koganei-haruki-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-casting-collection-mano-hinako-gacha",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-jewel-sale-planned",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-birthday-gacha-appearance",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-memorial-prism-jewel-sale",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-new-pickup-gacha-upcoming",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "shiny-shiny-party-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "進行中の運営情報(定常運営まとめの対象)。この拾い直しではまとめを作らない"
+  },
+  {
+   "dedup_key": "refrac7ions-still-blue-stream-ticket",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/21の記事で配信チケット・アーカイブ期間を既報"
+  },
+  {
+   "dedup_key": "shiny-10-1th-live-tsumari-wa-hikari",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/21・12/22の記事で既報"
+  },
+  {
+   "dedup_key": "sidem-shiny-sparkle-showdown-2027",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/21・12/22の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-web-4koma-679-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "定常コンテンツ・詳細なしの案内"
+  },
+  {
+   "dedup_key": "shiny-song-for-prism-january-schedule-2027",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "定常コンテンツ・詳細なしの案内"
+  },
+  {
+   "dedup_key": "shiny-upcoming-schedule-2026-12",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "定常コンテンツ・詳細なしの案内"
+  },
+  {
+   "dedup_key": "shiny-song-mikoto-long-straight-2026",
+   "brand": "shiny",
+   "reason": "その他",
+   "note": "まとめブログ記事(未確認)"
+  },
+  {
+   "dedup_key": "shiny-283-popup-after-sale-2026",
+   "brand": "shiny",
+   "reason": "既報",
+   "note": "12/22の記事で既報"
+  }
+ ]
+}

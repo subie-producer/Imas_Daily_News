@@ -1,0 +1,321 @@
+{
+ "decisions": {
+  "valiv-party-stream-2026": {
+   "action": "article",
+   "angle": "ヴイアラ3人の合同パーティー配信が本日21時からヴイアラ公式Chで始まる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開始。christmas-party を統合"
+  },
+  "valiv-christmas-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-party-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信"
+  },
+  "valiv-cosmo-streams-2026-12-22": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/22の配信で既に終了、二次情報"
+  },
+  "valiv-happy-crescendo-dance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号で記事化済みの動画と同じ(二次情報)"
+  },
+  "kamizuru-cosmo-happiy-crescendo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号の記事と同内容で新事実なし"
+  },
+  "valiv-line-stickers-2": {
+   "action": "article",
+   "angle": "ヴイアラ公式LINEスタンプ第二弾が、きあと描き下ろしの全16種で販売開始",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アイドル衣装のスタンプを含む"
+  },
+  "va-liv-3rd-live-nagoya-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号の記事に同内容。新事実も当日のトリガーも無い"
+  },
+  "demikatsu-valiv-song-relay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人投稿のみ、公式の裏付けなし"
+  },
+  "valiv-asobinotes-song-relay-2026": {
+   "action": "article",
+   "angle": "ヴイアラ公式が12月28日からライバーアイドル各チャンネルでASOBINOTES歌枠リレー配信を開くと告知",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22の26日配信の記事とは別の企画"
+  },
+  "fan-shares-cosmo-christmas-drawing-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。general面のculture対象"
+  },
+  "fan-art-request-voyager-valiv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの個人投稿"
+  },
+  "fan-reaction-to-letora-strawberry-photo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "valiv-winter-break-2026": {
+   "action": "article",
+   "angle": "ヴイアライヴのライバーアイドルが12月30日から1月4日まで冬季休暇、配信とSNS更新を休止",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "一部動画は休暇中も投稿。年表記は要確認"
+  },
+  "valiv-cosmo-basebread-clip-2026-12-23": {
+   "action": "article",
+   "angle": "上水流宇宙のBASE BREAD実食レビュー切り抜き動画をvα-liv公式が公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式告知"
+  },
+  "valiv-manaka-clip-2026-12-22": {
+   "action": "article",
+   "angle": "灯里愛夏の切り抜き動画「【絶対遵守】指示が順守できず…」をvα-liv公式が公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式告知"
+  },
+  "valiv-fan-clip-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの切り抜き投稿"
+  },
+  "cosmo-dance-profile-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "過去の活動の振り返りで新事実・当日のトリガー無し(繰越2回目)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-line-stickers-2",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアラ公式LINEスタンプ第二弾が、きあと描き下ろしの全16種で販売開始",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "valiv-line-stickers-2",
+    "candidate_ids": [
+     "202612240222-explore-13"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-asobinotes-song-relay-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアラ公式が12月28日からライバーアイドル各チャンネルでASOBINOTES歌枠リレー配信を開くと告知",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "valiv-asobinotes-song-relay-2026",
+    "candidate_ids": [
+     "202612240222-grok-154"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-winter-break-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴのライバーアイドルが12月30日から1月4日まで冬季休暇、配信とSNS更新を休止",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-winter-break-2026",
+    "candidate_ids": [
+     "202612240222-grok-158"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-cosmo-basebread-clip-2026-12-23",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙のBASE BREAD実食レビュー切り抜き動画をvα-liv公式が公開",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "valiv-cosmo-basebread-clip-2026-12-23",
+    "candidate_ids": [
+     "202612240222-grok-160"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-manaka-clip-2026-12-22",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏の切り抜き動画「【絶対遵守】指示が順守できず…」をvα-liv公式が公開",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "valiv-manaka-clip-2026-12-22",
+    "candidate_ids": [
+     "202612240222-grok-162"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-party-stream-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "ヴイアラ3人の合同パーティー配信が本日21時からヴイアラ公式Chで始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "valiv-party-stream-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-valiv-party-stream-2026-開始",
+     "202612240222-explore-12"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-cosmo-streams-2026-12-22",
+    "reason": "その他",
+    "note": "12/22の配信で既に終了、二次情報"
+   },
+   {
+    "dedup_key": "valiv-happy-crescendo-dance-2026",
+    "reason": "既報",
+    "note": "12/23号で記事化済みの動画と同じ(二次情報)"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-nagoya-ticket-2027",
+    "reason": "既報",
+    "note": "12/23号の記事に同内容。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "demikatsu-valiv-song-relay-2026",
+    "reason": "出典不足",
+    "note": "個人投稿のみ、公式の裏付けなし"
+   },
+   {
+    "dedup_key": "fan-shares-cosmo-christmas-drawing-2026",
+    "reason": "個人の話題",
+    "note": "ファン投稿。general面のculture対象"
+   },
+   {
+    "dedup_key": "fan-art-request-voyager-valiv-2026",
+    "reason": "個人の話題",
+    "note": "ファンの個人投稿"
+   },
+   {
+    "dedup_key": "fan-reaction-to-letora-strawberry-photo-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "kamizuru-cosmo-happiy-crescendo-2026",
+    "reason": "既報",
+    "note": "12/23号の記事と同内容で新事実なし"
+   },
+   {
+    "dedup_key": "valiv-fan-clip-2026-12-24",
+    "reason": "個人の話題",
+    "note": "ファンの切り抜き投稿"
+   },
+   {
+    "dedup_key": "cosmo-dance-profile-2026",
+    "reason": "既報",
+    "note": "過去の活動の振り返りで新事実・当日のトリガー無し(繰越2回目)"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-24T02:28:20+09:00",
+   "edition": "2026-12-24",
+   "started_at": "2026-12-24T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 359,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 2,
+    "explore:million": 0,
+    "explore:shiny": 8,
+    "explore:sidem": 1,
+    "explore:gakuen": 1,
+    "explore:dsva": 2,
+    "explore:joint-other": 0,
+    "explore:trend": 2,
+    "grok:765as": 12,
+    "grok:cinderella": 18,
+    "grok:million": 12,
+    "grok:shiny": 81,
+    "grok:sidem": 11,
+    "grok:gakuen": 24,
+    "grok:dsva": 11,
+    "grok:joint-other": 22,
+    "grok:trend": 37,
+    "grok_searches:sidem": 5,
+    "grok_searches:765": 7,
+    "grok_searches:million": 7,
+    "grok_searches:joint": 10,
+    "grok_searches:cg": 5,
+    "grok_searches:dsva": 6,
+    "grok_searches:general": 7,
+    "grok_searches:shiny": 11,
+    "grok_searches:gaku": 8
+   },
+   "normalized": 246,
+   "added": 220,
+   "verify": {
+    "confirmed": 175,
+    "unconfirmed": 68,
+    "failed": 3
+   },
+   "duration_s": 1679
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-24T02:30:47+09:00",
+   "edition": "2026-12-24",
+   "started_at": "2026-12-24T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1003,
+   "elapsed_s": 150
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-24T04:03:53+09:00",
+   "edition": "2026-12-24",
+   "rounds": 5,
+   "approved": true,
+   "lint_green": true,
+   "planned": 78,
+   "written": 60,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 300,
+    "covered": 300,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [
+    "shiny-im-a-cutie-finder-popup-yurakucho-2026",
+    "shiny-marchen-library-kazano-touka"
+   ],
+   "stages_min": {
+    "選定": 2.738471321264903,
+    "選定の拾い直し": 1.7287777344385782,
+    "執筆": 24.121712958812715,
+    "出典の判定": 1.057745373249054,
+    "組版": 1.3194532553354898,
+    "校閲": 0.7824892322222392,
+    "校閲1波": 0.7824892322222392
+   },
+   "target_min": 60,
+   "over_target": true,
+   "aborted": [
+    "gaku-battlespirits-sleeves-2027",
+    "cg-popn-toybox-archive-rerun-2026",
+    "sidem-mfes2026-gratte",
+    "shiny-fumage-monad-en-single",
+    "shiny-after-glory-days-mv",
+    "shiny-new-year-pass-2027",
+    "shiny-refrac7ions-still-blue-screening",
+    "shiny-refrac7ions-still-blue-goods",
+    "dsva-valiv-line-stickers-2",
+    "gaku-hif-selection-screening-2026",
+    "shiny-7th-live-blu-ray-preorder",
+    "shiny-hida-mikoto-3star-gacha",
+    "shiny-refrac7ions-new-songs-dl",
+    "shiny-song-for-prism-album-2026",
+    "sidem-sidemix-vip-2026",
+    "shiny-fumage-gacha-revival"
+   ],
+   "duration_s": 3812
+  }
+ ]
+}

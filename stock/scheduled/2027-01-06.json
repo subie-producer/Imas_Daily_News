@@ -232,5 +232,60 @@
   "event_date": "2027-02-01",
   "deadline": "2027-03-29",
   "src_candidate_id": "202612161835-explore-23"
+ },
+ {
+  "id": "sched-2027-01-06-gaku-hatsuboshi-radio-2027-01-06-開始",
+  "dedup_key": "gaku-hatsuboshi-radio-2027-01-06",
+  "brand": "gaku",
+  "subject": "初星学園放送部 新年初回放送",
+  "kind": "開始",
+  "note": "21時から新年初回の放送をゲスト(長月あおいさん・安倍彩野夏さん)つきで視聴できる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-01-06",
+  "title": "初星学園放送部 次回放送とゲスト発表",
+  "url": "https://x.com/gkmas_official/status/2135719571675812238",
+  "source_type": "公式",
+  "facts": [
+   "次回の初星学園放送部は2027年1月6日21時から放送予定。",
+   "ゲストは長月あおい（花海咲季役）、安倍彩野夏（氷渡香名江役）。",
+   "番組のおたより投稿フォームが案内された: https://idolmaster-official.jp/gakuen/gakuenradio/contact/",
+   "リンク: https://t.co/MZC4lxTfcg",
+   "エンゲージメント: 中",
+   "言及アイドル: 花海咲季、氷渡香名江"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-06",
+  "src_candidate_id": "202612240222-grok-147"
+ },
+ {
+  "id": "sched-2027-01-06-gaku-hatsuboshi-radio-2027-01-06-開始-src1",
+  "dedup_key": "gaku-hatsuboshi-radio-2027-01-06",
+  "brand": "gaku",
+  "subject": "初星学園放送部 新年初回放送",
+  "kind": "開始",
+  "note": "21時から新年初回の放送をゲスト(長月あおいさん・安倍彩野夏さん)つきで視聴できる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-01-06",
+  "title": "初星学園放送部 次回放送とアーカイブ",
+  "url": "https://x.com/gkmas_official/status/2135721081432404447",
+  "source_type": "公式",
+  "facts": [
+   "2026年12月23日の投稿で、初星学園放送部の視聴へのお礼を告知した。",
+   "2026年12月23日の投稿で、翌週の放送は休みと告知した。",
+   "次回は2027年1月6日(水) 21時から放送。",
+   "アーカイブ: https://youtu.be/me8oFHy8MH8",
+   "エンゲージメント: 中",
+   "公式Xは初星学園放送部の配信視聴への謝意を投稿した。",
+   "公式Xは翌週の放送が休みと告知した。",
+   "次回放送: 2027年1月6日(水) 21時から",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-06",
+  "src_candidate_id": "202612240222-grok-137",
+  "companion_of": "sched-2027-01-06-gaku-hatsuboshi-radio-2027-01-06-開始",
+  "src_dedup_key": "gaku-hatsuboshi-broadcast-next-2027-01-06"
  }
 ]

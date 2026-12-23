@@ -1,0 +1,117 @@
+{
+ "decisions": {
+  "moiw-2025-blu-ray-perfect-box-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-moiw2025-bluray-perfectbox-order-2026",
+   "reason": "",
+   "note": "合同面が12/23のASOBI STORE一般販売開始を記事化済み"
+  },
+  "moiw-2025-premium-pack-reissue-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-cardfolio-moiw2025-premium-pack-restock",
+   "reason": "",
+   "note": "合同面がカードフォリオ再販売を記事化済み"
+  },
+  "idolmaster-series-popup-taipei-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-imas-pop-up-taipei-2027",
+   "reason": "",
+   "note": "6ブランド共同の台北ポップアップ。合同面が記事化済み"
+  },
+  "cinderella-cross-brand-support-ad-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン企画の応援広告で、出典はX投稿のみ(未確認)"
+  },
+  "yukiho-birthday-fan-celebration-2026": {
+   "action": "article",
+   "angle": "萩原雪歩の誕生日に、#萩原雪歩緒誕生祭2026 でファンが祝福やツアマスのバースデーライブの報告を投稿",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "記念日の盛り上がりとして、ファン面の記事にする"
+  },
+  "sidem-bakudanyaki-sold-out-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "個人1件の売り切れ報告。ばくだん焼コラボはSideM面が記事化済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-yukiho-birthday-fan-celebration-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "萩原雪歩の誕生日に、#萩原雪歩緒誕生祭2026 でファンが祝福やツアマスのバースデーライブの報告を投稿",
+    "purpose": "新情報",
+    "lead_score": 0,
+    "dedup_key": "yukiho-birthday-fan-celebration-2026",
+    "candidate_ids": [
+     "202612240222-grok-42",
+     "202612240222-grok-166",
+     "202612240222-grok-167"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-cross-brand-support-ad-2027",
+    "reason": "同人・ファン主催",
+    "note": "ファン企画の応援広告で、出典はX投稿のみ(未確認)"
+   },
+   {
+    "dedup_key": "sidem-bakudanyaki-sold-out-2026-12-24",
+    "reason": "重複",
+    "note": "個人1件の売り切れ報告。ばくだん焼コラボはSideM面が記事化済み"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-moiw2025-bluray-perfectbox-order-2026",
+    "dedup_key": "moiw-2025-blu-ray-perfect-box-2026",
+    "note": "合同面が12/23のASOBI STORE一般販売開始を記事化済み"
+   },
+   {
+    "slug": "joint-cardfolio-moiw2025-premium-pack-restock",
+    "dedup_key": "moiw-2025-premium-pack-reissue-2026",
+    "note": "合同面がカードフォリオ再販売を記事化済み"
+   },
+   {
+    "slug": "joint-imas-pop-up-taipei-2027",
+    "dedup_key": "idolmaster-series-popup-taipei-2027",
+    "note": "6ブランド共同の台北ポップアップ。合同面が記事化済み"
+   }
+  ]
+ }
+}

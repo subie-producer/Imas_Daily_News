@@ -903,5 +903,55 @@
   "verify": "confirmed",
   "event_date": "2027-03-03",
   "src_candidate_id": "202612230220-grok-84"
+ },
+ {
+  "id": "sched-2027-03-03-gaku-kananae-1st-single-metamorphose-発売",
+  "dedup_key": "gaku-kananae-1st-single-metamorphose",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single「メタモルフォーゼ」発売(予定)",
+  "kind": "発売",
+  "note": "商品ページ掲載の発売予定日。CDが発売される",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-03-03",
+  "title": "氷渡香名江 1st Single「メタモルフォーゼ」",
+  "url": "https://x.com/gkmas_official/status/2135676809681240456",
+  "source_type": "公式",
+  "facts": [
+   "／",
+   "#氷渡香名江 1st Single",
+   "クロスフェードを公開📢",
+   "＼",
+   "📌CDジャケットは完全新規描き下ろし✨",
+   "📌「初」「Campus mode!!」Solo ver. フル音源もCD限定収録！",
+   "スマホサイズステッカーが付属する",
+   "ASOBI STOREでのご予約は12/25（金）まで！",
+   "🛒ご予約はこちら",
+   "#学マス",
+   "リンク: https://lnk.to/bpDWBQ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612240222-grok-240"
+ },
+ {
+  "id": "sched-2027-03-03-gaku-kananae-1st-single-metamorphose-発売-src1",
+  "dedup_key": "gaku-kananae-1st-single-metamorphose",
+  "brand": "gaku",
+  "subject": "氷渡香名江 1st Single「メタモルフォーゼ」発売(予定)",
+  "kind": "発売",
+  "note": "商品ページ掲載の発売予定日。CDが発売される",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-03-03",
+  "title": "ASOBI STORE「氷渡香名江 1st Single『メタモルフォーゼ』」",
+  "url": "https://shop.asobistore.jp/products/detail/251526-00-00-00",
+  "source_type": "準公式",
+  "facts": [
+   "ASOBI STOREの商品ページでは、氷渡香名江 1st Single「メタモルフォーゼ」を販売価格2,500円（税込）、品番BNEI-00412、発売日2027年3月3日予定として掲載。仕様はハードカバー約W14×H25cm、CD直径12cm。ページに「カートに入れる」「いますぐ買う」の注文操作がある。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612240222-grok-240",
+  "companion_of": "sched-2027-03-03-gaku-kananae-1st-single-metamorphose-発売",
+  "src_dedup_key": "gaku-kananae-1st-single-metamorphose"
  }
 ]

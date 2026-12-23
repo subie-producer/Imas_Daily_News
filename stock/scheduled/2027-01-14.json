@@ -569,5 +569,30 @@
   "src_candidate_id": "202612230220-grok-118",
   "companion_of": "sched-2027-01-14-shiny-10-1th-live-goods-2027-締切前",
   "src_dedup_key": "shiny-10-1th-live-goods-2027"
+ },
+ {
+  "id": "sched-2027-01-14-shiny-10-1th-live-goods-preorder-締切前",
+  "dedup_key": "shiny-10-1th-live-goods-preorder",
+  "brand": "shiny",
+  "subject": "10-1th LIVE 公式グッズ事前販売の受注締切(3日前)",
+  "kind": "締切前",
+  "note": "1月17日の受注終了を前に、ASOBI STOREで公式グッズを注文できる",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-01-17",
+  "title": "10-1th LIVE 公式グッズ事前販売",
+  "url": "https://idolmaster-official.jp/news/01_20462",
+  "source_type": "公式",
+  "facts": [
+   "公式グッズ事前販売を実施中",
+   "9周年を記念した新全体衣装「ひとひら・ダンザンテ」を着用したアイドル28人のグッズ",
+   "各ユニットがプロデュースしたスペシャルグッズも販売中",
+   "コンサートライト各種は数量限定販売",
+   "受注期間 2027年1月17日(日)まで",
+   "エンゲージメント: 高"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-01-17",
+  "src_candidate_id": "202612232339-watch-55"
  }
 ]

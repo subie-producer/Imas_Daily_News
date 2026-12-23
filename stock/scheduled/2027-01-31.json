@@ -1274,5 +1274,38 @@
   "src_candidate_id": "202612222337-grok-18",
   "companion_of": "sched-2027-01-31-gaku-2nd-period-hif-bluray-締切",
   "src_dedup_key": "gaku-2nd-period-hif-bluray"
+ },
+ {
+  "id": "sched-2027-01-31-cinderella-diva-of-flores-popup-2027-千秋楽",
+  "dedup_key": "cinderella-diva-of-flores-popup-2027",
+  "brand": "cg",
+  "subject": "Diva of Flores POP UP STORE 東京会場最終日",
+  "kind": "千秋楽",
+  "note": "東京会場でグッズ購入とポストカード特典を受けられる最終日",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2027-01-31",
+  "title": "Diva of Flores POP UP STORE（シンデレラガールズ・東京/大阪）",
+  "url": "https://idolmaster-official.jp/news/01_20590",
+  "source_type": "公式",
+  "facts": [
+   "2027年1月15日(金)より開催のPOP UP STORE『アイドルマスター シンデレラガールズ』Diva of Floresの詳細情報が解禁",
+   "「Diva of Flores」と題し、花をモチーフとした衣装の新規描き下ろしグッズが登場",
+   "登場アイドル: 島村卯月、本田未央、安部菜々、佐藤心、高垣楓、前川みく、三船美優、森久保乃々、依田芳乃",
+   "東京会場の開催場所: ボークス秋葉原 ホビー天国2 6F",
+   "東京会場の開催日程: 2027年1月15日(金) ～ 1月31日(日)",
+   "大阪会場の開催場所: ボークス大阪ショールーム 6F",
+   "大阪会場の開催日程: 2027年2月6日(土) ～ 2月21日(日)",
+   "購入特典: イベント期間中、会場内にて対象商品を3,000円（税込）お買い上げごとに1枚「ポストカード（全9種）」をランダムでプレゼント",
+   "※商品画像はイメージです。実際の商品と異なる場合がございます。",
+   "特設ページ: https://www.team-e.co.jp/popup/cinderellagirls/",
+   "お問い合わせ: 株式会社ティームエンタテインメント https://www.team-e.co.jp/contact/",
+   "エンゲージメント: 中",
+   "言及アイドル: 島村卯月、本田未央、安部菜々、佐藤心、高垣楓、前川みく、三船美優、森久保乃々、依田芳乃"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-15",
+  "deadline": "2027-02-21",
+  "src_candidate_id": "202612231834-watch-0"
  }
 ]

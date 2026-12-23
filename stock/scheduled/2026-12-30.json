@@ -170,5 +170,29 @@
   "src_candidate_id": "202612020222-grok-56",
   "companion_of": "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切",
   "src_dedup_key": "jubilant-refrain-jupiter-cd"
+ },
+ {
+  "id": "sched-2026-12-30-valiv-winter-break-2026-開始",
+  "dedup_key": "valiv-winter-break-2026",
+  "brand": "dsva",
+  "subject": "ヴイアライヴ 冬季休暇入り",
+  "kind": "開始",
+  "note": "この日から配信・SNS更新が休止になる(一部動画は投稿)",
+  "reserved_on": "2026-12-24",
+  "occurs_on": "2026-12-30",
+  "title": "ヴイアライヴの冬季休暇",
+  "url": "https://x.com/valiv_official/status/2135725589902602488",
+  "source_type": "公式",
+  "facts": [
+   "vα-liv公式は、ライバーアイドルが2026年12月30日(水)～2026年1月4日(月)まで冬季休暇を取ると告知した。",
+   "休暇期間中はメンバーの配信やSNSの更新を休止する。",
+   "一部の動画は休暇期間中も引き続き投稿する。",
+   "エンゲージメント: 低",
+   "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-30",
+  "src_candidate_id": "202612240222-grok-158"
  }
 ]

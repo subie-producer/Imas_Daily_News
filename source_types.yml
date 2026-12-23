@@ -319,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - site.nicovideo.jp     # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
   - shop2.netkeiba.com    # 合議で追加: コラボグッズの販売元。netkeiba 自社ショップの告知で、運営は株式会社ネッ
   - shop.netkeiba.com     # 合議で追加: netkeiba運営会社の販売元。アイマス以外のコラボ先で、アイマス本体ではない
   - gkms.remoment.jp      # 合議で追加: 催しの告知・整理券・販売情報。主催側の一次発信

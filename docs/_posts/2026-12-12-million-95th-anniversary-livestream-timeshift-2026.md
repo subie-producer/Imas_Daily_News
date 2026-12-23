@@ -2,7 +2,7 @@
 slug: million-95th-anniversary-livestream-timeshift-2026
 edition: "2026-12-12"
 brand: million
-src: 未確認
+src: 当事者
 rank: small
 corrected: false
 corrections: []
@@ -21,7 +21,7 @@ sources:
   type: 当事者
 - label: ニコニコ生放送「見逃し配信番組」
   url: https://site.nicovideo.jp/minogashi/?utm_source=twitter&utm_medium=live_minogashi&utm_campaign=nicolive_PR&utm_content=minogashi1211
-  type: 未確認
+  type: 当事者
 - label: ≪2026.12.3更新≫【ミリシタ】2026年12月7日(月)19:00～『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』配信予定！ | 【公式】アイドルマスター ポータル（アイマス）
   url: https://idolmaster-official.jp/news/01_20293
   type: 公式

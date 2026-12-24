@@ -156,5 +156,57 @@
   "src_candidate_id": "202612231834-watch-0",
   "companion_of": "sched-2027-02-21-cinderella-diva-of-flores-popup-2027-千秋楽",
   "src_dedup_key": "cinderella-diva-of-flores-popup-2027"
+ },
+ {
+  "id": "sched-2027-02-21-deremiri-niconico-match-posting-festival-2027-締切",
+  "dedup_key": "deremiri-niconico-match-posting-festival-2027",
+  "brand": "joint",
+  "subject": "デレミリ合同ニコニコM＠TCH!!投稿祭 投稿期間最終日",
+  "kind": "締切",
+  "note": "動画を投稿できる最終日",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-02-21",
+  "title": "デレミリ合同ニコニコM＠TCH!!投稿祭",
+  "url": "https://idolmaster-official.jp/news/01_20511",
+  "source_type": "公式",
+  "facts": [
+   "ニコニコ動画で、シンデレラガールズとミリオンライブ！の合同ライブを記念した動画投稿祭「デレミリ合同ニコニコM＠TCH!!投稿祭」の開催が決定した。",
+   "投稿期間: 2027年2月12日（金）から2月21日（日）まで。",
+   "規約などの詳細は近日発表予定。",
+   "エンゲージメント: 中",
+   "ニコニコ動画で、シンデレラガールズとミリオンライブ！の合同ライブを記念した動画投稿祭「デレミリ合同ニコニコM＠TCH!!投稿祭！」の開催が決定した。"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "event_date": "2027-02-12",
+  "deadline": "2027-02-21",
+  "link_from": "https://x.com/imas_official/status/2136077193864516093",
+  "src_candidate_id": "202612242339-explore-66"
+ },
+ {
+  "id": "sched-2027-02-21-deremiri-niconico-match-posting-festival-2027-締切-src1",
+  "dedup_key": "deremiri-niconico-match-posting-festival-2027",
+  "brand": "joint",
+  "subject": "デレミリ合同ニコニコM＠TCH!!投稿祭 投稿期間最終日",
+  "kind": "締切",
+  "note": "動画を投稿できる最終日",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-02-21",
+  "title": "デレミリ合同ニコニコM@TCH!!投稿祭の開催決定",
+  "url": "https://x.com/imas_CGofficial/status/2136069234015064404",
+  "source_type": "公式",
+  "facts": [
+   "デレミリ合同ライブに合わせて、ニコニコ動画投稿祭が開催される。",
+   "開催決定の告知では、開催日は2月12日～21日と案内されている。",
+   "詳細は続報予定。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-02-12",
+  "deadline": "2027-02-21",
+  "src_candidate_id": "202612250226-grok-29",
+  "companion_of": "sched-2027-02-21-deremiri-niconico-match-posting-festival-2027-締切",
+  "src_dedup_key": "cg-million-niconico-match-festival-2027"
  }
 ]

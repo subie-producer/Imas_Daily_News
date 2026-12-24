@@ -1,0 +1,584 @@
+{
+ "decisions": {
+  "gaku-gearbeat-concerto-store-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concerto 公式ぬいぐるみ十王星南の取扱説明書に商品名の誤表記(「十王星 南」→正しくは「十王 星南」)、交換対応は無し",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-radio-2027-01-06": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "#119は12/23公開済み。再開(1/6)は12/24号で記事済み"
+  },
+  "gakumas-gearbeat-concerto-popup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号『Gearbeat Concerto 本日開幕』で記事済み、新事実なし"
+  },
+  "gakumas-shanghai-stamp-rally-2026": {
+   "action": "article",
+   "angle": "上海で3か所を回る学マススタンプラリー開催、集めるとショッパーがもらえる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakumas-bilibili-digital-card-vol2-2026": {
+   "action": "article",
+   "angle": "bilibili公式デジタルカードコレクション第二弾の発売決定、スチームパンク衣装のミニキャラスタンプと描き下ろし6枚",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakumas-galakuta-road-vol8-kotone-yume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で記事済み(SSR1.5倍含む)。開始は明日12/26でトリガーなし"
+  },
+  "gakumas-tvcm-hikihodai-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号『TVCM記念の5施策』で記事済み"
+  },
+  "gaku-3rd-period-becoming-2027-premium-lottery": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号で先行抽選(1月3日まで、当落・入金)を記事済み。締切は3日以内でない"
+  },
+  "gaku-garakuta-road-vol-8-kotone-ume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で記事済み"
+  },
+  "gaku-tvcm-unlimited-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で記事済み"
+  },
+  "gaku-the-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22・12/23号で記事済み"
+  },
+  "gaku-hatsuboshi-fes-garakuta-road-vol8-kotone-ume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で記事済み"
+  },
+  "gaku-tvc-m-commercial-unlimited-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で記事済み"
+  },
+  "gaku-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22・12/23号で記事済み(先行・当落・入金日も既報)"
+  },
+  "gaku-idol-training-starlight-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/25 4:59に終了済みで、読者が動ける期間が無い"
+  },
+  "gaku-unbalance-kaigo-gasha-rerun-2027": {
+   "action": "article",
+   "angle": "12/8のアセット取得エラーを受け、「アンバランス 乖轟ガシャ」を2027年1月19日から再開催、同じ交換Ptで利用可",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-christmas-login-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号『年末年始のログボ・ガシャなど9施策』で記事済み"
+  },
+  "gaku-fan-zodiac-short-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿(未確認)。culture は general 面のみ"
+  },
+  "gaku-fan-gearbeat-vlog-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン投稿(未確認)。culture は general 面のみ"
+  },
+  "gaku-fan-hatsuboshi-store-panel-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "個人のSNS投稿(未確認)。culture は general 面のみ"
+  },
+  "gaku-year-end-jewel-2026": {
+   "action": "article",
+   "angle": "年末感謝祭の生配信を記念してジュエル250個を配布、受取は12月31日23:59まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-duet-song-collection-special-edition-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-duet-song-collection-vol-2-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "FANTASTIC GATHERING!特装盤(ことね・星南)の予約期限が本日"
+  },
+  "gaku-duet-crossfire": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-duet-song-collection-vol-2-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "クロスファイア特装盤(咲季・佑芽)の予約期限が本日"
+  },
+  "gaku-cheerful-diner-store-goods": {
+   "action": "article",
+   "angle": "ハツボシストア次回テーマ「チアフルダイナー」のオリジナルグッズ公開、オープン日からストアとONLINEで販売、スタンプカード特典のA5クリアボードに2種が1月8日追加",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者出典(公式リポスト)。スタンプカード特典も同じ施策なので統合"
+  },
+  "gaku-cheerful-diner-stamp-card-board": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-cheerful-diner-store-goods",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じハツボシストアの施策"
+  },
+  "gaku-bilibili-digital-card-collection-2": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gakumas-bilibili-digital-card-vol2-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発表"
+  },
+  "gaku-battlespirits-sleeves-2027": {
+   "action": "article",
+   "angle": "「バトルスピリッツ オフィシャルコラボスリーブ 学園アイドルマスター(2種セット)」が2027年2月27日発売予定、各50枚入り",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はAmazonのみ(未確認)。出典が足りるかは執筆・校閲で判断"
+  },
+  "gaku-hif-selection-screening-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で日時・アーカイブ無しまで記事済み。開始は明日12/26で当日トリガーなし"
+  },
+  "gaku-duet-song-collection-vol-2-2027": {
+   "action": "article",
+   "angle": "Duet Song Collection第2弾(クロスファイア・慟哭のコンチェルト・FANTASTIC GATHERING!)の特装盤予約は本日12月25日まで、ASOBI STORE3種セットは10,500円でステッカー特典付き",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "特装盤・クロスファイア・第2弾予約の主題を統合"
+  },
+  "duet-song-collection-2": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-duet-song-collection-vol-2-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2弾の予約"
+  },
+  "gaku-kanae-1st-single": {
+   "action": "article",
+   "angle": "氷渡香名江1st Singleの予約は本日12月25日が最終日、ASOBI STOREならスマホステッカーが付く(発売は3月3日)",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。ASOBI STORE予約の締切もここに含める"
+  },
+  "gaku-round1-darts-collab-2026": {
+   "action": "article",
+   "angle": "学マス×ROUND1 vol.2は本日12月25日から後半、ダーツコラボパックの絵柄が変わり1月31日まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(後半開始)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gearbeat-concerto-store-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concerto 公式ぬいぐるみ十王星南の取扱説明書に商品名の誤表記(「十王星 南」→正しくは「十王 星南」)、交換対応は無し",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-gearbeat-concerto-store-2026",
+    "candidate_ids": [
+     "202612240732-explore-5",
+     "202612241234-explore-16",
+     "202612250226-grok-220",
+     "202612250226-grok-263"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-shanghai-stamp-rally-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "上海で3か所を回る学マススタンプラリー開催、集めるとショッパーがもらえる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gakumas-shanghai-stamp-rally-2026",
+    "candidate_ids": [
+     "202612242339-watch-1"
+    ]
+   },
+   {
+    "slug": "gaku-gakumas-bilibili-digital-card-vol2-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "bilibili公式デジタルカードコレクション第二弾の発売決定、スチームパンク衣装のミニキャラスタンプと描き下ろし6枚",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gakumas-bilibili-digital-card-vol2-2026",
+    "candidate_ids": [
+     "202612242339-watch-2",
+     "202612250226-grok-178"
+    ]
+   },
+   {
+    "slug": "gaku-unbalance-kaigo-gasha-rerun-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "12/8のアセット取得エラーを受け、「アンバランス 乖轟ガシャ」を2027年1月19日から再開催、同じ交換Ptで利用可",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-unbalance-kaigo-gasha-rerun-2027",
+    "candidate_ids": [
+     "202612250226-grok-158"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-jewel-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "年末感謝祭の生配信を記念してジュエル250個を配布、受取は12月31日23:59まで",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-year-end-jewel-2026",
+    "candidate_ids": [
+     "202612250226-grok-172"
+    ]
+   },
+   {
+    "slug": "gaku-cheerful-diner-store-goods",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ハツボシストア次回テーマ「チアフルダイナー」のオリジナルグッズ公開、オープン日からストアとONLINEで販売、スタンプカード特典のA5クリアボードに2種が1月8日追加",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-cheerful-diner-store-goods",
+    "candidate_ids": [
+     "202612250226-grok-176",
+     "202612250226-grok-177"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-sleeves-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「バトルスピリッツ オフィシャルコラボスリーブ 学園アイドルマスター(2種セット)」が2027年2月27日発売予定、各50枚入り",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-battlespirits-sleeves-2027",
+    "candidate_ids": [
+     "202612230220-grok-48"
+    ]
+   },
+   {
+    "slug": "gaku-duet-song-collection-vol-2-2027",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "Duet Song Collection第2弾(クロスファイア・慟哭のコンチェルト・FANTASTIC GATHERING!)の特装盤予約は本日12月25日まで、ASOBI STORE3種セットは10,500円でステッカー特典付き",
+    "purpose": "期日の知らせ",
+    "lead_score": 55,
+    "dedup_key": "gaku-duet-song-collection-vol-2-2027",
+    "candidate_ids": [
+     "202612240222-grok-144",
+     "202612250226-grok-173",
+     "202612250226-grok-174",
+     "202612230220-grok-59",
+     "202612250226-grok-175",
+     "202612222337-grok-13"
+    ]
+   },
+   {
+    "slug": "gaku-kanae-1st-single",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "氷渡香名江1st Singleの予約は本日12月25日が最終日、ASOBI STOREならスマホステッカーが付く(発売は3月3日)",
+    "purpose": "期日の知らせ",
+    "lead_score": 45,
+    "dedup_key": "gaku-kanae-1st-single",
+    "candidate_ids": [
+     "sched-2026-12-25-gaku-kanae-1st-single-締切",
+     "sched-2026-12-25-gaku-kanae-1st-single-締切-src1",
+     "sched-2026-12-25-gaku-kanae-1st-single-締切-src2"
+    ]
+   },
+   {
+    "slug": "gaku-round1-darts-collab-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "学マス×ROUND1 vol.2は本日12月25日から後半、ダーツコラボパックの絵柄が変わり1月31日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-round1-darts-collab-2026",
+    "candidate_ids": [
+     "sched-2026-12-25-gaku-round1-darts-collab-2026-開始",
+     "sched-2026-12-25-gaku-round1-darts-collab-2026-開始-src1",
+     "sched-2026-12-25-gaku-round1-darts-collab-2026-開始-src2",
+     "sched-2026-12-25-gaku-round1-darts-collab-2026-開始-src3",
+     "sched-2026-12-25-gaku-round1-darts-collab-2026-開始-src4"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-hatsuboshi-radio-2027-01-06",
+    "reason": "既報",
+    "note": "#119は12/23公開済み。再開(1/6)は12/24号で記事済み"
+   },
+   {
+    "dedup_key": "gakumas-gearbeat-concerto-popup-2026",
+    "reason": "既報",
+    "note": "12/24号『Gearbeat Concerto 本日開幕』で記事済み、新事実なし"
+   },
+   {
+    "dedup_key": "gakumas-galakuta-road-vol8-kotone-yume-2026",
+    "reason": "既報",
+    "note": "12/22号で記事済み(SSR1.5倍含む)。開始は明日12/26でトリガーなし"
+   },
+   {
+    "dedup_key": "gakumas-tvcm-hikihodai-gacha-2026",
+    "reason": "既報",
+    "note": "12/22号『TVCM記念の5施策』で記事済み"
+   },
+   {
+    "dedup_key": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "reason": "既報",
+    "note": "12/23号で先行抽選(1月3日まで、当落・入金)を記事済み。締切は3日以内でない"
+   },
+   {
+    "dedup_key": "gaku-garakuta-road-vol-8-kotone-ume-2026",
+    "reason": "既報",
+    "note": "12/22号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-tvcm-unlimited-gacha-2026",
+    "reason": "既報",
+    "note": "12/22号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-the-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22・12/23号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-fes-garakuta-road-vol8-kotone-ume-2026",
+    "reason": "既報",
+    "note": "12/22号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-tvc-m-commercial-unlimited-gacha-2026",
+    "reason": "既報",
+    "note": "12/22号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22・12/23号で記事済み(先行・当落・入金日も既報)"
+   },
+   {
+    "dedup_key": "gaku-idol-training-starlight-2026",
+    "reason": "その他",
+    "note": "12/25 4:59に終了済みで、読者が動ける期間が無い"
+   },
+   {
+    "dedup_key": "gaku-christmas-login-bonus-2026",
+    "reason": "既報",
+    "note": "12/22号『年末年始のログボ・ガシャなど9施策』で記事済み"
+   },
+   {
+    "dedup_key": "gaku-fan-zodiac-short-2026",
+    "reason": "面違い",
+    "note": "ファン投稿(未確認)。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-vlog-2026",
+    "reason": "面違い",
+    "note": "ファン投稿(未確認)。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "gaku-fan-hatsuboshi-store-panel-2026-12-25",
+    "reason": "面違い",
+    "note": "個人のSNS投稿(未確認)。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "gaku-hif-selection-screening-2026",
+    "reason": "既報",
+    "note": "12/22号で日時・アーカイブ無しまで記事済み。開始は明日12/26で当日トリガーなし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

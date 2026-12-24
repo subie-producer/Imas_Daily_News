@@ -1,0 +1,250 @@
+{
+ "decisions": {
+  "miki-hoshii-animonium-2027-showcase": {
+   "action": "article",
+   "angle": "星井美希のANIMONIUM 2027公演の観覧事前登録が本日14時(日本時間)に開始、先着順でフォームはANIMONIUM公式SNSで公開",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。入場チケット情報が登録に必要な点を伝え直す"
+  },
+  "miki-future-spotlight-animonium-2027-registration": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "miki-hoshii-animonium-2027-showcase",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "miki-future-spotlight-an-imonium-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "miki-hoshii-animonium-2027-showcase",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "chihaya-yakusoku-first-take-release-2026": {
+   "action": "article",
+   "angle": "如月千早「約束 - From THE FIRST TAKE」の音源が本日0時から各音楽配信サイトで配信開始、動画は900万回再生",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "前号までに記事なし。当日トリガーあり"
+  },
+  "chihaya-oath-from-first-take-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "chihaya-yakusoku-first-take-release-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "765-chihaya-yakusoku-from-first-take-streaming-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "chihaya-yakusoku-first-take-release-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "chihaya-oathone-revival-2026": {
+   "action": "article",
+   "angle": "如月千早の武道館単独公演「OathONE」がASOBI STAGEでリバイバル上映、視聴チケットは販売中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "視聴期間が出典で「2026年1月11日〜26日」と表記。年は2027年の可能性があり、執筆・校閲で出典を確認すること"
+  },
+  "mite-nui-765-allstars-2026": {
+   "action": "article",
+   "angle": "公式ぬいぐるみ「みてぬい」に765ミリオンオールスターズ全52人が登場、受注は2027年1月24日まで",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "みてぬい関連3主題を1本に統合"
+  },
+  "765-million-mitenui-announcement-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "mite-nui-765-allstars-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "765-mitenui-52-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "mite-nui-765-allstars-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "765-anime-youtube-free-2026-2027": {
+   "action": "article",
+   "angle": "アニメ「THE IDOLM@STER」がYouTubeアイマスチャンネルで12月31日から2027年3月31日まで無料公開、シンデレラガールズ版も3月8日まで、英語字幕対応",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "期間は予定"
+  },
+  "765-hagiwara-yukiho-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で記事化済み。新事実なし"
+  },
+  "im-s-radio-newyear-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号で記事化済み。放送は1/5でトリガーも無い"
+  },
+  "765-little-devil-swimsuit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "続報予約だが、facts に25日の締切の記載が無い(イベントは12/23終了)。12/18号で既報"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-chihaya-yakusoku-first-take-release-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "如月千早「約束 - From THE FIRST TAKE」の音源が本日0時から各音楽配信サイトで配信開始、動画は900万回再生",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "chihaya-yakusoku-first-take-release-2026",
+    "candidate_ids": [
+     "202612242339-watch-8",
+     "202612250226-grok-19",
+     "202612250226-grok-229",
+     "202612250226-grok-22"
+    ]
+   },
+   {
+    "slug": "765-chihaya-oathone-revival-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "如月千早の武道館単独公演「OathONE」がASOBI STAGEでリバイバル上映、視聴チケットは販売中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "chihaya-oathone-revival-2026",
+    "candidate_ids": [
+     "202612242339-watch-9"
+    ]
+   },
+   {
+    "slug": "765-mite-nui-765-allstars-2026",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "公式ぬいぐるみ「みてぬい」に765ミリオンオールスターズ全52人が登場、受注は2027年1月24日まで",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "mite-nui-765-allstars-2026",
+    "candidate_ids": [
+     "202612242339-watch-10",
+     "202612250226-grok-18",
+     "202612250226-grok-23"
+    ]
+   },
+   {
+    "slug": "765-anime-youtube-free-2026-2027",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "アニメ「THE IDOLM@STER」がYouTubeアイマスチャンネルで12月31日から2027年3月31日まで無料公開、シンデレラガールズ版も3月8日まで、英語字幕対応",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "765-anime-youtube-free-2026-2027",
+    "candidate_ids": [
+     "202612250226-grok-24",
+     "202612250226-grok-230"
+    ]
+   },
+   {
+    "slug": "765-miki-hoshii-animonium-2027-showcase",
+    "brand": "765",
+    "rank": "medium",
+    "angle": "星井美希のANIMONIUM 2027公演の観覧事前登録が本日14時(日本時間)に開始、先着順でフォームはANIMONIUM公式SNSで公開",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "miki-hoshii-animonium-2027-showcase",
+    "candidate_ids": [
+     "202612250226-grok-223",
+     "202612250226-grok-265",
+     "sched-2026-12-25-miki-hoshii-animonium-2027-showcase-開始",
+     "202612241835-explore-4",
+     "202612250226-explore-0"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "765-hagiwara-yukiho-birthday-2026",
+    "reason": "既報",
+    "note": "12/24号で記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "im-s-radio-newyear-live-2027",
+    "reason": "既報",
+    "note": "12/23号で記事化済み。放送は1/5でトリガーも無い"
+   },
+   {
+    "dedup_key": "765-little-devil-swimsuit-2026",
+    "reason": "出典不足",
+    "note": "続報予約だが、facts に25日の締切の記載が無い(イベントは12/23終了)。12/18号で既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

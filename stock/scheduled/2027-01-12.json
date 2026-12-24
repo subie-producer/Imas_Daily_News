@@ -1801,5 +1801,51 @@
   "verify": "confirmed",
   "deadline": "2027-01-12",
   "src_candidate_id": "202612240222-grok-71"
+ },
+ {
+  "id": "sched-2027-01-12-cinderella-15th-orchestra-bakusute-day2-2027-開始",
+  "dedup_key": "cinderella-15th-orchestra-bakusute-day2-2027",
+  "brand": "cg",
+  "subject": "ばくすて！とーく DAY2 生配信",
+  "kind": "開始",
+  "note": "DAY2公演終了後に生配信を視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-01-12",
+  "title": "ばくすて！とーく（15th ANNIVERSARY ORCHESTRA CONCERT DAY2 配信）",
+  "url": "https://idolmaster-official.jp/news/01_20660",
+  "source_type": "公式",
+  "facts": [
+   "配信日時: 2027年1月12日(火) 公演終了後～",
+   "出演者: 安齋 由香里（西園寺 琴歌役）、渕上 舞（北条 加蓮役）、木村 珠莉（相葉 夕美役）",
+   "配信URL: https://www.youtube.com/live/BPF_yFUGe5k",
+   "キャストと一緒にライブの感想を語り合う生配信。チャット欄からコメント参加可",
+   "エンゲージメント: 中",
+   "言及アイドル: 西園寺琴歌、北条加蓮、相葉夕美"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-12",
+  "src_candidate_id": "202612242339-watch-41"
+ },
+ {
+  "id": "sched-2027-01-12-cinderella-15th-orchestra-bakusute-day2-2027-開始-src1",
+  "dedup_key": "cinderella-15th-orchestra-bakusute-day2-2027",
+  "brand": "cg",
+  "subject": "ばくすて！とーく DAY2 生配信",
+  "kind": "開始",
+  "note": "DAY2公演終了後に生配信を視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-01-12",
+  "title": "シンデレラガールズ15周年オーケストラ公演後の配信番組",
+  "url": "https://x.com/imas_official/status/2136066871577473461",
+  "source_type": "公式",
+  "facts": [
+   "【YouTube】 【シンデレラ】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ ばくすて！とーく 配信決定のお知らせ【アイドルマスターチャンネル】  #アイマスch_ばくすて  #デレマスオーケストラ #idolmaster https://idolmaster-official.jp/news/01_20660"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612250226-grok-232",
+  "companion_of": "sched-2027-01-12-cinderella-15th-orchestra-bakusute-day2-2027-開始",
+  "src_dedup_key": "cinderella-orchestra-bakuste-2027"
  }
 ]

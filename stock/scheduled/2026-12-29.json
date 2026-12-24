@@ -181,5 +181,28 @@
   "src_candidate_id": "sched-2026-12-23-gaku-sense-produce-select-pickup-gacha-2026-締切前",
   "companion_of": "sched-2026-12-29-gaku-jewel-wednesday-2026-12-23-終了",
   "src_dedup_key": "gaku-sense-produce-select-pickup-gacha-2026"
+ },
+ {
+  "id": "sched-2026-12-29-shiny-competition-2026-終了",
+  "dedup_key": "shiny-competition-2026",
+  "brand": "shiny",
+  "subject": "シャイニーコンペティション終了",
+  "kind": "終了",
+  "note": "本日20:59が終了。それまでイベントに挑戦できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2026-12-29",
+  "title": "シャイニーコンペティション開催",
+  "url": "https://x.com/imassc_prism/status/2136117191585992763",
+  "source_type": "公式",
+  "facts": [
+   "プロデュースミニイベント「シャイニーコンペティション」が開催中。",
+   "イベント対象のアイドルをプロデュースして「総合力」の高いアイドルの育成に挑戦する。",
+   "開催期間: 12/29 20:59まで",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2026-12-29",
+  "src_candidate_id": "202612250226-grok-71"
  }
 ]

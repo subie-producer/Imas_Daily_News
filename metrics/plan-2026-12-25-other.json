@@ -1,0 +1,58 @@
+{
+ "decisions": {
+  "athome-xr-live-apple-of-my-ai-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "facts は日程・会場のみで、過去記事の本文に既出。新しい事実も当日のトリガーも無い。"
+  },
+  "country-roads-special-novel-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "CG面が cg-apple-eye-special-novel-2027 で同じ連載の知らせを記事にしている。CG単独の話題で共同ではない。"
+  },
+  "gaku-kananae-1st-single-metamorphose": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "学マス面が gaku-kanae-1st-single で同じ商品(予約は本日締切)を記事にしている。学マス単独の話題で共同ではない。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "athome-xr-live-apple-of-my-ai-2027",
+    "reason": "既報",
+    "note": "facts は日程・会場のみで、過去記事の本文に既出。新しい事実も当日のトリガーも無い。"
+   },
+   {
+    "dedup_key": "country-roads-special-novel-2027",
+    "reason": "重複",
+    "note": "CG面が cg-apple-eye-special-novel-2027 で同じ連載の知らせを記事にしている。CG単独の話題で共同ではない。"
+   },
+   {
+    "dedup_key": "gaku-kananae-1st-single-metamorphose",
+    "reason": "重複",
+    "note": "学マス面が gaku-kanae-1st-single で同じ商品(予約は本日締切)を記事にしている。学マス単独の話題で共同ではない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

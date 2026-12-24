@@ -1016,5 +1016,34 @@
   "src_candidate_id": "sched-2026-12-12-shiny-noctchill-live-2027-結果",
   "companion_of": "sched-2027-03-27-shiny-noctchill-asobi-general-2027-開幕",
   "src_dedup_key": "shiny-noctchill-live-2027"
+ },
+ {
+  "id": "sched-2027-03-27-noctchill-283-live-2027-goods-final-開幕",
+  "dedup_key": "noctchill-283-live-2027-goods-final",
+  "brand": "shiny",
+  "subject": "283 Production LIVE Performance noctchill 仙台公演",
+  "kind": "開幕",
+  "note": "ゼビオアリーナ仙台でノクチル単独ライブの初日が開催される",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-03-27",
+  "title": "283 Production LIVE Performance noctchill 公式グッズ事前販売ファイナル",
+  "url": "https://idolmaster-official.jp/news/01_20685",
+  "source_type": "公式",
+  "facts": [
+   "公式グッズ事前販売ファイナルが本日よりスタート",
+   "販売期間：2027年1月3日(日)まで",
+   "対象イベント: 2027年3月27日(土)・28日(日) ゼビオアリーナ仙台にて開催される ノクチルの単独ライブイベント「283 Production LIVE Performance noctchill」",
+   "マルチカラーライト: ノクチルのユニットカラーやアイドルのイメージカラーに光る、筒に入れてお届け",
+   "制服風ジャケット: 本イベント用の校章を胸元にあしらった",
+   "校章ピンズ",
+   "描きおろしキービジュアルイラストをあしらった定番アイテム",
+   "一部アイテムは数量限定での販売",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-03-27",
+  "deadline": "2027-01-03",
+  "src_candidate_id": "202612241835-watch-2"
  }
 ]

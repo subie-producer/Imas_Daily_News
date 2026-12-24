@@ -1,0 +1,626 @@
+{
+ "decisions": {
+  "sidem-fan-fes-wsi-nagano-onsite-2026": {
+   "action": "article",
+   "angle": "F＠NTASTIC BATTLE FES長野公演は明日26日開幕。一般発売2次の先着受付は26日23時まで、取り扱いは12月27日夜公演の限られた席種のみで、配信チケットも販売中",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "長野の他主題(あと3日・Altessimo/Beitメッセージ動画・チケット受付状況)を統合"
+  },
+  "sidem-mfes-2026-survey": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-gotoken-christmas-party-set-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じMフェス2026アンケート(二次情報の告知)"
+  },
+  "sidem-seiji-shingen-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/24の誕生日祝い投稿で終了済み。新しい事実や当日のトリガーが無い"
+  },
+  "sidem-fantastic-battle-fes-wsi-nagano-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fan-fes-wsi-nagano-onsite-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "長野公演まであと3日のBeitメッセージ動画。二次情報"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "article",
+   "angle": "天道輝・秋月涼ら8人のプロデュース食器とエプロンの受注がASOBI STOREで2027年1月5日まで、お届けは3月下旬から",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-loyal-fellows-hub-2027": {
+   "action": "article",
+   "angle": "「THE LOYAL FELLOWS」「DRAMATIC STARS」と英国風パブHUBのコラボが2027年1月21日〜2月7日に開催、予約は1月5日12時開始、コラボメニュー1品ごとにコースター全11種をランダム配布",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-kateiyou-project-jupiter-2026": {
+   "action": "article",
+   "angle": "SideM家庭用プロジェクトでDRAMATIC STARS、C.FIRSTに続きJupiterのイラストと特報映像が公開、開発は進行中",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発表の他2主題を統合"
+  },
+  "sidem-fantastic-battle-fes-nagano-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fan-fes-wsi-nagano-onsite-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fantastic-battle-fes-makuhari-2027": {
+   "action": "article",
+   "angle": "F＠NTASTIC BATTLE FES幕張公演(2027年1月23・24日、幕張イベントホール)の一般発売(先着)が受付中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "長野とは購入行動が別のため独立"
+  },
+  "315-passion-contents-free-story-2026": {
+   "action": "article",
+   "angle": "315 PASSION CONTENTSの無料公開ストーリーなどを、12月24日21時から2028年3月15日21:59まで会員登録・ログイン不要で閲覧可能に。生配信記念の『アイドルたちの1コマ』更新も併せて伝える",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "open-access・login-free・one-panel を統合"
+  },
+  "sidem-home-game-jupiter-art": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-kateiyou-project-jupiter-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fantastic-battle-fes-wanna-step-in": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fan-fes-wsi-nagano-onsite-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "長野のチケット受付状況は統合。幕張は別記事"
+  },
+  "sidem-315-passion-contents-open-access-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "315-passion-contents-free-story-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-mfes-animate-winter-wonderland-2026": {
+   "action": "article",
+   "angle": "アニメイトのMフェス2026対象商品欄が更新され、葛之葉雨彦のアクリルスタンド(1,980円)などが加わった。ブロマイド配布は本日25日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典更新。変更後と変更前の商品差を新しい事実として扱う"
+  },
+  "sidem-home-project-jupiter-illustration": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-kateiyou-project-jupiter-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "simeji-m-fes-2026-gacha-aya-result": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガチャ結果投稿"
+  },
+  "simeji-m-fes-2026-gacha-momohito-result": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガチャ結果投稿"
+  },
+  "simeji-m-fes-2026-gacha-eishin-result": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガチャ結果投稿"
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "article",
+   "angle": "「What's it taste like?」Sweetの試聴動画が公開(CDは2027年2月24日発売)。SpicyとBitterの試聴は既報",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Spicyの試聴・発売日は既報。新しいのはSweetの試聴動画のみ。準公式・未確認のため出典は校閲で確認"
+  },
+  "sidem-aji-project-cd-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Bitterの試聴動画・発売日は12/24号で既報。新しい事実無し"
+  },
+  "sidem-fan-315-shop-shiro-plush-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のぬい撮り投稿"
+  },
+  "sidem-fan-study-equal-magic-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の感想投稿"
+  },
+  "sidem-costume-museum-panel-2026": {
+   "action": "article",
+   "angle": "SideM衣装展の公式等身大パネル(1体30,000円)の受注は12月27日まで、締切まであと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。既報だが当日のトリガーあり"
+  },
+  "sidem-login-free-story-viewing-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "315-passion-contents-free-story-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-one-panel-2026-12-24": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "315-passion-contents-free-story-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ315 PASSION CONTENTSの更新"
+  },
+  "sidem-fantastic-battle-fes-2026-nagano-sale": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fan-fes-wsi-nagano-onsite-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Altessimo・Beitの長野公演メッセージ動画。既報の配信チケットの案内のみ"
+  },
+  "sidem-315-night-teaser-2026-12-18": {
+   "action": "article",
+   "angle": "「315プロNight!」12月18日放送回のチラ見せ聞かせ動画が公開、本編はニコ生のタイムシフトで視聴可能",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "準公式・未確認のため出典は校閲で確認"
+  },
+  "sidem-gotoken-christmas-party-set-2026": {
+   "action": "article",
+   "angle": "「SideM Mフェス2026 in Winter Wonderland」のアンケートを2027年1月23日23:59まで実施、回答は1人1回",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "題名は五島軒だが中身はMフェスのアンケート。公式LPが出典"
+  },
+  "sidem-kuppyramune-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20号の会期訂正記事と同じ施策。新しい事実無し"
+  },
+  "sidem-mfes2026-gratte": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/1号で既報、会期は1/13まで。新しい事実も当日のトリガーも無し。ファン情報サイトのみ"
+  },
+  "sidemix-vip-2026": {
+   "action": "article",
+   "angle": "Side:Mix! vol.8のVIP席抽選の申込は12月27日23時59分まで、締切まであと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が3日以内。12/21号で既報だが当日のトリガーあり"
+  },
+  "sidem-mfes-bakudanyaki-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "続報予約の終了日は、facts にその日に起きることが書かれていない。コラボは12/27までと12/24号で既報"
+  },
+  "sidem-mfes-2026-winter": {
+   "action": "article",
+   "angle": "Mフェス2026の共通特典ブロマイドの配布は本日12月25日まで(なくなり次第終了)、315!!!SHOPは20時まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "315!!!SHOP 2主題を統合。アニメイトは出典更新の記事で扱う"
+  },
+  "sidem-mfes-2026-winter-wonderland-315shop": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-2026-winter",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日の知らせは共通ブロマイドの記事に統合"
+  },
+  "sidem-m-fes-2026-winter-wonderland-shop": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-mfes-2026-winter",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "315!!!SHOPの店舗利用案内。同じ最終日の知らせ"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fan-fes-wsi-nagano-onsite-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "F＠NTASTIC BATTLE FES長野公演は明日26日開幕。一般発売2次の先着受付は26日23時まで、取り扱いは12月27日夜公演の限られた席種のみで、配信チケットも販売中",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "sidem-fan-fes-wsi-nagano-onsite-2026",
+    "candidate_ids": [
+     "202612240732-explore-4",
+     "202612250226-grok-217",
+     "202612250226-grok-274",
+     "202612241234-explore-15",
+     "202612242339-watch-25",
+     "202612242339-explore-58",
+     "202612250226-grok-152",
+     "202612250226-grok-156"
+    ]
+   },
+   {
+    "slug": "sidem-tableware-produce-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "天道輝・秋月涼ら8人のプロデュース食器とエプロンの受注がASOBI STOREで2027年1月5日まで、お届けは3月下旬から",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "candidate_ids": [
+     "202612241835-watch-0",
+     "202612250226-grok-151",
+     "202612250226-grok-244"
+    ]
+   },
+   {
+    "slug": "sidem-loyal-fellows-hub-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「THE LOYAL FELLOWS」「DRAMATIC STARS」と英国風パブHUBのコラボが2027年1月21日〜2月7日に開催、予約は1月5日12時開始、コラボメニュー1品ごとにコースター全11種をランダム配布",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-loyal-fellows-hub-2027",
+    "candidate_ids": [
+     "202612241835-watch-1"
+    ]
+   },
+   {
+    "slug": "sidem-kateiyou-project-jupiter-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "SideM家庭用プロジェクトでDRAMATIC STARS、C.FIRSTに続きJupiterのイラストと特報映像が公開、開発は進行中",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-kateiyou-project-jupiter-2026",
+    "candidate_ids": [
+     "202612242339-watch-24",
+     "202612242339-explore-57",
+     "202612250226-explore-5"
+    ]
+   },
+   {
+    "slug": "sidem-fantastic-battle-fes-makuhari-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "F＠NTASTIC BATTLE FES幕張公演(2027年1月23・24日、幕張イベントホール)の一般発売(先着)が受付中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fantastic-battle-fes-makuhari-2027",
+    "candidate_ids": [
+     "202612242339-watch-26"
+    ]
+   },
+   {
+    "slug": "sidem-315-passion-contents-free-story-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "315 PASSION CONTENTSの無料公開ストーリーなどを、12月24日21時から2028年3月15日21:59まで会員登録・ログイン不要で閲覧可能に。生配信記念の『アイドルたちの1コマ』更新も併せて伝える",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "315-passion-contents-free-story-2026",
+    "candidate_ids": [
+     "202612242339-watch-27",
+     "202612242339-explore-59",
+     "202612250226-grok-149",
+     "202612250226-grok-150"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-animate-winter-wonderland-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトのMフェス2026対象商品欄が更新され、葛之葉雨彦のアクリルスタンド(1,980円)などが加わった。ブロマイド配布は本日25日まで",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-mfes-animate-winter-wonderland-2026",
+    "candidate_ids": [
+     "update-e606e04b1c61",
+     "sched-2026-12-25-sidem-mfes-animate-winter-wonderland-2026-終了"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-spicy-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like?」Sweetの試聴動画が公開(CDは2027年2月24日発売)。SpicyとBitterの試聴は既報",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+    "candidate_ids": [
+     "202612250226-grok-144"
+    ]
+   },
+   {
+    "slug": "sidem-costume-museum-panel-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM衣装展の公式等身大パネル(1体30,000円)の受注は12月27日まで、締切まであと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidem-costume-museum-panel-2026",
+    "candidate_ids": [
+     "202612250226-grok-148",
+     "202612250226-grok-242",
+     "202612250226-grok-243"
+    ]
+   },
+   {
+    "slug": "sidem-315-night-teaser-2026-12-18",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」12月18日放送回のチラ見せ聞かせ動画が公開、本編はニコ生のタイムシフトで視聴可能",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-315-night-teaser-2026-12-18",
+    "candidate_ids": [
+     "202612250226-grok-153"
+    ]
+   },
+   {
+    "slug": "sidem-gotoken-christmas-party-set-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「SideM Mフェス2026 in Winter Wonderland」のアンケートを2027年1月23日23:59まで実施、回答は1人1回",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-gotoken-christmas-party-set-2026",
+    "candidate_ids": [
+     "202612250226-grok-154",
+     "202612250226-grok-245",
+     "202612241234-explore-13"
+    ]
+   },
+   {
+    "slug": "sidem-sidemix-vip-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Side:Mix! vol.8のVIP席抽選の申込は12月27日23時59分まで、締切まであと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "sidemix-vip-2026",
+    "candidate_ids": [
+     "sched-2026-12-24-sidemix-vip-2026-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-2026-winter",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "Mフェス2026の共通特典ブロマイドの配布は本日12月25日まで(なくなり次第終了)、315!!!SHOPは20時まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-mfes-2026-winter",
+    "candidate_ids": [
+     "sched-2026-12-25-sidem-mfes-2026-winter-終了",
+     "sched-2026-12-25-sidem-mfes-2026-winter-終了-src1",
+     "sched-2026-12-25-sidem-mfes-2026-winter-wonderland-315shop-千秋楽",
+     "sched-2026-12-25-sidem-mfes-2026-winter-wonderland-315shop-終了",
+     "sched-2026-12-25-sidem-mfes-2026-winter-wonderland-315shop-終了-src1",
+     "sched-2026-12-25-sidem-m-fes-2026-winter-wonderland-shop-千秋楽"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-seiji-shingen-birthday-2026",
+    "reason": "その他",
+    "note": "12/24の誕生日祝い投稿で終了済み。新しい事実や当日のトリガーが無い"
+   },
+   {
+    "dedup_key": "simeji-m-fes-2026-gacha-aya-result",
+    "reason": "個人の話題",
+    "note": "個人のガチャ結果投稿"
+   },
+   {
+    "dedup_key": "simeji-m-fes-2026-gacha-momohito-result",
+    "reason": "個人の話題",
+    "note": "個人のガチャ結果投稿"
+   },
+   {
+    "dedup_key": "simeji-m-fes-2026-gacha-eishin-result",
+    "reason": "個人の話題",
+    "note": "個人のガチャ結果投稿"
+   },
+   {
+    "dedup_key": "sidem-aji-project-cd-2027",
+    "reason": "既報",
+    "note": "Bitterの試聴動画・発売日は12/24号で既報。新しい事実無し"
+   },
+   {
+    "dedup_key": "sidem-fan-315-shop-shiro-plush-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のぬい撮り投稿"
+   },
+   {
+    "dedup_key": "sidem-fan-study-equal-magic-2026-12",
+    "reason": "個人の話題",
+    "note": "ファン個人の感想投稿"
+   },
+   {
+    "dedup_key": "sidem-kuppyramune-popup-2027",
+    "reason": "既報",
+    "note": "12/20号の会期訂正記事と同じ施策。新しい事実無し"
+   },
+   {
+    "dedup_key": "sidem-mfes2026-gratte",
+    "reason": "既報",
+    "note": "12/1号で既報、会期は1/13まで。新しい事実も当日のトリガーも無し。ファン情報サイトのみ"
+   },
+   {
+    "dedup_key": "sidem-mfes-bakudanyaki-2026",
+    "reason": "既報",
+    "note": "続報予約の終了日は、facts にその日に起きることが書かれていない。コラボは12/27までと12/24号で既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

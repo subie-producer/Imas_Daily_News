@@ -319,6 +319,7 @@ party_paths:
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
 
 party_domains:
+  - bandainamcoent.co.jp  # 合議で追加: 社名・会社概要が運営者。IM以外も含む総合企業サイト
   - netdreamers.co.jp     # 合議で追加: netkeibaとのコラボ企画を主催・発信するコラボ先の会社
   - site.nicovideo.jp     # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
   - shop2.netkeiba.com    # 合議で追加: コラボグッズの販売元。netkeiba 自社ショップの告知で、運営は株式会社ネッ
@@ -588,6 +589,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - -wTKlB20LJo         # 機械で追加: @TomoriManaka「【クリスマス企画】煩悩もケーキも燃やす配信【#ヴイアラ/灯里」
     - cuNR9IrSzBQ         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - jQ_oVR-TM2I         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - MRIGyEg6qps         # 機械で追加: @hatsuboshi_gakuen「初星学園 「海奏ララバイ」Official Music Vi」
@@ -814,6 +816,35 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yuki_HKD            # 合議で追加: 個人によるコラボ施設の立ち寄り報告
+    - sol_yuuhg           # 合議で追加: 個人のグッズ譲渡の募集
+    - serio_765           # 合議で追加: 個人によるコラボ発表への反応の投稿
+    - sasa_bou            # 合議で追加: 個人によるコラボ会場の観光報告
+    - popo5718899         # 合議で追加: 個人の現地での目撃投稿
+    - miyahara_azusa      # 合議で追加: 個人の誕生日祝いの投稿
+    - minamo369           # 合議で追加: 個人の誕生日祝いの投稿
+    - maoma_omao          # 合議で追加: 個人のカード交換希望の投稿
+    - macaro_2on          # 合議で追加: 個人のカード買取希望の投稿
+    - kuresu1018          # 合議で追加: 個人のトレーディングカード譲渡の募集
+    - keki_sango          # 合議で追加: 個人のカード交換・譲渡の募集
+    - hiroasa773_ISFP     # 合議で追加: 個人の歌唱・感想の投稿
+    - haru_0119_haru      # 合議で追加: 個人のグッズまとめの予告
+    - harioimas           # 合議で追加: ファン制作の未披露曲サーチの公開
+    - haireriah           # 合議で追加: 個人名義と見える。取材の形跡は要約になし
+    - fascinate_kyrie     # 合議で追加: 個人のプレイ報告
+    - bellmega            # 合議で追加: ファンによる楽曲集計。集計条件の説明
+    - aokana_gekituio     # 合議で追加: 個人による展示写真の共有
+    - ao_iroiro_0606      # 合議で追加: 個人の投稿。ファンの反応を紹介
+    - ao1x_VR             # 合議で追加: 個人によるショート動画の共有
+    - ankosuki            # 合議で追加: 個人の創作。ライブ場面の落書き
+    - akakabuproducer     # 合議で追加: 個人によるドライバーズ動画の共有
+    - _sinyaP_m           # 合議で追加: 個人の店舗訪問・ぬい撮りの投稿
+    - Yl5Acr              # 合議で追加: 個人によるファン制作ゲームの公開
+    - Tsukiyono4920       # 合議で追加: 個人の投稿。ガチャ結果の報告
+    - SystemEx01          # 合議で追加: 個人のVlog共有。店舗訪問の体験
+    - SmithandW           # 合議で追加: 個人の投稿。イベントでの反応の共有
+    - Chelsea_Pompom      # 合議で追加: 個人の投稿。誕生日のカード獲得報告
+    - 3rd_sakieru         # 合議で追加: 個人の投稿。ガチャ結果の報告
     - wato315             # 合議で追加: 個人が新聞記事の紹介を投稿。報道主体ではない
     - tukune_ki15         # 合議で追加: 個人がデミカツとヴイアライヴの歌枠リレーを紹介
     - producer946         # 合議で追加: 個人による萩原雪歩の誕生日祝い投稿
@@ -1743,6 +1774,16 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=KXpGinoNKdY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136024083053916243(公式)。宇宙の踊ってみたショート動画そのもの。告知と同じ動画
+  www.pub-hub.com/index.php/sideM3: 公式        # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20679(公式)。HUB×SideMコラボの特設ページ。告知と同じ企画
+  www.itmedia.co.jp/news/article/2612/24/2000004359/: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/haireriah/status/2136124259818991899(ファン)。ミリシタ開発環境の不正アクセスの記事。告知内容と同じ件
+  nicovideo.jp/watch/lv351823433: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2135933505787834754(準公式)。315プロNight!12/18放送の本編タイムシフト先。告知と同じ番組
+  asobiticket2.asobistore.jp/receptions/8eedb0e4-6dd8-4c12-b2a8-b5eb135aa1dc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2130133849082622050(公式)。同じ先行受付ページ。ミリシタ10thLIVE公演概要の告知と一致
+  x.com/i/status/2136008996108546204: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136031108555038764(公式)。リンク元はこの投稿のリポスト。候補材料で同じグッズ告知と確認。相手の不明は候補未
+  x.com/i/status/2136008992929271967: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136031121716715692(公式)。リンク元はこの投稿のリポスト。候補材料で同じ告知を確認。相手は候補未確認で不明
+  shop.asobistore.jp/category/fy26_sm_tw: 公式  # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20595(公式)。リンク元は食器の受注販売の告知で、リンク先はその購入サイト
+  youtube.com/watch?v=pzxqKMLTROc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20463(公式)。ページ題名が告知のシャニマス生配信「メリー シャニスマス SP」と一致
+  youtube.com/watch?v=D0UXCH3BfcM: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20112(公式)。ページ題名が告知の年末感謝祭・振り返りM@S生配信と一致
   youtube.com/watch?v=_leAUYA9Cms: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2135752289604514107(公式)。リンク先は萩原雪歩の誕生日を祝うショート動画で、告知と同じ内容
   youtube.com/watch?v=YpqYACsMPMA: 準公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2135616402824532073(準公式)。リンク先はBitterの試聴動画で、告知の試聴動画公開と同じ
   youtube.com/watch?v=UlMqBmeaQi0: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2135669240719937580(公式)。リンク先は告知された上水流宇宙のBASE BREAD実食レビュー切り抜き動画

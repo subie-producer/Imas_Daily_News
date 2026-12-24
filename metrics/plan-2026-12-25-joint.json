@@ -1,0 +1,232 @@
+{
+ "decisions": {
+  "moiw2025-bluray-perfectbox-order-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後の届け日12/23・7〜20日前後は12/23・12/24の既報本文と同じ。表示の更新のみ"
+  },
+  "imas-year-end-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24の配信は終了済みで、既報本文と同じ内容。新事実なし"
+  },
+  "deremiri-niconico-matchi-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremiri-niconico-match-posting-festival-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ投稿祭の発表"
+  },
+  "765-million-mite-nui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "765ミリオンオールスターズ単独のグッズでミリオン面の話題。複数ブランド共同ではない"
+  },
+  "deremiri-niconico-match-posting-festival-2027": {
+   "action": "article",
+   "angle": "シンデレラガールズとミリオンライブ！の合同ライブを記念したニコニコ動画の投稿祭が2027年2月12日〜21日に開催決定、規約など詳細は近日発表",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "デレミリ合同の共同企画。3主題を統合"
+  },
+  "deremiri-niconico-match-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deremiri-niconico-match-posting-festival-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ投稿祭の発表"
+  },
+  "765-million-mitenui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "765ミリオンオールスターズ単独のグッズでミリオン面の話題。複数ブランド共同ではない"
+  },
+  "popmas-winter-f-drivers-fan-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人投稿のファン動画で出典も未確認"
+  },
+  "valiv-kep1er-collaboration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "vα-livとK-POPグループのコラボで、複数ブランド共同ではない。その他の面の話題"
+  },
+  "idolmaster-taipei-popup-2026-announcement": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号「アイマス台北POP UP、6ブランドの新作と購入特典」と同じ施策。新事実・当日トリガーなし"
+  },
+  "moiw2025-premium-pack-restock": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号の再販売記事と同内容。新事実なし"
+  },
+  "union-arena-producer-card-fes-2027": {
+   "action": "article",
+   "angle": "ユニオンアリーナ「3on3 -プロデューサーカードフェス-」の事前応募の当選発表が本日12月25日、応募者はBANDAI TCG+で結果を確認でき、大会は2027年1月10日に幕張メッセで開催",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。CG・シャニ・学マス共同"
+  },
+  "tours-christmas-commu-period-correction-2026": {
+   "action": "article",
+   "angle": "ツアマスのクリスマスコミュが本日7時から12月31日25時59分まで再生でき、ログインボーナスの内容に変更はない",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。12/18・12/20の既報の期日を当日に伝え直す"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-deremiri-niconico-match-posting-festival-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "シンデレラガールズとミリオンライブ！の合同ライブを記念したニコニコ動画の投稿祭が2027年2月12日〜21日に開催決定、規約など詳細は近日発表",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "deremiri-niconico-match-posting-festival-2027",
+    "candidate_ids": [
+     "202612242339-explore-66",
+     "202612242339-watch-21",
+     "202612250226-explore-13"
+    ]
+   },
+   {
+    "slug": "joint-union-arena-producer-card-fes-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ユニオンアリーナ「3on3 -プロデューサーカードフェス-」の事前応募の当選発表が本日12月25日、応募者はBANDAI TCG+で結果を確認でき、大会は2027年1月10日に幕張メッセで開催",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "union-arena-producer-card-fes-2027",
+    "candidate_ids": [
+     "sched-2026-12-25-union-arena-producer-card-fes-2027-結果"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-commu-period-correction-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのクリスマスコミュが本日7時から12月31日25時59分まで再生でき、ログインボーナスの内容に変更はない",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "tours-christmas-commu-period-correction-2026",
+    "candidate_ids": [
+     "sched-2026-12-25-tours-christmas-commu-period-correction-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "moiw2025-bluray-perfectbox-order-2026",
+    "reason": "既報",
+    "note": "変更後の届け日12/23・7〜20日前後は12/23・12/24の既報本文と同じ。表示の更新のみ"
+   },
+   {
+    "dedup_key": "imas-year-end-survey-2026",
+    "reason": "既報",
+    "note": "12/24の配信は終了済みで、既報本文と同じ内容。新事実なし"
+   },
+   {
+    "dedup_key": "765-million-mite-nui-2026",
+    "reason": "面違い",
+    "note": "765ミリオンオールスターズ単独のグッズでミリオン面の話題。複数ブランド共同ではない"
+   },
+   {
+    "dedup_key": "765-million-mitenui-2026",
+    "reason": "面違い",
+    "note": "765ミリオンオールスターズ単独のグッズでミリオン面の話題。複数ブランド共同ではない"
+   },
+   {
+    "dedup_key": "popmas-winter-f-drivers-fan-video-2026",
+    "reason": "同人・ファン主催",
+    "note": "個人投稿のファン動画で出典も未確認"
+   },
+   {
+    "dedup_key": "valiv-kep1er-collaboration-2026",
+    "reason": "面違い",
+    "note": "vα-livとK-POPグループのコラボで、複数ブランド共同ではない。その他の面の話題"
+   },
+   {
+    "dedup_key": "idolmaster-taipei-popup-2026-announcement",
+    "reason": "既報",
+    "note": "12/24号「アイマス台北POP UP、6ブランドの新作と購入特典」と同じ施策。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "moiw2025-premium-pack-restock",
+    "reason": "既報",
+    "note": "12/24号の再販売記事と同内容。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

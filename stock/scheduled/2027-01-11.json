@@ -2130,5 +2130,51 @@
   "src_candidate_id": "sched-2026-12-24-gaku-steampunk-gearbeat-goods-2026-開幕",
   "companion_of": "sched-2027-01-11-gaku-gearbeat-concerto-store-2026-終了",
   "src_dedup_key": "gaku-steampunk-gearbeat-goods-2026"
+ },
+ {
+  "id": "sched-2027-01-11-cinderella-15th-orchestra-bakusute-day1-2027-開始",
+  "dedup_key": "cinderella-15th-orchestra-bakusute-day1-2027",
+  "brand": "cg",
+  "subject": "ばくすて！とーく DAY1 生配信",
+  "kind": "開始",
+  "note": "DAY1公演終了後にYouTubeで生配信を視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-01-11",
+  "title": "ばくすて！とーく（15th ANNIVERSARY ORCHESTRA CONCERT DAY1 配信）",
+  "url": "https://idolmaster-official.jp/news/01_20660",
+  "source_type": "公式",
+  "facts": [
+   "配信日時: 2027年1月11日(月・祝) 公演終了後～",
+   "出演者: 藍原 ことみ（一ノ瀬 志希役）、原 涼子（望月 聖役）、花井 美春（村上 巴役）",
+   "配信URL: https://www.youtube.com/live/W65mx9SIx8I",
+   "キャストと一緒にライブの感想を語り合う生配信。チャット欄からコメント参加可",
+   "エンゲージメント: 中",
+   "言及アイドル: 一ノ瀬志希、望月聖、村上巴"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-11",
+  "src_candidate_id": "202612242339-watch-40"
+ },
+ {
+  "id": "sched-2027-01-11-cinderella-15th-orchestra-bakusute-day1-2027-開始-src1",
+  "dedup_key": "cinderella-15th-orchestra-bakusute-day1-2027",
+  "brand": "cg",
+  "subject": "ばくすて！とーく DAY1 生配信",
+  "kind": "開始",
+  "note": "DAY1公演終了後にYouTubeで生配信を視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-01-11",
+  "title": "シンデレラガールズ15周年オーケストラ公演後の配信番組",
+  "url": "https://x.com/imas_official/status/2136066871577473461",
+  "source_type": "公式",
+  "facts": [
+   "【YouTube】 【シンデレラ】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ ばくすて！とーく 配信決定のお知らせ【アイドルマスターチャンネル】  #アイマスch_ばくすて  #デレマスオーケストラ #idolmaster https://idolmaster-official.jp/news/01_20660"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612250226-grok-232",
+  "companion_of": "sched-2027-01-11-cinderella-15th-orchestra-bakusute-day1-2027-開始",
+  "src_dedup_key": "cinderella-orchestra-bakuste-2027"
  }
 ]

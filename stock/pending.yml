@@ -548,6 +548,7 @@
   subject: ミリシタカウントダウン！2026-2027
   watch: 「詳細は後日発表」とされた開催内容・日時(判明次第 triggers へ)
   added_on: '2026-12-08'
+  removed_on: '2026-12-25'
 - dedup_key: yakusoku-implementation-2026
   brand: million
   subject: ミリシタ『約束』実装
@@ -623,3 +624,8 @@
   subject: SHHis×Anideal POP UP SHOPと香水再販の詳細
   watch: 開催日程・場所・再販時期・グッズ詳細(Anideal公式Xでの続報待ち。判明次第 triggers へ)
   added_on: '2026-12-24'
+- dedup_key: deresute-minigame-karuta-2026
+  brand: cg
+  subject: デレステ ミニゲーム5種の再登場期間の終了日
+  watch: 期間限定再登場の終了期間(後日デレステ公式アカウントから案内とされた)。判明次第 triggers へ
+  added_on: '2026-12-25'

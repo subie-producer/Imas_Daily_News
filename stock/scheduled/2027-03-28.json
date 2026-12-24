@@ -861,5 +861,59 @@
   "src_candidate_id": "202612150225-grok-43",
   "companion_of": "sched-2027-03-28-valiv-radio-egg-episode-2-2026-締切前",
   "src_dedup_key": "valiv-radio-egg-episode-2-2026"
+ },
+ {
+  "id": "sched-2027-03-28-idolmaster-anime-free-youtube-2026-winter-締切前",
+  "dedup_key": "idolmaster-anime-free-youtube-2026-winter",
+  "brand": "cg",
+  "subject": "アニメ「THE IDOLM@STER」無料公開終了",
+  "kind": "締切前",
+  "note": "終了の3日前。YouTubeで無料視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-03-31",
+  "title": "期間限定アニメ無料公開（YouTube）",
+  "url": "https://idolmaster-official.jp/news/01_20512",
+  "source_type": "公式",
+  "facts": [
+   "アニメ「THE IDOLM@STER」のYouTubeでの無料公開: 2026年12月31日～2027年3月31日まで（予定）",
+   "アニメ「アイドルマスター シンデレラガールズ」: 公開中～2027年3月8日まで（予定）",
+   "両作品とも英語字幕に対応",
+   "YouTube「アイドルマスターチャンネル」: https://www.youtube.com/@imas-official/shows",
+   "エンゲージメント: 高"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-31",
+  "deadline": "2027-03-31",
+  "src_candidate_id": "202612242339-watch-5"
+ },
+ {
+  "id": "sched-2027-03-28-noctchill-283-live-2027-goods-final-千秋楽",
+  "dedup_key": "noctchill-283-live-2027-goods-final",
+  "brand": "shiny",
+  "subject": "283 Production LIVE Performance noctchill 仙台公演",
+  "kind": "千秋楽",
+  "note": "ゼビオアリーナ仙台でノクチル単独ライブの最終日が開催される",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-03-28",
+  "title": "283 Production LIVE Performance noctchill 公式グッズ事前販売ファイナル",
+  "url": "https://idolmaster-official.jp/news/01_20685",
+  "source_type": "公式",
+  "facts": [
+   "公式グッズ事前販売ファイナルが本日よりスタート",
+   "販売期間：2027年1月3日(日)まで",
+   "対象イベント: 2027年3月27日(土)・28日(日) ゼビオアリーナ仙台にて開催される ノクチルの単独ライブイベント「283 Production LIVE Performance noctchill」",
+   "マルチカラーライト: ノクチルのユニットカラーやアイドルのイメージカラーに光る、筒に入れてお届け",
+   "制服風ジャケット: 本イベント用の校章を胸元にあしらった",
+   "校章ピンズ",
+   "描きおろしキービジュアルイラストをあしらった定番アイテム",
+   "一部アイテムは数量限定での販売",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-03-27",
+  "deadline": "2027-01-03",
+  "src_candidate_id": "202612241835-watch-2"
  }
 ]

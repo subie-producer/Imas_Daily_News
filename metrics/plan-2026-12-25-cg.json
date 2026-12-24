@@ -1,0 +1,528 @@
+{
+ "decisions": {
+  "cg-memory-pict-10th-royal-whiteday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で受注・価格・商品を報道済み。新事実なし"
+  },
+  "cg-memory-pict-10th-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号の記事と同内容"
+  },
+  "cg-diva-of-flores-pop-up-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で詳細・特典まで報道済み"
+  },
+  "cg-phantom-rose-marche-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号で報道済み。開催は1/16で3日以内でもない"
+  },
+  "idolmaster-anime-free-youtube-2026-winter": {
+   "action": "article",
+   "angle": "アニメ「THE IDOLM@STER」が12月31日から、「シンデレラガールズ」が3月8日までYouTubeで期間限定無料公開(英語字幕対応)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-orchestra-concert-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "日程・現地販売・配信チケットは既報。締切1/3は3日超先"
+  },
+  "cinderella-popntoybox-archive-resale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号で再販売を報道済み。終了は1/10で3日超先"
+  },
+  "cinderella-memory-pict-march-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Memory Pict.第10弾は12/24号で報道済み"
+  },
+  "deresute-minigame-karuta-2026": {
+   "action": "article",
+   "angle": "デレステの過去キャンペーンのミニゲーム5種(百曲かるた・メモリーゲーム・ファンサアシストライブ・特訓パズル・特訓パズルクエスト)が年末年始に期間限定で再登場、百曲かるたは全300曲に",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ施策の5ゲームと300曲追加を1記事に統合"
+  },
+  "deresute-minigame-memory-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-minigame-karuta-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-minigame-fanservice-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-minigame-karuta-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-minigame-puzzle-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-minigame-karuta-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-minigame-puzzle-quest-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-minigame-karuta-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-orchestra-bakusute-day1-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-bakuste-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-15th-orchestra-bakusute-day2-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-orchestra-bakuste-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で報道済み"
+  },
+  "cg-memory-pict-10th-royal-whiteday": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で報道済み"
+  },
+  "deresute-hyakkyoku-karuta-300-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-minigame-karuta-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-asuka-village-collab-visit-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン個人の投稿。ファン面(general)の扱い"
+  },
+  "fan-yokohama-collab-visit-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン個人の投稿。ファン面(general)の扱い"
+  },
+  "mochizuki-hijiri-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "記念日の盛り上がりはファン面(general)の扱い"
+  },
+  "cg-million-niconico-match-festival-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-deremiri-niconico-match-posting-festival-2027",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-eye-special-novel-2027": {
+   "action": "article",
+   "angle": "あぷあい公演に向け、スペシャルノベル『カントリー・ロードは遠くない』が2027年1月18日から連載、公演前日まで平日毎日更新",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-orchestra-stream-tickets-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/19・12/24号で販売・配信・時刻を報道済み。締切1/3は3日超先"
+  },
+  "cg-pop-n-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号で報道済み"
+  },
+  "fan-deresute-hyakkyoku-karuta-report-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。単体では記事にしない"
+  },
+  "imas-minsaka-fan-project-rankings-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン企画サービスの統計で、シリーズ横断。cg面の話題ではない"
+  },
+  "cinderella-orchestra-bakuste-2027": {
+   "action": "article",
+   "angle": "15周年オーケストラ公演後に生配信「ばくすて！とーく」、DAY1(1/11)は藍原ことみ・原涼子・花井美春、DAY2(1/12)は安齋由香里・渕上舞・木村珠莉が出演",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "DAY1・DAY2の2主題を統合"
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12・12/24号で会場・商品・特典まで報道済み"
+  },
+  "cg-popn-toybox-archive-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carriedの理由どおり12/14号と同内容"
+  },
+  "netkeiba-cg-goods-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボグッズが本日12月25日から新宿マルイメンと有楽町マルイPOP UPで店舗先行販売開始、オンラインは1月15日開始予定",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。当日のトリガー"
+  },
+  "cg-netkeiba-collaboration-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "netkeiba-cg-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-idolmaster-anime-free-youtube-2026-winter",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アニメ「THE IDOLM@STER」が12月31日から、「シンデレラガールズ」が3月8日までYouTubeで期間限定無料公開(英語字幕対応)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "idolmaster-anime-free-youtube-2026-winter",
+    "candidate_ids": [
+     "202612242339-watch-5"
+    ]
+   },
+   {
+    "slug": "cg-deresute-minigame-karuta-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "デレステの過去キャンペーンのミニゲーム5種(百曲かるた・メモリーゲーム・ファンサアシストライブ・特訓パズル・特訓パズルクエスト)が年末年始に期間限定で再登場、百曲かるたは全300曲に",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "deresute-minigame-karuta-2026",
+    "candidate_ids": [
+     "202612242339-watch-16",
+     "202612242339-watch-17",
+     "202612242339-watch-18",
+     "202612242339-watch-19",
+     "202612242339-watch-20",
+     "202612250226-grok-25"
+    ]
+   },
+   {
+    "slug": "cg-apple-eye-special-novel-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "あぷあい公演に向け、スペシャルノベル『カントリー・ロードは遠くない』が2027年1月18日から連載、公演前日まで平日毎日更新",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-apple-eye-special-novel-2027",
+    "candidate_ids": [
+     "202612250226-grok-30"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-orchestra-bakuste-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラ公演後に生配信「ばくすて！とーく」、DAY1(1/11)は藍原ことみ・原涼子・花井美春、DAY2(1/12)は安齋由香里・渕上舞・木村珠莉が出演",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cinderella-orchestra-bakuste-2027",
+    "candidate_ids": [
+     "202612250226-grok-209",
+     "202612250226-grok-232",
+     "202612242339-watch-40",
+     "202612242339-watch-41"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cg-goods-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "netkeibaコラボグッズが本日12月25日から新宿マルイメンと有楽町マルイPOP UPで店舗先行販売開始、オンラインは1月15日開始予定",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "netkeiba-cg-goods-2026",
+    "candidate_ids": [
+     "sched-2026-12-25-netkeiba-cg-goods-2026-発売",
+     "sched-2026-12-25-cg-netkeiba-collaboration-goods-2026-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-memory-pict-10th-royal-whiteday-2026",
+    "reason": "既報",
+    "note": "12/24号で受注・価格・商品を報道済み。新事実なし"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-2026",
+    "reason": "既報",
+    "note": "12/24号の記事と同内容"
+   },
+   {
+    "dedup_key": "cg-diva-of-flores-pop-up-2027",
+    "reason": "既報",
+    "note": "12/24号で詳細・特典まで報道済み"
+   },
+   {
+    "dedup_key": "cg-phantom-rose-marche-popup-2027",
+    "reason": "既報",
+    "note": "12/23号で報道済み。開催は1/16で3日以内でもない"
+   },
+   {
+    "dedup_key": "cinderella-15th-orchestra-concert-2027",
+    "reason": "既報",
+    "note": "日程・現地販売・配信チケットは既報。締切1/3は3日超先"
+   },
+   {
+    "dedup_key": "cinderella-popntoybox-archive-resale-2027",
+    "reason": "既報",
+    "note": "12/14号で再販売を報道済み。終了は1/10で3日超先"
+   },
+   {
+    "dedup_key": "cinderella-memory-pict-march-goods",
+    "reason": "既報",
+    "note": "Memory Pict.第10弾は12/24号で報道済み"
+   },
+   {
+    "dedup_key": "cg-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/24号で報道済み"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-royal-whiteday",
+    "reason": "既報",
+    "note": "12/24号で報道済み"
+   },
+   {
+    "dedup_key": "fan-asuka-village-collab-visit-2026-12-24",
+    "reason": "面違い",
+    "note": "ファン個人の投稿。ファン面(general)の扱い"
+   },
+   {
+    "dedup_key": "fan-yokohama-collab-visit-2026-12-24",
+    "reason": "面違い",
+    "note": "ファン個人の投稿。ファン面(general)の扱い"
+   },
+   {
+    "dedup_key": "mochizuki-hijiri-birthday-2026",
+    "reason": "面違い",
+    "note": "記念日の盛り上がりはファン面(general)の扱い"
+   },
+   {
+    "dedup_key": "cg-15th-orchestra-stream-tickets-2026",
+    "reason": "既報",
+    "note": "12/19・12/24号で販売・配信・時刻を報道済み。締切1/3は3日超先"
+   },
+   {
+    "dedup_key": "cg-pop-n-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "12/14号で報道済み"
+   },
+   {
+    "dedup_key": "fan-deresute-hyakkyoku-karuta-report-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。単体では記事にしない"
+   },
+   {
+    "dedup_key": "imas-minsaka-fan-project-rankings-2026",
+    "reason": "面違い",
+    "note": "ファン企画サービスの統計で、シリーズ横断。cg面の話題ではない"
+   },
+   {
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/12・12/24号で会場・商品・特典まで報道済み"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-rerun-2026",
+    "reason": "既報",
+    "note": "carriedの理由どおり12/14号と同内容"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-deremiri-niconico-match-posting-festival-2027",
+    "dedup_key": "cg-million-niconico-match-festival-2027",
+    "note": ""
+   }
+  ]
+ }
+}

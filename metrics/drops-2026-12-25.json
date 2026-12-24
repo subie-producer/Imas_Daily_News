@@ -1,0 +1,112 @@
+{
+ "sidem-whats-it-taste-like-spicy-2027": {
+  "title": "「What's it taste like?」Sweetの試聴動画が公開(CDは2027年2月24日発売)。SpicyとBitterの試聴は既報",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS Sweetの試聴動画は2026年12月8日に公開され、12月10日付の本紙記事ですでに報じている。12月23日の投稿はSweetとSpicyの試聴リンクを再掲した内容で、Spicyも既報のため、新たに書ける出来事がない。",
+  "candidate_ids": [
+   "202612250226-grok-144"
+  ]
+ },
+ "765-chihaya-oathone-revival-2026": {
+  "title": "如月千早の武道館単独公演「OathONE」がASOBI STAGEでリバイバル上映、視聴チケットは販売中",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 公式告知には視聴期間が2026年1月11日から26日までと記載されており、紙面が届く2026年12月25日には終了している。ASOBI STAGEのページから視聴チケットの販売情報も確認できず、読者がこれから視聴・購入できることを確かめられ",
+  "candidate_ids": [
+   "202612242339-watch-9"
+  ]
+ },
+ "shiny-2027-new-year-gacha-and-count-out": {
+  "title": "シャニマスは2027年1月1日から七草にちかURと有栖川夏葉URサポートのガシャ、シナリオイベント「count out」(AXE8編へ続く内容)、2027新春記念パスを開催",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 公式の生配信まとめで確認できた「2027 新春記念パス」は、キャンペーン・ガシャ情報の見出しに名前があるのみで、開始日や内容は確認できなかった。素材のガシャと「count out」の情報は前日までに本紙で報じているため、新たに伝えられる具体",
+  "candidate_ids": [
+   "202612240732-explore-3"
+  ]
+ },
+ "shiny-shhis-anideal-popup-2026": {
+  "title": "Anideal Meets SHHisフレグランスのPOP UP SHOP開催が決定、コラボ香水の再販やアクリルスタンドの販売を予定",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS SHHis×Anideal POP UP SHOPの開催決定、コラボ香水の再販、撮りおろしイラストを使ったグッズやアクリルスタンドの販売予定は、12月23日付の公式告知で確認できるが、同じ内容が12月24日号ですでに報じられている。新たな事",
+  "candidate_ids": [
+   "202612241234-explore-9"
+  ]
+ },
+ "shiny-prism-photo-studio-update-2026-12": {
+  "title": "シャニソンのフォトスタジオが最大28人同時撮影とグループ機能に対応するアップデート",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS フォトスタジオの最大28人撮影、「グループ」機能、専用ポーズは、12月23日付の公式発表で確認できるが、同じ内容が本紙の12月24日付記事ですでに報じられている。新情報として書ける事実がない。",
+  "candidate_ids": [
+   "202612250226-grok-109"
+  ]
+ },
+ "shiny-overlay-of-hopes-2026": {
+  "title": "シャニマスCD「OVERLAY OF HOPES / 泡沫に染まる」が12月23日に発売",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS CDは2026年12月23日に発売済みで、発売日・収録曲・価格・品番・店舗特典は12月2日付の本紙記事で既報となっている。今回確認した公式告知にも新しい事実はない。",
+  "candidate_ids": [
+   "202612250226-grok-138"
+  ]
+ },
+ "gaku-battlespirits-sleeves-2027": {
+  "title": "学マスのバトスピスリーブ、2種セットが2月発売",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 公式のバトルスピリッツ商品ページ（https://www.battlespirits.com/product/booster/booster-26rcb03.php）は fetch_page.py で確認できたが、2027年2月27日発売として載るのはコラボブースターで、スリーブの商",
+  "candidate_ids": [
+   "202612230220-grok-48"
+  ]
+ },
+ "shiny-refrac7ions-still-blue-screening": {
+  "title": "シャニマス「Still blue」同時視聴会は26・27日",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 校閲指摘I1のとおり、掲載予定の内容は2026年12月6日号で既報の事実の再掲であり、2026年12月25日号に載せる新しい事実や当日のトリガーを素材から確認できないため、記事を取り下げる。",
+  "candidate_ids": [
+   "202612232339-watch-22"
+  ]
+ },
+ "sidem-mfes-animate-winter-wonderland-2026": {
+  "title": "SideM Mフェス、ブロマイド配布は25日まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I2の重複指摘に基づき、同じブロマイド配布終了を伝える記事が本日の紙面に既にあるため、この記事を取り下げる。",
+  "candidate_ids": [
+   "update-e606e04b1c61",
+   "sched-2026-12-25-sidem-mfes-animate-winter-wonderland-2026-終了"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "sidem-mfes-2026-winter"
+   ]
+  }
+ },
+ "sidem-sidemix-vip-2026": {
+  "title": "Side:Mix! VIP席、抽選申込は12月27日まで",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE I1の指摘どおり、読めたNEPPAのVIP席ページは出典の種別が当事者で、本文にファン主催・非公式イベントと主催・運営者3名の記載がある。記事を残すための公式・準公式の根拠は確認できず、使える素材にも含まれていない。",
+  "candidate_ids": [
+   "sched-2026-12-24-sidemix-vip-2026-締切前"
+  ]
+ },
+ "765-anime-youtube-free-2026-2027": {
+  "title": "アイマス2作品、YouTubeで無料公開",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I1の重複指摘により、本記事は本日の紙面に残さない判断とした。アイマス2作品のYouTube無料公開は、指定された別記事で扱われる。",
+  "candidate_ids": [
+   "202612250226-grok-24",
+   "202612250226-grok-230"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "cg-idolmaster-anime-free-youtube-2026-winter"
+   ]
+  }
+ },
+ "shiny-whisper-voice-hana-8": {
+  "title": "シャニマス、ささやきボイス第8弾は鈴木 羽那",
+  "stage": "校閲ブロック",
+  "why": "R11 R11 ニュース性の欠如。記事の中核は、第8弾が鈴木 羽那に決まったこと(2026-12-19 の公式X)と、12月23日の生配信でS-SSRで登場すると明らかになったこと。どちらも発行日(12-25)より前の出来事で、12-25 に新しく",
+  "candidate_ids": [
+   "202612241234-explore-8"
+  ]
+ }
+}

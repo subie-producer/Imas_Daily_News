@@ -1,0 +1,377 @@
+{
+ "decisions": {
+  "va-liv-3rd-live-nagoya-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-tokyo-asobistore-presale-3rd-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "名古屋分は既報。東京3次先行の素材として統合"
+  },
+  "valiv-3rdlive-nagoya-tokyo-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-tokyo-asobistore-presale-3rd-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ受付の未確認ソース"
+  },
+  "valiv-kep1er-collab-2026": {
+   "action": "article",
+   "angle": "vα-livとK-POPアイドルKep1erのスペシャルコラボが発表され、新規コラボ楽曲と共同MVの制作が決定、ティザーPVも公開された",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "楽曲・2027年登場の素材を統合"
+  },
+  "valiv-nagoya-ticket-general-2026-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号の名古屋一般発売記事と同内容。開始は明日で当日トリガーなし"
+  },
+  "valiv-tokyo-asobistore-presale-3rd-2027": {
+   "action": "article",
+   "angle": "東京公演のアソビストア一般会員3次先行が12月26日12時に始まり、1月24日23時59分まで受付、当落は2月5日13時発表",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "東京3次先行は既報に無い新情報。名古屋一般発売の日程も併記"
+  },
+  "valiv-kep1er-collab-song-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-kep1er-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発表"
+  },
+  "dsva-asobinotes-song-relay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-asobinotes-song-relay-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ告知"
+  },
+  "dsva-letora-potato-please-stream-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月24日12時の配信で終了済み"
+  },
+  "dsva-party-stream-2026-12-24": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-happy-holiday-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ合同配信"
+  },
+  "valiv-happy-holiday-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24に配信終了。既報の告知と同内容"
+  },
+  "valiv-winter-break-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で記事化済み。新事実なし"
+  },
+  "valiv-asobinotes-song-relay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で記事化済み。開始は28日で今日のトリガーなし"
+  },
+  "valiv-cosmo-gowild-dance-short-2026": {
+   "action": "article",
+   "angle": "上水流宇宙の「GoWild」踊ってみたショート動画が、ヴイアライヴ公式のYouTubeとTikTokで公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-cosmo-basebread-clip-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で記事化済み"
+  },
+  "valiv-kep1er-collab-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-kep1er-collab-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ発表（2027年登場の告知）"
+  },
+  "valiv-holiday-party-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "valiv-kep1er-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で未確認"
+  },
+  "valiv-asobinotes-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-tokyo-asobistore-presale-3rd-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式Xのチケット告知。同じ受付"
+  },
+  "valiv-line-stickers-2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carriedの理由どおり、新事実も当日トリガーも無い"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING 2次先行の抽選結果が本日13時に発表され、当選者は12月31日23時59分までに入金する",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。valiv-3rdlive-meeting-ticket-2027を統合"
+  },
+  "manaka-bonno-year-end-stream-2026": {
+   "action": "article",
+   "angle": "灯里愛夏が本日22時から年末企画配信を行い、応募された煩悩をお焚き上げしてクリスマスケーキを食べる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。募集は締切済みなので配信を伝える"
+  },
+  "valiv-3rdlive-meeting-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "va-liv-3rd-live-meeting-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ2次先行の当落発表"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-kep1er-collab-2026",
+    "brand": "dsva",
+    "rank": "large",
+    "angle": "vα-livとK-POPアイドルKep1erのスペシャルコラボが発表され、新規コラボ楽曲と共同MVの制作が決定、ティザーPVも公開された",
+    "purpose": "新情報",
+    "lead_score": 85,
+    "dedup_key": "valiv-kep1er-collab-2026",
+    "candidate_ids": [
+     "202612242339-watch-6",
+     "202612242339-explore-63",
+     "202612250226-grok-186"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-tokyo-asobistore-presale-3rd-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "東京公演のアソビストア一般会員3次先行が12月26日12時に始まり、1月24日23時59分まで受付、当落は2月5日13時発表",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-tokyo-asobistore-presale-3rd-2027",
+    "candidate_ids": [
+     "202612242339-watch-38",
+     "202612240732-explore-6",
+     "202612250226-grok-273",
+     "202612241835-explore-13",
+     "202612250226-grok-250"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-cosmo-gowild-dance-short-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙の「GoWild」踊ってみたショート動画が、ヴイアライヴ公式のYouTubeとTikTokで公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "valiv-cosmo-gowild-dance-short-2026",
+    "candidate_ids": [
+     "202612250226-grok-184"
+    ]
+   },
+   {
+    "slug": "dsva-va-liv-3rd-live-meeting-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING 2次先行の抽選結果が本日13時に発表され、当選者は12月31日23時59分までに入金する",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "va-liv-3rd-live-meeting-2026",
+    "candidate_ids": [
+     "sched-2026-12-25-va-liv-3rd-live-meeting-2026-結果",
+     "sched-2026-12-25-va-liv-3rd-live-meeting-2026-結果-src1",
+     "sched-2026-12-25-valiv-3rdlive-meeting-ticket-2027-結果",
+     "sched-2026-12-25-valiv-3rdlive-meeting-ticket-2027-結果-src1"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-bonno-year-end-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "灯里愛夏が本日22時から年末企画配信を行い、応募された煩悩をお焚き上げしてクリスマスケーキを食べる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "manaka-bonno-year-end-stream-2026",
+    "candidate_ids": [
+     "sched-2026-12-25-manaka-bonno-year-end-stream-2026-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-nagoya-ticket-general-2026-27",
+    "reason": "既報",
+    "note": "12/23号の名古屋一般発売記事と同内容。開始は明日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "dsva-letora-potato-please-stream-2026-12-24",
+    "reason": "その他",
+    "note": "12月24日12時の配信で終了済み"
+   },
+   {
+    "dedup_key": "valiv-happy-holiday-party-2026",
+    "reason": "既報",
+    "note": "12/24に配信終了。既報の告知と同内容"
+   },
+   {
+    "dedup_key": "valiv-winter-break-2026",
+    "reason": "既報",
+    "note": "12/24号で記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "valiv-asobinotes-song-relay-2026",
+    "reason": "既報",
+    "note": "12/24号で記事化済み。開始は28日で今日のトリガーなし"
+   },
+   {
+    "dedup_key": "valiv-cosmo-basebread-clip-2026-12-23",
+    "reason": "既報",
+    "note": "12/24号で記事化済み"
+   },
+   {
+    "dedup_key": "valiv-holiday-party-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "valiv-kep1er-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で未確認"
+   },
+   {
+    "dedup_key": "valiv-line-stickers-2",
+    "reason": "既報",
+    "note": "carriedの理由どおり、新事実も当日トリガーも無い"
+   },
+   {
+    "dedup_key": "dsva-asobinotes-song-relay-2026",
+    "reason": "既報",
+    "note": "不採用の主題 valiv-asobinotes-song-relay-2026 へ統合: 12/24号で記事化済み。開始は28日で今日のトリガーなし"
+   },
+   {
+    "dedup_key": "dsva-party-stream-2026-12-24",
+    "reason": "既報",
+    "note": "不採用の主題 valiv-happy-holiday-party-2026 へ統合: 12/24に配信終了。既報の告知と同内容"
+   }
+  ],
+  "cross_brand": []
+ }
+}

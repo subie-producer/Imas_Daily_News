@@ -1,0 +1,339 @@
+{
+ "decisions": {
+  "imas-shop-akihabara-renovation-2026": {
+   "action": "article",
+   "angle": "アイマス公式ショップ アトレ秋葉原店が改装のため、2027年1月31日まで2階で営業、2月上中旬から3階で仮営業、初夏に2階でリニューアルオープン",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-yuzu-akane-ad-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更は残り日数などの表示のみ。募集終了は12/17号で既報"
+  },
+  "idolmaster-taipei-popup-2027-jan": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号の台北POP UP記事(合同面)と同内容"
+  },
+  "idolmaster-english-official-site-2026": {
+   "action": "article",
+   "angle": "『アイドルマスター』シリーズの英語版公式サイトが公開され、基本情報と各ブランドの魅力を紹介",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "年末感謝祭の発表のうち他面に取られていない項目"
+  },
+  "gourmet-playlist-24-7-stream-2026-12": {
+   "action": "article",
+   "angle": "YouTubeアイマスチャンネルの24時間配信「グルメ編」楽曲プレイリストが12/24 21:30ごろから放送中で、本日夜まで視聴できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "imas-nenmatsu-kanshasai-2026-signed-shikishi": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "応募は12/24 23:59に終了済み"
+  },
+  "imas-year-end-gratitude-festival-2026-fan-reactions": {
+   "action": "article",
+   "angle": "年末感謝祭での中村繪里子さんの言葉に、ファンが共感を寄せ、同じ日の楽曲集計やMフェステーマソングを祝う声などもあわせて紹介",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本にまとめる"
+  },
+  "fan-idolmaster-song-counting-rules-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-year-end-gratitude-festival-2026-fan-reactions",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本へ"
+  },
+  "fan-celebrates-m-fes-song-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-year-end-gratitude-festival-2026-fan-reactions",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本へ"
+  },
+  "gaku-fan-gearbeat-card-trade-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNSによるカード交換募集"
+  },
+  "gaku-fan-gearbeat-card-trade-2026-12-25-b": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNSによるカード交換募集"
+  },
+  "gaku-fan-gearbeat-misuzu-card-buy-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNSによる買取希望"
+  },
+  "gaku-fan-gearbeat-card-sale-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNSによる譲渡募集"
+  },
+  "gaku-fan-gearbeat-china-sale-2026-12-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNSによる譲渡募集"
+  },
+  "year-end-announcements-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "idolmaster-english-official-site-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個別の発表は他面が記事化済み。英語版サイトの記事に統合"
+  },
+  "idol-birthdays-2026-12-25": {
+   "action": "article",
+   "angle": "アイマスchが12月25日生まれの柊志乃・望月聖・大崎甘奈・大崎甜花のお祝いムービーを公開",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "記念日の盛り上がり"
+  },
+  "imas-radio-episode-6-archive-2026-11-24": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/25号と12/21・23号で既報"
+  },
+  "imas-radio-guests-2026-12-23": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/23の放送済みの出演者告知で終了済み"
+  },
+  "imas-pop-up-taipei-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号の台北POP UP記事に開催情報・特典とも既報"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-shop-akihabara-renovation-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "アイマス公式ショップ アトレ秋葉原店が改装のため、2027年1月31日まで2階で営業、2月上中旬から3階で仮営業、初夏に2階でリニューアルオープン",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "imas-shop-akihabara-renovation-2026",
+    "candidate_ids": [
+     "202612241234-watch-0"
+    ]
+   },
+   {
+    "slug": "general-idolmaster-english-official-site-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "『アイドルマスター』シリーズの英語版公式サイトが公開され、基本情報と各ブランドの魅力を紹介",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "idolmaster-english-official-site-2026",
+    "candidate_ids": [
+     "202612242339-watch-4",
+     "202612250226-grok-205"
+    ]
+   },
+   {
+    "slug": "general-gourmet-playlist-24-7-stream-2026-12",
+    "brand": "general",
+    "rank": "small",
+    "angle": "YouTubeアイマスチャンネルの24時間配信「グルメ編」楽曲プレイリストが12/24 21:30ごろから放送中で、本日夜まで視聴できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gourmet-playlist-24-7-stream-2026-12",
+    "candidate_ids": [
+     "202612242339-watch-39",
+     "202612250226-grok-231"
+    ]
+   },
+   {
+    "slug": "general-imas-year-end-gratitude-festival-2026-fan-reactions",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "年末感謝祭での中村繪里子さんの言葉に、ファンが共感を寄せ、同じ日の楽曲集計やMフェステーマソングを祝う声などもあわせて紹介",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "imas-year-end-gratitude-festival-2026-fan-reactions",
+    "candidate_ids": [
+     "202612250226-grok-17",
+     "202612250226-grok-21",
+     "202612250226-grok-141"
+    ]
+   },
+   {
+    "slug": "general-idol-birthdays-2026-12-25",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "アイマスchが12月25日生まれの柊志乃・望月聖・大崎甘奈・大崎甜花のお祝いムービーを公開",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "idol-birthdays-2026-12-25",
+    "candidate_ids": [
+     "202612250226-grok-210"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "fan-yuzu-akane-ad-2027",
+    "reason": "既報",
+    "note": "変更は残り日数などの表示のみ。募集終了は12/17号で既報"
+   },
+   {
+    "dedup_key": "idolmaster-taipei-popup-2027-jan",
+    "reason": "既報",
+    "note": "12/24号の台北POP UP記事(合同面)と同内容"
+   },
+   {
+    "dedup_key": "imas-nenmatsu-kanshasai-2026-signed-shikishi",
+    "reason": "その他",
+    "note": "応募は12/24 23:59に終了済み"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-card-trade-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNSによるカード交換募集"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-card-trade-2026-12-25-b",
+    "reason": "個人の話題",
+    "note": "個人のSNSによるカード交換募集"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-misuzu-card-buy-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNSによる買取希望"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-card-sale-2026-12-24",
+    "reason": "個人の話題",
+    "note": "個人のSNSによる譲渡募集"
+   },
+   {
+    "dedup_key": "gaku-fan-gearbeat-china-sale-2026-12-24",
+    "reason": "個人の話題",
+    "note": "個人のSNSによる譲渡募集"
+   },
+   {
+    "dedup_key": "imas-radio-episode-6-archive-2026-11-24",
+    "reason": "既報",
+    "note": "11/25号と12/21・23号で既報"
+   },
+   {
+    "dedup_key": "imas-radio-guests-2026-12-23",
+    "reason": "その他",
+    "note": "12/23の放送済みの出演者告知で終了済み"
+   },
+   {
+    "dedup_key": "imas-pop-up-taipei-2027",
+    "reason": "既報",
+    "note": "12/24号の台北POP UP記事に開催情報・特典とも既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

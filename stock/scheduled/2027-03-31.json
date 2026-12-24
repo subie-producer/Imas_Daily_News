@@ -458,5 +458,30 @@
   "src_candidate_id": "202612150225-grok-43",
   "companion_of": "sched-2027-03-31-valiv-radio-egg-episode-2-2026-締切",
   "src_dedup_key": "valiv-radio-egg-episode-2-2026"
+ },
+ {
+  "id": "sched-2027-03-31-idolmaster-anime-free-youtube-2026-winter-終了",
+  "dedup_key": "idolmaster-anime-free-youtube-2026-winter",
+  "brand": "cg",
+  "subject": "アニメ「THE IDOLM@STER」無料公開終了",
+  "kind": "終了",
+  "note": "無料公開の最終日(予定)。YouTubeで視聴できる最後の日",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-03-31",
+  "title": "期間限定アニメ無料公開（YouTube）",
+  "url": "https://idolmaster-official.jp/news/01_20512",
+  "source_type": "公式",
+  "facts": [
+   "アニメ「THE IDOLM@STER」のYouTubeでの無料公開: 2026年12月31日～2027年3月31日まで（予定）",
+   "アニメ「アイドルマスター シンデレラガールズ」: 公開中～2027年3月8日まで（予定）",
+   "両作品とも英語字幕に対応",
+   "YouTube「アイドルマスターチャンネル」: https://www.youtube.com/@imas-official/shows",
+   "エンゲージメント: 高"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-31",
+  "deadline": "2027-03-31",
+  "src_candidate_id": "202612242339-watch-5"
  }
 ]

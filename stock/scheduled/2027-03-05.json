@@ -59,5 +59,30 @@
   "src_candidate_id": "202612090217-grok-21",
   "companion_of": "sched-2027-03-05-cg-anime-free-streaming-15th-締切前",
   "src_dedup_key": "cg-anime-free-streaming-2026"
+ },
+ {
+  "id": "sched-2027-03-05-idolmaster-anime-free-youtube-2026-winter-締切前",
+  "dedup_key": "idolmaster-anime-free-youtube-2026-winter",
+  "brand": "cg",
+  "subject": "アニメ「アイドルマスター シンデレラガールズ」無料公開終了",
+  "kind": "締切前",
+  "note": "終了の3日前。YouTubeで無料視聴できる",
+  "reserved_on": "2026-12-25",
+  "occurs_on": "2027-03-08",
+  "title": "期間限定アニメ無料公開（YouTube）",
+  "url": "https://idolmaster-official.jp/news/01_20512",
+  "source_type": "公式",
+  "facts": [
+   "アニメ「THE IDOLM@STER」のYouTubeでの無料公開: 2026年12月31日～2027年3月31日まで（予定）",
+   "アニメ「アイドルマスター シンデレラガールズ」: 公開中～2027年3月8日まで（予定）",
+   "両作品とも英語字幕に対応",
+   "YouTube「アイドルマスターチャンネル」: https://www.youtube.com/@imas-official/shows",
+   "エンゲージメント: 高"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-31",
+  "deadline": "2027-03-31",
+  "src_candidate_id": "202612242339-watch-5"
  }
 ]

@@ -106,6 +106,94 @@
     "failed": 4
    },
    "duration_s": 2267
+  },
+  {
+   "at": "2026-12-26T07:36:22+09:00",
+   "edition": "2026-12-27",
+   "started_at": "2026-12-26T07:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 360,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 3,
+    "explore:cinderella": 2,
+    "explore:million": 1,
+    "explore:shiny": 4,
+    "explore:sidem": 3,
+    "explore:gakuen": 1,
+    "explore:dsva": 1,
+    "explore:joint-other": 1,
+    "explore:trend": 1
+   },
+   "normalized": 17,
+   "added": 17,
+   "verify": {
+    "confirmed": 15,
+    "unconfirmed": 2,
+    "failed": 0
+   },
+   "duration_s": 361
   }
  ],
  "collect_required": [
@@ -117,6 +205,15 @@
    "reserve_s": 420,
    "left_s": 416,
    "elapsed_s": 284
+  },
+  {
+   "at": "2026-12-26T07:37:06+09:00",
+   "edition": "2026-12-27",
+   "started_at": "2026-12-26T07:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 16722,
+   "elapsed_s": 48
   }
  ],
  "compose": [

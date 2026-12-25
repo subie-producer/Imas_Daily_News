@@ -1,0 +1,944 @@
+{
+ "decisions": {
+  "gaku-hatsuboshi-fes-garaku-road-vol8-kotone-ume": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-fes-vol-8-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvc-commercial-unlimited-gacha": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvc-m-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号・12/23号で記事済み。新事実なし"
+  },
+  "gaku-update-2026-11": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変化は商品の売り切れ表示などで、チアフルダイナーのグッズは12/25号で記事済み"
+  },
+  "gaku-gearbeat-concerto-usage-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更点の対象期間(12/25閉店時)は昨日で終了済み"
+  },
+  "gakumas-lilja-cast-doll": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-lilja-cast-doll",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakumas-chibigurumi-mini-pukkupuku-sticker-2027": {
+   "action": "article",
+   "angle": "BANDAI SPIRITSのちびぐるみミニぷっぷくシールvol.1・vol.2が2027年1月からクレーンゲームに順次登場する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-fes-garbage-road-vol8-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-fes-vol-8-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-the-3rd-period-becoming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号・12/23号で記事済み"
+  },
+  "gaku-nemurase-tai-gashapon": {
+   "action": "article",
+   "angle": "ガシャポン「学園アイドルマスター ねむらせ隊」全4種が12月第4週から順次発売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fumo-2026-winter-c109": {
+   "action": "article",
+   "angle": "Giftの学マスふもふもぬいぐるみ新作(燕・広・星南)をコミケ109で先行販売し、店頭・あみあみ通販も12/29に始まる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "c109・店頭・通販・別素材を束ねる"
+  },
+  "gaku-fumo-2026-winter-popup": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fumo-2026-winter-c109",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fumo-2026-winter-amiami": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fumo-2026-winter-c109",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "futamasu-kuramoto-china-goods-2027": {
+   "action": "article",
+   "angle": "ふたマス!!!!!!の倉本千奈グッズ5アイテムが2027年1月9日から道の駅しかおいで販売される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "futamasu-kuramoto-china-furusato-2027": {
+   "action": "article",
+   "angle": "倉本千奈ふたマスグッズが1月9日から鹿追町ふるさと納税の返礼品(ふるさとチョイス限定)になる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "申込行動が販売と別"
+  },
+  "gaku-hatsuboshi-fes-garakuta-road-vol8": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-fes-vol-8-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-merry-christmas-login-bonus-2026": {
+   "action": "roundup",
+   "angle": "開催中のログインボーナス・ガシャ・キャンペーン(クリスマスログボは2027/1/1 4:59まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-fes-vol8-garaku-road-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-fes-vol-8-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hatsuboshi-fes-vol-8-2026": {
+   "action": "article",
+   "angle": "初星フェスvol.8「ガラクタロード」ことね＆佑芽ガシャが本日11時に始まり、SSR出現率が1.5倍になる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "開始日の当日。6主題を統合"
+  },
+  "gaku-kotone-fanart-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のファンアート投稿"
+  },
+  "gaku-step3-select-pickup-gacha-2026": {
+   "action": "roundup",
+   "angle": "TVCM記念STEP3セレクトピックアップ確定ガシャ(有償2,500ジュエルで1回限定)が本日11時開始",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvc-m-unlimited-gacha-2026": {
+   "action": "article",
+   "angle": "TVCM放映記念の引き放題ガシャとログボのガシャコインが本日11時に始まり、期間は2027年2月1日まで延長された",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3主題を統合"
+  },
+  "gaku-produce-campaign-2026": {
+   "action": "roundup",
+   "angle": "初星フェス開催記念プロデュース強化キャンペーン(メモリーレンタル回数2倍など)が本日11時開始",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcam-training-pack-2026": {
+   "action": "article",
+   "angle": "TVCM放映記念の育成お得パック(有償800個・無償800個)が本日11時から販売される",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "販売開始は単独"
+  },
+  "gaku-4m-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fluffy-roomwear-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcam-jewel-gift-2026": {
+   "action": "article",
+   "angle": "TVCM放映記念の公式WEB SHOPジュエル1,000個プレゼントとジュエルセールが本日11時に始まる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "jewel-saleを統合"
+  },
+  "gaku-fuwamoko-roomwear-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fluffy-roomwear-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-tvcam-login-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvc-m-unlimited-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-yearend-hatsuboshi-mystery-2026": {
+   "action": "article",
+   "angle": "ストーリーイベント「年末の初星学園事件簿」が本日11時に始まり、新サポートカードが登場する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-live-tour-ssr50-gasha-2026": {
+   "action": "roundup",
+   "angle": "ライブツアー限定入りSSR50%ガシャ(有償500ジュエルで1回限定)が本日11時開始",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fan-goods-visits-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-tvc-commercial-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-tvcam-jewel-gift-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-kanae-1st-single": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約は12/25で終了済み、既報"
+  },
+  "gaku-duet-song-collection-vol-2-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "特装盤の予約は12/25で終了済み"
+  },
+  "gaku-hatsuboshi-broadcast-clips-2026-final": {
+   "action": "article",
+   "angle": "初星学園放送部の2026年ラスト回の切り抜きがYouTubeで公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hif-selection-exam-day1-screening-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hif-selection-screening-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-sense-p-idol-select-and-kainan-lullaby-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-sense-produce-select-pickup-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-platinum-gacha-lineup-update-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-platinum-gasha-update-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-cheerful-diner-store-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事済み"
+  },
+  "gaku-unbalance-kaigo-gasha-rerun-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事済み"
+  },
+  "gaku-kananae-first-single-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約は12/25で終了済み、既報"
+  },
+  "gaku-lilja-cast-doll": {
+   "action": "article",
+   "angle": "DOLKが葛城リーリヤのキャストドール化を発表した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "2主題を統合"
+  },
+  "gaku-round1-collaboration-vol2-phase2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同コラボは12/25号で記事済み"
+  },
+  "gaku-misuzu-dollymate-2026": {
+   "action": "article",
+   "angle": "秦谷美鈴のDOLLYMATEキャストドールが12月28日12時から期間限定で受注される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-year-end-jewel-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事済み。締切は12/31でまだ3日超"
+  },
+  "gaku-gearbeat-concerto-popup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で記事済み"
+  },
+  "gaku-shanghai-stamp-rally-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事済み"
+  },
+  "gaku-bilibili-digital-card-vol2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事済み"
+  },
+  "misuzu-lawson-cosplay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のコスプレ投稿"
+  },
+  "gaku-gift-plush-c109-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fumo-2026-winter-c109",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hif-selection-screening-2026": {
+   "action": "article",
+   "angle": "「H.I.F選抜試験」DAY1の無料上映が本日21時から行われ、アーカイブは無い",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried。上映は当日"
+  },
+  "gaku-platinum-gasha-update-2026-12": {
+   "action": "roundup",
+   "angle": "プラチナガシャのラインナップが本日11時に更新される",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-sense-produce-select-pickup-gacha-2026": {
+   "action": "article",
+   "angle": "TOPS追加記念のセンスPアイドルセレクトピックアップガシャは本日10時59分まで、同11時から海奏ララバイ(美鈴)ガシャ",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了日当日。2主題を統合"
+  },
+  "gaku-fluffy-roomwear-2026": {
+   "action": "article",
+   "angle": "400万DL記念のふわもこルームウェア衣装の販売と公式WEB SHOP限定ジュエルセールが本日11時に始まる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "4主題を統合"
+  },
+  "gaku-4m-download-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fluffy-roomwear-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakuen-galakuta-road-vol8-kotone-meu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-hatsuboshi-fes-vol-8-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-gakumas-chibigurumi-mini-pukkupuku-sticker-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "BANDAI SPIRITSのちびぐるみミニぷっぷくシールvol.1・vol.2が2027年1月からクレーンゲームに順次登場する",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gakumas-chibigurumi-mini-pukkupuku-sticker-2027",
+    "candidate_ids": [
+     "202612251236-watch-4",
+     "202612260232-grok-255"
+    ]
+   },
+   {
+    "slug": "gaku-nemurase-tai-gashapon",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ガシャポン「学園アイドルマスター ねむらせ隊」全4種が12月第4週から順次発売される",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-nemurase-tai-gashapon",
+    "candidate_ids": [
+     "202612251839-watch-3",
+     "202612260232-grok-266"
+    ]
+   },
+   {
+    "slug": "gaku-fumo-2026-winter-c109",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Giftの学マスふもふもぬいぐるみ新作(燕・広・星南)をコミケ109で先行販売し、店頭・あみあみ通販も12/29に始まる",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-fumo-2026-winter-c109",
+    "candidate_ids": [
+     "202612251839-watch-7",
+     "202612251839-watch-8",
+     "202612251839-watch-9",
+     "202612260232-grok-231",
+     "202612260232-grok-269"
+    ]
+   },
+   {
+    "slug": "gaku-futamasu-kuramoto-china-goods-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ふたマス!!!!!!の倉本千奈グッズ5アイテムが2027年1月9日から道の駅しかおいで販売される",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "futamasu-kuramoto-china-goods-2027",
+    "candidate_ids": [
+     "202612251839-watch-20"
+    ]
+   },
+   {
+    "slug": "gaku-futamasu-kuramoto-china-furusato-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "倉本千奈ふたマスグッズが1月9日から鹿追町ふるさと納税の返礼品(ふるさとチョイス限定)になる",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "futamasu-kuramoto-china-furusato-2027",
+    "candidate_ids": [
+     "202612251839-watch-21"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-fes-vol-8-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "初星フェスvol.8「ガラクタロード」ことね＆佑芽ガシャが本日11時に始まり、SSR出現率が1.5倍になる",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "gaku-hatsuboshi-fes-vol-8-2026",
+    "candidate_ids": [
+     "202612260232-grok-144",
+     "202612250732-explore-14",
+     "202612251236-explore-16",
+     "202612251839-explore-42",
+     "202612260232-explore-10",
+     "sched-2026-12-26-gakuen-galakuta-road-vol8-kotone-meu-2026-開始"
+    ]
+   },
+   {
+    "slug": "gaku-tvc-m-unlimited-gacha-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "TVCM放映記念の引き放題ガシャとログボのガシャコインが本日11時に始まり、期間は2027年2月1日まで延長された",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-tvc-m-unlimited-gacha-2026",
+    "candidate_ids": [
+     "202612260232-grok-147",
+     "202612250732-explore-15",
+     "202612260232-grok-154"
+    ]
+   },
+   {
+    "slug": "gaku-tvcam-training-pack-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "TVCM放映記念の育成お得パック(有償800個・無償800個)が本日11時から販売される",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-tvcam-training-pack-2026",
+    "candidate_ids": [
+     "202612260232-grok-150"
+    ]
+   },
+   {
+    "slug": "gaku-tvcam-jewel-gift-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "TVCM放映記念の公式WEB SHOPジュエル1,000個プレゼントとジュエルセールが本日11時に始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-tvcam-jewel-gift-2026",
+    "candidate_ids": [
+     "202612260232-grok-152",
+     "202612260232-grok-159"
+    ]
+   },
+   {
+    "slug": "gaku-yearend-hatsuboshi-mystery-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ストーリーイベント「年末の初星学園事件簿」が本日11時に始まり、新サポートカードが登場する",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "gaku-yearend-hatsuboshi-mystery-2026",
+    "candidate_ids": [
+     "202612260232-grok-155"
+    ]
+   },
+   {
+    "slug": "gaku-hatsuboshi-broadcast-clips-2026-final",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "初星学園放送部の2026年ラスト回の切り抜きがYouTubeで公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-hatsuboshi-broadcast-clips-2026-final",
+    "candidate_ids": [
+     "202612260232-grok-162"
+    ]
+   },
+   {
+    "slug": "gaku-lilja-cast-doll",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "DOLKが葛城リーリヤのキャストドール化を発表した",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-lilja-cast-doll",
+    "candidate_ids": [
+     "202612260232-grok-174",
+     "202612251236-watch-3"
+    ]
+   },
+   {
+    "slug": "gaku-misuzu-dollymate-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "秦谷美鈴のDOLLYMATEキャストドールが12月28日12時から期間限定で受注される",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-misuzu-dollymate-2026",
+    "candidate_ids": [
+     "202612260232-grok-176"
+    ]
+   },
+   {
+    "slug": "gaku-hif-selection-screening-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「H.I.F選抜試験」DAY1の無料上映が本日21時から行われ、アーカイブは無い",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-hif-selection-screening-2026",
+    "candidate_ids": [
+     "202612240222-grok-183",
+     "202612260232-grok-163"
+    ]
+   },
+   {
+    "slug": "gaku-sense-produce-select-pickup-gacha-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "TOPS追加記念のセンスPアイドルセレクトピックアップガシャは本日10時59分まで、同11時から海奏ララバイ(美鈴)ガシャ",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-sense-produce-select-pickup-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-26-gaku-sense-produce-select-pickup-gacha-2026-締切",
+     "sched-2026-12-26-gaku-sense-produce-select-pickup-gacha-2026-終了",
+     "sched-2026-12-26-gaku-sense-produce-select-pickup-gacha-2026-終了-src1",
+     "202612260232-grok-164"
+    ]
+   },
+   {
+    "slug": "gaku-fluffy-roomwear-2026",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "400万DL記念のふわもこルームウェア衣装の販売と公式WEB SHOP限定ジュエルセールが本日11時に始まる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-fluffy-roomwear-2026",
+    "candidate_ids": [
+     "sched-2026-12-26-gaku-fluffy-roomwear-2026-開始",
+     "sched-2026-12-26-gaku-fluffy-roomwear-2026-開始-src1",
+     "202612260232-grok-151",
+     "202612260232-grok-153",
+     "sched-2026-12-26-gaku-4m-download-jewel-sale-2026-開始",
+     "sched-2026-12-26-gaku-4m-download-jewel-sale-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "開催中のログインボーナス・ガシャ・キャンペーン(クリスマスログボは2027/1/1 4:59まで)",
+    "lead_score": 0,
+    "dedup_key": "gaku-merry-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "202612252335-explore-18",
+     "202612260232-grok-146",
+     "202612260232-grok-149",
+     "202612260232-grok-156",
+     "sched-2026-12-26-gaku-platinum-gasha-update-2026-12-開始",
+     "202612260232-grok-165"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22号・12/23号で記事済み。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-update-2026-11",
+    "reason": "既報",
+    "note": "出典の変化は商品の売り切れ表示などで、チアフルダイナーのグッズは12/25号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-usage-2026",
+    "reason": "その他",
+    "note": "変更点の対象期間(12/25閉店時)は昨日で終了済み"
+   },
+   {
+    "dedup_key": "gaku-the-3rd-period-becoming-2027",
+    "reason": "既報",
+    "note": "12/22号・12/23号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-kotone-fanart-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のファンアート投稿"
+   },
+   {
+    "dedup_key": "gaku-fan-goods-visits-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-kanae-1st-single",
+    "reason": "既報",
+    "note": "予約は12/25で終了済み、既報"
+   },
+   {
+    "dedup_key": "gaku-duet-song-collection-vol-2-2027",
+    "reason": "既報",
+    "note": "特装盤の予約は12/25で終了済み"
+   },
+   {
+    "dedup_key": "gaku-cheerful-diner-store-goods",
+    "reason": "既報",
+    "note": "12/25号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-unbalance-kaigo-gasha-rerun-2027",
+    "reason": "既報",
+    "note": "12/25号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-kananae-first-single-2027",
+    "reason": "既報",
+    "note": "予約は12/25で終了済み、既報"
+   },
+   {
+    "dedup_key": "gaku-round1-collaboration-vol2-phase2-2026",
+    "reason": "既報",
+    "note": "同コラボは12/25号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-year-end-jewel-2026",
+    "reason": "既報",
+    "note": "12/25号で記事済み。締切は12/31でまだ3日超"
+   },
+   {
+    "dedup_key": "gaku-gearbeat-concerto-popup-2026",
+    "reason": "既報",
+    "note": "12/24号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-shanghai-stamp-rally-2026",
+    "reason": "既報",
+    "note": "12/25号で記事済み"
+   },
+   {
+    "dedup_key": "gaku-bilibili-digital-card-vol2",
+    "reason": "既報",
+    "note": "12/25号で記事済み"
+   },
+   {
+    "dedup_key": "misuzu-lawson-cosplay-2026",
+    "reason": "個人の話題",
+    "note": "個人のコスプレ投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

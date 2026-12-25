@@ -1,0 +1,642 @@
+{
+ "decisions": {
+  "cg-diva-of-flores-pop-up-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で会場・商品・特典まで既報。新事実なし"
+  },
+  "cg-memory-pict-10-royal-whiteday": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で受注期限まで既報"
+  },
+  "cg-phantom-rose-marche-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/23号で開催概要を既報"
+  },
+  "netkeiba-cg-goods-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボのロブチェン関連商品(キーホルダー・キャップ・アクリルスタンド・サコッシュ)と価格が出典で追加された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。既報本文に品目・価格は無い"
+  },
+  "cinderella-segaluckykuji-vol3-passion": {
+   "action": "article",
+   "angle": "セガ ラッキーくじオンライン「Vol.3 パッション」が12月25日に販売開始、2027年2月9日23時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-diva-of-flores-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号・12/24号で既報"
+  },
+  "cg-memory-pict-10th-march": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号と同じ施策"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約・仕様は既報、新事実なし"
+  },
+  "cg-master-artist-cover-selection-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-girls-master-artist-cover-selection-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ告知"
+  },
+  "cinderella-diva-of-flores-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で会場・日程まで既報"
+  },
+  "cinderella-orchestra-bakuste-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で既報"
+  },
+  "cg-memory-pict-10th-pict-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で既報"
+  },
+  "deresute-service-resume-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出来事(公式X告知)"
+  },
+  "deresute-service-resumption-2026": {
+   "action": "article",
+   "angle": "デレステが12月28日のサービス再開を目指して復旧作業中で、ログボなどのお詫び・補てんを検討している",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "サーバー移行の長期メンテ(12/7〜)。公式X告知・電撃オンライン等を統合"
+  },
+  "cinderella-girls-master-artist-cover-selection-2026": {
+   "action": "article",
+   "angle": "総選挙2026上位7人のMASTER ARTISTに収録するカバー曲を、応募楽曲から選考する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "日本コロムビアのページが出典"
+  },
+  "cinderella-10th-memorial-live-bluray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "発売日・価格は既報。新事実なし"
+  },
+  "cinderella-sega-lucky-kuji-passion-trade-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の景品交換募集"
+  },
+  "deresute-minigame-karuta-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で全300曲を既報"
+  },
+  "cg-popn-toybox-archive-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号・12/16号と同じ再販売"
+  },
+  "cg-silky-sparkling-summer-stage-sapporo-shipping-2026": {
+   "action": "article",
+   "angle": "全国タワーコラボ「Silky Sparkling Summer Stage」札幌会場分の店頭受注商品が12月25日から順次発送",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 8,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はX投稿のみ。校閲で確認"
+  },
+  "fan-cg-netkelba-popup-visit-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問投稿。cg面にculture枠なし"
+  },
+  "fan-sana-minatomirai-tree-photo-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-cg-memory-pict-order-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "popn-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14号・12/16号で既報。新事実・トリガー無し"
+  },
+  "cinderella-daily-updates-2026": {
+   "action": "roundup",
+   "angle": "シンデレラガールズ公式の定常更新(日常の更新・サンタ企画・ライブ音源配信・オケマス映像公開)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-daily-santa-gift-2026": {
+   "action": "roundup",
+   "angle": "シンデレラガールズ公式の定常更新(日常の更新・サンタ企画・ライブ音源配信・オケマス映像公開)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-orchestra-live-album-stream-2026": {
+   "action": "roundup",
+   "angle": "シンデレラガールズ公式の定常更新(日常の更新・サンタ企画・ライブ音源配信・オケマス映像公開)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "roundup",
+   "angle": "シンデレラガールズ公式の定常更新(日常の更新・サンタ企画・ライブ音源配信・オケマス映像公開)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "オケマス2025映像の一部公開。チケット販売は既報"
+  },
+  "cinderella-orchestra-stream-digital-ticket-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラの配信チケット購入者に、公演日ごとに異なるオリジナルデジタルチケットを贈る",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/24号の配信チケット記事に特典の記述があるか校閲で確認"
+  },
+  "deremiri-niconico-match-posting-festival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号(合同面)で既報。デレミリ共同の話題"
+  },
+  "cg-apple-eye-special-novel-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で1月18日連載開始を既報"
+  },
+  "cg-starlight-stage-10th-bluray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約・PVは既報"
+  },
+  "deresute-service-restart-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出来事"
+  },
+  "cg-popn-toybox-archive-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carriedの理由どおり12/14号と同内容で、新事実なし"
+  },
+  "cinderella-lucky-kuji-vol1-cute-extension": {
+   "action": "article",
+   "angle": "セガ ラッキーくじ Vol.1キュートの販売は12月29日23時59分まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "「Apple of my アイ」現地チケットのアソビストア二次先行の当落が本日13時から確認でき、当選者の入金は12月31日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。公式グッズ数量限定販売の主題もここに統合"
+  },
+  "athome-xr-live-apple-of-my-ai-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-apple-of-my-ai-2027-presale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ公演の当落発表の予約。グッズは12/12号で既報"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-netkeiba-cg-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaコラボのロブチェン関連商品(キーホルダー・キャップ・アクリルスタンド・サコッシュ)と価格が出典で追加された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "netkeiba-cg-goods-2026",
+    "candidate_ids": [
+     "update-10625010d525",
+     "update-1ff69117f98c",
+     "202612260232-grok-30"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-segaluckykuji-vol3-passion",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "セガ ラッキーくじオンライン「Vol.3 パッション」が12月25日に販売開始、2027年2月9日23時59分まで",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cinderella-segaluckykuji-vol3-passion",
+    "candidate_ids": [
+     "202612251236-watch-5"
+    ]
+   },
+   {
+    "slug": "cg-deresute-service-resumption-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "デレステが12月28日のサービス再開を目指して復旧作業中で、ログボなどのお詫び・補てんを検討している",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "deresute-service-resumption-2026",
+    "candidate_ids": [
+     "202612260232-explore-1",
+     "202612252335-watch-4",
+     "202612260232-grok-233"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-girls-master-artist-cover-selection-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "総選挙2026上位7人のMASTER ARTISTに収録するカバー曲を、応募楽曲から選考する",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cinderella-girls-master-artist-cover-selection-2026",
+    "candidate_ids": [
+     "202612260232-explore-2",
+     "202612251839-watch-25"
+    ]
+   },
+   {
+    "slug": "cg-silky-sparkling-summer-stage-sapporo-shipping-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "全国タワーコラボ「Silky Sparkling Summer Stage」札幌会場分の店頭受注商品が12月25日から順次発送",
+    "purpose": "新情報",
+    "lead_score": 8,
+    "dedup_key": "cg-silky-sparkling-summer-stage-sapporo-shipping-2026",
+    "candidate_ids": [
+     "202612260232-grok-34"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-orchestra-stream-digital-ticket-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラの配信チケット購入者に、公演日ごとに異なるオリジナルデジタルチケットを贈る",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+    "candidate_ids": [
+     "202612260232-grok-43"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-lucky-kuji-vol1-cute-extension",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "セガ ラッキーくじ Vol.1キュートの販売は12月29日23時59分まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cinderella-lucky-kuji-vol1-cute-extension",
+    "candidate_ids": [
+     "sched-2026-12-26-cinderella-lucky-kuji-vol1-cute-extension-締切前",
+     "sched-2026-12-26-cinderella-lucky-kuji-vol1-cute-extension-締切前-src1"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "「Apple of my アイ」現地チケットのアソビストア二次先行の当落が本日13時から確認でき、当選者の入金は12月31日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "sched-2026-12-26-cg-apple-of-my-ai-2027-presale-結果",
+     "sched-2026-12-26-cg-apple-of-my-ai-2027-presale-結果-src1",
+     "sched-2026-12-26-athome-xr-live-apple-of-my-ai-goods-2027-結果"
+    ]
+   },
+   {
+    "slug": "cg-ops-roundup",
+    "brand": "cg",
+    "rank": "roundup",
+    "angle": "シンデレラガールズ公式の定常更新(日常の更新・サンタ企画・ライブ音源配信・オケマス映像公開)",
+    "lead_score": 0,
+    "dedup_key": "cinderella-daily-updates-2026",
+    "candidate_ids": [
+     "202612260232-grok-39",
+     "202612260232-grok-40",
+     "202612260232-grok-41",
+     "202612260232-grok-42",
+     "202612260232-grok-46"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-diva-of-flores-pop-up-2027",
+    "reason": "既報",
+    "note": "12/24号で会場・商品・特典まで既報。新事実なし"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10-royal-whiteday",
+    "reason": "既報",
+    "note": "12/24号で受注期限まで既報"
+   },
+   {
+    "dedup_key": "cg-phantom-rose-marche-popup-2027",
+    "reason": "既報",
+    "note": "12/23号で開催概要を既報"
+   },
+   {
+    "dedup_key": "cg-diva-of-flores-2027",
+    "reason": "既報",
+    "note": "12/12号・12/24号で既報"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-march",
+    "reason": "既報",
+    "note": "12/24号と同じ施策"
+   },
+   {
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "reason": "既報",
+    "note": "予約・仕様は既報、新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-diva-of-flores-popup-2027",
+    "reason": "既報",
+    "note": "12/24号で会場・日程まで既報"
+   },
+   {
+    "dedup_key": "cinderella-orchestra-bakuste-2027",
+    "reason": "既報",
+    "note": "12/25号で既報"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-pict-2026",
+    "reason": "既報",
+    "note": "12/24号で既報"
+   },
+   {
+    "dedup_key": "cinderella-10th-memorial-live-bluray-2027",
+    "reason": "既報",
+    "note": "発売日・価格は既報。新事実なし"
+   },
+   {
+    "dedup_key": "cinderella-sega-lucky-kuji-passion-trade-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人の景品交換募集"
+   },
+   {
+    "dedup_key": "deresute-minigame-karuta-2026",
+    "reason": "既報",
+    "note": "12/25号で全300曲を既報"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-revival-2026",
+    "reason": "既報",
+    "note": "12/14号・12/16号と同じ再販売"
+   },
+   {
+    "dedup_key": "fan-cg-netkelba-popup-visit-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人の訪問投稿。cg面にculture枠なし"
+   },
+   {
+    "dedup_key": "fan-sana-minatomirai-tree-photo-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-cg-memory-pict-order-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "popn-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "12/14号・12/16号で既報。新事実・トリガー無し"
+   },
+   {
+    "dedup_key": "deremiri-niconico-match-posting-festival-2027",
+    "reason": "既報",
+    "note": "12/25号(合同面)で既報。デレミリ共同の話題"
+   },
+   {
+    "dedup_key": "cg-apple-eye-special-novel-2027",
+    "reason": "既報",
+    "note": "12/25号で1月18日連載開始を既報"
+   },
+   {
+    "dedup_key": "cg-starlight-stage-10th-bluray-2027",
+    "reason": "既報",
+    "note": "予約・PVは既報"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-rerun-2026",
+    "reason": "既報",
+    "note": "carriedの理由どおり12/14号と同内容で、新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

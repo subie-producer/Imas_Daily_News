@@ -1,0 +1,877 @@
+{
+ "decisions": {
+  "million-theater-days-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、新事実なし"
+  },
+  "million-mite-nui-765-allstars-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号のみてぬい受注記事と同内容"
+  },
+  "million-live-data-breach-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "mirishita-10th-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で出演者発表を記事化済み、先行締切は1/4で3日以内でない"
+  },
+  "millionstars-nenmatsu-kotobukiya-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-kotobukiya-year-end-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催事の開幕"
+  },
+  "million-theater-days-10th-performers-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-sh-sita-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、配信は12/31"
+  },
+  "million-sh-sita-version-9-0-550": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号の運営まとめで既報、強制アップデートは25日に終了"
+  },
+  "million-theater-talk-party-vol70-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(Vol.70イベント・ガシャ・楽曲追加・ログボ・アイグラ関連)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-blue-zeal-linkage-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(Blue Zealリンケージ関連のガシャ・楽曲・コミュ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "SSR出現率6%、12/31 14:59まで"
+  },
+  "million-blue-zeal-yuuryou-platinum-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(Blue Zealリンケージ関連のガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-half-anniv-free-10-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(無料10回ガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-blue-zeal-masterpiece-set-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(マスターピースセット)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-kanade-tori-blue-zeal-song-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(楽曲追加)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-kanade-tori-mv-update-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(MV更新)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-d-zeal-exchange-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(D/Zeal交換・紹介)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-comu-13-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(リンケージコミュ13)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-master-rank5-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(マスターランク5追加)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-grand-prix-support-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(アイグラ応援ガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22号で既報の施策、まとめ内で触れる程度"
+  },
+  "million-idol-photopanel-new-designs-2027": {
+   "action": "article",
+   "angle": "ミリオンライブ！アイドルフォトパネルの新柄5種(真美・翼・ひなた・まつり・このみ)が1月2日から公式ショップ対象店舗で各5,000円で取り扱い開始",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-theater-days-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-milista-promise-song-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号「約束」近日実装で既報"
+  },
+  "million-theater-days-10th-live-cast-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-mitenui-765-million-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号のみてぬい記事と同内容"
+  },
+  "million-milista-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "mirishita-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-mitenui-765-allstars-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号のみてぬい記事と同内容"
+  },
+  "million-theater-days-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-10th-live-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theaterdays-version-9-0-550-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号の運営まとめで既報"
+  },
+  "million-2026-new-year-countdown-login-bonus": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(年越しカウントダウンログボ、12/26〜1/1、ジュエル計500個)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "本日開始"
+  },
+  "million-765-mitenui": {
+   "action": "article",
+   "angle": "765ミリオン「みてぬい」関連グッズに、既報にないトート・法被・ネームタグキーホルダーなどの品目が特設サイトに載っている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にトート・法被は無い"
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "article",
+   "angle": "『恋愛ロードランナー』のiDOL GRAND-PRIX PVが12月28日14時50分に公開される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-chihaya-julia-comic": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(リンケージ4コマ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-2026-christmas-wallpaper": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(クリスマス壁紙)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-half-anniversary-free-platinum-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(無料10回ガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-masterpiece-set-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(マスターピースセット)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-master-rank-5-cards-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(マスターランク5)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-hanamusubi-no-tori-mv-update-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(MV更新)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-blue-zeal-song-preview-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(新曲映像予告)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-blue-zeal-song-addition-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(楽曲追加)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-dzeal-unit-content-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(D/Zealコンテンツ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-commu-13-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(リンケージコミュ13)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-masterpiece-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(マスターピース付きガシャ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-linkage-blue-zeal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号「Blue Zealが本日開幕」で記事化済み"
+  },
+  "million-theater-talk-party-vol-70-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(Vol.70イベント)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "mite-nui-765-allstars-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-millishita-10th-cast-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-idol-grand-prix-songs-added-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(アイグラ選択楽曲追加)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-iku-grand-prix-deck-size-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(育編デッキ枚数調整)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-free-lesson-ticket-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(フリーレッスンチケット)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-247-live-stream-2026": {
+   "action": "roundup",
+   "angle": "開催中のミリシタ運営情報(24/7配信)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-10th-anniversary-thanks-to-you-theater-days-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、配信は12/31"
+  },
+  "million-10th-live-premium-presale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、締切1/4"
+  },
+  "million-theaterdays-unauthorized-access-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-kotobukiya-year-end-2026": {
+   "action": "article",
+   "angle": "コトブキヤ秋葉原館5Fで「MILLIONSTARS 2026⇒2027 大忘年会×新年会」が本日開幕し、2027年1月11日まで開かれる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の開幕、今日が初日"
+  },
+  "millionstars-kotobukiya-taikai-2026-27": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-kotobukiya-year-end-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ催事の開幕"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-idol-photopanel-new-designs-2027",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリオンライブ！アイドルフォトパネルの新柄5種(真美・翼・ひなた・まつり・このみ)が1月2日から公式ショップ対象店舗で各5,000円で取り扱い開始",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "million-idol-photopanel-new-designs-2027",
+    "candidate_ids": [
+     "202612251839-watch-22"
+    ]
+   },
+   {
+    "slug": "million-765-mitenui",
+    "brand": "million",
+    "rank": "small",
+    "angle": "765ミリオン「みてぬい」関連グッズに、既報にないトート・法被・ネームタグキーホルダーなどの品目が特設サイトに載っている",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "million-765-mitenui",
+    "candidate_ids": [
+     "202612260232-grok-52"
+    ]
+   },
+   {
+    "slug": "million-renai-road-runner-idol-grand-prix-pv",
+    "brand": "million",
+    "rank": "small",
+    "angle": "『恋愛ロードランナー』のiDOL GRAND-PRIX PVが12月28日14時50分に公開される",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "candidate_ids": [
+     "202612260232-grok-53"
+    ]
+   },
+   {
+    "slug": "million-kotobukiya-year-end-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "コトブキヤ秋葉原館5Fで「MILLIONSTARS 2026⇒2027 大忘年会×新年会」が本日開幕し、2027年1月11日まで開かれる",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "million-kotobukiya-year-end-2026",
+    "candidate_ids": [
+     "sched-2026-12-26-million-kotobukiya-year-end-2026-開幕",
+     "sched-2026-12-26-million-kotobukiya-year-end-2026-開幕-src1",
+     "202612251236-watch-2",
+     "sched-2026-12-26-millionstars-kotobukiya-taikai-2026-27-開幕"
+    ]
+   },
+   {
+    "slug": "million-ops-roundup",
+    "brand": "million",
+    "rank": "roundup",
+    "angle": "開催中のミリシタ運営情報(Vol.70イベント・ガシャ・楽曲追加・ログボ・アイグラ関連)",
+    "lead_score": 0,
+    "dedup_key": "million-theater-talk-party-vol70-2026",
+    "candidate_ids": [
+     "202612251236-explore-13",
+     "202612260232-grok-49",
+     "202612251839-watch-10",
+     "202612251839-watch-11",
+     "202612251839-watch-12",
+     "202612251839-watch-13",
+     "202612251839-watch-14",
+     "202612251839-watch-15",
+     "202612251839-watch-16",
+     "202612251839-watch-17",
+     "202612251839-watch-18",
+     "202612251839-watch-19",
+     "202612260232-grok-51",
+     "202612260232-grok-54",
+     "202612260232-grok-55",
+     "202612260232-grok-56",
+     "202612260232-grok-57",
+     "202612260232-grok-58",
+     "202612260232-grok-59",
+     "202612260232-grok-60",
+     "202612260232-grok-61",
+     "202612260232-grok-62",
+     "202612260232-grok-63",
+     "202612260232-grok-64",
+     "202612260232-grok-66",
+     "202612260232-grok-69",
+     "202612260232-grok-70",
+     "202612260232-grok-71",
+     "202612260232-grok-73",
+     "202612260232-grok-238",
+     "202612260232-grok-241"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-theater-days-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "million-mite-nui-765-allstars-2026",
+    "reason": "既報",
+    "note": "12/25号のみてぬい受注記事と同内容"
+   },
+   {
+    "dedup_key": "million-live-data-breach-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "mirishita-10th-live-2027",
+    "reason": "既報",
+    "note": "12/25号で出演者発表を記事化済み、先行締切は1/4で3日以内でない"
+   },
+   {
+    "dedup_key": "million-theater-days-10th-performers-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-sh-sita-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、配信は12/31"
+   },
+   {
+    "dedup_key": "million-sh-sita-version-9-0-550",
+    "reason": "既報",
+    "note": "12/25号の運営まとめで既報、強制アップデートは25日に終了"
+   },
+   {
+    "dedup_key": "million-theater-days-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-milista-promise-song-2026",
+    "reason": "既報",
+    "note": "12/25号「約束」近日実装で既報"
+   },
+   {
+    "dedup_key": "million-theater-days-10th-live-cast-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-mitenui-765-million-2026",
+    "reason": "既報",
+    "note": "12/25号のみてぬい記事と同内容"
+   },
+   {
+    "dedup_key": "million-milista-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "mirishita-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-mitenui-765-allstars-2026",
+    "reason": "既報",
+    "note": "12/25号のみてぬい記事と同内容"
+   },
+   {
+    "dedup_key": "million-theater-days-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-10th-live-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-theaterdays-version-9-0-550-2026",
+    "reason": "既報",
+    "note": "12/25号の運営まとめで既報"
+   },
+   {
+    "dedup_key": "million-linkage-blue-zeal-2026",
+    "reason": "既報",
+    "note": "12/25号「Blue Zealが本日開幕」で記事化済み"
+   },
+   {
+    "dedup_key": "mite-nui-765-allstars-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-millishita-10th-cast-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-thanks-to-you-theater-days-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、配信は12/31"
+   },
+   {
+    "dedup_key": "million-10th-live-premium-presale-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、締切1/4"
+   },
+   {
+    "dedup_key": "million-theaterdays-unauthorized-access-2026-12",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

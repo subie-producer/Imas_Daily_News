@@ -1,0 +1,1125 @@
+{
+ "decisions": {
+  "shiny-party-december-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "noctchill-goods-presale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-noctchill-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-live-costume-request": {
+   "action": "article",
+   "angle": "衣装リクエストにコメティック「スタグネイトクリーンアップ」が投票対象に追加、回答済みでも再投票可",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-concert-2027-radiant-chord": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-orchestra-radiant-chord-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-still-blue-live-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-still-blue-tsukuriyori-goods": {
+   "action": "article",
+   "angle": "Still blueつくりより協賛商品の予約が12/25〜1/18、タペストリーやアクリル類",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-relight-axe8-after-glory-days-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-limited-free-10-pull-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cast-collection-mano-hinana-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shanison-still-blue-afterparty-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-10-1th-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-noctchill-live-general-sale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-noctchill-goods-final-presale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-still-blue-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-limited-free-10-pull-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-limited-free-10-pull-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cas-collection-mano-hinana-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-cast-collection-mano-hinana-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-lottery-keychains-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": ""
+  },
+  "shiny-song-customization-gacha-discussion-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": ""
+  },
+  "shiny-tenka-birthday-pack-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-photo-pack-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-osaki-sisters-feather-jewel-sale-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tenka-happy-birthday-stamp-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tenka-birthday-photo-pack-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-happy-birthday-stamp-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-and-training-packs-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tenka-birthday-and-training-packs-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-osaki-sisters-birthday-jewels-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "本日限定で25日に終了済み"
+  },
+  "shiny-tenka-birthday-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-osaki-sisters-birthday-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-content-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-tenka-birthday-content-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shinyson-christmas-costume-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-9th-live-name-acrylic-plate-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shinyson-mano-christmas-costume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shinyson-shiny-party-yukikai-ginka-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-party-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-beast-mode-dance-break-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": ""
+  },
+  "fan-shiny-refrac7ions-watchalong-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": ""
+  },
+  "shiny-yuika-pinup-step-up-2026": {
+   "action": "article",
+   "angle": "三峰結華の特別ピンナップステップアップガシャが27日まで、残り1日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-christmas-outfit-accessories-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-orchestra-radiant-chord-2027": {
+   "action": "article",
+   "angle": "アソビストア一般会員先行の受付が12/25から1/24まで、当落は2/6 13時",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-competition-2026": {
+   "action": "article",
+   "angle": "シャイニーコンペティション終了まであと3日、29日20:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-amana-birthday-idol-rerun-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-idol-gacha-package-reminder-2026-12": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-value-gacha-package-reminder-2026-12": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-tenka-birthday-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-osaki-sisters-birthday-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-9th-unit-produce-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-mattari-hbtk-clip-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-maintenance-2026-12-28": {
+   "action": "article",
+   "angle": "12/28 12:00〜15:00にメンテナンス予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-collection-custom-tshirt-2026": {
+   "action": "article",
+   "angle": "ONLY MAKERに歴代ライブ衣装286種のカスタマイズTシャツが登場",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-2027-new-year-gacha-and-count-out": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-shhis-anideal-popup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-prism-photo-studio-update-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-overlay-of-hopes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "refrac7ions-still-blue-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-archive-watch-party-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-whisper-voice-hana-8": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-fumage-monad-en-single": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-after-glory-days-mv": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-new-year-pass-2027": {
+   "action": "article",
+   "angle": "1/1の8年8か月8日記念「2027新春記念パス」が160円で販売予定、最大4,000ジュエル以上",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "refrac7ions-still-blue-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-7th-live-blu-ray-preorder": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-hida-mikoto-3star-gacha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "refrac7ions-new-songs-dl": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-song-for-prism-album-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-fumage-gacha-revival": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-im-a-cutie-finder-popup-yurakucho-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": ""
+  },
+  "shiny-marchen-library-kazano-touka": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-archive-watch-party-2026": {
+   "action": "article",
+   "angle": "Still blue DAY1同時視聴会が本日10:30から、キャスト音声コメンタリー付き(DAY2は27日)",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-osaki-sisters-birthday-gacha-2026": {
+   "action": "article",
+   "angle": "大崎姉妹の誕生日限定ガシャが本日26日いっぱいで最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-live-costume-request",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "衣装リクエストにコメティック「スタグネイトクリーンアップ」が投票対象に追加、回答済みでも再投票可",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-live-costume-request",
+    "candidate_ids": [
+     "update-277f82c89c72",
+     "update-cfaceadf4bcb",
+     "202612260232-grok-79",
+     "202612260232-grok-117"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tsukuriyori-goods",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Still blueつくりより協賛商品の予約が12/25〜1/18、タペストリーやアクリル類",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-tsukuriyori-goods",
+    "candidate_ids": [
+     "202612251839-watch-4",
+     "202612260232-grok-267"
+    ]
+   },
+   {
+    "slug": "shiny-yuika-pinup-step-up-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "三峰結華の特別ピンナップステップアップガシャが27日まで、残り1日",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-yuika-pinup-step-up-2026",
+    "candidate_ids": [
+     "202612260232-grok-105",
+     "202612260232-grok-244"
+    ]
+   },
+   {
+    "slug": "shiny-orchestra-radiant-chord-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "アソビストア一般会員先行の受付が12/25から1/24まで、当落は2/6 13時",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shiny-orchestra-radiant-chord-2027",
+    "candidate_ids": [
+     "202612260232-grok-108",
+     "202612260232-grok-245",
+     "202612251236-watch-0",
+     "update-1298d1037c0a"
+    ]
+   },
+   {
+    "slug": "shiny-competition-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャイニーコンペティション終了まであと3日、29日20:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-competition-2026",
+    "candidate_ids": [
+     "202612260232-grok-109",
+     "202612260232-grok-246",
+     "sched-2026-12-26-shiny-competition-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-maintenance-2026-12-28",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "12/28 12:00〜15:00にメンテナンス予定",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-maintenance-2026-12-28",
+    "candidate_ids": [
+     "202612260232-grok-119"
+    ]
+   },
+   {
+    "slug": "shiny-live-collection-custom-tshirt-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ONLY MAKERに歴代ライブ衣装286種のカスタマイズTシャツが登場",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-live-collection-custom-tshirt-2026",
+    "candidate_ids": [
+     "202612260232-grok-243"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-pass-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "1/1の8年8か月8日記念「2027新春記念パス」が160円で販売予定、最大4,000ジュエル以上",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-new-year-pass-2027",
+    "candidate_ids": [
+     "202612240222-grok-94"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-archive-watch-party-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue DAY1同時視聴会が本日10:30から、キャスト音声コメンタリー付き(DAY2は27日)",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-still-blue-archive-watch-party-2026",
+    "candidate_ids": [
+     "sched-2026-12-26-shiny-still-blue-archive-watch-party-2026-開始",
+     "202612232339-watch-22"
+    ]
+   },
+   {
+    "slug": "shiny-osaki-sisters-birthday-gacha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "大崎姉妹の誕生日限定ガシャが本日26日いっぱいで最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-osaki-sisters-birthday-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-26-shiny-osaki-sisters-birthday-gacha-2026-終了",
+     "202612260232-grok-84",
+     "202612260232-grok-86",
+     "202612260232-grok-89",
+     "202612260232-grok-113",
+     "202612260232-grok-91",
+     "202612260232-grok-92",
+     "202612260232-grok-114"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中のガシャ・イベント・販売施策の定常運営まとめ",
+    "lead_score": 0,
+    "dedup_key": "shiny-party-december-2026",
+    "candidate_ids": [
+     "202612250732-explore-9",
+     "202612251839-explore-32",
+     "202612251839-explore-33",
+     "202612251839-explore-35",
+     "202612260232-grok-81",
+     "202612260232-grok-82",
+     "202612260232-grok-83",
+     "202612260232-grok-85",
+     "202612260232-grok-87",
+     "202612260232-grok-88",
+     "202612260232-grok-95",
+     "202612260232-grok-107",
+     "202612260232-grok-110",
+     "202612260232-grok-111",
+     "202612260232-grok-112",
+     "202612232339-watch-37",
+     "202612232339-watch-44",
+     "202612252335-explore-10",
+     "202612252335-explore-11",
+     "202612260232-grok-98"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "noctchill-goods-presale-2027",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-noctchill-live-2027",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-still-blue-live-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-relight-axe8-after-glory-days-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-10-1th-live-2027",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-noctchill-live-general-sale-2027",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-noctchill-goods-final-presale-2027",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-still-blue-tickets",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-lottery-keychains-2026-12-25",
+    "reason": "個人の話題",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-song-customization-gacha-discussion-2026",
+    "reason": "個人の話題",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-osaki-sisters-birthday-jewels-2026",
+    "reason": "その他",
+    "note": "本日限定で25日に終了済み"
+   },
+   {
+    "dedup_key": "shiny-amana-birthday-content-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-tenka-birthday-content-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-9th-live-name-acrylic-plate-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shinyson-mano-christmas-costume-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-beast-mode-dance-break-2026",
+    "reason": "個人の話題",
+    "note": ""
+   },
+   {
+    "dedup_key": "fan-shiny-refrac7ions-watchalong-2026-12-25",
+    "reason": "同人・ファン主催",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-9th-unit-produce-goods-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-mattari-hbtk-clip-2026-12-25",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-2027-new-year-gacha-and-count-out",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-shhis-anideal-popup-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-prism-photo-studio-update-2026-12",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-overlay-of-hopes-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-whisper-voice-hana-8",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-fumage-monad-en-single",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-after-glory-days-mv",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "refrac7ions-still-blue-goods",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-7th-live-blu-ray-preorder",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-hida-mikoto-3star-gacha",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "refrac7ions-new-songs-dl",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-album-2026",
+    "reason": "既報",
+    "note": ""
+   },
+   {
+    "dedup_key": "shiny-im-a-cutie-finder-popup-yurakucho-2026",
+    "reason": "既報",
+    "note": ""
+   }
+  ],
+  "cross_brand": []
+ }
+}

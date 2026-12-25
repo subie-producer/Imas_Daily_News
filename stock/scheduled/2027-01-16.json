@@ -801,5 +801,30 @@
   "src_candidate_id": "202612242339-watch-26",
   "companion_of": "sched-2027-01-16-sidem-fantastic-battle-fes-makuhari-2027-締切",
   "src_dedup_key": "sidem-fantastic-battle-fes-makuhari-2027"
+ },
+ {
+  "id": "sched-2027-01-16-futamasu-12-arisugawa-natsuha-manhole-開始",
+  "dedup_key": "futamasu-12-arisugawa-natsuha-manhole",
+  "brand": "765",
+  "subject": "ふたマス第12弾 有栖川夏葉マンホール設置",
+  "kind": "開始",
+  "note": "静岡県袋井市愛野南1丁目28に設置され、実物を見に行ける",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-16",
+  "title": "ふたマス第12弾「有栖川 夏葉」マンホール デザイン公開",
+  "url": "https://x.com/imas_official/status/2136295897923559886",
+  "source_type": "公式",
+  "facts": [
+   "第12弾「有栖川 夏葉」マンホール デザイン公開",
+   "設置場所: 静岡県袋井市愛野南１丁目２８",
+   "設置日: 2027/1/16(土)",
+   "エンゲージメント: 中",
+   "言及アイドル: 有栖川 夏葉"
+  ],
+  "via": "watch",
+  "verify": "unconfirmed",
+  "event_date": "2027-01-16",
+  "link_from": "https://imasnews765.com/?p=32804",
+  "src_candidate_id": "202612251236-watch-6"
  }
 ]

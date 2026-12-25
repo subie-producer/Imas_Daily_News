@@ -652,5 +652,56 @@
   "src_candidate_id": "202612250226-grok-244",
   "companion_of": "sched-2027-01-05-sidem-tableware-produce-2026-12-締切",
   "src_dedup_key": "sidem-idol-tableware-2026"
+ },
+ {
+  "id": "sched-2027-01-05-imas-year-end-stream-survey-2026-締切前",
+  "dedup_key": "imas-year-end-stream-survey-2026",
+  "brand": "joint",
+  "subject": "アイマス年末感謝祭 視聴者アンケート",
+  "kind": "締切前",
+  "note": "回答締切の3日前。アンケートに回答できる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-08",
+  "title": "アイマス年末感謝祭の視聴者アンケート",
+  "url": "https://idolmaster-official.jp/enquete/streaming2026_after/ja",
+  "source_type": "公式",
+  "facts": [
+   "2026年12月24日に放送された「アイマス年末感謝祭🌎みんなで振り返りM@S」を視聴した人向けのアンケートを実施している。",
+   "実施期間: 〜 2027年1月8日（金）23:59（JST）",
+   "学園アイドルマスターから七瀬つむぎ（有村麻央役）が出演した番組に関するアンケートである。",
+   "エンゲージメント: 中",
+   "言及アイドル: 有村麻央"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-08",
+  "link_from": "https://x.com/imas_official/status/2136464540552605991",
+  "src_candidate_id": "202612260232-grok-170"
+ },
+ {
+  "id": "sched-2027-01-05-imas-year-end-stream-survey-2026-締切前-src1",
+  "dedup_key": "imas-year-end-stream-survey-2026",
+  "brand": "joint",
+  "subject": "アイマス年末感謝祭 視聴者アンケート",
+  "kind": "締切前",
+  "note": "回答締切の3日前。アンケートに回答できる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-08",
+  "title": "アイマス年末感謝祭の視聴者アンケート",
+  "url": "https://x.com/imas_official/status/2136464540552605991",
+  "source_type": "公式",
+  "facts": [
+   "2026年12月24日に放送された",
+   "「アイマス年末感謝祭🌎みんなで​振り返りM@S」を",
+   "ご視聴頂いた方向けのアンケートを実施しております。",
+   "ぜひ回答のご協力をお願いします.ᐟ.ᐟ💌",
+   "対象期間：～2027年1月8日(金)23:59(JST)まで",
+   "▼回答はこちらから！"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612260232-grok-258",
+  "companion_of": "sched-2027-01-05-imas-year-end-stream-survey-2026-締切前",
+  "src_dedup_key": "imas-year-end-stream-survey-2026"
  }
 ]

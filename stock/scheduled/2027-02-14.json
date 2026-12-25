@@ -1545,5 +1545,54 @@
   "verify": "confirmed",
   "event_date": "2027-02-14",
   "src_candidate_id": "202612231834-watch-5"
+ },
+ {
+  "id": "sched-2027-02-14-gaku-fumo-2026-winter-amiami-締切",
+  "dedup_key": "gaku-fumo-2026-winter-amiami",
+  "brand": "gaku",
+  "subject": "学マス Giftふもふもぬいぐるみ 通販受付終了",
+  "kind": "締切",
+  "note": "23:59頃が通販受付の最終日。申し込める最後の日",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-02-14",
+  "title": "学マス Giftふもふもぬいぐるみ あみあみオンライン出張所 通販",
+  "url": "https://idolmaster-official.jp/news/01_20682",
+  "source_type": "公式",
+  "facts": [
+   "取扱い: 「Giftあみあみオンライン出張所」にて取扱い予定",
+   "通販受付期間: 2026年12月29日（火）10:30頃~2027年2月14日（日）23：59頃 まで",
+   "商品ページ公開: 2026年12月29日（火）10:30頃",
+   "商品ページ: https://slist.amiami.jp/top/search/list?s_keywords=Ba_00699",
+   "発送予定: 2027年4月頃",
+   "本商品は受注生産ではない。初回生産分の数量には限りがあるが、状況により再生産の場合あり",
+   "エンゲージメント: 中",
+   "言及アイドル: 雨夜 燕、篠澤 広、十王星南、秦谷美鈴、花海佑芽、姫崎莉波"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-29",
+  "deadline": "2027-02-14",
+  "src_candidate_id": "202612251839-watch-9"
+ },
+ {
+  "id": "sched-2027-02-14-gaku-fumo-2026-winter-amiami-締切-src1",
+  "dedup_key": "gaku-fumo-2026-winter-amiami",
+  "brand": "gaku",
+  "subject": "学マス Giftふもふもぬいぐるみ 通販受付終了",
+  "kind": "締切",
+  "note": "23:59頃が通販受付の最終日。申し込める最後の日",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-02-14",
+  "title": "学マス新作ぬいぐるみの先行販売",
+  "url": "https://x.com/imas_official/status/2136356281434927578",
+  "source_type": "公式",
+  "facts": [
+   "【学マス】Giftの新作ぬいぐるみがコミックマーケット109で先行販売決定！ #学マス #学園アイドルマスター  #idolmaster https://idolmaster-official.jp/news/01_20682"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612260232-grok-269",
+  "companion_of": "sched-2027-02-14-gaku-fumo-2026-winter-amiami-締切",
+  "src_dedup_key": "gaku-gift-plush-c109-2026"
  }
 ]

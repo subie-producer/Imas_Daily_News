@@ -1847,5 +1847,58 @@
   "src_candidate_id": "202612250226-grok-232",
   "companion_of": "sched-2027-01-12-cinderella-15th-orchestra-bakusute-day2-2027-開始",
   "src_dedup_key": "cinderella-orchestra-bakuste-2027"
+ },
+ {
+  "id": "sched-2027-01-12-cinderella-segaluckykuji-vol3-passion-締切",
+  "dedup_key": "cinderella-segaluckykuji-vol3-passion",
+  "brand": "cg",
+  "subject": "セガ ラッキーくじ Vol.2クール",
+  "kind": "締切",
+  "note": "23時59分で販売終了。Vol.2クールを引ける最後の日",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-12",
+  "title": "シンデレラ セガ ラッキーくじオンライン「Vol.3 パッション」販売開始",
+  "url": "https://idolmaster-official.jp/news/01_20458",
+  "source_type": "公式",
+  "facts": [
+   "製品名: セガ ラッキーくじオンライン「アイドルマスター シンデレラガールズ Vol.3 パッション」",
+   "くじ販売期間: 2026年12月25日11:00～2027年2月9日23:59",
+   "A賞：タオル",
+   "B賞：寝そべり ぬいぐるみ",
+   "C賞：ぬいぐるみマスコット",
+   "D賞：ぬいぐるみ用ポンチョ",
+   "E賞：アクリルスタンド",
+   "F賞：カードセット",
+   "A・E・F賞には、デフォルメイラストシリーズの「くれもこ」賞品がラインナップ",
+   "価格: 1回840円(税込) + 送料660円 (税込・初回購入時のみ送料がかかります)",
+   "賞品配送時期: 2027年7月頃予定",
+   "URL: https://www.segaluckykujionline.net/kuji/imas-cinderella_vol3",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-02-09",
+  "src_candidate_id": "202612251236-watch-5"
+ },
+ {
+  "id": "sched-2027-01-12-cinderella-segaluckykuji-vol3-passion-締切-src1",
+  "dedup_key": "cinderella-segaluckykuji-vol3-passion",
+  "brand": "cg",
+  "subject": "セガ ラッキーくじ Vol.2クール",
+  "kind": "締切",
+  "note": "23時59分で販売終了。Vol.2クールを引ける最後の日",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-12",
+  "title": "セガ ラッキーくじオンライン「セガ ラッキーくじオンライン「アイドルマスター シンデレラガールズ Vol.2クール」」",
+  "url": "https://www.segaluckykujionline.net/kuji/imas-cinderella_vol2",
+  "source_type": "公式",
+  "facts": [
+   "セガ ラッキーくじオンライン「アイドルマスター シンデレラガールズ Vol.2クール」の販売期間は2027年1月12日23時59分まで。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612251236-watch-5",
+  "companion_of": "sched-2027-01-12-cinderella-segaluckykuji-vol3-passion-締切",
+  "src_dedup_key": "cinderella-segaluckykuji-vol3-passion"
  }
 ]

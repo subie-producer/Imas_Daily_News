@@ -299,5 +299,32 @@
   "deadline": "2027-03-18",
   "link_from": "https://idolmaster-official.jp/news/01_20633",
   "src_candidate_id": "202612192335-explore-18"
+ },
+ {
+  "id": "sched-2027-02-25-gaku-misuzu-dollymate-2026-締切前",
+  "dedup_key": "gaku-misuzu-dollymate-2026",
+  "brand": "gaku",
+  "subject": "秦谷美鈴 キャストドール受注締切まで3日",
+  "kind": "締切前",
+  "note": "2月28日23:59の受注締切を前に、注文の最終確認ができる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-02-28",
+  "title": "秦谷美鈴 DOLLYMATE キャストドール予約",
+  "url": "https://x.com/dollymatejapan/status/2136054296118800559",
+  "source_type": "当事者",
+  "facts": [
+   "秦谷美鈴がDOLLYMATEシリーズのキャストドールとして登場する。",
+   "期間限定受注生産。",
+   "期間限定受注生産: 2026年12月28日(月)12:00〜2027年2月28日(日)23:59まで。",
+   "PUYOODOLL ONLINE SHOP限定版には表情パーツが付く。",
+   "対象年齢は15歳以上。",
+   "エンゲージメント: 中",
+   "言及アイドル: 秦谷美鈴"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-28",
+  "deadline": "2027-02-28",
+  "src_candidate_id": "202612260232-grok-176"
  }
 ]

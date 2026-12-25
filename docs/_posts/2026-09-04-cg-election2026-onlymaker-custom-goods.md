@@ -2,7 +2,7 @@
 slug: cg-election2026-onlymaker-custom-goods
 edition: 2026-09-04
 brand: cg
-src: 準公式
+src: 公式
 rank: small
 corrected: false
 corrections: []
@@ -17,7 +17,7 @@ tags:
 - 受注
 sources:
 - url: https://shop.asobistore.jp/feature/onlymaker
-  type: 準公式
+  type: 公式
   label: ASOBI STORE「ONLY MAKER」特集ページ
 ---
 

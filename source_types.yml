@@ -322,6 +322,8 @@ party_paths:
   - site.nicovideo.jp                           # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
 
 party_domains:
+  - puyoodoll.com         # 合議で追加: 学マス秦谷美鈴のドールを受注販売する会社。特商法表示で販売業者を確認
+  - dolk.jp               # 合議で追加: 特定商取引法表記で販売業者。トップで葛城リーリヤのキャストドール受注を告知
   - cygames.co.jp         # デレステ・シンデレラガールズの開発会社
   - bandainamcoent.co.jp  # 合議で追加: 社名・会社概要が運営者。IM以外も含む総合企業サイト
   - netdreamers.co.jp     # 合議で追加: netkeibaとのコラボ企画を主催・発信するコラボ先の会社
@@ -556,6 +558,7 @@ video_channels:
     - aikatsu-academy     # 合議で追加: 他作品アイカツ!の公式CH。アイマス公演出演はコラボ先。相手の公式は誤り
     - whatsupmcdonalds    # 合議で追加: アイマスコラボの販売元・主催者として公式YouTubeで直接発信
   ファン:
+    - by_the_beat         # 合議で追加: 相手の演者は誤り。IM作品を演じておらず、IM曲カバーはファン創作
     - ui_shig             # 合議で追加: 本人の個人チャンネル。自身のオリジナル曲・ダンスカバーを個人で発信
     - 315プロ演奏企画           # 合議で追加: ファンPらが運営する演奏動画・告知の発信。会社や事務所の表示なし
     - kon_kitunebana      # 合議で追加: 個人チャンネル。本人のコスプレ・ライブ動画などの発信
@@ -584,6 +587,7 @@ video_ids:
     - FmY_wkaA_AM         # 機械で追加: @aikatsu-academy「【アイカツ！のどじまん】アイカツ！シリーズの楽曲を中心に、楽」
     - YUWiY_qt3jM         # 機械で追加: @whatsupmcdonalds「今度いつきみに会えるのかな covered by 如月千早」
   ファン:
+    - kmP74YgjYl4         # 機械で追加: @by_the_beat「【cover】Alice or Guilty / BY TH」
     - 3PisZShL-sA         # 機械で追加: @ui_shig「「一旦愛して♡ / 765プロ」踊ってみた！with 宇宙ち」
     - GVlg5R8_yv4         # 機械で追加: @315プロ演奏企画「「リフレインアトリウム」を弦あそ会で演奏してみた【 #315」
     - sm46944609          # 機械で追加: nicovideo.jp/user/1633964「【もふM@S MV】 「シークレットジュエル ～魅惑の金剛石」
@@ -822,6 +826,37 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - zuber_49            # 合議で追加: 個人のREFRAC7IONS参加Vlog投稿
+    - zayu_901            # 合議で追加: 個人の藤田ことねファンアート投稿
+    - yukitsunesan        # 合議で追加: 個人のイエティ莉緒お迎え報告
+    - uehara_sui          # 合議で追加: 個人が書店コラボ実施店舗リストを公開
+    - totkunn2000p        # 合議で追加: 個人の長野公演へ向けた呼びかけ
+    - tohji_taira         # 合議で追加: 個人が書店コラボ実施店舗リストを公開
+    - tkht78123           # 合議で追加: 個人のミリシタ10th出演者発表への反応
+    - tatuyapc9972dc      # 合議で追加: 個人の長崎ナムコ店舗での残数報告
+    - sibainu610          # 合議で追加: 個人が作成したKep1er関心者向け資料
+    - shiruko765          # 合議で追加: 個人のミリシタ10thライブへの期待
+    - shingod1001         # 合議で追加: 個人のポップアップショップ訪問投稿
+    - s_ug                # 合議で追加: 個人のコラボ告知動画への関心表明
+    - ronne_5454shiba     # 合議で追加: 個人のBeit楽曲パート分け記録
+    - poco_chang_         # 合議で追加: 個人のストーリー読了の感想
+    - pichi_nbu           # 合議で追加: 個人のカフェパレ応援投稿
+    - omiomii0416         # 合議で追加: 個人のコスプレ衣装制作の投稿
+    - kani_chahan         # 合議で追加: 個人のSideMコラボ缶購入報告
+    - himekuina           # 合議で追加: 個人の誕生日投稿に関するファンの声
+    - genzitutouhikou     # 合議で追加: 個人のポプマス透アクスタ受取の投稿
+    - fueru88             # 合議で追加: 個人のシャニマスくじ入手報告
+    - dis_nuey            # 合議で追加: 個人名義の他作品ファンへの勧誘。運営名義の形跡なし
+    - chomamama_          # 合議で追加: 個人のセガラッキーくじ景品交換の募集
+    - ayu_gyogyogyo       # 合議で追加: 個人のツアマスガチャ報告
+    - ayayax_x            # 合議で追加: 個人のシャニマスクリスマス配信の告知
+    - _benizamu           # 合議で追加: 個人の学マス関連グッズ購入・訪問報告
+    - Tachi_kosu          # 合議で追加: 個人の765プロぬいぐるみ投稿
+    - Kuri3001            # 合議で追加: 個人のH.I.F選抜試験の感想
+    - Kabeni_Hanatsu      # 合議で追加: 個人のデレステ記念注文の投稿
+    - BambiettaBB         # 合議で追加: 個人のシャニソン着せ替えへの感想
+    - B_in_H              # 合議で追加: 個人のツアマス体験を書いた投稿
+    - 8282Lemon           # 合議で追加: 個人の長野公演チケット取得の投稿
     - yuki_HKD            # 合議で追加: 個人によるコラボ施設の立ち寄り報告
     - sol_yuuhg           # 合議で追加: 個人のグッズ譲渡の募集
     - serio_765           # 合議で追加: 個人によるコラボ発表への反応の投稿
@@ -1520,6 +1555,10 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - round1_fanevent     # 合議で追加: ROUND1のコラボキャンペーンを実施する側
+    - netkeibaSTORE       # 合議で追加: netkeibaの販売元、コラボ商品の販売
+    - dollymatejapan      # 合議で追加: DOLLYMATEのキャストドール予約(販売元)
+    - DOLKSTATION         # 合議で追加: キャストドールを作る会社の一次発信
     - Chojun_Anime        # TVアニメ『超巡！超条先輩』公式。アイマス楽曲を使った他作品の公式
     - movic_pr            # 合議で追加: シャイニーカラーズPOPUP SHOPの企画販売元による発信
     - BushiM_info         # 合議で追加: 283PRODUCTION商品の販売元による事後通販告知と見て当事者
@@ -1781,6 +1820,15 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=_DXlwHCm0zg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2136402246325940464(公式)。恋愛ロードランナーのiDOL GRAND-PRIX PV（告知と同じ動画）
+  youtube.com/watch?v=7WOWKlS93Qg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136416675155390557(公式)。H.I.F選抜試験DAY1の上映ページ（告知と同じ催し）
+  www.segaluckykujionline.net/kuji/imas-cinderella_vol3: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20458(公式)。告知と同じセガ ラッキーくじVol.3の販売ページ
+  www.gift-gift.jp/event/special/202612_fumo_shop.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20682(公式)。同シリーズの新作12/29〜販売の購入ページ。学マス品の明記は無い
+  www.gift-gift.jp/event/special/202612_c109.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20682(公式)。同じコミケ109 Gift出展の告知先（Giftブース情報）
+  lnk.to/ZntVzi: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_19872(公式)。オケマス2025音源の配信先（告知の配信URL）
+  gashapon.jp/products/detail.php?jan_code=4582770071108000: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20619(公式)。ねむらせ隊ガシャポン商品の公式商品ページ
+  asobiticket2.asobistore.jp/receptions/b05b1189-3a0d-4f5c-9f31-177ffc2c3e3a: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20636(公式)。同じF@NTASTIC FES長野公演の受付URL（L2の受付URLと同じ）
+  shop.asobistore.jp/feature/onlymaker: 公式    # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2136371386612666503(公式)。相手は別企画とするが、ページの1/24受注Tシャツと同じ商品
   youtube.com/watch?v=KXpGinoNKdY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136024083053916243(公式)。宇宙の踊ってみたショート動画そのもの。告知と同じ動画
   www.pub-hub.com/index.php/sideM3: 公式        # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20679(公式)。HUB×SideMコラボの特設ページ。告知と同じ企画
   nicovideo.jp/watch/lv351823433: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2135933505787834754(準公式)。315プロNight!12/18放送の本編タイムシフト先。告知と同じ番組

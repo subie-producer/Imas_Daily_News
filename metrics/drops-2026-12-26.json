@@ -1,0 +1,103 @@
+{
+ "shiny-live-collection-custom-tshirt-2026": {
+  "title": "ONLY MAKERに歴代ライブ衣装286種のカスタマイズTシャツが登場",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 公式X投稿と公式告知ページの内容は、12月21日付の本紙記事で既報の「286種のデザイン」「受注期間」「価格・サイズ」「注文条件」と重複しており、新たに起きたことや追加された事実を確認できない。",
+  "candidate_ids": [
+   "202612260232-grok-243"
+  ]
+ },
+ "sidem-bookstore-collab-stores-2026": {
+  "title": "書店コラボキャンペーン第4弾の実施店舗リストが公開され、しおり配布・ブックフェア・受注の実施店を確認できる",
+  "stage": "執筆で見送り",
+  "why": "NO_PRIMARY_SOURCE 実施店舗リストのページは読めたが、fetch_page.py での出典の種別は「二次情報」だった。公式の告知ページはキャンペーンの開催概要を確認できる一方、実施店舗リストや店舗ごとの施策内容は確認できず、記事の中心となる新情報を公式・準公式",
+  "candidate_ids": [
+   "202612260232-grok-124",
+   "202612260232-grok-128"
+  ]
+ },
+ "joint-deramas-deremasu-million-2027": {
+  "title": "でらます×デレミリ、2027年2月26日から開催",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE 指定された公式ページ https://idolmaster-official.jp/news/01_19449 を fetch_page.py で確認したが、現在の本文は「アイドルマスター SideM」と「でらます」の2026年8月3日～10月31日の企画を扱っており、今回のシンデレ",
+  "candidate_ids": [
+   "202612260232-grok-218"
+  ]
+ },
+ "sidem-2dmv-goods-2026": {
+  "title": "SideM、2DMV制作コメントと記念グッズ5種を紹介",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 記事の中核は、PYLON PORTの2026年振り返り記事が既報の2DMV記念グッズと制作コメントを再紹介した内容であり、発行日時点で新たに発表・発生した事実がない。",
+  "candidate_ids": [
+   "202612252335-watch-1"
+  ]
+ },
+ "sidem-kazashite-kikeru-producer-card-2026": {
+  "title": "SideM、かざして聴けるカード第1〜3弾を紹介",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 発行日時点で新たに発表・発生した事実がなく、記事の中核は年末特集による既報の振り返りである。既報台帳にない新事実も確認できないため、掲載を取りやめる。",
+  "candidate_ids": [
+   "202612252335-watch-0"
+  ]
+ },
+ "sidem-sidemix-vip-2026": {
+  "title": "Side:Mix! VIP席抽選、申込は27日23時59分まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER Side:Mix! vol.8はファン主催の非公式DJイベントであり、校閲指摘に従うと記事として掲載できない。",
+  "candidate_ids": [
+   "sched-2026-12-24-sidemix-vip-2026-締切前"
+  ]
+ },
+ "gaku-futamasu-kuramoto-china-furusato-2027": {
+  "title": "学マス倉本千奈のふたマスグッズ、鹿追町の返礼品に",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 同じ告知を伝える記事に返礼品の内容がすでに含まれており、この記事を独立した記事として残せないため。",
+  "candidate_ids": [
+   "202612251839-watch-21"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "gaku-futamasu-kuramoto-china-goods-2027"
+   ]
+  }
+ },
+ "million-765-mitenui": {
+  "title": "765ミリオン「みてぬい」にトートや法被",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 「みてぬい」765ミリオンオールスターズ全52人の受注告知を扱う記事が、同じ公式・ポータル出典で別記事として重複しているため、本記事を掲載対象から外す。商品情報とお届け時期を含む雪歩モデルの記事を残す。",
+  "candidate_ids": [
+   "202612260232-grok-52"
+  ]
+ },
+ "sidem-wanna-step-in-general-sale-2026": {
+  "title": "SideM長野公演、一般2次は本日23時まで",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 校閲指摘I1のとおり、長野公演の一般発売2次を扱うリード記事が別にあり、同じ告知と販売条件を伝える本記事は重複記事に当たる。",
+  "candidate_ids": [
+   "sched-2026-12-26-sidem-wanna-step-in-general-sale-2026-締切",
+   "sched-2026-12-26-sidem-wanna-step-in-general-sale-2026-締切-src1"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "sidem-fantastic-battle-fes-nagano-2026"
+   ]
+  }
+ },
+ "general-yukiho-birthday-fan-post-2026": {
+  "title": "雪歩の誕生日やクリスマス、ファン投稿にグッズとぬい",
+  "stage": "校閲ブロック",
+  "why": "R4 R4 出典の不一致。現地参加とDay.1の視聴が別の人の投稿に入れ替わっている。出典(Kuri3001)の投稿は「その後H.I.F選抜試験のDay.1も観た」とだけ書き、現地に行ったと書いているのは引用された別の投稿者。本文の「現地参加した",
+  "candidate_ids": [
+   "202612260232-grok-207",
+   "202612260232-grok-27",
+   "202612260232-grok-29",
+   "202612260232-grok-103",
+   "202612260232-grok-157",
+   "202612260232-grok-193",
+   "202612260232-grok-200",
+   "202612260232-grok-208"
+  ]
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "decisions": {
+  "imas-year-end-thanks-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信告知と投稿祭は12/24・12/25の記事に既出。連動プレゼントの詳細は各ゲーム側で未定"
+  },
+  "deremiri-niconico-match-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25の記事と同内容で新事実なし"
+  },
+  "million-mitenui-launch-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "765ミリオンオールスターズ単独の商品でミリオン面の話題"
+  },
+  "imas-year-end-stream-survey-2026": {
+   "action": "article",
+   "angle": "年末感謝祭の視聴者向けアンケートが2027年1月8日23時59分まで回答できる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式。livestream-surveyを統合"
+  },
+  "popmas-toru-acrylic-stand-gift-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "imas-year-end-livestream-survey-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-year-end-stream-survey-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じアンケート"
+  },
+  "cardfolio-moiw2025-premium-restock": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24に同商品の再販売を記事化済みで新事実なし"
+  },
+  "tourmas-same-card-draw-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-card-find-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-campaign-stock-nagasaki-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で店舗の在庫報告"
+  },
+  "idolmaster-english-official-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25に記事化済みで新事実なし"
+  },
+  "imas-taipei-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24の記事に開催概要・グッズが既出で新事実なし"
+  },
+  "tours-765-fukubukuro-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "店舗の販売開始は12/24で過ぎており、当日のトリガーも無い。出典は店舗の投稿のみ"
+  },
+  "tours-fullahead-osu-christmas-lottery-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "販売開始は12/24で過ぎており、当日のトリガーも無い。店舗の投稿のみ"
+  },
+  "deramas-deremasu-million-2027": {
+   "action": "article",
+   "angle": "名鉄観光の「でらます」がデレミリとのコラボKVを公開し、2027年2月26日から4月25日の開催を告知した",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者(名鉄観光)の投稿。詳細は後日案内と明記"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!現地チケットのアソビストア一般会員2次先行の当落が本日13時から確認でき、当選者の入金は12月31日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(結果)。公式"
+  },
+  "pstation-nakano-tours-meetup-2026-12": {
+   "action": "article",
+   "angle": "第4回Pステ中野ツアマス交流会が本日、Producers Station中野で開かれる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開幕)。当事者の投稿"
+  },
+  "namco-hakata-tours-store-event-2026-12": {
+   "action": "article",
+   "angle": "namco博多バスターミナル店のツアマス店舗イベントが本日開かれる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開幕)。詳細は店舗のリプライ案内。当事者の投稿"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-imas-year-end-stream-survey-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "年末感謝祭の視聴者向けアンケートが2027年1月8日23時59分まで回答できる",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "imas-year-end-stream-survey-2026",
+    "candidate_ids": [
+     "202612260232-grok-170",
+     "202612260232-grok-258",
+     "202612260232-grok-196"
+    ]
+   },
+   {
+    "slug": "joint-deramas-deremasu-million-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光の「でらます」がデレミリとのコラボKVを公開し、2027年2月26日から4月25日の開催を告知した",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deramas-deremasu-million-2027",
+    "candidate_ids": [
+     "202612260232-grok-218"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "CLASH M@TCH!!現地チケットのアソビストア一般会員2次先行の当落が本日13時から確認でき、当選者の入金は12月31日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "candidate_ids": [
+     "sched-2026-12-26-clash-match-2027-asobistore-2jisenkou-結果"
+    ]
+   },
+   {
+    "slug": "joint-pstation-nakano-tours-meetup-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "第4回Pステ中野ツアマス交流会が本日、Producers Station中野で開かれる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "pstation-nakano-tours-meetup-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-26-pstation-nakano-tours-meetup-2026-12-開幕"
+    ]
+   },
+   {
+    "slug": "joint-namco-hakata-tours-store-event-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "namco博多バスターミナル店のツアマス店舗イベントが本日開かれる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "namco-hakata-tours-store-event-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-26-namco-hakata-tours-store-event-2026-12-開幕"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-year-end-thanks-2026",
+    "reason": "既報",
+    "note": "配信告知と投稿祭は12/24・12/25の記事に既出。連動プレゼントの詳細は各ゲーム側で未定"
+   },
+   {
+    "dedup_key": "deremiri-niconico-match-2027",
+    "reason": "既報",
+    "note": "12/25の記事と同内容で新事実なし"
+   },
+   {
+    "dedup_key": "million-mitenui-launch-2026",
+    "reason": "面違い",
+    "note": "765ミリオンオールスターズ単独の商品でミリオン面の話題"
+   },
+   {
+    "dedup_key": "popmas-toru-acrylic-stand-gift-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cardfolio-moiw2025-premium-restock",
+    "reason": "既報",
+    "note": "12/24に同商品の再販売を記事化済みで新事実なし"
+   },
+   {
+    "dedup_key": "tourmas-same-card-draw-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-card-find-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-campaign-stock-nagasaki-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で店舗の在庫報告"
+   },
+   {
+    "dedup_key": "idolmaster-english-official-site-2026",
+    "reason": "既報",
+    "note": "12/25に記事化済みで新事実なし"
+   },
+   {
+    "dedup_key": "imas-taipei-popup-2027",
+    "reason": "既報",
+    "note": "12/24の記事に開催概要・グッズが既出で新事実なし"
+   },
+   {
+    "dedup_key": "tours-765-fukubukuro-2026",
+    "reason": "その他",
+    "note": "店舗の販売開始は12/24で過ぎており、当日のトリガーも無い。出典は店舗の投稿のみ"
+   },
+   {
+    "dedup_key": "tours-fullahead-osu-christmas-lottery-2026",
+    "reason": "その他",
+    "note": "販売開始は12/24で過ぎており、当日のトリガーも無い。店舗の投稿のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -599,6 +599,7 @@
   subject: デレステ緊急メンテナンスの再開日時
   watch: サービス再開日時・終了時刻、続報(12月10日以降に公式アカウントで案内。判明次第 triggers へ)
   added_on: '2026-12-10'
+  removed_on: '2026-12-26'
 - dedup_key: namco-hakata-tours-store-event-2026-12
   brand: joint
   subject: namco博多バスターミナル店 ツアマス店舗イベントの詳細
@@ -629,3 +630,8 @@
   subject: デレステ ミニゲーム5種の再登場期間の終了日
   watch: 期間限定再登場の終了期間(後日デレステ公式アカウントから案内とされた)。判明次第 triggers へ
   added_on: '2026-12-25'
+- dedup_key: gaku-lilja-cast-doll
+  brand: gaku
+  subject: 葛城リーリヤ キャストドール(DOLK)
+  watch: 商品の詳細・販売情報(今後の続報とされた。判明次第 triggers へ)
+  added_on: '2026-12-26'

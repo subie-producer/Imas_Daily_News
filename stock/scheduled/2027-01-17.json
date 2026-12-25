@@ -1006,5 +1006,49 @@
   "verify": "confirmed",
   "deadline": "2027-01-17",
   "src_candidate_id": "202612232339-watch-55"
+ },
+ {
+  "id": "sched-2027-01-17-cinderella-orchestra-stream-digital-ticket-2026-締切前",
+  "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+  "brand": "cg",
+  "subject": "シンデレラ15周年オーケストラ 配信チケット販売",
+  "kind": "締切前",
+  "note": "配信チケットの販売は1月20日18時まで。あと3日で購入できる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-20",
+  "title": "オーケストラ公演の配信チケット購入特典",
+  "url": "https://x.com/imas_CGofficial/status/2136295898879754357",
+  "source_type": "公式",
+  "facts": [
+   "シンデレラガールズオーケストラの配信チケットを販売中。",
+   "配信チケット購入者に、公演日ごとに異なるデザインのオリジナルデジタルチケットをプレゼントする。",
+   "案内された購入先は https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket。",
+   "リンク: https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612260232-grok-43"
+ },
+ {
+  "id": "sched-2027-01-17-cinderella-orchestra-stream-digital-ticket-2026-締切前-src1",
+  "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+  "brand": "cg",
+  "subject": "シンデレラ15周年オーケストラ 配信チケット販売",
+  "kind": "締切前",
+  "note": "配信チケットの販売は1月20日18時まで。あと3日で購入できる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-20",
+  "title": "アイドルマスター ポータル「【シンデレラ】「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」配信チケットの販売がスタート！！」(2026年12月21日)",
+  "url": "https://idolmaster-official.jp/news/01_20605",
+  "source_type": "公式",
+  "facts": [
+   "配信チケットの販売期間は2026年12月21日12時から2027年1月20日18時までの予定。購入者は公演当日のリアルタイム配信とアーカイブ期間の視聴ができる。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612260232-grok-43",
+  "companion_of": "sched-2027-01-17-cinderella-orchestra-stream-digital-ticket-2026-締切前",
+  "src_dedup_key": "cinderella-orchestra-stream-digital-ticket-2026"
  }
 ]

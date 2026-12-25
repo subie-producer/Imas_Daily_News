@@ -1,0 +1,183 @@
+{
+ "decisions": {
+  "idolmaster-series-popup-taipei-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後の facts はログイン等のページ共通表示のみ。読者に関わる変更は無く、12/24号の記事で既報"
+  },
+  "765-plush-christmas-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ぬいぬい部のクリスマス投稿。ファン面1本に束ねる"
+  },
+  "cinderella-birthday-greetings-fan-discussion-2026-12-25": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "誕生日を祝う投稿が増えたという界隈の声。ファン面1本に束ねる"
+  },
+  "shiny-refractions-sponsor-goods-update-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人の更新投稿のみで中身が不明。協賛商品は他の面が記事化済み"
+  },
+  "fan-shiny-refrac7ions-vlog-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ライブ参加Vlog。ファン面1本に束ねる"
+  },
+  "gaku-hif-fan-viewing-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "現地参加後のアーカイブ視聴の様子。ファン面1本に束ねる"
+  },
+  "jupiter-alice-or-guilty-lyric-video-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン制作のリリックビデオ。ファン面1本に束ねる"
+  },
+  "fan-yeti-rio-pull-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ガシャ報告。ファン面1本に束ねる"
+  },
+  "yukiho-birthday-fan-post-2026": {
+   "action": "article",
+   "angle": "年末のクリスマス・誕生日・ライブ後に、ぬいぐるみ投稿やグッズの俯瞰写真、リリックビデオ、現地参加後の視聴など、ファンが楽しむ様子",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。個人を主役にせず、系統の違う投稿を並べる"
+  },
+  "tours-fan-profile-share-2026-12-24": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "yukiho-birthday-fan-post-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ツアマスのマイページ共有。ファン面1本に束ねる"
+  },
+  "imas-end-of-year-stream-survey-2026": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-imas-year-end-stream-survey-2026",
+   "reason": "",
+   "note": "年末感謝祭アンケートは合同面が記事化済み"
+  },
+  "asami-imai-georgia-cafe-latte-web-video-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優個人のアイマス外の広告出演"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-yukiho-birthday-fan-post-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "年末のクリスマス・誕生日・ライブ後に、ぬいぐるみ投稿やグッズの俯瞰写真、リリックビデオ、現地参加後の視聴など、ファンが楽しむ様子",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "yukiho-birthday-fan-post-2026",
+    "candidate_ids": [
+     "202612260232-grok-207",
+     "202612260232-grok-27",
+     "202612260232-grok-29",
+     "202612260232-grok-103",
+     "202612260232-grok-157",
+     "202612260232-grok-193",
+     "202612260232-grok-200",
+     "202612260232-grok-208"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "idolmaster-series-popup-taipei-2027",
+    "reason": "既報",
+    "note": "変更後の facts はログイン等のページ共通表示のみ。読者に関わる変更は無く、12/24号の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-refractions-sponsor-goods-update-2026-12-25",
+    "reason": "出典不足",
+    "note": "個人の更新投稿のみで中身が不明。協賛商品は他の面が記事化済み"
+   },
+   {
+    "dedup_key": "asami-imai-georgia-cafe-latte-web-video-2026",
+    "reason": "個人の話題",
+    "note": "声優個人のアイマス外の広告出演"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-imas-year-end-stream-survey-2026",
+    "dedup_key": "imas-end-of-year-stream-survey-2026",
+    "note": "年末感謝祭アンケートは合同面が記事化済み"
+   }
+  ]
+ }
+}

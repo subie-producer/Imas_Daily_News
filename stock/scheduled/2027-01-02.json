@@ -321,5 +321,35 @@
   "src_candidate_id": "202612250226-grok-244",
   "companion_of": "sched-2027-01-02-sidem-tableware-produce-2026-12-締切前",
   "src_dedup_key": "sidem-idol-tableware-2026"
+ },
+ {
+  "id": "sched-2027-01-02-million-idol-photopanel-new-designs-2027-発売",
+  "dedup_key": "million-idol-photopanel-new-designs-2027",
+  "brand": "million",
+  "subject": "ミリオンライブ！ アイドルフォトパネル新柄5種",
+  "kind": "発売",
+  "note": "対象のオフィシャルショップ5店舗で新柄5種(各5,000円)を購入できる",
+  "reserved_on": "2026-12-26",
+  "occurs_on": "2027-01-02",
+  "title": "アイドルマスター ミリオンライブ！ アイドルフォトパネル 新柄5種",
+  "url": "https://idolmaster-official.jp/news/01_20686",
+  "source_type": "公式",
+  "facts": [
+   "1月2日(土)よりアイドルマスター オフィシャルショップの対象店舗で取り扱い開始",
+   "商品: アイドルマスター ミリオンライブ！ アイドルフォトパネル（新柄5種）",
+   "新柄: 双海真美、伊吹翼、木下ひなた、徳川まつり、馬場このみ",
+   "価格: 各5,000円（税込）",
+   "サイズ: W210×H148×D8ｍｍ ※アクリル製の脚が付属",
+   "8mm厚のアクリルを使用（一般的な3mm厚ではない）",
+   "取り扱い店舗: アトレ秋葉原店、仙台店、名古屋駅前店、大阪日本橋店、博多バスターミナル店",
+   "アイドルマスター オフィシャルショップ 公式X: https://x.com/ImasShop_bnam",
+   "アイドルマスター オフィシャルショップ 公式WEB: https://bandainamco-am.co.jp/chara_shop/idolmaster/",
+   "エンゲージメント: 中",
+   "言及アイドル: 双海真美、伊吹翼、木下ひなた、徳川まつり、馬場このみ"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2027-01-02",
+  "src_candidate_id": "202612251839-watch-22"
  }
 ]

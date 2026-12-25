@@ -4,8 +4,13 @@ edition: "2026-12-25"
 brand: million
 src: 報道
 rank: lead
-corrected: false
-corrections: []
+corrected: true
+corrections:
+- at: "2026-12-26T01:52:00+09:00"
+  by: 編集部
+  initial: "問い合わせは、App Store利用者は専用フォーム、Google Play利用者は専用フォームから受け付ける。"
+  corrected_to: "フォームはミリシタを利用しているストアごとに分かれており、App Store版の利用者はApp Store版の問い合わせフォーム、Google Play版の利用者はGoogle Play版の問い合わせフォームを使う。"
+  note: 2つのフォームの違いが伝わらない書き方だったため、説明を補った
 candidate_ids:
 - 202612241835-watch-3
 - 202612241835-explore-9
@@ -52,4 +57,4 @@ lede_fact_ids:
 
 同社は関係当局への報告を進め、対象利用者への個別通知を準備している。個別連絡が難しい利用者には、今回の公表と必要に応じた続報で知らせるとしている。心当たりのない連絡や不審なURLへのアクセスは控えるよう呼びかけている。 <!-- F14 F15 F16 F17 -->
 
-問い合わせは、App Store利用者は[専用フォーム](https://bnfaq.channel.or.jp/inquiry/1858)、Google Play利用者は[専用フォーム](https://bnfaq.channel.or.jp/inquiry/1859)から受け付ける。フォームで「お問い合わせフォームへ」から進み、「『アイドルマスター ミリオンライブ！ シアターデイズ』で発生した不正アクセスについて」を選ぶ。受付時間は10時から18時まで。 <!-- F18 F19 F20 -->
+今回の不正アクセスについての問い合わせは、バンダイナムコエンターテインメントがフォームで受け付けている。フォームはミリシタを利用しているストアごとに分かれており、App Store版の利用者は[App Store版の問い合わせフォーム](https://bnfaq.channel.or.jp/inquiry/1858)、Google Play版の利用者は[Google Play版の問い合わせフォーム](https://bnfaq.channel.or.jp/inquiry/1859)を使う。どちらも、ページにある「お問い合わせフォームへ」を押し、窓口の選択で「『アイドルマスター ミリオンライブ！ シアターデイズ』で発生した不正アクセスについて」を選ぶと問い合わせられる。受付時間は10時から18時まで。 <!-- F18 F19 F20 -->

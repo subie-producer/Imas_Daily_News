@@ -2,7 +2,7 @@
 slug: general-eva-765pro-fan-ss-2026
 edition: "2026-10-24"
 brand: general
-src: ファン
+src: 二次情報
 rank: culture
 corrected: false
 corrections: []
@@ -17,7 +17,7 @@ tags:
 sources:
 - label: SSまにあっくす！「【エヴァ】レイ『７６５プロの中では誰が好き？』カヲル『えっ？』」(2026年10月23日)
   url: https://esusokuhou.blog.jp/archives/21947646.html
-  type: ファン
+  type: 二次情報
 - label: ファン投稿「765プロを題材にしたエヴァンゲリオンSS」(2026年10月23日)
   url: https://x.com/SSmaniax/status/2113639171688464663
   type: ファン

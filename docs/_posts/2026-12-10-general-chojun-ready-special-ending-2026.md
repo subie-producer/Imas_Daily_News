@@ -2,7 +2,7 @@
 slug: general-chojun-ready-special-ending-2026
 edition: "2026-12-10"
 brand: general
-src: ファン
+src: 当事者
 rank: small
 corrected: false
 corrections: []
@@ -17,7 +17,7 @@ tags:
 sources:
 - label: TVアニメ『超巡！超条先輩』公式X「ノンクレジット特別エンディング公開」(2026-12-08)
   url: https://x.com/Chojun_Anime/status/2130311687438008432
-  type: ファン
+  type: 当事者
 event_date: "2026-12-08"
 title_fact_ids:
 - N1

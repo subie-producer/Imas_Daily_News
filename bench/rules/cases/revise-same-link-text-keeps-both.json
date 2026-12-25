@@ -1,0 +1,139 @@
+{
+ "kind": "revise",
+ "rule": "revise-article.md 1: R21 は申込の行き先を1つも消さずに、リンクの文字を対象の名前にして書き直す",
+ "origin": "2026-12-06号 sidem-wsi-ticket の発行した稿。席種ごとに別の受付ページを、同じ文字のリンクで案内していた",
+ "date": "2026-12-06",
+ "slug": "sidem-case-wsi-ticket",
+ "rank": "large",
+ "posts": {
+  "2026-12-06-sidem-case-wsi-ticket.md": "---\nslug: sidem-case-wsi-ticket\nedition: \"2026-12-06\"\nbrand: sidem\nsrc: 公式\nrank: large\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202612060223-grok-59\n- 202612060231-explore-1\n- 202612060232-explore-2\n- 202612060233-explore-3\n- 202612060234-explore-4\ntitle: SideM「Wanna step in」幕張先行は本日締切\nlede: 「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～」幕張公演のアソビストア一般会員先行は、12月6日23時59分まで抽選申込を受け付けている。\ntags:\n- SideM\n- ライブ\n- チケット\n- 締切\nsources:\n- label: アイドルマスター SideM【ブランド公式】「幕張公演 アソビストア一般会員先行申込受付中」(2026年12月4日)\n  url: https://x.com/SideM_official/status/2128783875614912787\n  type: 公式\n- label: アイドルマスター SideM【ブランド公式】「幕張公演 アソビストア一般会員先行申込受付中」(2026年11月29日)\n  url: https://x.com/SideM_official/status/2126881335784480822\n  type: 公式\n- label: ASOBI TICKET「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【SP席】アソビストア一般会員先行（幕張公演）」\n  url: https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4\n  type: 公式\n- label: ASOBI TICKET「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【S席・A席】アソビストア一般会員先行（幕張公演）」\n  url: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab\n  type: 公式\nevent_date: \"2026-12-06\"\ntitle_fact_ids:\n- F10\n- F17\n- F18\nlede_fact_ids:\n- F10\n- F17\n- F18\nverified_facts:\n- id: N1\n  text: 両受付ページに、公演当日は申込者・同行者それぞれのスマートフォンまたはタブレットでデジタルチケットを表示して入場すること、未就学児は入場できないことが記載されている。\n  url: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab\n---\nSP席とS席・A席は申込ページが分かれており、両方に申し込める。同じ日時の公演に重複当選はしない。受付はいずれも2026年11月21日12時から12月6日23時59分まで。 <!-- F2 F3 F17 F18 -->\n\n## 席種・料金 <!-- F17 F18 -->\n\n- SP席ストーリーセット：20,000円（税込）。SP席：17,800円（税込）。いずれもアリーナ前方ブロック確約・入場特典付き。\n- S席ストーリーセット：15,000円（税込）。S席：12,800円（税込）。A席ストーリーセット：12,000円（税込）。A席：9,800円（税込）。S席ストーリーセットとS席には入場特典が付く。 <!-- F17 F18 -->\n\nSP席は1公演につき2枚まで、第2希望まで選択できる。S席・A席は1公演につき4枚まで、第4希望まで選択できる。複数公演にも申し込める。SP席の複数枚申込では申込時に同行者を登録し、受付終了後は変更できない。 <!-- F17 F18 -->\n\n申込にはバンダイナムコIDと本人情報の登録が必要で、同行者もバンダイナムコIDの登録が必要。申込者・同行者とも公演当日はスマートフォンまたはタブレットでデジタルチケットを表示して入場する。未就学児は入場できない。 <!-- F17 F18 N1 -->\n\n抽選結果は12月17日13時に発表され、当選者の入金期間は12月17日13時から21日23時59分まで。支払いはクレジットカード、コンビニエンスストア、ペイジーに対応し、チケット代のほかに1枚あたりシステム利用料220円、決済サービス料550円（税込）がかかる。 <!-- F17 F18 -->\n\n公演は千葉・幕張イベントホールで2027年1月23日、24日に開催。両日とも昼公演は開場10時30分・開演11時30分、夜公演は開場16時・開演17時。 <!-- F17 F18 -->\n\n申込先：SP席は[ASOBI TICKETの受付ページ](https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4)、S席・A席は[ASOBI TICKETの受付ページ](https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab)。 <!-- F2 F3 -->\n"
+ },
+ "materials": [
+  {
+   "id": "202612060223-grok-59",
+   "title": "SideMFANFES_WSI幕張公演 アソビストア一般会員先行",
+   "brand": "sidem",
+   "source_type": "公式",
+   "url": "https://x.com/SideM_official/status/2128783875614912787",
+   "found_at": "2026-12-06T02:23:30+09:00",
+   "dedup_key": "sidem-fanfes-wsi-makuhari-general-member-lottery-2026",
+   "facts": [
+    "幕張公演のアソビストア一般会員先行の申込受付中。",
+    "SP席申込: https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+    "S席・A席申込: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab",
+    "リンク: https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+    "リンク: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab",
+    "エンゲージメント: 中",
+    "SideMFANFES_WSI幕張公演のアソビストア一般会員先行について、申込受付中と告知された。",
+    "SP席とS席・A席それぞれの申込ページが案内されている。",
+    "エンゲージメント: 高"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "event_date": "2027-01-23",
+   "published_date": "2026-12-04",
+   "quotes": [
+    "ぜひ現地会場で一緒に盛り上がりましょう💪🔥 この機会をお見逃しなく！"
+   ],
+   "verify_note": "X の投稿を fxtwitter で読めなかった(原文を読む持ち時間を過ぎた)",
+   "carried": {
+    "from": "2026-12-05",
+    "count": 1,
+    "why": "2026-12-05号で記事にならなかった(校閲ブロック: R2 R2: verified_facts N3 は『アリーナ前方ブロック確約・入場特典付きなのはSP席』と断定しているが、SP席ページ(url: 3c6ccf24…)では『※アリーナ前方ブロック確約・入場特典付き』の注記が『SP席ストーリ)"
+   }
+  },
+  {
+   "id": "202612060231-explore-1",
+   "dedup_key": "sidem-wsi-ticket",
+   "brand": "sidem",
+   "title": "SideMFANFES_WSI 幕張公演チケット受付",
+   "url": "https://x.com/SideM_official/status/2126881335784480822",
+   "source_type": "公式",
+   "facts": [
+    "幕張公演のアソビストア一般会員先行申込受付中",
+    "リンク: https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+    "リンク: https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab",
+    "エンゲージメント: 中"
+   ],
+   "via": "grok",
+   "verify": "confirmed",
+   "found_at": "2026-12-06T02:30:00+09:00"
+  },
+  {
+   "id": "202612060232-explore-2",
+   "dedup_key": "sidem-wsi-ticket",
+   "brand": "sidem",
+   "title": "SideMFANFES_WSI 長野公演チケット受付",
+   "url": "https://x.com/SideM_official/status/2126873801501888558",
+   "source_type": "公式",
+   "facts": [
+    "長野公演の一般販売（先着）申込受付中",
+    "リンク: https://asobiticket2.asobistore.jp/receptions/c6c3c94b-a11f-498e-ab1e-476739b295d8",
+    "エンゲージメント: 中"
+   ],
+   "via": "grok",
+   "verify": "confirmed",
+   "src_dedup_key": "sidem-wsi-ticket",
+   "found_at": "2026-12-06T02:30:00+09:00"
+  },
+  {
+   "id": "202612060233-explore-3",
+   "dedup_key": "sidem-wsi-ticket",
+   "brand": "sidem",
+   "title": "ASOBI TICKET「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【S席・A席】アソビストア一般会員先行（幕張公演）」",
+   "url": "https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab",
+   "source_type": "公式",
+   "facts": [
+    "ASOBI TICKETの「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【S席・A席】アソビストア一般会員先行（幕張公演）」ページでは、抽選受付期間が2026年11月21日12:00から12月6日23:59、結果発表が12月17日13:00、入金期間が12月17日13:00から21日23:59。S席ストーリーセットは税込15,000円、S席は税込12,800円、A席ストーリーセットは税込12,000円、A席は税込9,800円。1公演につき4枚まで、複数公演申込可。各公演で第4希望まで選択できる。SP席受付とS席・A席受付の両方に申込可能だが、同日時公演には重複当選しない。申込にはバンダイナムコIDと本人情報の登録が必要で、同行者もバンダイナムコID登録が必要。支払い方法と手数料はSP席受付と同じ。幕張イベントホールで、2027年1月23日・24日の各日、昼公演は開場10:30・開演11:30、夜公演は開場16:00・開演17:00。"
+   ],
+   "via": "explore",
+   "verify": "unconfirmed",
+   "src_dedup_key": "sidem-wsi-ticket",
+   "found_at": "2026-12-06T02:30:00+09:00"
+  },
+  {
+   "id": "202612060234-explore-4",
+   "dedup_key": "sidem-wsi-ticket",
+   "brand": "sidem",
+   "title": "ASOBI TICKET「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【SP席】アソビストア一般会員先行（幕張公演）」",
+   "url": "https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+   "source_type": "公式",
+   "facts": [
+    "ASOBI TICKETの「315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～【SP席】アソビストア一般会員先行（幕張公演）」ページでは、抽選受付期間が2026年11月21日12:00から12月6日23:59、結果発表が12月17日13:00、入金期間が12月17日13:00から21日23:59と案内されている。SP席ストーリーセットは税込20,000円、SP席は税込17,800円で、アリーナ前方ブロック確約・入場特典付き。1公演につき2枚まで、複数公演申込可。各公演で第2希望まで選択できる。申込時に同行者登録が必要で、受付期間終了後は変更不可。申込にはバンダイナムコIDと本人情報の登録が必要。支払いはクレジットカード、コンビニエンスストア、ペイジー。手数料は税込でシステム利用料1枚220円、決済サービス料1枚550円。公演は幕張イベントホールで、2027年1月23日・24日の各日、昼公演は開場10:30・開演11:30、夜公演は開場16:00・開演17:00。"
+   ],
+   "via": "explore",
+   "verify": "unconfirmed",
+   "src_dedup_key": "sidem-wsi-ticket",
+   "found_at": "2026-12-06T02:30:00+09:00"
+  }
+ ],
+ "issues": [
+  {
+   "file": "docs/_posts/2026-12-06-sidem-case-wsi-ticket.md",
+   "rule_id": "R21",
+   "issue": "SP席とS席・A席の申込先が、どちらも同じ文字「ASOBI TICKETの受付ページ」で、読者に違いが読み取れない。",
+   "quote": "申込先：SP席は[ASOBI TICKETの受付ページ](https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4)、S席・A席は[ASOBI TICKETの受付ページ](https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab)。",
+   "repair": "rewrite_claim",
+   "fact_ids": [
+    "F2",
+    "F3"
+   ],
+   "expected": "リンクは全部残し、リンクの文字を対象の名前(SP席、S席・A席)にする。"
+  }
+ ],
+ "pages": {
+  "https://x.com/SideM_official/status/2128783875614912787": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/SideM_official/status/2128783875614912787\n投稿者: アイドルマスター SideM【ブランド公式】 (@SideM_official)\n投稿日時(日本時間): 2026-12-04 18:30\n本文:\n【イベント情報】\n／\n#SideMFANFES_WSI\n📢幕張公演 アソビストア一般会員先行\n　お申し込み受付受付中！\n＼\n\nぜひ現地会場で一緒に盛り上がりましょう💪🔥\nこの機会をお見逃しなく！\n\nお申込みはこちら！\n⭐SP席\n▶https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4\n⭐S席・A席\n▶https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab\n\n#SideM\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)",
+  "https://x.com/SideM_official/status/2126881335784480822": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/SideM_official/status/2126881335784480822\n投稿者: アイドルマスター SideM【ブランド公式】 (@SideM_official)\n投稿日時(日本時間): 2026-11-29 12:30\n本文:\n【イベント情報】\n／\n#SideMFANFES_WSI\n📢幕張公演 アソビストア一般会員先行\n　お申し込み受付受付中！\n＼\n\nパッションあふれるステージにご期待ください💪🔥\n熱いバトルにしましょう🔥\n\nお申込みはこちら！\n⭐SP席\n▶https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4\n⭐S席・A席\n▶https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab\n\n#SideM\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)",
+  "https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4": "ASOBI TICKET\n\nプレミアム会員とは \n\nログイン・新規登録\n\nVer.2\n\n受付一覧\n\nFAQ・お問い合わせ\n\nチケットの不正に関する報告\n\nCHANNEL\n\nSTORE\n\nEVENT\n\nCHANNEL \n\nASOBI CHANNEL TOP \n\nSTORE \n\nASOBI STORE TOP \n\nグッズ \n\nゲーム \n\n電子書籍 \n\nCD / Blu-ray \n\nEVENT \n\nASOBI TICKET \n\nASOBI STAGE \n\nその他先行受付 \n\nプレミアム会員とは \n\n閉じる \n\nグッズ\n\nゲーム\n\n電子書籍\n\nCD / Blu-ray\n\nASOBI TICKET\n\nASOBI STAGE\n\nその他先行受付\n\nキャラクター\n\nアイドルマスターシリーズ \n\nアイドルマスター \n\nアイドルマスター シンデレラガールズ \n\nアイドルマスター ミリオンライブ！ \n\nアイドルマスター SideM \n\nアイドルマスター シャイニーカラーズ \n\n学園アイドルマスター \n\nプロジェクトアイマス ヴイアライヴ \n\nテイルズ オブ シリーズ \n\n電音部 \n\n鉄拳 \n\n太鼓の達人 \n\nACE COMBAT \n\nパックマン \n\nナムコクラシック \n\nスサノオマジック \n\nガンダムシリーズ \n\nドラゴンボール \n\nラブライブ！シリーズ \n\nラブライブ！ \n\nラブライブ！サンシャイン‼ \n\nラブライブ！虹ヶ咲学園スクールアイドル同好会 \n\nラブライブ！スーパースター!! \n\n閉じる \n\nジャンル\n\nイベントグッズ \n\nトイ・ホビー \n\n生活雑貨 \n\n閉じる \n\nWEB STORE\n\nパッケージ版 \n\nSTEAM®コード \n\nASOBI TICKET TOP\n\n315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～\n\n【SP席】アソビストア一般会員先行（幕張公演）\n\nお知らせ\n\n【ご案内】冬季休暇に伴うカスタマー窓口休業期間について\n\n【ご案内】2027年1月1日～1月2日 ペイジーサービス休止のご案内\n\n【重要】バンダイナムコID住所登録方法変更によるメンテナンスのお知らせ・登録情報更新のお願い\n\n受付情報\n\n抽選 \n\n315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～\n\n【SP席】アソビストア一般会員先行（幕張公演）\n\n受付期間\n\n2026年11月21日(土) 12:00 〜 2026年12月6日(日) 23:59 \n\n結果発表\n\n2026年12月17日(木) 13:00 \n\n入金期間\n\n2026年12月17日(木) 13:00 〜 2026年12月21日(月) 23:59 \n\n【SP席ストーリーセット・SP席は申し込み時に同行者をご登録いただきます】\n\n※お申し込み～当落発表までの間に「アソビストア会員」を退会された場合、抽選対象外となりますのでご注意ください。\n\nチケットのお申し込みには『バンダイナムコID』と『本人情報』の登録が必要です。\n\nバンダイナムコIDの会員情報（生年月日含む）・お住まいの住所のご登録情報にお間違いがないか、必ずご確認ください。\n\nお申し込み途中でもご登録いただけますので、公演一覧の「申込み」からお進みください。\n\n※ご登録情報に誤りがある場合は、以下のお手続き方法をご確認ください。\n\nFAQ＞申し込みについて\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja?faq=8078913826703\n\n◆「イベントの詳細」や「公演における注意事項」は\nイベント公式サイト\nをご覧ください。\n\n◆ご来場予定のお客様はチケットご購入前に必ず以下記載事項をご確認のうえお申し込みにお進みください。\n\n◆本受付はお申し込み時に同行者をご登録いただきます。\n\n■公演に関するご案内\n\n※会場にて本人確認をさせていただく場合がございます。当日は身分証をご持参のうえ、ご来場ください。\n\n※アルコール類の持込、及び飲酒してのご入場は固くお断りいたします。\n\n※開場・開演時間は諸事情により変更になる場合がございます。それに伴うチケット代・交通費等の払戻はいたしません。\n\n※諸事情により、急遽チケット販売内容・座席レイアウトが変更となる可能性がございます。\n\n※お席によってはステージや演出の一部が見えない、もしくは見えにくい場合もございます。\n\n※2枚お申し込みの場合でも、状況により同行者と隣り同士にならない場合がございます。\n\n※必ずイベント公式サイトの内容をご確認いただき、同意のうえでお申し込みください。\n\n■申し込みに関するご案内\n\n・スマートフォン(タブレット)・PCからお申し込みいただけますが、公演当日は、申込者・同行者それぞれのスマートフォン(タブレット)で「デジタルチケット」を表示し、ご入場いただきます。\n\n・申込者・同行者ともにスマートフォン(タブレット)をお持ちでない場合はご入場いただけません。\n\n・デジタルチケットはASOBI TICKETの「マイページ」から取得していただけます。\n\n・複数枚のチケットをお申し込みされる場合、申し込み時に同行者をご登録いただきます。\n\n抽選受付の場合：受付期間終了後は、同行者の変更はできません。\n\n同行者申込時 事前登録の詳細はこちら\n\n・本受付内で同じ公演に申込者・同行者を入れ替えてお申し込みいただくことはできません。\n\n（申込者もしくは同行者として1回お申し込みをされた場合は、同じ公演に再度お申し込みいただくことはできません。）\n\n・同行者の方もバンダイナムコIDの登録が必要になります。バンダイナムコID・ASOBI TICKET推奨環境は下記よりご確認ください。\n\nバンダイナムコID アカウント登録はこちら\n\nASOBI TICKETのご利用推奨環境はこちら\n\n・万が一、公的機関から開示要請があった際にはお客様情報を提供させていただきます。\n\n・入場者情報の相違をなくすため、チケット転売を改めて固く禁止させていただきます。\n\n■チケット料金\n\n・SP席ストーリーセット 20,000円（税込）\n\n・SP席 17,800円（税込）\n\n※アリーナ前方ブロック確約・入場特典付き\n\n※セット内容等の詳細は\nイベント公式サイト\nをご確認ください。\n\n■公演に関するお問い合わせ先\n\n公演一覧の「注意事項」よりご確認ください。\n\n■年齢制限\n\n未就学児入場不可\n\n■枚数制限\n\nお一人様1公演につき2枚まで（複数公演申込可）\n\n※各公演の席種は第2希望までお申し込み可能です。選択した順番に第1希望・第2希望が決まります。席種の横に表示される番号をご確認ください。\n\n※席種選択後、枚数選択欄よりご希望の枚数をお選びください。席種により枚数の変更はできません。\n\n※1つの公演で別の席種希望をお申し込みされる場合は同じ同行者をご登録いただきます。なお、受付期間終了後は、同行者の変更はできません。\n\n＜S席ストーリーセット・S席・A席ストーリーセット・A席の受付はこちら＞\n\n【S席・A席】アソビストア一般会員先行（幕張公演）\n\nhttps://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab\n\n※「SP席ストーリーセット・SP席」受付と「S席ストーリーセット・S席・A席ストーリーセット・A席」受付の両受付にお申し込み可能となります。複数申し込みにより、お申し込み自体が無効となることもございません。ただし、同日時公演に重複してのご当選はございません。\n\n※応募多数の場合は抽選によりすべてのお申し込みが落選する可能性がございます。あらかじめご了承ください。\n\n■受付期間\n\n2026年11月21日（土）12:00～12月6日（日）23:59\n\n＜メール設定＞\n\n「@mail.asobiticket2.asobistore.jp」からのメールを受信できるように設定してください。\n\n■当落確認期間／支払い期間\n\n2026年12月17日（木）13:00～12月21日（月）23:59\n\n＜決済方法＞\n\nクレジットカード/コンビニエンスストア/ペイジー\n\n■手数料（全て税込）\n\nシステム利用料：1枚につき220円\n\n決済サービス料：1枚につき550円\n\n※チケット代とは別で手数料が発生します。\n\n■チケット受取り方法・入場方法\n\nデジタルチケット発券\n\n後日ご案内いたします\n\n※デジタルチケットは「マイページ」から取得いただけます。あわせてメールでもお知らせいたします。\n\n※取得されたデジタルチケットを公演当日にお持ちください。\n\n※公演当日は、申込者・同行者それぞれのスマートフォン(またはタブレット)に、デジタルチケットを表示してください。\n\n※座席番号は公演当日、ご入場の際に入場口で発券される「座席券」にてご案内いたします。\n\n※座席番号は事前に抽選で決まっており、先着順ではございません。\n\n■チケット申し込みに関するお問い合わせ\n\nお問い合わせフォーム\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja/requests/new\n\nよくあるご質問はFAQをご確認ください\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja\n\n受付は終了しました\n\n公演一覧\n\n2027\n\n/\n\n01\n\n/\n\n23\n\n(土)\n\n幕張イベントホール＜昼公演＞\n\nOPEN\n\n10:30\n\n/\n\nSTART\n\n11:30\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n23\n\n(土)\n\n幕張イベントホール＜夜公演＞\n\nOPEN\n\n16:00\n\n/\n\nSTART\n\n17:00\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n24\n\n(日)\n\n幕張イベントホール＜昼公演＞\n\nOPEN\n\n10:30\n\n/\n\nSTART\n\n11:30\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n24\n\n(日)\n\n幕張イベントホール＜夜公演＞\n\nOPEN\n\n16:00\n\n/\n\nSTART\n\n17:00\n\n注意事項 \n\n千葉\n\n申込み \n\nコンテンツ\n\nCHANNEL\n\nASOBI CHANNEL \n\nSTORE\n\nASOBI STORE \n\nグッズ \n\nゲーム \n\n電子書籍 \n\nCD / Blu-ray \n\nEVENT\n\nASOBI TICKET \n\nASOBI STAGE \n\nその他先行受付 \n\nサポート\n\nよくあるご質問 \n (FAQ: ASOBI TICKET) \n\nお問い合わせ \n (ASOBI TICKET) \n\nプライバシーオプション \n\n情報\n\nご利用規約 \n\n個人情報保護方針 \n\n特定商取引法に基づく表記 \n\n企業情報 \n\n©Bandai Namco Entertainment Inc. \n\n本サービスをご利用いただくには、JavaScriptを有効にしてください。\n\nWe use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners. \nCookie Policy\n\nCookies Settings\n\nReject All\n\nAccept All Cookies\n\nPrivacy Preference Center\n\nPrivacy Preference Center\n\nYour Privacy\n\nTargeting Cookies\n\nFunctional Cookies\n\nPerformance Cookies\n\nStrictly Necessary Cookies\n\nYour Privacy\n\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. \n\nBecause we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n\nCookie Policy\n\nTargeting Cookies\n\nTargeting Cookies\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites.    They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nCookies Details‎\n\nFunctional Cookies\n\nFunctional Cookies\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages.    If you do not allow these cookies then some or all of these services may not function properly.\n\nCookies Details‎\n\nPerformance Cookies\n\nPerformance Cookies\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site.    All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\nCookies Details‎\n\nStrictly Necessary Cookies\n\nAlways Active\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms.    You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\nCookies Details‎\n\nBack Button\n\nCookie List\n\nFilter Button\n\nConsent\n\nLeg.Interest\n\ncheckbox label\n\nlabel\n\ncheckbox label\n\nlabel\n\ncheckbox label\n\nlabel\n\nClear\n\ncheckbox label\n\nlabel\n\nApply\n\nCancel\n\nConfirm My Choices\n\nReject All\n\nAllow All",
+  "https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab": "ASOBI TICKET\n\nプレミアム会員とは \n\nログイン・新規登録\n\nVer.2\n\n受付一覧\n\nFAQ・お問い合わせ\n\nチケットの不正に関する報告\n\nCHANNEL\n\nSTORE\n\nEVENT\n\nCHANNEL \n\nASOBI CHANNEL TOP \n\nSTORE \n\nASOBI STORE TOP \n\nグッズ \n\nゲーム \n\n電子書籍 \n\nCD / Blu-ray \n\nEVENT \n\nASOBI TICKET \n\nASOBI STAGE \n\nその他先行受付 \n\nプレミアム会員とは \n\n閉じる \n\nグッズ\n\nゲーム\n\n電子書籍\n\nCD / Blu-ray\n\nASOBI TICKET\n\nASOBI STAGE\n\nその他先行受付\n\nキャラクター\n\nアイドルマスターシリーズ \n\nアイドルマスター \n\nアイドルマスター シンデレラガールズ \n\nアイドルマスター ミリオンライブ！ \n\nアイドルマスター SideM \n\nアイドルマスター シャイニーカラーズ \n\n学園アイドルマスター \n\nプロジェクトアイマス ヴイアライヴ \n\nテイルズ オブ シリーズ \n\n電音部 \n\n鉄拳 \n\n太鼓の達人 \n\nACE COMBAT \n\nパックマン \n\nナムコクラシック \n\nスサノオマジック \n\nガンダムシリーズ \n\nドラゴンボール \n\nラブライブ！シリーズ \n\nラブライブ！ \n\nラブライブ！サンシャイン‼ \n\nラブライブ！虹ヶ咲学園スクールアイドル同好会 \n\nラブライブ！スーパースター!! \n\n閉じる \n\nジャンル\n\nイベントグッズ \n\nトイ・ホビー \n\n生活雑貨 \n\n閉じる \n\nWEB STORE\n\nパッケージ版 \n\nSTEAM®コード \n\nASOBI TICKET TOP\n\n315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～\n\n【S席・A席】アソビストア一般会員先行（幕張公演）\n\nお知らせ\n\n【ご案内】冬季休暇に伴うカスタマー窓口休業期間について\n\n【ご案内】2027年1月1日～1月2日 ペイジーサービス休止のご案内\n\n【重要】バンダイナムコID住所登録方法変更によるメンテナンスのお知らせ・登録情報更新のお願い\n\n受付情報\n\n抽選 \n\n315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～\n\n【S席・A席】アソビストア一般会員先行（幕張公演）\n\n受付期間\n\n2026年11月21日(土) 12:00 〜 2026年12月6日(日) 23:59 \n\n結果発表\n\n2026年12月17日(木) 13:00 \n\n入金期間\n\n2026年12月17日(木) 13:00 〜 2026年12月21日(月) 23:59 \n\n※お申し込み～当落発表までの間に「アソビストア会員」を退会された場合、抽選対象外となりますのでご注意ください。\n\nチケットのお申し込みには『バンダイナムコID』と『本人情報』の登録が必要です。\n\nバンダイナムコIDの会員情報（生年月日含む）・お住まいの住所のご登録情報にお間違いがないか、必ずご確認ください。\n\nお申し込み途中でもご登録いただけますので、公演一覧の「申込み」からお進みください。\n\n※ご登録情報に誤りがある場合は、以下のお手続き方法をご確認ください。\n\nFAQ＞申し込みについて\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja?faq=8078913826703\n\n◆「イベントの詳細」や「公演における注意事項」は\nイベント公式サイト\nをご覧ください。\n\n◆ご来場予定のお客様はチケットご購入前に必ず以下記載事項をご確認のうえお申し込みにお進みください。\n\n■公演に関するご案内\n\n※会場にて本人確認をさせていただく場合がございます。当日は身分証をご持参のうえ、ご来場ください。\n\n※アルコール類の持込、及び飲酒してのご入場は固くお断りいたします。\n\n※開場・開演時間は諸事情により変更になる場合がございます。それに伴うチケット代・交通費等の払戻はいたしません。\n\n※諸事情により、急遽チケット販売内容・座席レイアウトが変更となる可能性がございます。\n\n※お席によってはステージや演出の一部が見えない、もしくは見えにくい場合もございます。\n\n※2枚以上お申し込みの場合でも、状況により同行者と隣り同士にならない場合がございます。\n\n※必ずイベント公式サイトの内容をご確認いただき、同意のうえでお申し込みください。\n\n■申し込みに関するご案内\n\n・スマートフォン(タブレット)・PCからお申し込みいただけますが、公演当日は、申込者・同行者それぞれのスマートフォン(タブレット)で「デジタルチケット」を表示し、ご入場いただきます。\n\n・申込者・同行者ともにスマートフォン(タブレット)をお持ちでない場合はご入場いただけません。\n\n・デジタルチケットはASOBI TICKETの「マイページ」から取得していただけます。\n\n・複数枚お申し込みされる方はご来場前に必ず同行者の方へチケットの分配をお願いいたします。チケットを分配いただいていない場合は、同行者の方は入場できません。\n\n分配方法の詳細はこちら\n\n・同行者の方もバンダイナムコIDの登録が必要になります。バンダイナムコID・ASOBI TICKET推奨環境は下記よりご確認ください。\n\nバンダイナムコID アカウント登録はこちら\n\nASOBI TICKETのご利用推奨環境はこちら\n\n・万が一、公的機関から開示要請があった際にはお客様情報を提供させていただきます。\n\n・入場者情報の相違をなくすため、チケット転売を改めて固く禁止させていただきます。\n\n■チケット料金\n\n・S席ストーリーセット 15,000円（税込）\n\n・S席 12,800円（税込）\n\n・A席ストーリーセット 12,000円（税込）\n\n・A席 9,800円（税込）\n\n※S席ストーリーセット・S席：入場特典付き\n\n※セット内容等の詳細は\nイベント公式サイト\nをご確認ください。\n\n■公演に関するお問い合わせ先\n\n公演一覧の「注意事項」よりご確認ください。\n\n■年齢制限\n\n未就学児入場不可\n\n■枚数制限\n\nお一人様1公演につき4枚まで（複数公演申込可）\n\n※各公演の席種は第4希望までお申し込み可能です。選択した順番に第1希望・第2希望～が決まります。席種の横に表示される番号をご確認ください。\n\n※席種選択後、枚数選択欄よりご希望の枚数をお選びください。席種により枚数の変更はできません。\n\n＜SP席ストーリーセット・SP席の受付はこちら＞\n\n 【SP席】アソビストア一般会員先行（幕張公演）\n\nhttps://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4\n\n※「SP席ストーリーセット・SP席」受付と「S席ストーリーセット・S席・A席ストーリーセット・A席」受付の両受付にお申し込み可能となります。複数申し込みにより、お申し込み自体が無効となることもございません。ただし、同日時公演に重複してのご当選はございません。\n\n※応募多数の場合は抽選によりすべてのお申し込みが落選する可能性がございます。あらかじめご了承ください。\n\n■受付期間\n\n2026年11月21日（土）12:00～12月6日（日）23:59\n\n＜メール設定＞\n\n「@mail.asobiticket2.asobistore.jp」からのメールを受信できるように設定してください。\n\n■当落確認期間／支払い期間\n\n2026年12月17日（木）13:00～12月21日（月）23:59\n\n＜決済方法＞\n\nクレジットカード/コンビニエンスストア/ペイジー\n\n■手数料（全て税込）\n\nシステム利用料：1枚につき220円\n\n決済サービス料：1枚につき550円\n\n※チケット代とは別で手数料が発生します。\n\n■チケット受取り方法・入場方法\n\nデジタルチケット発券・分配開始\n\n後日ご案内いたします\n\n※デジタルチケットは「マイページ」から取得いただけます。あわせてメールでもお知らせいたします。\n\n※取得されたデジタルチケットを公演当日にお持ちください。\n\n※公演当日は、申込者・同行者それぞれのスマートフォン(またはタブレット)に、デジタルチケットを表示してください。\n\n※座席番号は公演当日、ご入場の際に入場口で発券される「座席券」にてご案内いたします。\n\n※座席番号は事前に抽選で決まっており、先着順ではございません。\n\n■チケット申し込みに関するお問い合わせ\n\nお問い合わせフォーム\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja/requests/new\n\nよくあるご質問はFAQをご確認ください\n\nhttps://faq.asobiticket2.asobistore.jp/hc/ja\n\n受付は終了しました\n\n公演一覧\n\n2027\n\n/\n\n01\n\n/\n\n23\n\n(土)\n\n幕張イベントホール＜昼公演＞\n\nOPEN\n\n10:30\n\n/\n\nSTART\n\n11:30\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n23\n\n(土)\n\n幕張イベントホール＜夜公演＞\n\nOPEN\n\n16:00\n\n/\n\nSTART\n\n17:00\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n24\n\n(日)\n\n幕張イベントホール＜昼公演＞\n\nOPEN\n\n10:30\n\n/\n\nSTART\n\n11:30\n\n注意事項 \n\n千葉\n\n申込み \n\n2027\n\n/\n\n01\n\n/\n\n24\n\n(日)\n\n幕張イベントホール＜夜公演＞\n\nOPEN\n\n16:00\n\n/\n\nSTART\n\n17:00\n\n注意事項 \n\n千葉\n\n申込み \n\nコンテンツ\n\nCHANNEL\n\nASOBI CHANNEL \n\nSTORE\n\nASOBI STORE \n\nグッズ \n\nゲーム \n\n電子書籍 \n\nCD / Blu-ray \n\nEVENT\n\nASOBI TICKET \n\nASOBI STAGE \n\nその他先行受付 \n\nサポート\n\nよくあるご質問 \n (FAQ: ASOBI TICKET) \n\nお問い合わせ \n (ASOBI TICKET) \n\nプライバシーオプション \n\n情報\n\nご利用規約 \n\n個人情報保護方針 \n\n特定商取引法に基づく表記 \n\n企業情報 \n\n©Bandai Namco Entertainment Inc. \n\n本サービスをご利用いただくには、JavaScriptを有効にしてください。\n\nWe use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners. \nCookie Policy\n\nCookies Settings\n\nReject All\n\nAccept All Cookies\n\nPrivacy Preference Center\n\nPrivacy Preference Center\n\nYour Privacy\n\nTargeting Cookies\n\nFunctional Cookies\n\nPerformance Cookies\n\nStrictly Necessary Cookies\n\nYour Privacy\n\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. \n\nBecause we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n\nCookie Policy\n\nTargeting Cookies\n\nTargeting Cookies\n\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites.    They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\n\nCookies Details‎\n\nFunctional Cookies\n\nFunctional Cookies\n\nThese cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages.    If you do not allow these cookies then some or all of these services may not function properly.\n\nCookies Details‎\n\nPerformance Cookies\n\nPerformance Cookies\n\nThese cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site.    All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.\n\nCookies Details‎\n\nStrictly Necessary Cookies\n\nAlways Active\n\nThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms.    You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.\n\nCookies Details‎\n\nBack Button\n\nCookie List\n\nFilter Button\n\nConsent\n\nLeg.Interest\n\ncheckbox label\n\nlabel\n\ncheckbox label\n\nlabel\n\ncheckbox label\n\nlabel\n\nClear\n\ncheckbox label\n\nlabel\n\nApply\n\nCancel\n\nConfirm My Choices\n\nReject All\n\nAllow All",
+  "https://x.com/SideM_official/status/2126873801501888558": "X の投稿(fxtwitter で読んだ原文)\n投稿: https://x.com/SideM_official/status/2126873801501888558\n投稿者: アイドルマスター SideM【ブランド公式】 (@SideM_official)\n投稿日時(日本時間): 2026-11-29 12:00\n本文:\n【イベント情報】\n／\n#SideMFANFES_WSI\n📢長野公演 一般販売（先着）\n　お申し込み受付中！\n＼\n\nぜひ現地会場で一緒に盛り上がりましょう💪🔥\nこの機会をお見逃しなく！\n\nお申込みはこちら！\n▶https://asobiticket2.asobistore.jp/receptions/c6c3c94b-a11f-498e-ab1e-476739b295d8\n\n#SideM\n添付: 写真 1件(画像・動画の中の文字は、この原文には含まれない)"
+ },
+ "expect": {
+  "status": "ok",
+  "sources": [
+   "https://asobiticket2.asobistore.jp/receptions/3c6ccf24-ae0a-4ab3-a61d-3cb4a01937d4",
+   "https://asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab"
+  ]
+ }
+}

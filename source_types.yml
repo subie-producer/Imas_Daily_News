@@ -153,6 +153,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - esusokuhou.blog.jp    # 他所の SS を集めて載せるまとめサイト
   - yoridukoya.doorblog.jp # 合議で追加: 運営者情報なし。他者のX投稿を写したまとめ記事の媒体
   - xtrends.today         # 合議で追加: 運営情報で公開データの集計と明記。独自取材の形跡なし
   - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
@@ -1519,6 +1520,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - Chojun_Anime        # TVアニメ『超巡！超条先輩』公式。アイマス楽曲を使った他作品の公式
     - movic_pr            # 合議で追加: シャイニーカラーズPOPUP SHOPの企画販売元による発信
     - BushiM_info         # 合議で追加: 283PRODUCTION商品の販売元による事後通販告知と見て当事者
     - side_mix            # 合議で追加: VIP席抽選は主催・チケット販売側の発信と見られる
@@ -1867,7 +1869,6 @@ link_types:
   youtube.com/watch?v=AoK8VSV1n0Q: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2130595816976810389(公式)。リンク元が紹介する灯里愛夏の自作ショート動画そのもの
   asobiticket2.asobistore.jp/receptions/a76e8cbd-8f59-47f7-aaf3-a5df54767b2f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20448(公式)。リンク元の受付URLと同じ、CLASH M@TCH現地チケットの申込ページ
   youtube.com/watch?v=ykTRa6fU_Tc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2130580713942770078(公式)。告知の初星学園放送部 #117の配信動画
-  x.com/i/status/2130311687438008432: ファン      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/Wakari_ko/status/2130691772863197292(ファン)。元投稿は同番組のED感想の引用。相手の不明は本文未読のため
   shop.asobistore.jp/products/detail/249852-4sm_c001-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2130603379843870988(公式)。告知の等身大パネル受注の商品ページ
   shop.asobistore.jp/feature/gakuen_GearbeatConcerto: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2130542962912247958(公式)。告知のポップアップストアのWEB受注ページ
   lnk.to/LACA-35333_25333: 準公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2120084310506287553(準公式)。告知にあるSweetの販売ページ(CD SHOP)
@@ -2224,7 +2225,6 @@ link_types:
   t.co/dVaE8WMfgp: 公式                         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2113266096036065319(公式)。告知のURLが展開する3rdLIVE現地チケット先行受付ページ
   nicovideo.jp/watch/lv351405530: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://columbia.jp/idolmaster/imasnews/261023.html(準公式)。告知の番組配信URLで、HOURGLASS初公開回のCINDERELLA PAR
   lnk.to/FRAME_2DMV: 準公式                       # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2113616430545686544(準公式)。ULTIMATE FLAMEの配信・DLページで、2DMV告知と同じ楽曲
-  esusokuhou.blog.jp/archives/21947646.html: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SSmaniax/status/2113639171688464663(ファン)。投稿が紹介するSS記事本文のページ（765プロ題材のエヴァSS）
   asobiticket2.asobistore.jp/receptions/a911b189-ae4a-4bc6-9f15-729201d4ff7c: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20181(公式)。告知の受付URLと同じ、3rdLIVE現地チケットの先行受付ページ
   store.playstation.com/ja-jp/product/JP0700-CUSA18927_00-IMASSGAMDELX0001: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2113229817999213055(公式)。告知のセール対象と同じデジタルデラックス版の購入ページ
   imas-cinderella-yamanashi.com/2026/: 公式     # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_19733(公式)。同じ周遊イベントの公式サイトで、告知の開催内容と一致する

@@ -9,6 +9,7 @@
 - `add_source`: 足りない出典を sources に加える。素材にある url か、fetch_page.py で読んで確かめた一次情報・報道の url(後者は new_facts にも書く)。指摘に url があれば、それを fetch_page.py で読んで加える
   R5 の指摘に足す出典は、fetch_page.py の出力の `出典の種別:` が 公式・準公式・報道 のページか、種別が 公式・準公式 の素材の url。当事者・二次情報を足しても R5 は解消しない。届かなければ status を decline にし、decline_code を NO_PRIMARY_SOURCE にして、試したページを decline_detail に書く
 - R18(前提の飛ばし)は、主題の企画・機能・用語が何かと、ここまでの経緯(本紙の直前の記事で何が起きたか: 終了・開始・変更 など)の両方を、段落を足して書いてよい(R18 の指摘1件につき2段落まで。箇条書きは1段落と数える)。経緯は、本紙の過去の記事を新しい順に並べ(`grep -l <名前> docs/_posts/*.md | sort -r | head -5`)、上の5本を必ず全部読み、直前の記事で最後に起きたことまで書く。説明は指摘の expected が挙げた出典か、古い記事から取る。書く事実が素材の facts か現在の記事の verified_facts にあれば、その id を指す。無ければ読んだ記事の sources を fetch_page.py で読み、new_facts に書いて指す
+- R21(違いの無い書き分け)は、申込・購入の行き先を1つも消さずに、リンクの文字を対象の名前にして書き直す(「申し込みは [A席](url1)・[B席](url2) から」)
 - `drop_source`: 食い違う弱い出典を sources から外し、記事は強い出典に合わせる
 - `drop_article`: 記事として成立しないなら、status を decline にして decline_code と decline_detail を書く
 - ページは fetch_page.py で読む。Web 検索はページを探すのに使い、検索結果や fetch_page.py 以外の手段で読んだ内容は根拠にしない。

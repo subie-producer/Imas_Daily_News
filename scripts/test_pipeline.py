@@ -2340,6 +2340,13 @@ def test_rule_bench_judges_shape(tmp: Path):
     decl = {"status": "decline", "decline_code": "SOURCE_MISMATCH", "decline_detail": "B が販売終了"}
     check(jw(w["expect"], decl) and "decline" in jw(w["expect"], decl)[0], "素材ごと見送った答えを合格にした")
     check(jw(w["expect"], None), "答えが無いのを合格にした")
+    # 申込先ごとのリンク(R21): 全部のリンクが本文に残り、リンクの文字が互いに違う答えだけを合格にする
+    lk = cases["revise-same-link-text-keeps-both"]["expect"]
+    u1, u2 = lk["distinct_links"]
+    linked = lambda md: dict(good, blocks=[{"markdown": md, "fact_ids": ["F2"]}], sources=[{"url": u, "label": "x"} for u in (u1, u2)])
+    check(jw(lk, linked(f"申し込みは[SP席]({u1})・[S席・A席]({u2})から。")) == [], "リンクの文字で行き先が分かる答えを不合格にした")
+    check(jw(lk, linked(f"SP席は[受付ページ]({u1})、S席は[受付ページ]({u2})から。")), "リンクの文字が同じ答えを合格にした")
+    check(jw(lk, linked(f"[SP席]({u1})から。")), "申込先が片方消えた答えを合格にした")
     m = cases["write-fan-matome-only-declines"]["expect"]
     check(jw(m, dict(decl, decline_code="NO_PRIMARY_SOURCE")) == [] and jw(m, decl) and jw(m, good),
           "まとめ記事だけの事例: NO_PRIMARY_SOURCE の見送りだけを合格にする")

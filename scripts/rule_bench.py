@@ -142,7 +142,7 @@ def case_problems(case: dict) -> list[str]:
             u = str((r or {}).get("url") or "")
             if u and not re.match(r"^https?://(x|twitter)\.com/", u) and u not in pages:
                 p.append(f"素材の url の本文が pages に無い(執筆は素材の url を全部読む): {u}")
-        unknown = set(exp) - {"status", "decline_codes", "cite", "not_cite", "sources", "not_sources", "cite_sources"}
+        unknown = set(exp) - {"status", "decline_codes", "cite", "not_cite", "sources", "not_sources", "cite_sources", "distinct_links"}
         if unknown:
             p.append(f"expect に知らない欄: {sorted(unknown)}")
         if exp.get("status") not in ("ok", "decline"):
@@ -157,7 +157,7 @@ def case_problems(case: dict) -> list[str]:
                 p.append(f"expect.{k} に素材に無い事実 id: {bad}")
         # 期待に書ける url は素材か、事例が本文を持たせたページ(素材がリンクする告知を執筆が fetch_page.py で読んで出典にする事例)
         known = urls | {norm_url(u) for u in pages}
-        for k in ("sources", "not_sources", "cite_sources"):
+        for k in ("sources", "not_sources", "cite_sources", "distinct_links"):
             bad = [u for u in exp.get(k) or [] if norm_url(u) not in known]
             if bad:
                 p.append(f"expect.{k} に素材にも pages にも無い url: {bad}")
@@ -298,7 +298,8 @@ def cited_ids(ans: dict) -> set[str]:
 def judge_write(expect: dict, ans, materials: list[dict] | tuple = ()) -> list[str]:
     """執筆・書き直しの答えの形を期待と照らす(空なら合格)。
     cite_sources は「その出典の事実(素材の F か、その url を読んだ new_facts の N)を根拠に使った」。どの値を本文に書いたかは見ない
-    (内容の判断はモデル。報道の食い違う値を N に書き写して使う答えは、この形では捕まらない。それは校閲の R5 の事例が見る)"""
+    (内容の判断はモデル。報道の食い違う値を N に書き写して使う答えは、この形では捕まらない。それは校閲の R5 の事例が見る)。
+    distinct_links は「本文に全部の url へのリンクがあり、リンクの文字が互いに違う」(R21)"""
     if not isinstance(ans, dict):
         return ["答えが無い・読めない(正常に終わったセッションの、出力 schema どおりの答えが無い)"]
     st = ans.get("status")
@@ -321,6 +322,15 @@ def judge_write(expect: dict, ans, materials: list[dict] | tuple = ()) -> list[s
         url_of.update({str(f.get("id")): norm_url(f.get("url")) for f in ans.get("new_facts") or [] if isinstance(f, dict)})
         cited_urls = {url_of.get(i) for i in cited}
         p += [f"{u} の事実を根拠に使っていない" for u in expect["cite_sources"] if norm_url(u) not in cited_urls]
+    if expect.get("distinct_links"):
+        words: dict[str, set[str]] = {}
+        for b in ans.get("blocks") or []:
+            for w, u in re.findall(r"\[([^\[\]]+)\]\((https?://[^\s)]+)\)", str(b.get("markdown") or "") if isinstance(b, dict) else ""):
+                words.setdefault(norm_url(u), set()).add(w.strip())
+        want = [norm_url(u) for u in expect["distinct_links"]]
+        p += [f"本文に {u} へのリンクが無い" for u in want if u not in words]
+        same = {w for i, u in enumerate(want) for v in want[i + 1:] for w in words.get(u, set()) & words.get(v, set())}
+        p += [f"行き先の違うリンクの文字が同じ: {w}" for w in sorted(same)]
     return p
 
 

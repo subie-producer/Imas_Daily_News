@@ -91,6 +91,9 @@ suffix_types:
 
 # --- 報道: 独立した報道メディア ---
 press_domains:
+  - itmedia.co.jp         # ITmedia(自ら取材・執筆する報道媒体)
+  - automaton-media.com   # AUTOMATON(自ら取材・執筆するゲーム報道媒体)
+  - jomo-news.co.jp       # 上毛新聞
   - kumanichi.com         # 合議で追加: 記者会見に出席し社長の発言を引用。写真はJR提供
   - niigata-nippo.co.jp   # 合議で追加: 独立した報道機関の新潟日報社が、市議会一般質問を取材して報じた記事
   - ascii.jp              # 合議で追加: 独立媒体。署名記者あり、取材・感想を含む記事。学マス発表の告知の言い換えのみでは
@@ -152,11 +155,9 @@ x_mirror_domains:
 secondary_domains:
   - yoridukoya.doorblog.jp # 合議で追加: 運営者情報なし。他者のX投稿を写したまとめ記事の媒体
   - xtrends.today         # 合議で追加: 運営情報で公開データの集計と明記。独自取材の形跡なし
-  - itmedia.co.jp         # 合議で追加: Cygamesの発表とXの告知を言い換えた記事。取材の形跡はない
   - news.blockchaingame.jp # 合議で追加: 署名は編集部。NHNテコラス発表と各社公式の告知・投稿を時系列に整理
   - media.raxus.inc       # 合議で追加: 署名は編集部のみ。公式リセールの告知を言い換えて伝えている
   - getdaytrends.com      # 合議で追加: Twitterのトレンドを集計して転載。運営者の記載なし
-  - automaton-media.com   # 合議で追加: Cygamesの発表を言い換えて伝える記事、独自取材の形跡なし
   - xtwittertrends.com    # 合議で追加: X由来の順位を写して掲載。Xと無関係と明記、運営者情報は見つからず
   - fanmetry.jp           # 合議で追加: 公式発表をもとにAI・機械集計で記事化。署名は編集部、定型構成
   - applion.jp            # 合議で追加: 編集部名のみ。ゲーム速報は公式発表を言い換えた定型記事
@@ -317,11 +318,12 @@ party_paths:
   # 楽天市場は5万店以上が同居する出店型モール。ドメインごと当事者にはできない(監査指摘)
   - item.rakuten.co.jp/amiami                   # あみあみ(販売店)
   - item.rakuten.co.jp/f272078-takatsuki        # 高槻市ふるさと納税
+  - site.nicovideo.jp                           # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
 
 party_domains:
+  - cygames.co.jp         # デレステ・シンデレラガールズの開発会社
   - bandainamcoent.co.jp  # 合議で追加: 社名・会社概要が運営者。IM以外も含む総合企業サイト
   - netdreamers.co.jp     # 合議で追加: netkeibaとのコラボ企画を主催・発信するコラボ先の会社
-  - site.nicovideo.jp     # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
   - shop2.netkeiba.com    # 合議で追加: コラボグッズの販売元。netkeiba 自社ショップの告知で、運営は株式会社ネッ
   - shop.netkeiba.com     # 合議で追加: netkeiba運営会社の販売元。アイマス以外のコラボ先で、アイマス本体ではない
   - gkms.remoment.jp      # 合議で追加: 催しの告知・整理券・販売情報。主催側の一次発信
@@ -573,6 +575,7 @@ video_channels:
 
 video_ids:
   当事者:
+    - oCmI57v90XY         # @AIChannel(Kizuna AI)「一旦愛して♡ 踊ってみた」。上水流宇宙とのコラボ先
     - lv351842470         # 機械で追加: ch.nicovideo.jp/shogi「【市長vs町長】BOTTOたかつき中将棋対局 第7局 - 2」
     - uE8Eiu1p6XM         # 機械で追加: @GoodsmileJP「【超巡！超条先輩】「READY!!」リリックビデオ」
     - AUMtL0I6_44         # 機械で追加: @GoodsmileJP「【第10話ノンクレジットエンディング】TVアニメ『超巡！超条」
@@ -589,6 +592,8 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - x6gyI2Cul-o         # @imas-official「プライスレス ドーナッCyu♡ | Pop'n ToyBox!!」
+    - kGYw2sS49c0         # @KamizuruCosmo「DIAMOND JOKER 踊ってみた」
     - -wTKlB20LJo         # 機械で追加: @TomoriManaka「【クリスマス企画】煩悩もケーキも燃やす配信【#ヴイアラ/灯里」
     - cuNR9IrSzBQ         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
     - jQ_oVR-TM2I         # 機械で追加: @imas-official「【SideM】パッションチャレンジ We are 315！特」
@@ -1776,7 +1781,6 @@ x_posts:
 link_types:
   youtube.com/watch?v=KXpGinoNKdY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136024083053916243(公式)。宇宙の踊ってみたショート動画そのもの。告知と同じ動画
   www.pub-hub.com/index.php/sideM3: 公式        # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20679(公式)。HUB×SideMコラボの特設ページ。告知と同じ企画
-  www.itmedia.co.jp/news/article/2612/24/2000004359/: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/haireriah/status/2136124259818991899(ファン)。ミリシタ開発環境の不正アクセスの記事。告知内容と同じ件
   nicovideo.jp/watch/lv351823433: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2135933505787834754(準公式)。315プロNight!12/18放送の本編タイムシフト先。告知と同じ番組
   asobiticket2.asobistore.jp/receptions/8eedb0e4-6dd8-4c12-b2a8-b5eb135aa1dc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2130133849082622050(公式)。同じ先行受付ページ。ミリシタ10thLIVE公演概要の告知と一致
   x.com/i/status/2136008996108546204: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136031108555038764(公式)。リンク元はこの投稿のリポスト。候補材料で同じグッズ告知と確認。相手の不明は候補未
@@ -1859,7 +1863,6 @@ link_types:
   youtube.com/watch?v=l_Ldmw4i9u4: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2130867606034809028(公式)。告知のACE COMBAT ZERO配信の視聴先で、同じACEZERO回
   fullahead-tradingcard.com/shopdetail/000000034531: 当事者 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/fullaheadtaisen/status/2130852504086757561(当事者)。リンク元と同じくじ商品の購入ページ（アイドルマスターツアーズくじ/1口500円）
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsNy1jUNck6E5Boq5Ni9tgygZURFFQNVNLUFo4M1M5QjAwSUVVRUJLSVpYNC4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2127689409785160099(公式)。リンク元と同じフォームURL。有村麻央への誕生日メッセージ募集の受付ページ
-  www.cygames.co.jp/news/id-25214/: 二次情報        # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32744(二次情報)。リンク元はスタステのAWS移行・再開告知。リンク先も同件で移行を告知
   youtube.com/watch?v=XQSxWPUZdCI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2130592034730004869(公式)。投稿者がレトラのチャンネル。リンク元が紹介する動画そのもの
   youtube.com/watch?v=AoK8VSV1n0Q: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2130595816976810389(公式)。リンク元が紹介する灯里愛夏の自作ショート動画そのもの
   asobiticket2.asobistore.jp/receptions/a76e8cbd-8f59-47f7-aaf3-a5df54767b2f: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20448(公式)。リンク元の受付URLと同じ、CLASH M@TCH現地チケットの申込ページ
@@ -1921,7 +1924,6 @@ link_types:
   www.tiktok.com/@sidem_315production/video/7713805198078119189?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2127255046890938836(公式)。TikTokはSideM公式の同じ映画PR動画(宵闇のイリュージョン最強マジve
   www.lantis.jp/imas/release_LACA-25291.html: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2127311675691085984(公式)。リンク元はCD発売告知で、リンク先は同じ品番LACA-25291の発売情報ページ
   youtube.com/watch?v=aIqHGpGlFxU: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2126647296657912060(公式)。同じ初星学園放送部のレコーディング裏話の切り抜き。告知と同じ企画の動画
-  youtube.com/watch?v=x6gyI2Cul-o: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/ANXIN_Ds/status/2095889633007861788(ファン)。告知題名にトイボ視聴あり、本文の例がこの公式動画そのもの
   www.tiktok.com/@sidem_315production/video/7712769447328533781?is_from_webapp=1&sender_device=pc: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2126949291637850529(公式)。本文先頭の動画が清澄九郎ver.で、告知のTikTok動画と一致
   music.youtube.com/playlist?list=PLRARElcQ842s: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2127027388076917167(公式)。DAY2歌唱曲のYouTube Musicプレイリスト。告知と同じもの
   asobiticket2.asobistore.jp/receptions/eecc1637-f2f1-4791-9277-e8a74cf58bab: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20406(公式)。同じFESの幕張S/A席の申込受付。告知本文に記載のURL
@@ -2037,7 +2039,6 @@ link_types:
   x.com/i/status/2120838471107686485: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2120855429421162539(公式)。リンク先はvα-live音泉ラジオの題名・メール募集の告知そのもの
   www.onsen.ag/program/va-liv: 公式             # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2120855429421162539(公式)。告知と同じラジオ番組『vα-livがすくすく育つラジオ（卵）』の番組ページ
   youtube.com/watch?v=ziG6nPFb9xQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2120531997915222401(公式)。城ヶ崎美嘉の11/12誕生日祝福ショートで、告知と同じ内容
-  youtube.com/watch?v=oCmI57v90XY: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/s_tyunp_im/status/2113598083175235750(ファン)。告知の『一旦愛して♡』踊ってみた動画そのもの
   youtube.com/watch?v=WFkeFP72e6Y: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2120169613933822201(公式)。天空橋朋花の11/11誕生日祝福ショートで、告知と同じ内容
   youtube.com/watch?v=9ZVOmQ8umTg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2120169613933822201(公式)。相川千夏の11/11誕生日祝福ショートで、告知と同じ内容
   youtube.com/watch?v=88tqpiCIzQs: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2120142412161163546(公式)。IM＠S RADIO #5天音ゆかり回のアフタートーク配信で、告知と同じ
@@ -2060,11 +2061,8 @@ link_types:
   shop.asobistore.jp/products/detail/241199-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2120184712438120918(公式)。紫雲清夏誕生日記念セット2026の購入ページで、告知の生誕記念グッズと同じ商品
   youtube.com/watch?v=yI28sfoghXo: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2119807227229778175(公式)。黒埼ちとせの誕生日お祝いショート動画で、告知と同じもの
   youtube.com/watch?v=PyV266jKW78: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2119626034673074235(公式)。愛夏の切り抜きショート動画で、告知の動画と同じもの
-  www.shochiku.co.jp/cinema/lineup/%E5%8A%87%E5%A0%B4%E7%89%88-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-sidem-f%EF%BC%A0ntastic-battle-fes-%EF%BD%9Ewho-goes-first%EF%BD%9E/: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gogo5gogo3/status/2119767959552061782(ファン)。劇場版SideMの公開情報ページで、告知の作品と同じもの
-  convenicheck.com/newitem/newit_lawson/140393/: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/convenichecker/status/2119808722335871070(ファン)。学マス×ローソンのグッズ販売・予約ページで、告知と同じ商品
   shop.asobistore.jp/products/detail/250921-00-00-00: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2119731727904202849(公式)。リンク元もDuet Song Collection第2弾の3種セット予約告知で、
   gakuen-label.idolmaster-official.jp/news/5eb_7303fh: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2119710742069023065(公式)。リンク元もインスト音源17曲の公開告知で、リンク先は同じ公開の案内
-  youtube.com/watch?v=SYknvFikB8I: 二次情報         # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32664(二次情報)。同じ映画舞台挨拶の動画。元記事本文も同催しの報道。相手は本文を未確認
   youtube.com/watch?v=qv4STKcBqTY: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/beasu_shinryu/status/2119473365312491699(ファン)。快盗Vの吹奏楽アレンジ投稿告知。リンク先は同じ動画
   youtube.com/watch?v=fFkKb0H5Ets: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2119358131822318018(公式)。上水流宇宙のテキトーリョク踊ってみた告知。リンク先は同じ動画
   nex-tone.link/pPju4A8WE: 公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2119383523870318905(公式)。FANTASTIC GATHERING!の配信開始告知。リンク先は同曲の配信ペー
@@ -2093,7 +2091,6 @@ link_types:
   shop.asobistore.jp/feature/cg_apai: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2118177251040899250(公式)。告知のApple of my アイ公式グッズ事前販売と同じ企画のページ
   shop.asobistore.jp/category/sidem_bd2026: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2118267075516940364(公式)。告知の315 Celebration Bouquet記念グッズと同じ商品シリーズ
   youtube.com/watch?v=poj4YNDJ6HY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2117905151424114909(公式)。『Stranger Things 踊ってみた with 愛夏』で、告知の動画と同
-  youtube.com/watch?v=kGYw2sS49c0: ファン         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shigrenium/status/2118022141128094136(ファン)。『DIAMOND JOKER』踊ってみた動画で、告知の動画と同じ
   youtube.com/watch?v=Ri6YYFLUi1o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2117995288468332797(公式)。辻野あかりの誕生日お祝いムービーで、告知の動画そのもの
   lnk.to/HighJoker_2DMV: 準公式                   # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2117949989645422707(準公式)。同曲『POPPIN' PLANET』の配信・DL先で、告知の2DMVと同じ作品
   forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FUMEJWV0lXWktTUlBFMEtOSzlGU1ZJWlRSNS4u: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2117904685826802098(公式)。おたより募集フォームで、リンク元の告知と同じ『よしちづラジオ』の応募先
@@ -2126,8 +2123,6 @@ link_types:
   palverse-figure.com/product/product-3709/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2116039627887014276(公式)。PalVerse学園アイドルマスターvol.2の商品ページで告知と同じ商品
   lnk.to/TPMjsn: 公式                           # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2116092768145535342(公式)。告知本文に載るGravure Solo Collection Vol.2の予約受
   asobiticket2.asobistore.jp/receptions/eea32b55-afb5-4ff8-be1b-f9ed1bf22008: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20072(公式)。受付期間・結果発表・入金期間が告知と一致する同じ合同ライブの先行受付ページ
-  gotoken-shop.jp/SHOP/109990.html: 二次情報        # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32618(二次情報)。リンク元は同商品の予約開始告知で、リンク先はその予約ページ
-  www.jomo-news.co.jp/articles/-/1053725: 二次情報  # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32613(二次情報)。リンク元の題名・本文は同記事。相手の「内容なし」は材料の欠落で誤り
   youtube.com/watch?v=lGb1zNIqjHI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2115820965720474090(公式)。月宮雅のお祝いムービーで、告知の誕生日企画と同じ
   youtube.com/watch?v=bc620bZt3No: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2115730363486200109(公式)。宇宙のショート動画「お返事まだカナ」で、告知の公開動画と同じ
   youtube.com/watch?v=_xkM67zBPFs: 準公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/lantis_imasSC/status/2115821871614906856(準公式)。アルストロメリア「BEAM」2DMVの動画で、告知の配信楽曲と同じ
@@ -2231,6 +2226,5 @@ link_types:
   lnk.to/FRAME_2DMV: 準公式                       # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2113616430545686544(準公式)。ULTIMATE FLAMEの配信・DLページで、2DMV告知と同じ楽曲
   esusokuhou.blog.jp/archives/21947646.html: ファン # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SSmaniax/status/2113639171688464663(ファン)。投稿が紹介するSS記事本文のページ（765プロ題材のエヴァSS）
   asobiticket2.asobistore.jp/receptions/a911b189-ae4a-4bc6-9f15-729201d4ff7c: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20181(公式)。告知の受付URLと同じ、3rdLIVE現地チケットの先行受付ページ
-  t.co/3hmncJBhSz: 二次情報                         # リンク元から引き継ぎ(合議で関係を確認): https://imasnews765.com/?p=32585(二次情報)。リンク元はこのCDの発売告知。リンク先はそのCDの特設サイト
   store.playstation.com/ja-jp/product/JP0700-CUSA18927_00-IMASSGAMDELX0001: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2113229817999213055(公式)。告知のセール対象と同じデジタルデラックス版の購入ページ
   imas-cinderella-yamanashi.com/2026/: 公式     # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_19733(公式)。同じ周遊イベントの公式サイトで、告知の開催内容と一致する

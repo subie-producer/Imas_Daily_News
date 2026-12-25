@@ -15835,6 +15835,21 @@ def test_link_inheritance(tmp: Path):
         fm = yaml.safe_load(art.read_text(encoding="utf-8").split("---\n")[1])
         types, src = retag_sources.resolve(fm)
         got = {s["url"]: t for s, t in zip(fm["sources"], types)}
+        # ファン・報道・二次情報が張ったリンク先は、張った側の種別を引き継ぐ対象にしない(2026-12-25 号: ファンの投稿が張った
+        # ITmedia の記事が「ファン」になり、一面のバッジまで「ファン」になった)。当事者が張ったものは対象
+        weak = {t: f"https://weak{i}.example/a" for i, t in enumerate(("ファン", "報道", "二次情報", "当事者"))}
+        kept_index, kept_classify = cs.link_index, cs.classify_source
+        (tmp / "candidates" / "2026-10-17.json").write_text(json.dumps(
+            [cand_row(f"w{i}", u, source_type="未確認") for i, u in enumerate(weak.values())]), encoding="utf-8")
+        cs.link_index = lambda: ({pipelib.link_key(u): [f"https://src.example/{t}"] for t, u in weak.items()}, {})
+        cs.classify_source = lambda u: u.rsplit("/", 1)[1] if u.startswith("https://src.example/") else kept_classify(u)
+        kept_only, cs.POSTS_ONLY = cs.POSTS_ONLY, None
+        try:
+            todo = cs.link_candidates("2026-10-17")[0]
+        finally:
+            cs.link_index, cs.classify_source, cs.POSTS_ONLY = kept_index, kept_classify, kept_only
+            (tmp / "candidates" / "2026-10-17.json").write_text(json.dumps([cand_row("f17", "https://a.example/17")]), encoding="utf-8")
+        check(set(todo) == {pipelib.link_key(weak["当事者"])}, f"一次発信でないリンク元の種別を引き継ごうとした: {sorted(todo)}")
         check([got[u] for u in (post, form, ticket, shop, press, short, official_page, old_ticket, old_form)]
               == ["公式", "公式", "公式", "当事者", "報道", "公式", "公式", "当事者", "未確認"] and src == "未確認", f"付け直しの種別: {got} {src}")
         rep = lint.Report()

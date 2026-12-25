@@ -2,7 +2,7 @@
 slug: cg-starlight-stage-aws-migration-2026
 edition: "2026-12-11"
 brand: cg
-src: 二次情報
+src: 報道
 rank: lead
 corrected: false
 corrections: []
@@ -24,7 +24,7 @@ tags:
 sources:
 - label: 株式会社Cygames「一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告」(2026.12.10)
   url: https://www.cygames.co.jp/news/id-25214/
-  type: 二次情報
+  type: 当事者
 - label: スターライトステージ「緊急メンテナンスのお知らせ⑥」(2026年12月10日)
   url: https://x.com/imascg_stage/status/2130922614336192775
   type: 公式

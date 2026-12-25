@@ -589,7 +589,8 @@ def own_link_type(url: str) -> str:
 
 def link_candidates(date: str) -> tuple[dict[str, tuple[str, str, list[tuple[str, str]]]], dict[str, str]]:
     """リンク元の種別を引き継ぐかを確かめる対象: リンク先のキー → (URL, リンク先そのものの種別, [(リンク元, 種別)…])。
-    リンク元はリンク先そのものより強いものだけ、強い順。合議が「関係しない」と一致した組(リンク先とリンク元)は除く
+    リンク元は一次発信(PRIMARY)で、リンク先そのものより強いものだけ、強い順。ファン・報道・二次情報は他人のページを紹介するために
+    張るので、張った側の種別はリンク先の主体を表さない(2026-12-25 号: ファンの投稿が張った ITmedia の記事が「ファン」になった)。合議が「関係しない」と一致した組(リンク先とリンク元)は除く
     (除いたあとに残る弱いリンク元は対象のまま)。対象は判定の対象(target_rows)と、組版前(POSTS_ONLY)はその号の記事の出典の
     全部(未確認でないものも)。公開済みの記事が出典にしているリンク先は対象にせず、2つ目の戻り値(キー → 説明)に分ける
     (published_citations)。"""
@@ -606,7 +607,7 @@ def link_candidates(date: str) -> tuple[dict[str, tuple[str, str, list[tuple[str
             continue
         own = own_link_type(url)
         srcs = sorted(((s, t) for s in idx[k] for t in [classify_source(s)]
-                       if t != "未確認" and src_rank(t) < src_rank(own) and f"{k} <- {s}" not in checked),
+                       if t in PRIMARY and src_rank(t) < src_rank(own) and f"{k} <- {s}" not in checked),
                       key=lambda st: src_rank(st[1]))
         if not srcs:
             continue

@@ -24,7 +24,7 @@ sources:
   type: ファン
 - label: "YouTube「【ミリシタ】一旦愛して♡ 踊ってみた！【コラボ 上水流宇宙】 #shorts」(2026-10-23)"
   url: https://www.youtube.com/shorts/oCmI57v90XY
-  type: ファン
+  type: 当事者
 event_date: "2026-11-11"
 title_fact_ids:
 - F1

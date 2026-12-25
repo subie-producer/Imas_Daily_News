@@ -2,7 +2,7 @@
 slug: million-theaterdays-unauthorized-access-2026-12
 edition: "2026-12-25"
 brand: million
-src: ファン
+src: 報道
 rank: lead
 corrected: false
 corrections: []
@@ -24,7 +24,7 @@ sources:
   type: 公式
 - label: ITmedia NEWS「『ミリシタ』開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など」(2026年12月24日)
   url: https://www.itmedia.co.jp/news/article/2612/24/2000004359/
-  type: ファン
+  type: 報道
 event_date: "2026-12-17"
 title_fact_ids:
 - F4

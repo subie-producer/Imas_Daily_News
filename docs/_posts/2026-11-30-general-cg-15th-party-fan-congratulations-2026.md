@@ -26,7 +26,7 @@ sources:
   type: ファン
 - label: THE IDOLM@STER CHANNEL「【シンデレラガールズ】プライスレス ドーナッCyu♡｜Pop'n ToyBox!!【アイドルマスター】」(2026-09-03)
   url: https://www.youtube.com/shorts/x6gyI2Cul-o
-  type: ファン
+  type: 公式
 - label: X「ノクチル公演キービジュアルの場所を撮影」(2026-11-29)
   url: https://x.com/315R_283C_346M/status/2126879454719009218
   type: ファン

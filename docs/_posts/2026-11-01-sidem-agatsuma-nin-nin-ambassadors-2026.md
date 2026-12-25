@@ -2,7 +2,7 @@
 slug: sidem-agatsuma-nin-nin-ambassadors-2026
 edition: "2026-11-01"
 brand: sidem
-src: 二次情報
+src: 報道
 rank: large
 corrected: false
 corrections: []
@@ -18,7 +18,7 @@ tags:
 sources:
 - label: 上毛新聞電子版「『アイドルマスター』3人組、忍者に 広報大使にSideMキャラ 若年層の観光誘致へ 群馬・吾妻郡の6町村」(2026-10-29)
   url: https://www.jomo-news.co.jp/articles/-/1053725
-  type: 二次情報
+  type: 報道
 - label: 吾妻観光情報ポータルサイト「あがつまニンニン！忍びの里めぐり～３１５に彩なす吾妻紀行～【10月28日（水）～12月13日（日）】」(2026.10.23)
   url: https://agakanren.com/news/3750/
   type: 当事者

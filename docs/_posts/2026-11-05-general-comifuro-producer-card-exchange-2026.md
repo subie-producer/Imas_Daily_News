@@ -39,7 +39,7 @@ sources:
   type: ファン
 - label: "YouTube「【踊ってみた】『DIAMOND JOKER』 #Shorts #ヴイアラ #踊ってみた」(2025-05-27)"
   url: https://www.youtube.com/shorts/kGYw2sS49c0
-  type: ファン
+  type: 公式
 - label: X投稿「961プロのグッズを通じた交流の希望」(2026-11-03)
   url: https://x.com/mario_producer/status/2117572299901821231
   type: ファン

@@ -1,0 +1,146 @@
+{
+ "decisions": {
+  "mili-sita-chihaya-yakusoku-2026": {
+   "action": "article",
+   "angle": "ミリシタに如月千早の楽曲「約束」が近日実装予定で、実装を記念した「『約束』スペシャルコミュ」も公開予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "配信開始の既報(12/25)とは別の施策。実装日は未定なので書かれた範囲で短く"
+  },
+  "chihaya-yakusoku-from-the-first-take-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で「配信開始」を記事に済み。新事実もトリガーも無い"
+  },
+  "765-million-mitenui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で全52人・1/24まで受注を記事に済み、12/26号でも続報済み。新事実無し"
+  },
+  "765-chihaya-oathone-revival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の再上映記事と同内容。上映開始1/11・販売終了1/26まで3日以内のトリガー無し"
+  },
+  "765-oathone-revival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+  },
+  "765as-oathone-revival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+  },
+  "imas-year-end-stream-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "シリーズ全体の年末感謝祭(12/24終了)のクリップ公開で、合同面の話題。終了済み配信の紹介でもある"
+  },
+  "chihaya-oathone-revival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-mili-sita-chihaya-yakusoku-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "ミリシタに如月千早の楽曲「約束」が近日実装予定で、実装を記念した「『約束』スペシャルコミュ」も公開予定",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "mili-sita-chihaya-yakusoku-2026",
+    "candidate_ids": [
+     "202612260734-explore-0"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "chihaya-yakusoku-from-the-first-take-2026",
+    "reason": "既報",
+    "note": "12/25号で「配信開始」を記事に済み。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "765-million-mitenui-2026",
+    "reason": "既報",
+    "note": "12/25号で全52人・1/24まで受注を記事に済み、12/26号でも続報済み。新事実無し"
+   },
+   {
+    "dedup_key": "765-chihaya-oathone-revival-2027",
+    "reason": "既報",
+    "note": "12/26号の再上映記事と同内容。上映開始1/11・販売終了1/26まで3日以内のトリガー無し"
+   },
+   {
+    "dedup_key": "765-oathone-revival-2027",
+    "reason": "既報",
+    "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "765as-oathone-revival-2027",
+    "reason": "既報",
+    "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "imas-year-end-stream-survey-2026",
+    "reason": "面違い",
+    "note": "シリーズ全体の年末感謝祭(12/24終了)のクリップ公開で、合同面の話題。終了済み配信の紹介でもある"
+   },
+   {
+    "dedup_key": "chihaya-oathone-revival-2027",
+    "reason": "既報",
+    "note": "12/26号の再上映記事と同内容。新事実もトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

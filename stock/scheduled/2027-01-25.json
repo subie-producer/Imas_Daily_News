@@ -345,5 +345,52 @@
   "src_candidate_id": "202612260232-grok-153",
   "companion_of": "sched-2027-01-25-gaku-fluffy-roomwear-2026-終了",
   "src_dedup_key": "gaku-fuwamoko-roomwear-2026"
+ },
+ {
+  "id": "sched-2027-01-25-sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026-締切",
+  "dedup_key": "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026",
+  "brand": "sidem",
+  "subject": "F＠NTASTIC BATTLE FES 長野公演 配信チケット販売期間終了",
+  "kind": "締切",
+  "note": "18:00まで配信チケットを購入できる最終日",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-01-25",
+  "title": "F＠NTASTIC BATTLE FES 長野公演 DAY2昼公演の案内",
+  "url": "https://x.com/SideM_official/status/2136782444112302211",
+  "source_type": "公式",
+  "facts": [
+   "F＠NTASTIC BATTLE FES ～Wanna step in～ 長野公演のDAY1夜公演について、来場・視聴への謝意が投稿された。",
+   "翌日の昼公演は12:00開演予定と告知された。",
+   "翌日の昼公演は公演内容が一部異なり、各ユニットのパフォーマンスを案内している。",
+   "配信チケット購入ページが案内された。",
+   "リンク: https://asobistage.asobistore.jp/event/sidem_fbfes_wsi_nagano/ticket",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-27",
+  "src_candidate_id": "202612270231-grok-121"
+ },
+ {
+  "id": "sched-2027-01-25-sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026-締切-src1",
+  "dedup_key": "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026",
+  "brand": "sidem",
+  "subject": "F＠NTASTIC BATTLE FES 長野公演 配信チケット販売期間終了",
+  "kind": "締切",
+  "note": "18:00まで配信チケットを購入できる最終日",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-01-25",
+  "title": "アイドルマスター ポータル「【SideMF@NFES】～Wanna step in～ 長野公演 本日より配信チケット販売開始！！ストーリーとのお得なセットや定点カメラ映像も登場！」(2026.11.25)",
+  "url": "https://idolmaster-official.jp/news/01_20434",
+  "source_type": "公式",
+  "facts": [
+   "長野公演の配信チケット販売期間は2026年11月25日12:00から2027年1月25日18:00までの予定。券種・価格はファンタスティック配信ストーリーパック27,200円、ファンタスティック配信パック18,400円、配信ストーリーセット各13,700円、配信チケット各4,900円、定点カメラ映像各1,800円（いずれも税込・機能利用料込み）。",
+   "定点カメラ映像を購入できるのは、ファンタスティック配信ストーリーパック、ファンタスティック配信パック、対象公演の配信ストーリーセットまたは配信チケットの購入者。通常の配信チケット等は公演当日のリアルタイム配信とアーカイブ視聴が可能。最速版アーカイブは各公演の本編終了1時間後から2026年12月28日18時まで、視聴コメント付きアーカイブは2026年12月28日18時から2027年1月25日23時59分までの予定。定点カメラ映像は当日リアルタイム配信なしで、視聴コメント付きアーカイブ期間に視聴できる。配信購入・視聴にはASOBI STOREへの会員登録が必要。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612270231-grok-121",
+  "companion_of": "sched-2027-01-25-sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026-締切",
+  "src_dedup_key": "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026"
  }
 ]

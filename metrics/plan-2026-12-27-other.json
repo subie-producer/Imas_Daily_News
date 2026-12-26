@@ -1,0 +1,50 @@
+{
+ "decisions": {
+  "valiv-audio-drama-vol3": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "公式オーディオドラマVol.3の販売開始は合同面の joint-valiv-qonnect-as-one-updates-2026 が記事にした話題と同じ"
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "article",
+   "angle": "「Still blue」イベントグッズに、フルグラフィックTシャツ・応援ジャンボうちわ・プロデュースポーチ・レトログラスの4品が数量限定で追加販売された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/22号の記事の追加7品とは別の4品。受注期限は素材に無いので書かない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "other-shiny-still-blue-memorial-goods-2026",
+    "brand": "other",
+    "rank": "small",
+    "angle": "「Still blue」イベントグッズに、フルグラフィックTシャツ・応援ジャンボうちわ・プロデュースポーチ・レトログラスの4品が数量限定で追加販売された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "candidate_ids": [
+     "202612270231-grok-69"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-audio-drama-vol3",
+    "reason": "重複",
+    "note": "公式オーディオドラマVol.3の販売開始は合同面の joint-valiv-qonnect-as-one-updates-2026 が記事にした話題と同じ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

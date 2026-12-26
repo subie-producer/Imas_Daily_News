@@ -266,5 +266,62 @@
   "src_candidate_id": "202612230220-grok-118",
   "companion_of": "sched-2027-04-17-shiny-10-1th-live-goods-2027-開幕",
   "src_dedup_key": "shiny-10-1th-live-goods-2027"
+ },
+ {
+  "id": "sched-2027-04-17-shiny-10-1th-live-goods-bag-hanger-2026-開幕",
+  "dedup_key": "shiny-10-1th-live-goods-bag-hanger-2026",
+  "brand": "shiny",
+  "subject": "シャニマス 10-1th LIVE 東京体育館 公演初日",
+  "kind": "開幕",
+  "note": "東京体育館で2days公演の初日を見に行ける",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-04-17",
+  "title": "シャニマス10-1th LIVE公式グッズ事前販売でバッグハンガー",
+  "url": "https://shop.asobistore.jp/feature/sc9th",
+  "source_type": "公式",
+  "facts": [
+   "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場の公式グッズ事前販売。",
+   "公式バッグハンガー: 1,500円(税込)。",
+   "受注販売は2027年1月17日(日)まで。",
+   "イベント開催前の2027年4月上旬にお届け予定。",
+   "公演日程: 2027年4月17日(土)・18日(日)。",
+   "会場: 東京体育館。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-04-17",
+  "deadline": "2027-01-17",
+  "link_from": "https://x.com/shinyc_official/status/2136763966068040156",
+  "src_candidate_id": "202612270231-grok-59"
+ },
+ {
+  "id": "sched-2027-04-17-shiny-10-1th-live-goods-bag-hanger-2026-開幕-src1",
+  "dedup_key": "shiny-10-1th-live-goods-bag-hanger-2026",
+  "brand": "shiny",
+  "subject": "シャニマス 10-1th LIVE 東京体育館 公演初日",
+  "kind": "開幕",
+  "note": "東京体育館で2days公演の初日を見に行ける",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-04-17",
+  "title": "シャニマス10-1th LIVE公式グッズ事前販売でバッグハンガー",
+  "url": "https://x.com/shinyc_official/status/2136763966068040156",
+  "source_type": "公式",
+  "facts": [
+   "𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵",
+   "#シャニマス9th",
+   "公式グッズ事前販売",
+   "𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵",
+   "イベントロゴをあしらったバッグハンガーが登場✨",
+   "外出先でテーブルに気軽にバッグをひっかけて",
+   "ぶら下げることができる便利アイテムです♪",
+   "◆受注は1/17(日)まで！",
+   "リンク: https://shop.asobistore.jp/feature/sc9th"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612270231-grok-275",
+  "companion_of": "sched-2027-04-17-shiny-10-1th-live-goods-bag-hanger-2026-開幕",
+  "src_dedup_key": "shiny-10-1th-live-goods-bag-hanger-2026"
  }
 ]

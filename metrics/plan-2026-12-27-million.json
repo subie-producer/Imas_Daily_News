@@ -1,0 +1,645 @@
+{
+ "decisions": {
+  "million-theater-days-10th-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号に出演者・先行(1/4締切)を記事化済み。締切は8日先で新事実なし"
+  },
+  "million-theaterdays-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、新事実なし"
+  },
+  "million-theater-days-10th------2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号・12/8号で記事化済み(出演者・席料・先行)"
+  },
+  "mirishita-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み、新事実なし"
+  },
+  "million-blue-zeal-linkage-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の施策まとめに掲載済み。終了12/31は3日超先"
+  },
+  "million-countdown-login-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-kotobukiya-party-campaign-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号の催事記事・まとめで既報"
+  },
+  "million-hozumi-no-tori-blue-zeal-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに楽曲追加が掲載済み"
+  },
+  "million-linkage-commu-13-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-live-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-theater-days-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号「年越し配信」で記事化済み。配信は12/31で3日超先"
+  },
+  "million-live-development-data-leak-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み"
+  },
+  "million-kotobukiya-year-end-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/27・12/8・12/26号で記事化済み"
+  },
+  "million-fan-large-size-party-chart-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人投稿"
+  },
+  "million-fan-kotobukiya-year-end-new-year-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の参加報告"
+  },
+  "million-fan-goods-trade-2026-12-27-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "million-fan-goods-trade-2026-12-26-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ譲渡募集"
+  },
+  "million-fan-kotobukiya-visit-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問投稿"
+  },
+  "million-fan-goods-trade-2026-12-26-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "million-fan-goods-trade-2026-12-26-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "million-fan-goods-trade-2026-12-26-04": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "million-fan-goods-trade-2026-12-26-05": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "million-fan-promo-card-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人投稿。キャンペーン自体は別主題で既報"
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号で「28日公開」を記事化済み。公開は明日で当日トリガーなし"
+  },
+  "million-linkage-chihaya-julia-comic": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに4コマ公開が掲載済み"
+  },
+  "million-2026-christmas-wallpaper": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-half-anniversary-free-platinum-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み。終了12/31は3日超先"
+  },
+  "million-linkage-masterpiece-set-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-master-rank-5-cards-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-hanamusubi-no-tori-mv-update-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-blue-zeal-song-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Blue Zeal開幕・楽曲追加は12/25・12/26号で既報"
+  },
+  "million-blue-zeal-song-addition-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26号で既報"
+  },
+  "million-theater-emergency-maintenance-2026-12-26": {
+   "action": "article",
+   "angle": "ミリシタが12月26日20時時点で緊急メンテナンスを実施中と告知され、詳細は進捗があり次第報告される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "事実は少ない。終了有無は執筆・校閲で確認"
+  },
+  "million-linkage-blue-zeal-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26号で既報。終了12/31は3日超先"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/8・12/25号の本文に先行の条件・日程が掲載済み。締切1/4は3日超先"
+  },
+  "million-kotobukiya-campaign-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめ・催事記事で既報"
+  },
+  "million-2026-new-year-countdown-login-bonus": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のまとめに掲載済み"
+  },
+  "million-mitenui-765-order-2026": {
+   "action": "article",
+   "angle": "765ミリオンオールスターズの新ぬいぐるみシリーズ「みてぬい」の受注が始まり、アイドル52名とお出かけグッズ8品目が特設サイトで案内された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "765-mitenui の素材も統合。価格・受注期間はfactsに無く、執筆で出典確認"
+  },
+  "million-765-mitenui": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-mitenui-765-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ「みてぬい」の知らせ(carried)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-theater-emergency-maintenance-2026-12-26",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタが12月26日20時時点で緊急メンテナンスを実施中と告知され、詳細は進捗があり次第報告される",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "million-theater-emergency-maintenance-2026-12-26",
+    "candidate_ids": [
+     "202612270231-grok-40"
+    ]
+   },
+   {
+    "slug": "million-mitenui-765-order-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "765ミリオンオールスターズの新ぬいぐるみシリーズ「みてぬい」の受注が始まり、アイドル52名とお出かけグッズ8品目が特設サイトで案内された",
+    "purpose": "新情報",
+    "lead_score": 40,
+    "dedup_key": "million-mitenui-765-order-2026",
+    "candidate_ids": [
+     "202612270231-grok-45",
+     "202612260232-grok-52"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-theater-days-10th-live-2027",
+    "reason": "既報",
+    "note": "12/25号に出演者・先行(1/4締切)を記事化済み。締切は8日先で新事実なし"
+   },
+   {
+    "dedup_key": "million-theaterdays-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "million-theater-days-10th------2026",
+    "reason": "既報",
+    "note": "12/25号・12/8号で記事化済み(出演者・席料・先行)"
+   },
+   {
+    "dedup_key": "mirishita-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "million-blue-zeal-linkage-gacha-2026",
+    "reason": "既報",
+    "note": "12/26号の施策まとめに掲載済み。終了12/31は3日超先"
+   },
+   {
+    "dedup_key": "million-countdown-login-bonus-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-kotobukiya-party-campaign-2026",
+    "reason": "既報",
+    "note": "12/26号の催事記事・まとめで既報"
+   },
+   {
+    "dedup_key": "million-hozumi-no-tori-blue-zeal-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに楽曲追加が掲載済み"
+   },
+   {
+    "dedup_key": "million-linkage-commu-13-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-live-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-theater-days-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/25号「年越し配信」で記事化済み。配信は12/31で3日超先"
+   },
+   {
+    "dedup_key": "million-live-development-data-leak-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み"
+   },
+   {
+    "dedup_key": "million-kotobukiya-year-end-2026",
+    "reason": "既報",
+    "note": "11/27・12/8・12/26号で記事化済み"
+   },
+   {
+    "dedup_key": "million-fan-large-size-party-chart-2026",
+    "reason": "個人の話題",
+    "note": "個人投稿"
+   },
+   {
+    "dedup_key": "million-fan-kotobukiya-year-end-new-year-2026",
+    "reason": "個人の話題",
+    "note": "個人の参加報告"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-27-01",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-26-01",
+    "reason": "個人の話題",
+    "note": "個人のグッズ譲渡募集"
+   },
+   {
+    "dedup_key": "million-fan-kotobukiya-visit-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人の訪問投稿"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-26-02",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-26-03",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-26-04",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "million-fan-goods-trade-2026-12-26-05",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "million-fan-promo-card-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人投稿。キャンペーン自体は別主題で既報"
+   },
+   {
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "reason": "既報",
+    "note": "12/26号で「28日公開」を記事化済み。公開は明日で当日トリガーなし"
+   },
+   {
+    "dedup_key": "million-linkage-chihaya-julia-comic",
+    "reason": "既報",
+    "note": "12/26号のまとめに4コマ公開が掲載済み"
+   },
+   {
+    "dedup_key": "million-2026-christmas-wallpaper",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-half-anniversary-free-platinum-gacha-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み。終了12/31は3日超先"
+   },
+   {
+    "dedup_key": "million-linkage-masterpiece-set-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-master-rank-5-cards-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-hanamusubi-no-tori-mv-update-2026",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   },
+   {
+    "dedup_key": "million-blue-zeal-song-preview-2026",
+    "reason": "既報",
+    "note": "Blue Zeal開幕・楽曲追加は12/25・12/26号で既報"
+   },
+   {
+    "dedup_key": "million-blue-zeal-song-addition-2026",
+    "reason": "既報",
+    "note": "12/25・12/26号で既報"
+   },
+   {
+    "dedup_key": "million-linkage-blue-zeal-2026-12",
+    "reason": "既報",
+    "note": "12/25・12/26号で既報。終了12/31は3日超先"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "12/8・12/25号の本文に先行の条件・日程が掲載済み。締切1/4は3日超先"
+   },
+   {
+    "dedup_key": "million-kotobukiya-campaign-2026-2027",
+    "reason": "既報",
+    "note": "12/26号のまとめ・催事記事で既報"
+   },
+   {
+    "dedup_key": "million-2026-new-year-countdown-login-bonus",
+    "reason": "既報",
+    "note": "12/26号のまとめに掲載済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

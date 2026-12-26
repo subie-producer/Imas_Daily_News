@@ -1323,5 +1323,30 @@
   "src_candidate_id": "202612260232-grok-98",
   "companion_of": "sched-2027-01-03-shiny-party-december-2026-終了",
   "src_dedup_key": "shinyson-shiny-party-yukikai-ginka-2026"
+ },
+ {
+  "id": "sched-2027-01-03-valiv-onsen-1stlive-free-release-終了",
+  "dedup_key": "valiv-onsen-1stlive-free-release",
+  "brand": "dsva",
+  "subject": "vα-liv 1stLIVE 音泉無料公開",
+  "kind": "終了",
+  "note": "本日23:59まで音泉で1stLIVEを無料視聴できる最終日",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-01-03",
+  "title": "「vα-liv がすくすく育つラジオ(卵)」1stLIVE期間限定無料公開",
+  "url": "https://idolmaster-official.jp/news/01_20720",
+  "source_type": "公式",
+  "facts": [
+   "「vα-liv がすくすく育つラジオ(卵)」の放送開始を記念した企画",
+   "インターネットラジオステーション音泉にて放送がスタート",
+   "ラジオ番組ページにて1stLIVEを期間限定で無料公開",
+   "▼視聴URL: https://www.onsen.ag/program/va-liv",
+   "▼公開期間: 12月28日(月)13:00～1月3日(日)23:59",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-01-03",
+  "src_candidate_id": "202612262338-watch-8"
  }
 ]

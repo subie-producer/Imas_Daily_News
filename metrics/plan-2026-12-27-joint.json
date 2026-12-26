@@ -1,0 +1,443 @@
+{
+ "decisions": {
+  "deremili-niconico-match-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-25号で投稿祭の2月12日開始を記事化済み。新事実なし"
+  },
+  "doremiri-niconico-match-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上(同一の公式告知)"
+  },
+  "deremiri-niconico-match-festival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上(同一の公式告知)"
+  },
+  "tourmas-arcade-stock-report-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿、未確認"
+  },
+  "iwsf-start-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "未確認の1行投稿"
+  },
+  "tours-yukiho-live-photo-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "ゲーム内ライブフォトの個別記録で、読者が取る行動が無い。未確認"
+  },
+  "fan-tourmas-and-battle-fes-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-campaign-cards-sold-out-2026-12-26-a": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-pokego-event-hop-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-player-progress-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-cards-sold-out-2026-12-26-b": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-card-collecting-and-trading-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。交流会は12-26号で既報"
+  },
+  "fan-tourmas-weekly-play-2026-12-26": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-tourmas-update-campaign-win-2026-12-25": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE & MEETING『QONNECT AS ONE』の差し入れコミュボイスと公式オーディオドラマVol.3が12月26日19時から販売開始、期間は1月31日・2月28日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "差し入れコミュボイス(BOOTH販売開始)の主題を統合。チケット受付は別記事"
+  },
+  "valiv-midterm-ability-review-2026-round-3": {
+   "action": "article",
+   "angle": "ヴイアライヴ26年度第3回ライバーアイドル中間能力評価が1月11日まで実施中、対象は上水流宇宙・灯里愛夏・レトラ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "5分以内の能力投票"
+  },
+  "valiv-synq-album-release": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-qonnect-ticket-sales-2026-dec",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "『SYNQ』は同じ3rdLIVE & MEETINGで発売。公演の記事に統合"
+  },
+  "valiv-qonnect-snack-voice": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-qonnect-as-one-updates-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "差し入れコミュボイス販売は同じ販売の知らせ"
+  },
+  "valiv-qonnect-ticket-sales-2026-dec": {
+   "action": "article",
+   "angle": "vα-liv 3rdLIVE & MEETING、名古屋公演一般発売(先着)と東京公演アソビストア一般会員3次先行が1月24日23時59分まで受付中。Unit & Solo Album『SYNQ』も会場で発売",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "枚数制限・支払い条件・東京の当落発表2月5日13時を含める。SYNQ主題を統合"
+  },
+  "tours-fuyuko-high-five-2026": {
+   "action": "article",
+   "angle": "ツアマスのツアーモードでSTEPを進めるとハイタッチのバリエーションが増え、黛冬優子のボイスが店頭で聞ける",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式Xの紹介"
+  },
+  "tours-prime-match-fes-round-5": {
+   "action": "article",
+   "angle": "ツアマス プライムマッチフェス第5回マッチング期間は本日12月27日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日の終了トリガー"
+  },
+  "moiw2025-cardfolio-premium-resale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-24号で再販売を記事化済み。価格等に新事実なし"
+  },
+  "deramas-deremasu-million-2027": {
+   "action": "article",
+   "angle": "名鉄観光の「でらます」がシンデレラガールズ・ミリオンライブ！とのコラボKVを公開し、開催期間は2027年2月26日から4月25日",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "詳細は後日案内。当事者投稿で未確認のため校閲で出典確認"
+  },
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "article",
+   "angle": "Jupiter×TRIGGER「JubilanT」(2027年5月8・9日、ぴあアリーナMM)のアソビストアプレミアム会員先行とアプリ最速先行の受付は12月30日23時59分まで、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当落発表は1月22日13時、入金は26日まで。既報の手続きを期日で伝え直す"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-valiv-qonnect-as-one-updates-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "vα-liv 3rdLIVE & MEETING『QONNECT AS ONE』の差し入れコミュボイスと公式オーディオドラマVol.3が12月26日19時から販売開始、期間は1月31日・2月28日まで",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "valiv-qonnect-as-one-updates-2026",
+    "candidate_ids": [
+     "202612270231-grok-219",
+     "202612270231-grok-300",
+     "202612270231-grok-222",
+     "202612270231-grok-303"
+    ]
+   },
+   {
+    "slug": "joint-valiv-midterm-ability-review-2026-round-3",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ヴイアライヴ26年度第3回ライバーアイドル中間能力評価が1月11日まで実施中、対象は上水流宇宙・灯里愛夏・レトラ",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "valiv-midterm-ability-review-2026-round-3",
+    "candidate_ids": [
+     "202612270231-grok-220",
+     "202612270231-grok-301"
+    ]
+   },
+   {
+    "slug": "joint-valiv-qonnect-ticket-sales-2026-dec",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "vα-liv 3rdLIVE & MEETING、名古屋公演一般発売(先着)と東京公演アソビストア一般会員3次先行が1月24日23時59分まで受付中。Unit & Solo Album『SYNQ』も会場で発売",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "valiv-qonnect-ticket-sales-2026-dec",
+    "candidate_ids": [
+     "202612270231-grok-224",
+     "202612270231-grok-305",
+     "202612270231-grok-221",
+     "202612270231-grok-302"
+    ]
+   },
+   {
+    "slug": "joint-tours-fuyuko-high-five-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのツアーモードでSTEPを進めるとハイタッチのバリエーションが増え、黛冬優子のボイスが店頭で聞ける",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-fuyuko-high-five-2026",
+    "candidate_ids": [
+     "202612270231-grok-225"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-round-5",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス プライムマッチフェス第5回マッチング期間は本日12月27日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "tours-prime-match-fes-round-5",
+    "candidate_ids": [
+     "202612270231-grok-226"
+    ]
+   },
+   {
+    "slug": "joint-deramas-deremasu-million-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光の「でらます」がシンデレラガールズ・ミリオンライブ！とのコラボKVを公開し、開催期間は2027年2月26日から4月25日",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deramas-deremasu-million-2027",
+    "candidate_ids": [
+     "202612260232-grok-218"
+    ]
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "Jupiter×TRIGGER「JubilanT」(2027年5月8・9日、ぴあアリーナMM)のアソビストアプレミアム会員先行とアプリ最速先行の受付は12月30日23時59分まで、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "candidate_ids": [
+     "sched-2026-12-27-joint-jubilant-visiblive-fes-2027-締切前",
+     "sched-2026-12-27-joint-jubilant-visiblive-fes-2027-締切前-src1",
+     "sched-2026-12-27-joint-jubilant-visiblive-fes-2027-締切前-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deremili-niconico-match-2027",
+    "reason": "既報",
+    "note": "12-25号で投稿祭の2月12日開始を記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "doremiri-niconico-match-2027",
+    "reason": "既報",
+    "note": "同上(同一の公式告知)"
+   },
+   {
+    "dedup_key": "deremiri-niconico-match-festival-2027",
+    "reason": "既報",
+    "note": "同上(同一の公式告知)"
+   },
+   {
+    "dedup_key": "tourmas-arcade-stock-report-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿、未確認"
+   },
+   {
+    "dedup_key": "iwsf-start-2026-12-27",
+    "reason": "出典不足",
+    "note": "未確認の1行投稿"
+   },
+   {
+    "dedup_key": "tours-yukiho-live-photo-2026",
+    "reason": "その他",
+    "note": "ゲーム内ライブフォトの個別記録で、読者が取る行動が無い。未確認"
+   },
+   {
+    "dedup_key": "fan-tourmas-and-battle-fes-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-campaign-cards-sold-out-2026-12-26-a",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-pokego-event-hop-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-player-progress-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-cards-sold-out-2026-12-26-b",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-card-collecting-and-trading-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。交流会は12-26号で既報"
+   },
+   {
+    "dedup_key": "fan-tourmas-weekly-play-2026-12-26",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-tourmas-update-campaign-win-2026-12-25",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "moiw2025-cardfolio-premium-resale",
+    "reason": "既報",
+    "note": "12-24号で再販売を記事化済み。価格等に新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

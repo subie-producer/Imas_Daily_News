@@ -172,5 +172,53 @@
   "event_date": "2027-01-21",
   "deadline": "2027-02-07",
   "src_candidate_id": "202612241835-watch-1"
+ },
+ {
+  "id": "sched-2027-02-07-sidem-bookstore-collab-stores-2026-終了",
+  "dedup_key": "sidem-bookstore-collab-stores-2026",
+  "brand": "sidem",
+  "subject": "SideM×日販 書店コラボ第4弾 最終日",
+  "kind": "終了",
+  "note": "最終日。しおり配布や店頭グッズ販売は在庫がなくなり次第、店舗ごとに終了",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-02-07",
+  "title": "SideM書店コラボ第4弾の実施店舗リストを公開",
+  "url": "https://x.com/tohji_taira/status/2136473643068887427",
+  "source_type": "ファン",
+  "facts": [
+   "記事掲載日: 2026.12.25",
+   "「アイドルマスター SideM」書店コラボキャンペーン第4弾の実施店舗リストが掲載された。",
+   "実施店舗リストは都道府県別に掲載されている。",
+   "店舗ごとに、オリジナルしおり配布、ブックフェア、店頭グッズ販売、受注グッズの注文受付の実施有無が記載されている。",
+   "オリジナルしおりは在庫がなくなり次第、店舗ごとに配布終了となる。",
+   "店舗により開始日・内容に変更がある場合があり、予告なく終了する場合がある。",
+   "特別応援店舗と起用されるアイドルの一覧が掲載されている。",
+   "リンク: https://hon-hikidashi.jp/event/229609/#tokyo",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612260232-grok-124"
+ },
+ {
+  "id": "sched-2027-02-07-sidem-bookstore-collab-stores-2026-終了-src1",
+  "dedup_key": "sidem-bookstore-collab-stores-2026",
+  "brand": "sidem",
+  "subject": "SideM×日販 書店コラボ第4弾 最終日",
+  "kind": "終了",
+  "note": "最終日。しおり配布や店頭グッズ販売は在庫がなくなり次第、店舗ごとに終了",
+  "reserved_on": "2026-12-27",
+  "occurs_on": "2027-02-07",
+  "title": "アイドルマスター ポータル「【SideM】1月14日(木)より、「アイドルマスター SideM × 日販」書店コラボキャンペーンが開催！」(2026-12-17)",
+  "url": "https://idolmaster-official.jp/news/01_20607",
+  "source_type": "公式",
+  "facts": [
+   "公式アイドルマスターポータルの2026年12月17日付告知で確認。SideMと日販の書店コラボは2027年1月14日から2月7日まで。しおり配布、ブックフェア、アクリルスタンド受注販売、店頭グッズ販売、49店の特別ポスター掲示を実施。しおりの配布条件は店内商品税込1,000円以上購入で1,000円ごとに全12種からランダム1枚。金券・ギフトカードは対象外。取り寄せ品・受注販売品は期間中に支払いがあれば対象。1会計の配布数に上限なし。フェア対象商品には1冊につき特製書籍帯1枚。アクリルスタンドは全5種、各1,848円税込、受注期間1月14日から2月7日、店頭受取4月22日から5月22日、EC発送は4月以降。バインダーセット、アクリル前髪クリップセットは各全1種で1月14日発売。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612260232-grok-124",
+  "companion_of": "sched-2027-02-07-sidem-bookstore-collab-stores-2026-終了",
+  "src_dedup_key": "sidem-bookstore-collab-stores-2026"
  }
 ]

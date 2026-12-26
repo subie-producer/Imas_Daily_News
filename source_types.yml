@@ -597,6 +597,7 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - JGwqkAazUWs         # 機械で追加: @imas-official「【DAY2】学園アイドルマスター The 2nd Perio」
     - x6gyI2Cul-o         # @imas-official「プライスレス ドーナッCyu♡ | Pop'n ToyBox!!」
     - kGYw2sS49c0         # @KamizuruCosmo「DIAMOND JOKER 踊ってみた」
     - -wTKlB20LJo         # 機械で追加: @TomoriManaka「【クリスマス企画】煩悩もケーキも燃やす配信【#ヴイアラ/灯里」
@@ -704,6 +705,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - tlC3dksqoSo         # 機械で追加: @Lantis「【シャニマス】放課後クライマックスガールズ「After th」
     - C74dmQcEeEU         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～W」
     - 9_aPqal6h84         # 機械で追加: @ColumbiaMusicJp「【シンデレラガールズ】デレステ10thツアー千秋楽PV①【ア」
     - umyvkJ2is4I         # 機械で追加: @Lantis「【試聴動画】キミ恋Cue世主♡ / I'm a Cutie 」
@@ -807,6 +809,7 @@ x_accounts:
     - haikyo_official     # 俳協(声優事務所の公式)
     - stayluck_tw         # Stay-Luck(声優事務所の公式)
   報道:
+    - KPOPmonsterJP       # 合議で追加: 独立K-POP媒体の記事。発表の伝達でも媒体の本業は報道
     - weekly_tvguide      # 合議で追加: 撮りおろし・座談会を自社で実施＝独自取材。単発特集は連載先ではない
     - livedoornews        # ライブドアニュース
     - famitsu
@@ -826,6 +829,62 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yukimi_omoti        # 合議で追加: 個人のキャンペーン当選報告
+    - yu_ri1002           # 合議で追加: 個人による公演の演出感想
+    - wonaml              # 合議で追加: 個人によるライブ回顧の投稿
+    - vSb3OMMTKSu0Ikr     # 合議で追加: 個人によるコラボ店舗訪問の投稿
+    - umibe777            # 合議で追加: 個人によるアーカイブ公開への反応
+    - sunabu96            # 合議で追加: 個人による公演の演出感想
+    - sugimiya217         # 合議で追加: 個人による公演の感想・映像投稿
+    - stcc476kyn          # 合議で追加: 個人によるライブのソロ曲への反応
+    - sou_pad3710         # 合議で追加: 個人のゲーム内品切れの投稿
+    - sono_otori          # 合議で追加: 個人によるミニアクスタ交換募集
+    - seafriend517        # 合議で追加: 個人による公演の演出感想
+    - potavf17s           # 合議で追加: 個人によるライブのトーク感想
+    - pavp_fl             # 合議で追加: 個人の逆説明投稿が話題になったもの
+    - otaotaniisan        # 合議で追加: 個人のプレイ進捗・品切れの投稿
+    - nishiiro_0606       # 合議で追加: 個人によるミニアクスタ交換募集
+    - ngibr26             # 合議で追加: 個人のライブ参加報告
+    - neko_0411           # 合議で追加: 個人によるグッズ交換募集
+    - nahciit             # 合議で追加: 個人による歌唱コラボ参加者募集
+    - mooncoffee24        # 合議で追加: 個人による楽曲視聴の投稿
+    - mayu_10rhk          # 合議で追加: 個人によるミニアクスタ交換募集
+    - maroon_8004f        # 合議で追加: 個人によるグッズ譲渡募集
+    - kumakumaparty       # 合議で追加: 個人によるウィッグ制作の投稿
+    - komokamone          # 合議で追加: 個人による公演の現地投稿
+    - koikuti_            # 合議で追加: 個人による公演の感想・ファン間の話題
+    - kikiki_1123         # 合議で追加: 個人によるファンアート制作の投稿
+    - kidosan335          # 合議で追加: 個人によるプロモーションカードの投稿
+    - jun29K              # 合議で追加: 個人による配信の振り返りコメント
+    - hana_315P           # 合議で追加: 個人による公演のファン投稿
+    - gj_hgmd             # 合議で追加: 個人によるライブへの反応投稿
+    - fumikotobuki        # 合議で追加: 個人によるライブへの反応投稿
+    - eda_desu_yo         # 合議で追加: 個人による地元からの応援投稿
+    - cyfield_takeshi     # 合議で追加: 個人による配信視聴の感想
+    - batten_nasubi       # 合議で追加: 個人の大忘年会参加投稿
+    - ayac__              # 合議で追加: 個人によるライブ会場での観察投稿
+    - atomumisuzu         # 合議で追加: 個人のガシャ待ちの投稿
+    - asuma_dde           # 合議で追加: 個人のゲームプレイ報告
+    - akirap72            # 合議で追加: 個人のカード収集・交換への言及
+    - aka_B_cell          # 合議で追加: 個人によるミニアクスタ交換募集
+    - __ymmp              # 合議で追加: 個人による配信視聴の感想投稿
+    - Saurus_Eupho        # 合議で追加: 個人による公演の感想投稿
+    - Ruinst_dolphi       # 合議で追加: 個人によるファンvlog投稿
+    - Rclambonne          # 合議で追加: 個人のゲームプレイ投稿
+    - Nagatsuki_Mari      # 合議で追加: 個人による観客としての感想投稿
+    - MisoOden33          # 合議で追加: 個人のプレイ状況の投稿
+    - Millionsail         # 合議で追加: 個人によるグッズ交換・譲渡募集
+    - Kote2Pro            # 合議で追加: 個人によるファンアート投稿
+    - Keep_Producer       # 合議で追加: 個人によるライブ参加レポート
+    - Hikaru_uzukiP       # 合議で追加: ファンによる公演の感想投稿
+    - FiiVivid            # 合議で追加: 個人によるグッズ交換募集
+    - ElEltinter          # 合議で追加: 個人によるグッズ交換募集
+    - DoKiDoKiHammock     # 合議で追加: 個人による現地からの投稿
+    - CuPlatOc28          # 合議で追加: 個人の大忘年会参加報告
+    - AmemoriMmd          # 合議で追加: ファンの体験感想の投稿
+    - 765pro_union        # 合議で追加: 個人・有志による譲渡募集、運営は公式でない
+    - 6wmg                # 合議で追加: 個人のイベント参加投稿
+    - 403_net             # 合議で追加: 個人の日常的な来店報告と見られる投稿
     - zuber_49            # 合議で追加: 個人のREFRAC7IONS参加Vlog投稿
     - zayu_901            # 合議で追加: 個人の藤田ことねファンアート投稿
     - yukitsunesan        # 合議で追加: 個人のイエティ莉緒お迎え報告
@@ -1739,6 +1798,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  note.com/keep_9512: ファン                      # 合議で追加: 個人のnoteで、ライブ現地参加の備忘録。運営は個人
   ch.nicovideo.jp/shogi: 当事者                   # 合議で追加: 一般の配信サービス「ニコニコ」内の将棋チャンネル。アイマス作品とは無関係
   note.com/poteto000129: ファン                   # 合議で追加: 個人のnoteアカウント。個人が日刊ニュースまとめを執筆し、会社情報・運営者情報
   forms.cloud.microsoft/r/xFpFyxG8q1: 公式      # 合議で追加: ブランド公式X(@shinyc_official)が同じノクチル企画の回答先とし
@@ -1820,6 +1880,15 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=mKm4VvzlsfY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136748864061264008(公式)。「Observer 踊ってみた with 水宮枢さん」の動画。告知と同じ動画
+  docs.google.com/forms/d/e/1FAIpQLSd_O2z7AAozacqh1P4ZsFeAu4_iysZTNcHJFcn1UZgccRQI6g: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136783111975567675(公式)。12月度プロジェクト活動アンケートのフォーム。告知と同じ募集
+  asobiticket2.asobistore.jp/receptions/8a173361-16e9-46ca-8ef5-c80368f203b9: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20636(公式)。同長野公演の当日券(A席)申込。告知の物販にチケット必要。相手は誤り
+  asobiticket2.asobistore.jp/booths/sidem-261226: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2113469208537202762(公式)。同じ長野公演(F＠NTASTIC FES)のチケット案内。リンク先の枠に当該公演
+  www.kotobukiya.co.jp/event/detail/1439/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20555(公式)。告知が特設サイトとして挙げたURL(本文は403で未読)
+  shop.asobistore.jp/category/imas_cardfolio_moiw2025: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_official/status/2135572492819546470(公式)。告知の再販売商品の販売ページ(読めた)
+  asobiticket2.asobistore.jp/receptions/99c1706e-98b7-4ea3-9526-9c2b355a0db4: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20644(公式)。名古屋・東京の受付を案内。同じ催しの申込
+  asobiticket2.asobistore.jp/receptions/69d6585d-534e-4957-a08b-c3999d22d607: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20644(公式)。名古屋公演の現地チケット受付ページ。告知と同じ
+  youtube.com/watch?v=VpRygKhQrRc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2136071884689342504(公式)。リンク先は告知の「みてぬい」登場を紹介するYouTube動画で、同じ商品
   youtube.com/watch?v=_DXlwHCm0zg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2136402246325940464(公式)。恋愛ロードランナーのiDOL GRAND-PRIX PV（告知と同じ動画）
   youtube.com/watch?v=7WOWKlS93Qg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136416675155390557(公式)。H.I.F選抜試験DAY1の上映ページ（告知と同じ催し）
   www.segaluckykujionline.net/kuji/imas-cinderella_vol3: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20458(公式)。告知と同じセガ ラッキーくじVol.3の販売ページ

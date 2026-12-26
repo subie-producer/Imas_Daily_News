@@ -1,0 +1,401 @@
+{
+ "decisions": {
+  "deresute-resume-target-2026-12-28": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開予告"
+  },
+  "cinderella-sega-lucky-kuji-vol3-passion-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号でセガくじVol.3(2月9日まで)を記事化済み"
+  },
+  "deresute-service-resumption-2026": {
+   "action": "article",
+   "angle": "デレステは明日12月28日の再開を目指して復旧中で、機種変更予定ならデータ引き継ぎのため元の端末からアプリを削除しないよう案内、再開予定は変わる場合がある",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報にない新事実(アプリ削除の注意・予定変更の可能性)。他のデレステ再開主題を統合"
+  },
+  "deresute-maintenance-resume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開予告"
+  },
+  "cinderella-election-2026-cover-selection": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号のMASTER ARTIST記事と同内容"
+  },
+  "cg-starlight-stage-bluray-pv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PV第1弾は12/18公開、価格・仕様とも既報"
+  },
+  "cg-deresute-resume-target-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開予告"
+  },
+  "deresute-resume-2026-12-28": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開予告"
+  },
+  "netkeiba-cg-keychain-price-refund-2026-12-25": {
+   "action": "article",
+   "angle": "netkeiba STORE新宿店で12月25日の開店〜16:49に誤って1,080円で売られたコラボ二連アクリルキーホルダーは正価格990円で、1点90円を店頭で返金する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者の訂正告知で既報に無い新事実"
+  },
+  "deresute-service-restart-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開予告"
+  },
+  "popn-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/14・12/16号で再販売と視聴期限を記事化済み"
+  },
+  "cinderella-daily-santa-gift-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号で記事化済み"
+  },
+  "cinderella-orchestra-video-teaser-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号で記事化済み"
+  },
+  "arisu-plush-cleaning-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "未確認の事業者投稿のみ"
+  },
+  "year-end-stream-overseas-and-cg-units-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿のみ"
+  },
+  "idolmaster-anime-youtube-free-release-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で記事化済み。開始は12/31で当日トリガー無し"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "発売日・価格・収録内容とも12/19・12/20号で既報"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "『やまなし WALK & WANDER』は本日12月27日が最終日で、甲府・石和と勝沼の7スポットのスタンプラリーは今日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了当日。15,000歩達成の追加景品、歩数計はイベント後も使える点を添える"
+  },
+  "cg-rose-tea-parlor-2026-seoul": {
+   "action": "article",
+   "angle": "ソウル・ホンデのCAFE Re:SPONGで開催中のRose Tea Parlorコラボカフェは本日12月27日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了当日"
+  },
+  "hachimas-cg-2026": {
+   "action": "article",
+   "angle": "八戸市での「はちます」×シンデレラガールズのコラボは本日12月27日が最終日で、全18スポットの有料スタンプラリーなどが今日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "八戸コラボ3主題を統合して1本"
+  },
+  "cg-hachimastu-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hachimas-cg-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ八戸コラボの最終日"
+  },
+  "hachinohe-cinderella-collab-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "hachimas-cg-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ八戸コラボの最終日"
+  },
+  "cg-netkeiba-arima-2026": {
+   "action": "article",
+   "angle": "netkeibaとのコラボ企画の有馬記念世代予想クイズは本日12月27日15時30分が応募締切で、X投稿企画は12月31日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切当日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-deresute-service-resumption-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "デレステは明日12月28日の再開を目指して復旧中で、機種変更予定ならデータ引き継ぎのため元の端末からアプリを削除しないよう案内、再開予定は変わる場合がある",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "deresute-service-resumption-2026",
+    "candidate_ids": [
+     "202612261233-explore-0",
+     "202612261834-explore-20",
+     "202612270231-grok-251",
+     "202612260734-explore-3",
+     "202612261834-explore-4",
+     "202612262338-explore-23",
+     "202612270231-explore-0",
+     "202612270231-explore-13"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cg-keychain-price-refund-2026-12-25",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeiba STORE新宿店で12月25日の開店〜16:49に誤って1,080円で売られたコラボ二連アクリルキーホルダーは正価格990円で、1点90円を店頭で返金する",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "netkeiba-cg-keychain-price-refund-2026-12-25",
+    "candidate_ids": [
+     "202612270231-explore-1"
+    ]
+   },
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "『やまなし WALK & WANDER』は本日12月27日が最終日で、甲府・石和と勝沼の7スポットのスタンプラリーは今日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "sched-2026-12-27-cg-yamanashi-walk-wander-2026-終了",
+     "sched-2026-12-27-cg-yamanashi-walk-wander-2026-終了-src1",
+     "sched-2026-12-27-cg-yamanashi-walk-wander-2026-終了-src2",
+     "sched-2026-12-27-cg-yamanashi-walk-wander-2026-終了-src3",
+     "sched-2026-12-27-cg-yamanashi-walk-wander-2026-終了-src4"
+    ]
+   },
+   {
+    "slug": "cg-rose-tea-parlor-2026-seoul",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "ソウル・ホンデのCAFE Re:SPONGで開催中のRose Tea Parlorコラボカフェは本日12月27日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "cg-rose-tea-parlor-2026-seoul",
+    "candidate_ids": [
+     "sched-2026-12-27-cg-rose-tea-parlor-2026-seoul-終了"
+    ]
+   },
+   {
+    "slug": "cg-hachimas-cg-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "八戸市での「はちます」×シンデレラガールズのコラボは本日12月27日が最終日で、全18スポットの有料スタンプラリーなどが今日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "hachimas-cg-2026",
+    "candidate_ids": [
+     "sched-2026-12-27-hachimas-cg-2026-終了",
+     "sched-2026-12-27-cg-hachimastu-2026-終了",
+     "sched-2026-12-27-hachinohe-cinderella-collab-2026-終了"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-arima-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaとのコラボ企画の有馬記念世代予想クイズは本日12月27日15時30分が応募締切で、X投稿企画は12月31日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-netkeiba-arima-2026",
+    "candidate_ids": [
+     "sched-2026-12-27-cg-netkeiba-arima-2026-締切",
+     "sched-2026-12-27-cg-netkeiba-arima-2026-締切-src1",
+     "sched-2026-12-27-cg-netkeiba-arima-2026-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cinderella-sega-lucky-kuji-vol3-passion-2026",
+    "reason": "既報",
+    "note": "12/26号でセガくじVol.3(2月9日まで)を記事化済み"
+   },
+   {
+    "dedup_key": "cinderella-election-2026-cover-selection",
+    "reason": "既報",
+    "note": "12/26号のMASTER ARTIST記事と同内容"
+   },
+   {
+    "dedup_key": "cg-starlight-stage-bluray-pv-2026",
+    "reason": "既報",
+    "note": "PV第1弾は12/18公開、価格・仕様とも既報"
+   },
+   {
+    "dedup_key": "popn-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "12/14・12/16号で再販売と視聴期限を記事化済み"
+   },
+   {
+    "dedup_key": "cinderella-daily-santa-gift-2026",
+    "reason": "既報",
+    "note": "12/26号で記事化済み"
+   },
+   {
+    "dedup_key": "cinderella-orchestra-video-teaser-2026",
+    "reason": "既報",
+    "note": "12/26号で記事化済み"
+   },
+   {
+    "dedup_key": "arisu-plush-cleaning-visit-2026",
+    "reason": "出典不足",
+    "note": "未確認の事業者投稿のみ"
+   },
+   {
+    "dedup_key": "year-end-stream-overseas-and-cg-units-2026",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿のみ"
+   },
+   {
+    "dedup_key": "idolmaster-anime-youtube-free-release-2026",
+    "reason": "既報",
+    "note": "12/25号で記事化済み。開始は12/31で当日トリガー無し"
+   },
+   {
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "reason": "既報",
+    "note": "発売日・価格・収録内容とも12/19・12/20号で既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

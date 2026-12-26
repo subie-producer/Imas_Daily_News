@@ -1,0 +1,77 @@
+{
+ "765-mili-sita-chihaya-yakusoku-2026": {
+  "title": "ミリシタに如月千早の楽曲「約束」が近日実装予定で、実装を記念した「『約束』スペシャルコミュ」も公開予定",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 12月24日付の公式告知が伝えた「約束」の近日実装予定と記念スペシャルコミュの公開予定は、12月25日付の本紙記事ですでに報じている。今回確認できた公式ページの変更は別の記事への推薦表示で、話題の内容に新しい事実は加わっていない。",
+  "candidate_ids": [
+   "202612260734-explore-0"
+  ]
+ },
+ "sidem-home-project-jupiter-illustration-2026": {
+  "title": "SideM家庭用プロジェクトのJupiterイラストが、DRAMATIC STARS、C.FIRSTに続いて公開された",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS Jupiterのイラスト公開と家庭用プロジェクトの開発継続は、12月25日付の記事で既に報じている。今回の素材にも、それ以降の新しい事実はない。",
+  "candidate_ids": [
+   "202612260734-explore-10"
+  ]
+ },
+ "dsva-valiv-synq-album-2027": {
+  "title": "vα-liv『SYNQ』1月30日発売、3,000枚特典",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 校閲指摘I2のとおり、本稿は2026年12月26日の「ASOBINOTES お知らせ配信」で発表された『SYNQ』の発売、収録内容、特典を伝える記事と重複する。現地チケット受付を加えた「joint-valiv-qonnect-ticket-sales-2026-dec」とまとめて伝える内容であり、本稿",
+  "candidate_ids": [
+   "202612262338-watch-12",
+   "202612270231-grok-180",
+   "202612262338-watch-13",
+   "202612262338-explore-38",
+   "202612270231-grok-181",
+   "202612270231-grok-258",
+   "202612270231-grok-259"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "joint-valiv-qonnect-ticket-sales-2026-dec"
+   ]
+  }
+ },
+ "million-mitenui-765-order-2026": {
+  "title": "765ミリオン「みてぬい」お出かけグッズ8品目",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 校閲指摘I1・I2が、既報の再掲で新しい出来事がなくニュースとして成立しないとして記事の掲載見送りを求めているため。",
+  "candidate_ids": [
+   "202612270231-grok-45",
+   "202612260232-grok-52"
+  ]
+ },
+ "sidem-sidemix-vip-2026": {
+  "title": "Side:Mix! vol.8 VIP抽選、申込は本日締切",
+  "stage": "書き直しで見送り",
+  "why": "NO_PRIMARY_SOURCE Side:Mix! vol.8はファン主催の非公式イベントで、VIP席抽選の出典もイベント当事者の告知と申込ページに限られる。公式・準公式の主催・告知、または公式発表を報じた報道を確認できないため、記事化を見送る。",
+  "candidate_ids": [
+   "sched-2026-12-27-sidemix-vip-2026-締切"
+  ]
+ },
+ "sidem-producer-meeting-2027": {
+  "title": "SideMプロミ楽曲募集、きょう23時59分締切",
+  "stage": "書き直しで見送り",
+  "why": "OTHER I1の重複指摘に従い、記事を紙面から外す。",
+  "candidate_ids": [
+   "sched-2026-12-27-sidem-producer-meeting-2027-締切"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "sidem-producer-meeting-2027-song-shuffle"
+   ]
+  }
+ },
+ "joint-deramas-deremasu-million-2027": {
+  "title": "でらます、アイドルマスター シンデレラガールズ・アイドルマスター ミリオンライブ！とコラボ",
+  "stage": "校閲ブロック",
+  "why": "R5 R5: 「でらます」× シンデレラガールズ・ミリオンライブ！のコラボは公式(IM 側ブランド)が関わる企画だが、sources は名鉄観光の当事者 X 投稿と当事者サイト、および当事者の投稿を伝える GIGAZINE(報道)だけで、公式・準",
+  "candidate_ids": [
+   "202612260232-grok-218"
+  ]
+ }
+}

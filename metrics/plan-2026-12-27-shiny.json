@@ -1,0 +1,759 @@
+{
+ "decisions": {
+  "shiny-free-10-pull-gacha-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・配信出演・運営(無料10連、シャイニーパーティ、メンテ予告、配信切り抜き)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "noctchill-283-live-2027-goods-final": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事と同内容。締切1/3は3日以内でない"
+  },
+  "shiny-noctchill-live-2027-tickets": {
+   "action": "article",
+   "angle": "ノクチル単独ライブの現地チケット一般販売(先着)が本日12時に開始、1月8日23:59まで、1公演2枚まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "発売当日のトリガー"
+  },
+  "shiny-after-the-glory-days-2dmv-2026": {
+   "action": "article",
+   "angle": "放課後クライマックスガールズ「After the glory days」の2DMVがLantis Channelで12月25日に公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典はYouTube(未確認扱い)、校閲で判断"
+  },
+  "shiny-party-december-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-shiny-competition-december-2026": {
+   "action": "article",
+   "angle": "シャイニーコンペティションは12月29日20:59まで、あと2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内"
+  },
+  "shiny-radiant-chord-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26記事で既報。締切1/24は遠い"
+  },
+  "shiny-noctchill-goods-final-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事に商品・価格・期限とも掲載済み"
+  },
+  "fan-yunel-shiny-collab-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-refrac7ions-attendee-card-exchange-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-refrac7ions-day1-sigma-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-soniha-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-i-know-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-neo-theory-fantasy-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-talk-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-kiriko-solo-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "shiny-refrac7ions-day1-archive-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-still-blue-tickets": {
+   "action": "article",
+   "angle": "Still blue DAY2同時視聴会が本日10:30開始。配信チケット販売は12月28日18時、アーカイブ視聴は28日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "視聴会の開始と終了が3日以内"
+  },
+  "shiny-shaniraji-hbtk-reading-clip-2026": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・配信出演",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-10-1th-live-goods-preorder": {
+   "action": "article",
+   "angle": "10-1th LIVE公式グッズ事前販売に公式バッグハンガー(1,500円)が登場、受注は1月17日まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "バッグハンガーが新事実。9thユニットプロデュースグッズも同じ特設ページ"
+  },
+  "shiny-song----birthday-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26最終日で終了済み、12/24〜26に既報"
+  },
+  "shiny-live-costume-request": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/26記事で既報、締切1/3は遠い"
+  },
+  "shiny-mattari-hbtk-clips-2026-12-25": {
+   "action": "roundup",
+   "angle": "開催中のガシャ・イベント・配信出演",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-collection-custom-tshirt-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21記事で既報、締切1/24は遠い"
+  },
+  "shiny-maintenance-2026-12-28": {
+   "action": "roundup",
+   "angle": "運営(明日12〜15時メンテ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/26に既報だが翌日のため運営まとめに入れる"
+  },
+  "shiny-still-blue-afterparty-gacha-2026": {
+   "action": "article",
+   "angle": "「Still blue」打ち上げPアイドルガシャDAY1・DAY2は本日12月27日23:59で終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日"
+  },
+  "shiny-noctchill-goods-final-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事に価格一覧とも掲載済み"
+  },
+  "shiny-new-idol-gacha-package-reminder-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "終了日・内容が書かれていない"
+  },
+  "shiny-value-gacha-package-reminder-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "終了日・内容が書かれていない"
+  },
+  "shiny-osaki-sisters-birthday-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26最終日で終了済み、12/24〜26に既報"
+  },
+  "shiny-9th-unit-produce-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-10-1th-live-goods-preorder",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ特設ページの事前販売、12/24・12/25に既報"
+  },
+  "shiny-prometheus-no-kaibaku-2026": {
+   "action": "article",
+   "angle": "シャニソンのメダルガシャイベント「プロメテウスの解縛」は本日20:59まで、新曲「GET OVER」",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日。出典は個人投稿の転載で校閲で確認"
+  },
+  "shiny-gacha-packages-ending-new-idols-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "終了日・内容が書かれていない"
+  },
+  "shiny-gacha-packages-ending-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "終了日・内容が書かれていない"
+  },
+  "shiny-still-blue-tsukuriyori-goods": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26記事で既報、締切1/18は遠い"
+  },
+  "shiny-noctchill-goods-acrylic-stand-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "公式アクリルスタンド・ミラーアクリルジオラマ台座とも12/25記事に掲載済み"
+  },
+  "shiny-2027-new-year-gacha-and-count-out": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/26記事で既報、当日のトリガー無し"
+  },
+  "shiny-shhis-anideal-popup-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24記事で既報"
+  },
+  "shiny-prism-photo-studio-update-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24記事で既報"
+  },
+  "shiny-overlay-of-hopes-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/2記事で既報、発売済み"
+  },
+  "shiny-whisper-voice-hana-8": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21・12/24記事で既報"
+  },
+  "shiny-still-blue-archive-watch-party-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-tickets",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信施策、読者の行動が同じ"
+  },
+  "shiny-christmas-gacha-2026": {
+   "action": "article",
+   "angle": "三峰結華のクリスマス限定ガシャ(特別ピンナップステップアップ含む)は本日12月27日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "最終日"
+  },
+  "shiny-yuika-pinup-step-up-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-christmas-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ三峰結華のガシャ施策"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-noctchill-live-2027-tickets",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "ノクチル単独ライブの現地チケット一般販売(先着)が本日12時に開始、1月8日23:59まで、1公演2枚まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "shiny-noctchill-live-2027-tickets",
+    "candidate_ids": [
+     "202612260734-explore-8",
+     "202612270231-grok-274",
+     "sched-2026-12-27-shiny-noctchill-live-2027-tickets-発売",
+     "sched-2026-12-27-shiny-noctchill-live-2027-tickets-発売-src1"
+    ]
+   },
+   {
+    "slug": "shiny-after-the-glory-days-2dmv-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "放課後クライマックスガールズ「After the glory days」の2DMVがLantis Channelで12月25日に公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-after-the-glory-days-2dmv-2026",
+    "candidate_ids": [
+     "202612260734-explore-9"
+    ]
+   },
+   {
+    "slug": "shiny-shiny-competition-december-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャイニーコンペティションは12月29日20:59まで、あと2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-shiny-competition-december-2026",
+    "candidate_ids": [
+     "202612261233-explore-3"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-tickets",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "Still blue DAY2同時視聴会が本日10:30開始。配信チケット販売は12月28日18時、アーカイブ視聴は28日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-still-blue-tickets",
+    "candidate_ids": [
+     "202612270231-grok-56",
+     "202612270231-grok-63",
+     "202612270231-grok-68",
+     "202612270231-grok-70",
+     "202612270231-grok-71",
+     "202612270231-grok-277",
+     "sched-2026-12-27-shiny-still-blue-archive-watch-party-2026-開始"
+    ]
+   },
+   {
+    "slug": "shiny-10-1th-live-goods-preorder",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "10-1th LIVE公式グッズ事前販売に公式バッグハンガー(1,500円)が登場、受注は1月17日まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-10-1th-live-goods-preorder",
+    "candidate_ids": [
+     "202612270231-grok-59",
+     "202612270231-grok-275",
+     "202612270231-grok-78"
+    ]
+   },
+   {
+    "slug": "shiny-still-blue-afterparty-gacha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Still blue」打ち上げPアイドルガシャDAY1・DAY2は本日12月27日23:59で終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-still-blue-afterparty-gacha-2026",
+    "candidate_ids": [
+     "202612270231-grok-72"
+    ]
+   },
+   {
+    "slug": "shiny-prometheus-no-kaibaku-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンのメダルガシャイベント「プロメテウスの解縛」は本日20:59まで、新曲「GET OVER」",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-prometheus-no-kaibaku-2026",
+    "candidate_ids": [
+     "202612270231-grok-79"
+    ]
+   },
+   {
+    "slug": "shiny-christmas-gacha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "三峰結華のクリスマス限定ガシャ(特別ピンナップステップアップ含む)は本日12月27日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-christmas-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-27-shiny-christmas-gacha-2026-締切",
+     "sched-2026-12-27-shiny-yuika-pinup-step-up-2026-締切",
+     "sched-2026-12-27-shiny-yuika-pinup-step-up-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中のガシャ・イベント・配信出演・運営(無料10連、シャイニーパーティ、メンテ予告、配信切り抜き)",
+    "lead_score": 0,
+    "dedup_key": "shiny-free-10-pull-gacha-2026",
+    "candidate_ids": [
+     "202612260734-explore-6",
+     "202612261233-explore-2",
+     "202612270231-grok-58",
+     "202612270231-grok-64",
+     "202612270231-grok-67"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "noctchill-283-live-2027-goods-final",
+    "reason": "既報",
+    "note": "12/25記事と同内容。締切1/3は3日以内でない"
+   },
+   {
+    "dedup_key": "shiny-radiant-chord-ticket-2027",
+    "reason": "既報",
+    "note": "12/26記事で既報。締切1/24は遠い"
+   },
+   {
+    "dedup_key": "shiny-noctchill-goods-final-2026",
+    "reason": "既報",
+    "note": "12/25記事に商品・価格・期限とも掲載済み"
+   },
+   {
+    "dedup_key": "fan-yunel-shiny-collab-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-attendee-card-exchange-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-sigma-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-soniha-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-i-know-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-neo-theory-fantasy-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-talk-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-kiriko-solo-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day1-archive-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-song----birthday-gacha-2026",
+    "reason": "既報",
+    "note": "12/26最終日で終了済み、12/24〜26に既報"
+   },
+   {
+    "dedup_key": "shiny-live-costume-request",
+    "reason": "既報",
+    "note": "12/24・12/26記事で既報、締切1/3は遠い"
+   },
+   {
+    "dedup_key": "shiny-live-collection-custom-tshirt-2026",
+    "reason": "既報",
+    "note": "12/21記事で既報、締切1/24は遠い"
+   },
+   {
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "reason": "既報",
+    "note": "12/25記事に価格一覧とも掲載済み"
+   },
+   {
+    "dedup_key": "shiny-new-idol-gacha-package-reminder-2026-12",
+    "reason": "出典不足",
+    "note": "終了日・内容が書かれていない"
+   },
+   {
+    "dedup_key": "shiny-value-gacha-package-reminder-2026-12",
+    "reason": "出典不足",
+    "note": "終了日・内容が書かれていない"
+   },
+   {
+    "dedup_key": "shiny-osaki-sisters-birthday-gacha-2026",
+    "reason": "既報",
+    "note": "12/26最終日で終了済み、12/24〜26に既報"
+   },
+   {
+    "dedup_key": "shiny-gacha-packages-ending-new-idols-2026-12",
+    "reason": "出典不足",
+    "note": "終了日・内容が書かれていない"
+   },
+   {
+    "dedup_key": "shiny-gacha-packages-ending-2026-12",
+    "reason": "出典不足",
+    "note": "終了日・内容が書かれていない"
+   },
+   {
+    "dedup_key": "shiny-still-blue-tsukuriyori-goods",
+    "reason": "既報",
+    "note": "12/26記事で既報、締切1/18は遠い"
+   },
+   {
+    "dedup_key": "shiny-noctchill-goods-acrylic-stand-2026",
+    "reason": "既報",
+    "note": "公式アクリルスタンド・ミラーアクリルジオラマ台座とも12/25記事に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-2027-new-year-gacha-and-count-out",
+    "reason": "既報",
+    "note": "12/24・12/26記事で既報、当日のトリガー無し"
+   },
+   {
+    "dedup_key": "shiny-shhis-anideal-popup-2026",
+    "reason": "既報",
+    "note": "12/24記事で既報"
+   },
+   {
+    "dedup_key": "shiny-prism-photo-studio-update-2026-12",
+    "reason": "既報",
+    "note": "12/24記事で既報"
+   },
+   {
+    "dedup_key": "shiny-overlay-of-hopes-2026",
+    "reason": "既報",
+    "note": "12/2記事で既報、発売済み"
+   },
+   {
+    "dedup_key": "shiny-whisper-voice-hana-8",
+    "reason": "既報",
+    "note": "12/21・12/24記事で既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

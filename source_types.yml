@@ -1821,6 +1821,7 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=VpRygKhQrRc: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_765PRO/status/2136071884689342504(公式)。リンク先は告知の「みてぬい」登場を紹介するYouTube動画で、同じ商品
   youtube.com/watch?v=_DXlwHCm0zg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imasml_theater/status/2136402246325940464(公式)。恋愛ロードランナーのiDOL GRAND-PRIX PV（告知と同じ動画）
   youtube.com/watch?v=7WOWKlS93Qg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/gkmas_official/status/2136416675155390557(公式)。H.I.F選抜試験DAY1の上映ページ（告知と同じ催し）
   www.segaluckykujionline.net/kuji/imas-cinderella_vol3: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20458(公式)。告知と同じセガ ラッキーくじVol.3の販売ページ

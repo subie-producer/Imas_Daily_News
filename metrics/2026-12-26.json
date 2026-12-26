@@ -194,6 +194,95 @@
     "failed": 0
    },
    "duration_s": 361
+  },
+  {
+   "at": "2026-12-26T12:34:52+09:00",
+   "edition": "2026-12-27",
+   "started_at": "2026-12-26T12:30:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 360,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore_failed:765as": 1,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 2,
+    "explore:sidem": 3,
+    "explore:gakuen": 3,
+    "explore:dsva": 2,
+    "explore:joint-other": 1,
+    "explore:trend": 3
+   },
+   "normalized": 16,
+   "added": 15,
+   "verify": {
+    "confirmed": 7,
+    "unconfirmed": 7,
+    "failed": 2
+   },
+   "duration_s": 271
   }
  ],
  "collect_required": [
@@ -214,6 +303,15 @@
    "reserve_s": 420,
    "left_s": 16722,
    "elapsed_s": 48
+  },
+  {
+   "at": "2026-12-26T12:34:52+09:00",
+   "edition": "2026-12-27",
+   "started_at": "2026-12-26T12:30:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 20410,
+   "elapsed_s": 3
   }
  ],
  "compose": [

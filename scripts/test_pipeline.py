@@ -2170,6 +2170,13 @@ RULE_CASES = {
     "write-linked-official-read-by-fetch-page": "write", "write-unreadable-link-not-cited": "write",
     "review-article-ibgs-closed-call": "review_article", "review-article-ibgs-copied-label": "review_article",
     "review-article-ibgs-open-call-correct-label": "review_article", "review-article-ibgs-related-call-kept": "review_article",
+    "review-article-ibgs-closed-call-explained-no-r17": "review_article",
+    # 使い分けの分からない書き分け(R21): 止める稿と、止めない稿(2026-12-26〜27)
+    "review-article-inquiry-forms-r21": "review_article", "review-article-same-link-text-r21": "review_article",
+    "review-article-inquiry-links-renamed-only-r21": "review_article", "review-article-inquiry-links-no-user-r21": "review_article",
+    "review-article-inquiry-forms-explained-no-r21": "review_article", "review-article-seat-links-named-no-r21": "review_article",
+    "review-article-shops-any-no-r21": "review_article", "review-article-vote-forms-per-idol-no-r21": "review_article",
+    "revise-same-link-text-keeps-both": "revise", "write-inquiry-forms-told-apart": "write",
     "write-deadline-by-date-not-countdown": "write", "write-premiere-countdown-not-mismatch": "write",
     # 出典の変化の判定・校閲: 繰り返し開催の別の回は記事に関係なし、同じ回の延長・追加はそのまま(2026-12-09)
     "source-update-next-round-not-change": "source_update", "source-update-millicolle-next-month-not-change": "source_update",

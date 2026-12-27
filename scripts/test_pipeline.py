@@ -21718,7 +21718,8 @@ def test_page_archive_versions_and_reads(tmp: Path):
             def get(self, u): pass
             def execute_script(self, js): return status if "responseStatus" in js else "complete"
             def quit(self): pass
-        saved_argv = sys.argv
+        import time as _time
+        saved_argv, saved_sleep = sys.argv, _time.sleep
         out, err = io.StringIO(), io.StringIO()
         try:
             sys.modules.update(fake_mods)
@@ -21732,7 +21733,7 @@ def test_page_archive_versions_and_reads(tmp: Path):
             with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
                 code = fr.main()
         finally:
-            sys.argv = saved_argv
+            sys.argv, _time.sleep = saved_argv, saved_sleep     # fr.time は共通の time。戻さないと後の試験の待ちが全部消える
             for n, m in saved_m.items():
                 if m is None:
                     sys.modules.pop(n, None)
@@ -23506,6 +23507,7 @@ def test_source_judge_parallel(tmp: Path):
             pa.save(f"https://p.example/{i}", "締切は1月9日", via="read", at=t_new)
         arts = [art(26, "https://p.example/x") | {"id": f"2026-12-26-a{i}", "urls": [f"https://p.example/{i}"]} for i in range(12)]
         lock, now, peak, judged = threading.Lock(), [0], [0], []
+        both = threading.Barrier(2)     # 初めの2本は、互いが走っているのを確かめてから進む(待ちの長さに頼らず並列を測る)
 
         def slow(a, row, diff, date, **k):
             with lock:
@@ -23513,6 +23515,9 @@ def test_source_judge_parallel(tmp: Path):
                 peak[0] = max(peak[0], now[0])
                 judged.append(a["id"])
                 nth = len(judged)
+            if nth <= 2:
+                with contextlib.suppress(threading.BrokenBarrierError):
+                    both.wait(5)
             _t.sleep(0.05)
             with lock:
                 now[0] -= 1
@@ -24813,6 +24818,7 @@ def main() -> int:
     # テストの save_raw が書いた場所の控え(終わりに検め、本物の生の出力の置き場に書いたものがあれば失敗にする。2026-12-20 09:05 に
     # 確かめの工程のテスト2つが偽の投稿の記録を本番の 12/21 号の raw に書き、本番の記録の名前が -2 にずれた)。置き場の前後を
     # 見比べると、並んで走る本番の工程が書いたものまでテストのせいにする(2026-12-27 09:07 の watch)
+    real_sleep = pipelib.time.sleep
     real_work, raw_log = (pipelib.ROOT / "metrics" / "work").resolve(), tmp / "raw-writes.log"
     os.environ[pipelib.TEST_RAW_LOG_ENV] = str(raw_log)
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
@@ -25088,6 +25094,7 @@ def main() -> int:
     test_units_bound_memory_and_report_failure(tmp / "ubm")
     check(not STRAY_WRITES, "書式で決めたファイルを write_checked を通さずに書いた本番のコード(書く前に書式で検めること): "
           + "; ".join(sorted(set(STRAY_WRITES))[:10]))
+    check(pipelib.time.sleep is real_sleep, "time.sleep を差し替えたまま戻していないテストがある(後のテストの待ちが消える)")
     raw_writes = raw_log.read_text(encoding="utf-8").splitlines() if raw_log.exists() else []
     check(bool(raw_writes), "save_raw が書いた場所を控えていない(本物の置き場に書いたテストを見つけられない)")
     leaked = sorted({p for p in raw_writes if Path(p).is_relative_to(real_work)})

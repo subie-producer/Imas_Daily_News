@@ -26,14 +26,14 @@ import subprocess
 import sys
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import page_archive
-from pipelib import (CODEX_WRITE_MODEL, ENV, FETCH_RECORD_ENV, REVIEW_MODEL, ROOT, anomaly, append_metric, changed_record, cli_check,
+from pipelib import (CLI_BLOCKED, CODEX_WRITE_MODEL, ENV, FETCH_RECORD_ENV, REVIEW_MODEL, ROOT, STOPPING, anomaly, append_metric, changed_record, cli_check,
                      classify_source, is_x_mirror, next_slot_is, now_jst, notify, partial_output, prompt_file, read_answer, record_rows, render_prompt,
                      run_group, save_raw, schema_ok, timer_times)
 
@@ -333,7 +333,8 @@ def judge(art: dict, row: dict, diff: str, date: str, prev: dict | None = None, 
                            NEW_AT=_at(row.get("to_at")), DIFF=diff)
     if prev is not None:
         prompt += render_prompt("source-update.retry", KIND=prev.get("kind", ""), TEXT=prev.get("text", ""), ISSUE=issue)
-    h = hashlib.sha256(change_key(row).encode()).hexdigest()[:8]
+    # 依頼文・答えのファイルの名前は記事の id まで含めて決める(同じ slug の記事が別の号にあり、同時に走ると答えが混ざる)
+    h = hashlib.sha256(f"{art['id']}|{change_key(row)}".encode()).hexdigest()[:12]
     return run_session("write", prompt, "source-update.schema.json", date, f"source-update-{art['slug'][:40]}-{h}{'-2' if prev else ''}", root,
                        timeout)
 
@@ -342,7 +343,7 @@ def review(art: dict, row: dict, diff: str, ans: dict, date: str, root: Path = R
     """校閲のモデルが判定と要約の案を検める(prompts/source-update-review.md)。"""
     prompt = render_prompt("source-update-review", ARTICLE=f"docs/_posts/{art['id']}.md", URL=row["url"], OLD_AT=_at(row.get("from_at")),
                            NEW_AT=_at(row.get("to_at")), KIND=ans["kind"], TEXT=ans["text"], DIFF=diff)
-    h = hashlib.sha256((change_key(row) + ans["text"]).encode()).hexdigest()[:8]
+    h = hashlib.sha256(f"{art['id']}|{change_key(row)}|{ans['text']}".encode()).hexdigest()[:12]
     return run_session("review", prompt, "source-update-review.schema.json", date, f"source-update-review-{art['slug'][:40]}-{h}", root,
                        timeout)
 
@@ -377,6 +378,10 @@ def article_url(art_id: str) -> str:
 SESSION_MIN_SEC = 60        # 判定・校閲のセッションを始めるのに要る残り時間(これより短ければ次の回へ回す)
 
 
+# 判定・校閲を同時に走らせる変化の数。2026-12-27: 1本ずつ順に待っていたので、朝の収集の約160本の判定が時間の上限(100分)に達した
+JUDGE_PARALLEL = int(ENV.get("SOURCE_JUDGE_PARALLEL", "4"))
+
+
 def _mark(new: dict, result: str) -> dict:
     """記事×ページで扱い終えた版の控え(本文も持つ。原本の置き場の版が上限で消えても、次の変化と比べられる)。"""
     return {"sha": new["sha"], "at": new.get("at"), "text": new.get("text"), "result": result}
@@ -393,11 +398,14 @@ def process_changes(today: str, arts: list[dict], root: Path = ROOT, judge_fn=ju
     判定・校閲が答えなかった記事は進めない(次の回にやり直す。MAX_TRIES 回で諦めて申告)。CLI の停止・CLI の異常終了(起動の失敗を含む)・
     締切による時間切れは数えず、この回は止める(異常終了は申告する。直るまで変化は扱い済みにならない)。
     収集の締切(late)を過ぎた・残り時間(left)が足りなければ、どのセッションも始めない。セッションの待ちは残り時間で切る。
-    素材(pending)と扱い終えた版(marks)は同じ保存で進める(途中で止まっても、素材を失わず、同じ変化を二重に素材にしない)"""
+    素材(pending)と扱い終えた版(marks)は同じ保存で進める(途中で止まっても、素材を失わず、同じ変化を二重に素材にしない)。
+    判定・校閲は JUDGE_PARALLEL 本まで同時に走らせる。状態(st)を触り保存するのは呼び出し元のスレッドだけで、1件済むごとに保存する"""
     st = load_state()
     adopted = []
-    has_time = lambda: not late() and left() >= SESSION_MIN_SEC
-    stopped = False
+    stop = threading.Event()        # 立ったら、この回は新しいセッションを始めない(CLI の停止・異常終了・時間切れ)
+    # CLI の停止は、記録(CLI_BLOCKED)が投稿の前に立つので、記録も見る(投稿を待つあいだにほかの担当が始めない。監査 2026-12-27)
+    has_time = lambda: (not stop.is_set() and not STOPPING.is_set() and not {"codex", "claude"} & set(CLI_BLOCKED)
+                        and not late() and left() >= SESSION_MIN_SEC)
     # 見回りの範囲(発行60日)の外の記事の控えは捨てる
     ids = {a["id"] for a in arts}
     for k in [k for k in st["marks"] if k.split("|", 1)[0] not in ids]:
@@ -422,11 +430,12 @@ def process_changes(today: str, arts: list[dict], root: Path = ROOT, judge_fn=ju
                 # 発行の前に読んだ版が無い(原本の置き場ができる前の記事・収集が読まなかった出典): いまの版から見張り始める
                 st["marks"][k] = _mark(now_v, "見張り始め")
     save_state(st)
+    todo = []       # 判定する変化: (記事, url, 控えの鍵, いまの版, 比べる元の版, 台帳の形の行, 違い)
     for art in arts:
-        if stopped or late():
+        if late():
             break
         for url in art["urls"]:
-            if stopped or late():
+            if late():
                 break
             page = page_archive.page_key(url)
             k = f"{art['id']}|{page}"
@@ -460,22 +469,40 @@ def process_changes(today: str, arts: list[dict], root: Path = ROOT, judge_fn=ju
                 st["marks"][k] = _mark(new, "違いが大きすぎて判定できない")
                 anomaly("collect", f"出典の違いが {CANDIDATE_DIFF_CHARS}字を超え、記事 {art['id']} について判定できない: {url}")
                 continue
-            outcome = None
-            try:
-                outcome = decide(art, row, diff, today, root, judge_fn, review_fn, has_time, left)
-            except CliStopped:
-                # 認証切れ・利用上限(投稿は済み): やり直しの回数に数えず、この回はこれ以上セッションを起動しない
-                stopped = True
-                break
-            except CliFailed as e:
+            todo.append((art, url, k, new, old, row, diff))
+
+    def work(t):
+        """1つの変化の判定・校閲(別のスレッド)。CLI が止まった・落ちたら、ほかの担当も新しいセッションを始めない。"""
+        art, _, _, _, _, row, diff = t
+        try:
+            return decide(art, row, diff, today, root, judge_fn, review_fn, has_time, left)
+        except (CliStopped, CliFailed) as e:
+            stop.set()
+            return e
+        except BaseException:
+            stop.set()      # 思わぬ例外は呼び出し元へ上げる(f.result())。受け取るまでのあいだも、ほかの担当に始めさせない
+            raise
+    ex = ThreadPoolExecutor(max_workers=max(1, JUDGE_PARALLEL))
+    t0, n_done, cli_reported = time.time(), 0, False
+    try:
+        futs = {ex.submit(work, t): t for t in todo}
+        for f in as_completed(futs):
+            art, url, k, new, old, row, _ = futs[f]
+            outcome = f.result()
+            if isinstance(outcome, CliStopped):
+                continue    # 認証切れ・利用上限(投稿は済み): やり直しの回数に数えず、この回はこれ以上セッションを起動しない
+            if isinstance(outcome, CliFailed):
                 # CLI の異常終了(起動できない・落ちた): 答えの不備ではないので、やり直しの回数に数えず控えも進めない。同じ CLI で続けても
-                # 同じく落ちるので、この回はこれ以上セッションを起動しない。直すまで毎回申告する(当番の指摘 86cf622496)
-                anomaly("collect", f"出典の変更の判定・校閲で {e}。記事 {art['id']} の {url} の変化は扱い済みにせず、次の回にやり直す")
-                stopped = True
-                break
+                # 同じく落ちるので、この回はこれ以上セッションを起動しない。直すまで毎回申告する(当番の指摘 86cf622496)。同時に
+                # 走っていた担当も同じ原因で落ちるので、申告は回に1件
+                if not cli_reported:
+                    anomaly("collect", f"出典の変更の判定・校閲で {outcome}。記事 {art['id']} の {url} の変化は扱い済みにせず、次の回にやり直す")
+                    cli_reported = True
+                continue
             if outcome == "deferred":
-                stopped = True      # 時間が無い: 次の回へ(やり直しの回数に数えない)
-                break
+                stop.set()          # 時間が無い: 次の回へ(やり直しの回数に数えない)
+                continue
+            n_done += 1
             if outcome is None:
                 tries = int(st["tries"].get(k) or 0) + 1
                 st["tries"][k] = tries
@@ -483,23 +510,26 @@ def process_changes(today: str, arts: list[dict], root: Path = ROOT, judge_fn=ju
                     st["marks"][k] = _mark(new, "判定できなかった")
                     st["tries"].pop(k, None)
                     anomaly("collect", f"出典の変更を {tries}回扱えなかった(判定・校閲の答えが読めない): {url} 記事 {art['id']}")
+                save_state(st)
                 continue
             if isinstance(outcome, str):
-                # 表示の揺れ・記事に関係なし・校閲が通さなかった: この記事はいまの版まで扱った
+                # 表示の揺れ・記事に関係なし・校閲が通さなかった: この記事はいまの版まで扱った。1件ごとに保存する(2026-12-27: 最後に
+                # まとめて保存していたため、収集が途中で止められると、済んだ判定を次の回に全部やり直した)
                 st["marks"][k] = _mark(new, outcome)
                 st["tries"].pop(k, None)
+                save_state(st)
                 continue
             ans = outcome
             text = ans["text"].strip()
             # 通った変化は「出典の更新」の素材にするだけ(同じ変化なら同じ id)。素材と扱い終えた版は同じ保存で進める(途中で止まれば
             # 次の回に同じ変化を判定し直して同じ素材になる。保存できたら同じ変化を二度と素材にしない)
             cand = update_candidate(row, [art], old, new, today)
-            if cand["id"] in st["pending"]:
-                arts_of = st["pending"][cand["id"]]["source_change"]["articles"]
-                if art["id"] not in arts_of:
-                    arts_of.append(art["id"])
-            else:
+            had = st["pending"].get(cand["id"])
+            # 同じ変化に当たる記事を1つの素材にまとめる。見出し・話題キーはいちばん早い号の記事のもの(済んだ順に左右されない)
+            of = sorted({art["id"], *(had["source_change"]["articles"] if had else [])})
+            if not had or of[0] == art["id"]:
                 st["pending"][cand["id"]] = cand
+            st["pending"][cand["id"]]["source_change"]["articles"] = of
             if ans["kind"] == "出典元の訂正":
                 # 記事は出典元が直す前の誤った値を載せたまま。発行済みの記事を直すのは訂正の手順(corrections)だけで、ここでは書かない
                 # (保存の前に申告する。保存の前に止まれば次の回にもう一度申告する)
@@ -509,7 +539,13 @@ def process_changes(today: str, arts: list[dict], root: Path = ROOT, judge_fn=ju
             st["tries"].pop(k, None)
             save_state(st)
             adopted.append({"article": art["id"], "kind": ans["kind"], "text": text, "candidate": cand["id"], "row": row})
+    finally:
+        stop.set()
+        ex.shutdown(wait=True, cancel_futures=True)     # 途中で止められたら、始めていない分は捨てる(次の回が扱う)
     save_state(st)
+    if todo:
+        print(f"出典の変化の扱い: {len(todo)}件のうち {n_done}件を判定した({int(time.time() - t0)}秒・並列 {JUDGE_PARALLEL})"
+              + ("。残りは次の回" if n_done < len(todo) else ""), flush=True)
     return list(st["pending"].values()), adopted
 
 

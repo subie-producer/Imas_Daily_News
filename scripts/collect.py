@@ -56,7 +56,8 @@ from pipelib import (ENV, ROOT, COLLECT_MODEL, CODEX_WRITE_MODEL, EXPLORE_MODEL,
 from storylink import url_key
 import page_archive
 # モデル・道具のセッションの起動と回収(自前のプロセスグループ。時間切れ・中断では子孫まで止める)
-from pipelib import PAGE_READ_BYTES, STOPPING, exit_on_term, finish_group, next_slot_end, next_slot_is, run_group, start_group, stop_groups
+from pipelib import (PAGE_READ_BYTES, STOPPING, UNIT_MARGIN_MIN, exit_on_term, finish_group, next_slot_end, next_slot_is, run_group, start_group,
+                     stop_groups, unit_timeout_min)
 
 
 def page_key(url) -> str | None:
@@ -204,10 +205,13 @@ def collect_deadline(oncall_rerun: bool, now: datetime.datetime | None = None) -
     """収集の締切。定時の収集(systemd が起動した: INVOCATION_ID)は、次の定時工程の SLOT_MARGIN_MIN 分前(02:00 の収集なら
     02:45)。そのあとの裏取り・保存・commit を済ませて、03:00 の組版(工程の排他を10分待つ)に引き渡す。Grok の面を順に待つと
     時間切れが足し算になり、02:00 の収集が排他を持ったまま 03:00 の組版を妨げた(監査指摘 2026-10-14)。
+    systemd が unit の時間の上限で止める時刻より UNIT_MARGIN_MIN 分前も越えない(2026-12-27: 07:30 の回は次の定時工程が 12:30 で
+    締切が 12:15 になり、100分の上限の 09:10 に見回りの途中で止められた)。
     当番の取り直し(当番が時刻を決めて止める)と手で回したときは決めない。"""
     if oncall_rerun or not os.environ.get("INVOCATION_ID"):
         return None
-    return next_slot_end(now or now_jst())
+    now = now or now_jst()
+    return min(next_slot_end(now), now.timestamp() + (unit_timeout_min("collect") - UNIT_MARGIN_MIN) * 60)
 
 
 # この実行の記録(started_at・trigger、記録を積んだか recorded)。main が起動時に決め、実行記録(append_metric)に載せる

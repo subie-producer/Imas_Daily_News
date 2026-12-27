@@ -18364,6 +18364,14 @@ def test_collect_handover_deadline(tmp: Path):
             want = _dt.datetime(2026, 10, 14, 2, 45, tzinfo=pipelib.JST).timestamp()
             check(deadline_of(False, now) == want, f"02:00 の定時の収集の締切が 02:45 でない: {deadline_of(False, now)}")
             check(deadline_of(True, now) is None, "当番の取り直し(当番が時刻を決めて止める)に収集の締切を付けた")
+            # どの定時の回も、systemd が unit の時間の上限で止める前に自分から終える(2026-12-27: 07:30 の回の締切が 12:15 で、
+            # 100分の上限の 09:10 に見回りの途中で止められた)
+            limit = pipelib.unit_timeout_min("collect") * 60
+            for h, m in pipelib.timer_times("collect"):
+                at = _dt.datetime(2026, 12, 27, h, m, tzinfo=pipelib.JST)
+                left = deadline_of(False, at) - at.timestamp()
+                check(0 < left <= limit - pipelib.UNIT_MARGIN_MIN * 60,
+                      f"{h:02d}:{m:02d} の収集の締切({left / 60:.0f}分後)が、unit の時間の上限({limit // 60}分)の手前に無い")
     finally:
         for n, v in saved.items():
             setattr(collect, n, v)
@@ -23473,6 +23481,121 @@ def test_article_updates_render(tmp: Path):
           f"本物の lint の止め方の理由が違う: {got}")
 
 
+def test_source_judge_parallel(tmp: Path):
+    """出典の変化の判定は並列で走り、済んだものは1件ごとに保存する(2026-12-27 07:30 の収集が、1本ずつの待ちで時間の上限に達して
+    止められ、済んだ判定も失った)。止められたら始めていない分を始めず、次の回は残りだけを判定する。CLI が落ちたら申告は1件で、
+    どの変化も扱い済みにしない。同じ変化に当たる記事の素材は、済んだ順に左右されない。同じ slug の別の号の記事の作業ファイルを
+    分ける(同時に走ると答えが混ざる)"""
+    import contextlib
+    import io
+    import threading
+    import time as _t
+    import page_archive as pa
+    import source_watch as sw
+    tmp.mkdir(parents=True, exist_ok=True)
+    saved_env, saved_par, saved_rs = os.environ.get(pa.ARCHIVE_ENV), sw.JUDGE_PARALLEL, sw.run_session
+    t_old, t_new = "2026-12-25T01:00:00+09:00", "2026-12-26T12:00:00+09:00"
+    art = lambda d, url: {"id": f"2026-12-{d}-same", "slug": "same", "edition": f"2026-12-{d}", "title": f"見出し{d}", "brand": "general",
+                          "dedup_key": f"k{d}", "urls": [url]}
+    no = {"kind": "記事に関係なし", "text": "", "reason": "-"}
+    try:
+        sw.JUDGE_PARALLEL = 4
+        os.environ[pa.ARCHIVE_ENV] = str(tmp / "pages")
+        for i in range(12):
+            pa.save(f"https://p.example/{i}", "締切は1月5日", via="collect", at=t_old)
+            pa.save(f"https://p.example/{i}", "締切は1月9日", via="read", at=t_new)
+        arts = [art(26, "https://p.example/x") | {"id": f"2026-12-26-a{i}", "urls": [f"https://p.example/{i}"]} for i in range(12)]
+        lock, now, peak, judged = threading.Lock(), [0], [0], []
+
+        def slow(a, row, diff, date, **k):
+            with lock:
+                now[0] += 1
+                peak[0] = max(peak[0], now[0])
+                judged.append(a["id"])
+                nth = len(judged)
+            _t.sleep(0.05)
+            with lock:
+                now[0] -= 1
+            if nth == 6:
+                raise KeyboardInterrupt     # 途中で止められた
+            return no
+        with contextlib.redirect_stdout(io.StringIO()):
+            try:
+                sw.process_changes("2026-12-27", arts, tmp, slow, None)
+                check(False, "途中で止められたことを隠した")
+            except KeyboardInterrupt:
+                pass
+            first = list(judged)
+            saved = {k.split("|")[0] for k, m in sw.load_state()["marks"].items() if m["result"] == no["kind"]}
+            sw.process_changes("2026-12-27", arts, tmp, slow, None)
+        second = judged[len(first):]
+        check(2 <= peak[0] <= 4, f"判定が並列でない・上限を超えた: {peak[0]}")
+        check(saved and len(first) < 12 and not saved & set(second) and saved | set(second) == {a["id"] for a in arts},
+              f"済んだ判定を保存していない・止められたあとも始めた・残りを判定しない: 保存 {sorted(saved)} 1回目 {len(first)} 2回目 {second}")
+        # CLI が落ちた: 申告は1件、扱い済みにしない
+        for i in range(12):
+            pa.save(f"https://p.example/{i}", "締切は1月12日", via="read", at="2026-12-26T13:00:00+09:00")
+        before = {k: m["sha"] for k, m in sw.load_state()["marks"].items()}
+        calls = []
+
+        def crash(a, *x, **k):
+            calls.append(a["id"])
+            _t.sleep(0.05)
+            raise sw.CliFailed("codex", 1, "落ちた")
+        pipelib.ANOMALIES.clear()
+        with contextlib.redirect_stdout(io.StringIO()):
+            sw.process_changes("2026-12-27", arts, tmp, crash, None)
+        check(len(calls) <= 4 and len(pipelib.ANOMALIES) == 1 and before == {k: m["sha"] for k, m in sw.load_state()["marks"].items()},
+              f"CLI が落ちても続けた・申告が1件でない・扱い済みにした: 起動 {len(calls)} 申告 {len(pipelib.ANOMALIES)}")
+        pipelib.ANOMALIES.clear()
+        # 利用上限: 停止の記録から投稿が済むまでのあいだに、ほかの担当が新しく始めない・答えの無い回を失敗に数えない
+        calls.clear()
+        blocked = threading.Event()
+
+        def limit(a, *x, **k):
+            calls.append(a["id"])
+            if len(calls) == 1:
+                _t.sleep(0.05)
+                pipelib.CLI_BLOCKED["codex"] = {"tool": "codex"}
+                blocked.set()
+                _t.sleep(0.3)       # 投稿を待つ
+                raise sw.CliStopped("codex")
+            blocked.wait(5)
+            return None
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                sw.process_changes("2026-12-27", arts, tmp, limit, None)
+        finally:
+            pipelib.CLI_BLOCKED.clear()
+        check(len(calls) <= 4 and not sw.load_state()["tries"] and not pipelib.ANOMALIES,
+              f"利用上限の投稿を待つあいだに始めた・失敗に数えた: 起動 {len(calls)} {sw.load_state()['tries']}")
+        # 同じページを出典にする2つの号の記事: 遅い号の判定が先に済んでも、素材は早い号の記事のもの
+        two = [art(25, "https://p.example/0"), art(26, "https://p.example/0")]
+        for a in two:
+            a["edition"] = "2026-12-26"
+
+        def changed(a, *x, **k):
+            _t.sleep(0.2 if a is two[0] else 0)
+            return {"kind": "変更", "text": "締切が変わった。", "reason": "-"}
+        with contextlib.redirect_stdout(io.StringIO()):
+            got, _ = sw.process_changes("2026-12-27", two, tmp, changed, lambda *a, **k: {"verdict": "approve", "issue": ""})
+        check(len(got) == 1 and got[0]["source_change"]["articles"] == [a["id"] for a in two] and got[0]["dedup_key"] == "k25",
+              f"素材が済んだ順に左右される: {got}")
+        names = []
+        sw.run_session = lambda kind, prompt, schema, date, name, *a, **k: names.append(name)
+        row = {"url": "https://p.example/0", "from_sha": "a", "to_sha": "b", "from_at": t_old, "to_at": t_new}
+        for a in two:
+            sw.judge(a, row, "-a\n+b", "2026-12-27")
+            sw.review(a, row, "-a\n+b", {"kind": "変更", "text": "x"}, "2026-12-27")
+        check(len(set(names)) == 4, f"別の記事の判定が同じ作業ファイルを使う: {names}")
+    finally:
+        sw.JUDGE_PARALLEL, sw.run_session = saved_par, saved_rs
+        if saved_env is None:
+            os.environ.pop(pa.ARCHIVE_ENV, None)
+        else:
+            os.environ[pa.ARCHIVE_ENV] = saved_env
+
+
 def test_source_update_sessions(tmp: Path):
     """判定・校閲のセッション(source_watch.run_session)は、正常に終わり、渡した schema に合う答えだけを採る。CLI の停止は CliStopped
     (この変化は次の回にやり直す)。本物の子プロセス(偽の codex / claude)で走らせる"""
@@ -24686,11 +24809,12 @@ def test_x_post_original(tmp: Path):
 
 
 def main() -> int:
-    global RAW_BEFORE
-    # 本物の生の出力の置き場にあるファイル(終わりに見比べ、テストが書き足したものがあれば失敗にする。2026-12-20 09:05 に
-    # 確かめの工程のテスト2つが偽の投稿の記録を本番の 12/21 号の raw に書き、本番の記録の名前が -2 にずれた)
-    RAW_BEFORE = set(map(str, (pipelib.ROOT / "metrics" / "work").glob("*/raw/*")))
     tmp = Path(tempfile.mkdtemp(prefix="imas-test-"))
+    # テストの save_raw が書いた場所の控え(終わりに検め、本物の生の出力の置き場に書いたものがあれば失敗にする。2026-12-20 09:05 に
+    # 確かめの工程のテスト2つが偽の投稿の記録を本番の 12/21 号の raw に書き、本番の記録の名前が -2 にずれた)。置き場の前後を
+    # 見比べると、並んで走る本番の工程が書いたものまでテストのせいにする(2026-12-27 09:07 の watch)
+    real_work, raw_log = (pipelib.ROOT / "metrics" / "work").resolve(), tmp / "raw-writes.log"
+    os.environ[pipelib.TEST_RAW_LOG_ENV] = str(raw_log)
     os.environ[pipelib.X_POST_OFFLINE_ENV] = "1"     # X の投稿の原文を外へ読みに行かない(子プロセスの fetch_page にも効く)
     test_manual_run_needs_date(tmp / "needdate")
     test_compose_refuses_issued_edition(tmp / "issued")
@@ -24955,6 +25079,7 @@ def main() -> int:
     test_page_archive_versions_and_reads(tmp / "pavr")
     test_source_watch(tmp / "sw")
     test_article_updates_render(tmp / "aur")
+    test_source_judge_parallel(tmp / "sjp")
     test_source_update_sessions(tmp / "sus")
     test_page_reads_are_bounded(tmp / "prb")
     test_suite_same_under_systemd(tmp / "ssu2")
@@ -24963,7 +25088,9 @@ def main() -> int:
     test_units_bound_memory_and_report_failure(tmp / "ubm")
     check(not STRAY_WRITES, "書式で決めたファイルを write_checked を通さずに書いた本番のコード(書く前に書式で検めること): "
           + "; ".join(sorted(set(STRAY_WRITES))[:10]))
-    leaked = sorted(set(map(str, (pipelib.ROOT / "metrics" / "work").glob("*/raw/*"))) - RAW_BEFORE)
+    raw_writes = raw_log.read_text(encoding="utf-8").splitlines() if raw_log.exists() else []
+    check(bool(raw_writes), "save_raw が書いた場所を控えていない(本物の置き場に書いたテストを見つけられない)")
+    leaked = sorted({p for p in raw_writes if Path(p).is_relative_to(real_work)})
     check(not leaked, "テストが本物の生の出力の置き場(metrics/work/<号>/raw)に書いた(save_raw を差し替えること。運用のクローンで"
           f"走ると本番の記録に偽の投稿が混ざる): {leaked[:5]}")
     for f in FAILS:

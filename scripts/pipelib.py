@@ -548,6 +548,18 @@ COLLECT_ONCALL_MARK = ROOT / "metrics" / "oncall-collect-running.json"   # 収�
 COLLECT_HANDOVER_SEC = 180
 
 
+UNIT_MARGIN_MIN = 10             # unit の時間の上限の何分前に自分から終えるか(保存・commit・push の分)
+
+
+def unit_timeout_min(name: str, unit_dir: Path | None = None) -> int:
+    """ops/systemd/imas-<name>.service の時間の上限(TimeoutStartSec=<N>min)の分。上限はこのファイルだけに持つ。読めなければ例外。"""
+    path = (unit_dir or TIMER_DIR) / f"imas-{name}.service"
+    m = re.search(r"(?m)^TimeoutStartSec=(\d+)min$", path.read_text(encoding="utf-8"))
+    if not m:
+        raise ValueError(f"{path.name} に TimeoutStartSec=<N>min が無い")
+    return int(m.group(1))
+
+
 def next_slot_end(now: datetime.datetime, compose_grace_min: int = 0) -> float:
     """次の定時工程の SLOT_MARGIN_MIN 分前(epoch 秒)。当番はこの時刻までに工程の排他を手放す。
     compose_grace_min は、03:00 の組版をその分だけ遅く数える(組版が収集の当番を待つ分)。"""
@@ -1753,6 +1765,10 @@ def read_for_raw(p: Path) -> str | None:
         return f"(読めない: {type(e).__name__}: {e})"
 
 
+# 回帰テストが立てる(子プロセスにも引き継がれる): save_raw が書いたファイルの場所を、この環境変数のファイルに控える
+TEST_RAW_LOG_ENV = "IMAS_TEST_RAW_LOG"
+
+
 def save_raw(date: str, name: str, out: str = "", err: str = "", code=None, files: dict | None = None) -> Path | None:
     """モデルのセッションの**生の出力**を残す(metrics/work/<日付>/raw/<name>.txt。Git 管理外)。
     読めた・読めなかったに関係なく必ず残す。解釈した結果だけを残すと、「なぜ候補が0件だったか」「なぜ判定が空だったか」を
@@ -1770,6 +1786,9 @@ def save_raw(date: str, name: str, out: str = "", err: str = "", code=None, file
         n = 1
         while True:
             p = d / (f"{base}.txt" if n == 1 else f"{base}-{n}.txt")
+            if os.environ.get(TEST_RAW_LOG_ENV):      # 書く前に控える(控えられなければ書かない)
+                with open(os.environ[TEST_RAW_LOG_ENV], "a", encoding="utf-8") as f:
+                    f.write(f"{p.resolve()}\n")
             try:
                 with open(p, "x", encoding="utf-8") as f:     # 排他作成: 並列の呼び出しどうしでも上書きしない
                     f.write("\n".join(parts) + "\n")

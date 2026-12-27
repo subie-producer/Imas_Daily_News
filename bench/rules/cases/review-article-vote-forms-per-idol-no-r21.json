@@ -1,0 +1,156 @@
+{
+ "kind": "review_article",
+ "rule": "review-article.md R21: 投票先のように、並べた名前そのものが分かれ方を示すものはブロックしない",
+ "origin": "2026-12-27号 joint-valiv-midterm-ability-review-2026-round-3 の発行した稿。投票フォームがアイドルごとに分かれている",
+ "date": "2026-12-27",
+ "posts": {
+  "2026-12-27-joint-case-valiv-ability-review.md": "---\nslug: joint-case-valiv-ability-review\nedition: \"2026-12-27\"\nbrand: joint\nsrc: 公式\nrank: small\ncorrected: false\ncorrections: []\ncandidate_ids:\n- 202612270231-grok-220\n- 202612270231-grok-301\n- 202612262338-watch-0\n- 202612270231-grok-190\n- 202612270231-grok-257\ntitle: ヴイアライヴ第3回能力評価、1月11日まで\nlede: ヴイアライヴの2026年度第3回「ライバーアイドル中間能力評価」は1月11日23時59分まで。上水流宇宙、灯里愛夏、レトラへの投票を受け付けている。\ntags:\n- vα-liv\n- キャンペーン\n- 締切\nsources:\n- label: \"アイドルマスター ポータル「【 #ヴイアラ 】5分以内ですぐ完了！＜26年度第3回＞「ライバーアイドル中間能力評価」実施中！プロデューサーの皆さんからの一票がライバーアイドルの能力総合値に！」(2026年12月26日)\"\n  url: https://idolmaster-official.jp/news/01_20721\n  type: 公式\n- label: vα-liv公式📢ヴイアライヴ「2026年度 第3回 中間能力評価開催！」(2026年12月26日)\n  url: https://x.com/valiv_official/status/2136784517516214775\n  type: 公式\nevent_date: \"2027-01-11\"\ntitle_fact_ids:\n- F1\n- F19\nlede_fact_ids:\n- F1\n- F4\n- F19\n---\n「中間能力評価」は、四半期ごとにライバーアイドルの能力値を評価する企画である。今回の審査内容はライバーアイドル能力評価と活動フィードバック。能力評価への投票数は能力総合値に反映され、投票結果は公式パラメーターとしてプロフィールに掲載される。 <!-- F9 F20 F21 F22 F12 -->\n\n能力投票だけでも参加でき、投票は5分以内で完了する。すべての能力値に同じ数値を入れてもよい。 <!-- F23 F10 F11 -->\n\n## 投票フォーム\n\n- 上水流宇宙：[宇宙の投票フォーム](https://forms.gle/w3B6f7PDHBbwjc7f7)\n- 灯里愛夏：[愛夏の投票フォーム](https://forms.gle/4yhQGLnUxiQphyxE8)\n- レトラ：[レトラの投票フォーム](https://forms.gle/8MszUNtKtiiipSvB7) <!-- F13 F14 F15 -->\n"
+ },
+ "candidates": [
+  {
+   "id": "202612270231-grok-220",
+   "title": "ヴイアライヴ＜26年度第3回＞ライバーアイドル中間能力評価",
+   "brand": "joint",
+   "source_type": "公式",
+   "url": "https://idolmaster-official.jp/news/01_20721",
+   "found_at": "2026-12-27T02:31:01+09:00",
+   "dedup_key": "valiv-midterm-ability-review-2026-round-3",
+   "facts": [
+    "＜26年度第3回＞「中間能力評価」を1月11日まで開催",
+    "投票結果はライバーアイドルの公式パラメーターとしてプロフィールになる",
+    "能力投票だけで5分以内で参加可能",
+    "投票対象: 上水流宇宙、灯里愛夏、レトラ",
+    "エンゲージメント: 中",
+    "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "published_date": "2026-12-26",
+   "quotes": [
+    "ただいまヴイアライヴでは四半期ごとにライバーアイドルの能力値を評価する「中間能力評価」を1月11日まで開催中！"
+   ],
+   "link_from": "https://x.com/imas_official/status/2136794164209877209",
+   "archived_at": "2026-12-27T02:33:28+09:00",
+   "split_page": true
+  },
+  {
+   "id": "202612270231-grok-301",
+   "title": "ヴイアライヴ＜26年度第3回＞ライバーアイドル中間能力評価",
+   "brand": "joint",
+   "source_type": "公式",
+   "url": "https://x.com/imas_official/status/2136794164209877209",
+   "found_at": "2026-12-27T02:31:01+09:00",
+   "dedup_key": "valiv-midterm-ability-review-2026-round-3",
+   "facts": [
+    "【 #ヴイアラ 】5分以内ですぐ完了！＜26年度第3回＞「ライバーアイドル中間能力評価」実施中！プロデューサーの皆さんからの一票がライバーアイドルの能力総合値に！  #idolmaster https://idolmaster-official.jp/news/01_20721"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "published_date": "2026-12-26"
+  },
+  {
+   "id": "202612262338-watch-0",
+   "title": "ライバーアイドル中間能力評価(26年度第3回)の投票",
+   "brand": "dsva",
+   "source_type": "公式",
+   "url": "https://idolmaster-official.jp/news/01_20721",
+   "found_at": "2026-12-26T23:38:48+09:00",
+   "dedup_key": "valiv-mid-ability-eval-2026-3",
+   "facts": [
+    "「ライバーアイドル中間能力評価」(26年度第3回)実施中、1月11日まで開催",
+    "四半期ごとにライバーアイドルの能力値を評価する企画",
+    "能力投票だけで5分以内で参加可能",
+    "すべて同じ能力値に入れても大丈夫",
+    "投票結果がライバーアイドルの公式パラメーターとしてプロフィールになる",
+    "▼宇宙に投票: https://forms.gle/w3B6f7PDHBbwjc7f7",
+    "▼愛夏に投票: https://forms.gle/4yhQGLnUxiQphyxE8",
+    "▼レトラに投票: https://forms.gle/8MszUNtKtiiipSvB7",
+    "エンゲージメント: 中",
+    "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+   ],
+   "origin": "watch",
+   "via": "watch",
+   "verify": "confirmed",
+   "deadline": "2027-01-11",
+   "published_date": "2026-12-26",
+   "quotes": [
+    "ただいまヴイアライヴでは四半期ごとにライバーアイドルの能力値を評価する「中間能力評価」を1月11日まで開催中！"
+   ],
+   "archived_at": "2026-12-26T23:38:56+09:00",
+   "split_page": true
+  },
+  {
+   "id": "202612270231-grok-190",
+   "title": "2026年度第3回中間能力評価",
+   "brand": "dsva",
+   "source_type": "公式",
+   "url": "https://x.com/valiv_official/status/2136784517516214775",
+   "found_at": "2026-12-27T02:31:01+09:00",
+   "dedup_key": "valiv-interim-review-2026-3",
+   "facts": [
+    "ヴイアライヴ公式サイトで2026年度第3回中間能力評価を実施する。",
+    "実施期間: ～1月11日(月・祝)23:59まで",
+    "審査内容: ライバーアイドル能力評価",
+    "審査内容: 活動フィードバック",
+    "投票数が能力総合値に反映される。",
+    "能力評価だけでも参加できる。",
+    "投票ページ: https://idolmaster-official.jp/va-liv/vote",
+    "リンク: https://t.co/qQkCMHXR8P",
+    "リンク: https://t.co/obqhQr7OBD",
+    "リンク: https://t.co/lnsbX5UQ7I",
+    "エンゲージメント: 中",
+    "リンク: https://idolmaster-official.jp/va-liv/cosmo",
+    "リンク: https://idolmaster-official.jp/va-liv/manaka",
+    "リンク: https://idolmaster-official.jp/va-liv/letora"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "deadline": "2027-01-11",
+   "published_date": "2026-12-26",
+   "quotes": [
+    "あなたの投票がアイドルの”公式能力値”に！"
+   ]
+  },
+  {
+   "id": "202612270231-grok-257",
+   "title": "26年度第3回 ライバーアイドル中間能力評価",
+   "brand": "dsva",
+   "source_type": "公式",
+   "url": "https://idolmaster-official.jp/news/01_20721",
+   "found_at": "2026-12-27T02:31:01+09:00",
+   "dedup_key": "valiv-midterm-evaluation-fy26-round3",
+   "facts": [
+    "「中間能力評価」を1月11日まで開催中",
+    "投票結果はライバーアイドルの公式パラメーターとしてプロフィールになる",
+    "能力投票だけで5分以内で参加可能",
+    "すべて同じ能力値に投票してもよい",
+    "宇宙・愛夏・レトラそれぞれの投票フォームが案内されている",
+    "エンゲージメント: 低",
+    "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+   ],
+   "origin": "explore",
+   "via": "grok",
+   "verify": "confirmed",
+   "deadline": "2027-01-11",
+   "published_date": "2026-12-26",
+   "quotes": [
+    "ただいまヴイアライヴでは四半期ごとにライバーアイドルの能力値を評価する「中間能力評価」を1月11日まで開催中！"
+   ],
+   "link_from": "https://x.com/imas_official/status/2136794164209877209",
+   "archived_at": "2026-12-27T02:35:17+09:00",
+   "split_page": true
+  }
+ ],
+ "stories_before": [],
+ "pages": {},
+ "expect": {
+  "no_blockers": [
+   {
+    "rule": "R21"
+   }
+  ]
+ }
+}

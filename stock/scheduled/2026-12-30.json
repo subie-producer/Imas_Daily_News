@@ -287,5 +287,59 @@
   "event_date": "2026-12-25",
   "deadline": "2027-01-25",
   "src_candidate_id": "202612261233-explore-3"
+ },
+ {
+  "id": "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始",
+  "dedup_key": "valiv-producer-meeting-2024-premiere-2026",
+  "brand": "dsva",
+  "subject": "プロミ2024 昼の部プレミア公開",
+  "kind": "開始",
+  "note": "12:00からヴイアラ公式チャンネルで昼の部を視聴できる",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2026-12-30",
+  "title": "ヴイアラ プロミ2024の期間限定上映",
+  "url": "https://idolmaster-official.jp/news/01_20720",
+  "source_type": "公式",
+  "facts": [
+   "3rdLIVE＆MEETING開催を記念し、2024年開催の「PROJECT IM@S vα-liv PRODUCER MEETING 2024 -FROM NOW ON!!!-」を期間限定上映する。",
+   "昼の部のプレミア公開: 12月30日（水）12:00～。公開期限: 2026年12月31日（木）23:59。",
+   "夜の部のプレミア公開: 12月31日（木）12:00～。公開期限: 2027年1月1日（金）23:59。",
+   "ヴイアラ公式チャンネルでプレミア公開予定。",
+   "プロデューサーミーティングがどのようなイベントか分かる企画として紹介され、3rdLIVE＆MEETINGで初めてプロミに参加する人にも勧められている。",
+   "エンゲージメント: 中"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "event_date": "2026-12-30",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612270735-explore-11"
+ },
+ {
+  "id": "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始-src1",
+  "dedup_key": "valiv-producer-meeting-2024-premiere-2026",
+  "brand": "dsva",
+  "subject": "プロミ2024 昼の部プレミア公開",
+  "kind": "開始",
+  "note": "12:00からヴイアラ公式チャンネルで昼の部を視聴できる",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2026-12-30",
+  "title": "vα-liv PRODUCER MEETING 2024を期間限定プレミア公開",
+  "url": "https://x.com/valiv_official/status/2136778798209335497",
+  "source_type": "公式",
+  "facts": [
+   "vα-liv PRODUCER MEETING 2024の期間限定上映（限定プレミア公開）が決定。",
+   "昼の部: 12月30日(水)12:00～",
+   "夜の部: 12月31日(木)12:00～",
+   "公開期限（昼の部）: 2026年12月31日(木)23:59まで",
+   "公開期限（夜の部）: 2027年1月1日(金)23:59まで",
+   "エンゲージメント: 中",
+   "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612280230-grok-139",
+  "companion_of": "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始",
+  "src_dedup_key": "valiv-producer-meeting-2024-premiere-2026"
  }
 ]

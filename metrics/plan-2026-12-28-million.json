@@ -1,0 +1,377 @@
+{
+ "decisions": {
+  "million-kotobukiya-year-end-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26開幕で記事済み。新事実・当日のトリガー無し(終了は1/11)"
+  },
+  "million-year-end-countdown-login-bonus-2026": {
+   "action": "article",
+   "angle": "年越しカウントダウンログインボーナスが2027年1月1日23時59分まで開催中で、7回のログインでミリオンジュエル計500個を受け取れる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のみ。出典は校閲で判断"
+  },
+  "million-kotobukiya-pr-card-campaign-2026": {
+   "action": "article",
+   "angle": "大忘年会×新年会の開催記念で、ログインやミッション達成によりオファーが発生する特殊なPRカード(横山奈緒・春日未来)を獲得できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "二次情報のみ。出典は校閲で判断"
+  },
+  "million-theaterdays-emergency-maintenance-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-theater-emergency-maintenance-update-2026-12-27",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-maintenance-reactions-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theater-jungle-post-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-maintenance-screenshot-post-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-toyosu-collab-fan-reaction-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theater-emergency-maintenance-2026-12-26": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-theater-emergency-maintenance-update-2026-12-27",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-theater-emergency-maintenance-update-2026-12-27": {
+   "action": "article",
+   "angle": "ミリシタの緊急メンテナンスは12月26日20時ごろから終了時刻未定のまま続き、運営は今後の対応を検討中で詳細を改めて案内するとした。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 65,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "26日の開始告知は記事済み。終了時刻未定・対応検討中が新事実"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受付期間・当落・入金・席料は12/8・12/25記事に既出。締切1/4は3日以内でない"
+  },
+  "fans-share-million-theater-screenshots-during-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の集まり、未確認"
+  },
+  "million-linkage-blue-zeal-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-blue-zeal-linkage-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "mirai-the-animation-prototype-2026": {
+   "action": "article",
+   "angle": "コトブキヤが「春日未来-The Animation-」メモリアルフィギュア第3弾の原型を初公開し、大忘年会×新年会の会場で展示している。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は未確認(X投稿)。校閲で判断"
+  },
+  "million-mitenui-765-order-2026": {
+   "action": "article",
+   "angle": "765ミリオンオールスターズの新ぬいぐるみシリーズ『みてぬい』の受注が始まり、アイドル52名と、ポーチ・トート・法被などのお出かけグッズが特設サイトで公開された。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "選定に戻された主題。765-mitenuiを統合"
+  },
+  "million-765-mitenui": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-mitenui-765-order-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-december-tanzanite-2026": {
+   "action": "article",
+   "angle": "12月誕生石「タンザナイト」のHappy Price販売は12月31日23時59分までで、終了まであと3日。無償ミリオンジュエル150個で購入できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "million-blue-zeal-linkage-gacha-2026": {
+   "action": "article",
+   "angle": "ミリオンリンケージ「Blue Zeal:在りし日の青炎編」ガシャは12月31日14時59分までで、終了まであと3日。SSR出現率6%で如月千早・ジュリアのSSRが登場する。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。linkage-blue-zealを統合"
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "article",
+   "angle": "『恋愛ロードランナー』iDOL GRAND-PRIX PVが本日14時50分にYouTubeで公開される。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-year-end-countdown-login-bonus-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "年越しカウントダウンログインボーナスが2027年1月1日23時59分まで開催中で、7回のログインでミリオンジュエル計500個を受け取れる。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "million-year-end-countdown-login-bonus-2026",
+    "candidate_ids": [
+     "202612270735-explore-3"
+    ]
+   },
+   {
+    "slug": "million-kotobukiya-pr-card-campaign-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "大忘年会×新年会の開催記念で、ログインやミッション達成によりオファーが発生する特殊なPRカード(横山奈緒・春日未来)を獲得できる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-kotobukiya-pr-card-campaign-2026",
+    "candidate_ids": [
+     "202612270735-explore-4"
+    ]
+   },
+   {
+    "slug": "million-theater-emergency-maintenance-update-2026-12-27",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリシタの緊急メンテナンスは12月26日20時ごろから終了時刻未定のまま続き、運営は今後の対応を検討中で詳細を改めて案内するとした。",
+    "purpose": "新情報",
+    "lead_score": 65,
+    "dedup_key": "million-theater-emergency-maintenance-update-2026-12-27",
+    "candidate_ids": [
+     "202612280230-grok-24",
+     "202612271834-explore-3",
+     "202612280230-grok-23"
+    ]
+   },
+   {
+    "slug": "million-mirai-the-animation-prototype-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "コトブキヤが「春日未来-The Animation-」メモリアルフィギュア第3弾の原型を初公開し、大忘年会×新年会の会場で展示している。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "mirai-the-animation-prototype-2026",
+    "candidate_ids": [
+     "202612280230-grok-211"
+    ]
+   },
+   {
+    "slug": "million-mitenui-765-order-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "765ミリオンオールスターズの新ぬいぐるみシリーズ『みてぬい』の受注が始まり、アイドル52名と、ポーチ・トート・法被などのお出かけグッズが特設サイトで公開された。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "million-mitenui-765-order-2026",
+    "candidate_ids": [
+     "202612270231-grok-45",
+     "202612260232-grok-52"
+    ]
+   },
+   {
+    "slug": "million-december-tanzanite-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "12月誕生石「タンザナイト」のHappy Price販売は12月31日23時59分までで、終了まであと3日。無償ミリオンジュエル150個で購入できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "million-december-tanzanite-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-million-december-tanzanite-2026-締切前",
+     "sched-2026-12-28-million-december-tanzanite-2026-締切前-src1",
+     "sched-2026-12-28-million-december-tanzanite-2026-締切前-src2",
+     "sched-2026-12-28-million-december-tanzanite-2026-締切前-src3",
+     "sched-2026-12-28-million-december-tanzanite-2026-締切前-src4"
+    ]
+   },
+   {
+    "slug": "million-blue-zeal-linkage-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリオンリンケージ「Blue Zeal:在りし日の青炎編」ガシャは12月31日14時59分までで、終了まであと3日。SSR出現率6%で如月千早・ジュリアのSSRが登場する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-blue-zeal-linkage-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src1",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src2",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src3",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src4",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src5",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src6",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src7",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src8",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src9",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src10",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src11",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src12",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src13",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src14",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src15",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src16",
+     "sched-2026-12-28-million-blue-zeal-linkage-gacha-2026-締切前-src17",
+     "202612280230-grok-190",
+     "202612280230-grok-279"
+    ]
+   },
+   {
+    "slug": "million-renai-road-runner-idol-grand-prix-pv",
+    "brand": "million",
+    "rank": "small",
+    "angle": "『恋愛ロードランナー』iDOL GRAND-PRIX PVが本日14時50分にYouTubeで公開される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "candidate_ids": [
+     "sched-2026-12-28-million-renai-road-runner-idol-grand-prix-pv-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-kotobukiya-year-end-2026",
+    "reason": "既報",
+    "note": "12/26開幕で記事済み。新事実・当日のトリガー無し(終了は1/11)"
+   },
+   {
+    "dedup_key": "million-maintenance-reactions-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-theater-jungle-post-2026-12-28",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-maintenance-screenshot-post-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-toyosu-collab-fan-reaction-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "受付期間・当落・入金・席料は12/8・12/25記事に既出。締切1/4は3日以内でない"
+   },
+   {
+    "dedup_key": "fans-share-million-theater-screenshots-during-maintenance-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の集まり、未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

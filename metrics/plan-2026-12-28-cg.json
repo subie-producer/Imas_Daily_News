@@ -1,0 +1,374 @@
+{
+ "decisions": {
+  "deresute-service-resumption-2026": {
+   "action": "article",
+   "angle": "デレステが本日12月28日のサービス再開を目標としており、再開後に補てんとLIVE Carnival開催の案内を確認できる。",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。同じ出典の7主題を統合"
+  },
+  "deresute-restart-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-service-resumption-dec-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-resume-target-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-maintenance-resume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-starlight-stage-resume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-resume-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "「Apple of my アイ」二次先行の当選者は、12月31日23時59分の入金締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "netkeiba-cinderella-special-race-day-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボのX投稿企画は12月31日23時59分の締切まであと3日で、#私の担当アイドルホース付きで投稿できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。有馬記念クイズは終了済み"
+  },
+  "popn-toybox-stream-revival-2026": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!!」8月13・14日の3公演の配信アーカイブが再販売され、ASOBI STAGEで購入できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし"
+  },
+  "cinderella-orchestra-stream-digital-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケット販売は12/24・12/26に既報。新事実・当日トリガー無し"
+  },
+  "cinderella-girls-10th-memorial-live-bluray-box": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "収録内容・PV・発売日は12/20までの記事に掲載済み"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同じBlu-ray BOXで内容は既報"
+  },
+  "cinderella-segaluckykuji-vol3-passion": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26の記事で販売期間・価格を報じ済み。新事実・当日トリガー無し"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "出典変更は物販の在庫表示のみで、イベントは12/27に終了済み"
+  },
+  "cg-yamanashi-walk-wander-end-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "イベントは12/27に終了済み。終了の謝意投稿のみ"
+  },
+  "yamanashi-walk-wander-2026-fan-report": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で、イベントも終了済み"
+  },
+  "shibuya-shimamura-community-video-25000-views": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。ファン面(culture)はgeneral面のみ"
+  },
+  "ikebukuro-akiha-15th-anniversary-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "個人の祝福投稿。ファン面(culture)はgeneral面のみ"
+  },
+  "cg-toybox-new-year-playback-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の提案投稿"
+  },
+  "cg-fan-ar-yokohama-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のAR投稿"
+  },
+  "saya-matsubara-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "誕生日の祝福はfan面(general)の話題で、cg面の記事基準に満たない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-deresute-service-resumption-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "デレステが本日12月28日のサービス再開を目標としており、再開後に補てんとLIVE Carnival開催の案内を確認できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 85,
+    "dedup_key": "deresute-service-resumption-2026",
+    "candidate_ids": [
+     "202612271234-explore-0",
+     "202612272335-explore-27",
+     "202612280230-grok-201",
+     "sched-2026-12-28-deresute-service-resumption-2026-開始",
+     "sched-2026-12-28-deresute-service-resumption-2026-開始-src1",
+     "202612270735-explore-1",
+     "202612270735-explore-18",
+     "202612271234-explore-17",
+     "202612271834-explore-2",
+     "202612271834-explore-15",
+     "202612272335-explore-12"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-stream-revival-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Pop'n ToyBox!!」8月13・14日の3公演の配信アーカイブが再販売され、ASOBI STAGEで購入できる。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "popn-toybox-stream-revival-2026",
+    "candidate_ids": [
+     "202612280230-grok-14",
+     "202612280230-grok-212"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」二次先行の当選者は、12月31日23時59分の入金締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "sched-2026-12-28-cg-apple-of-my-ai-2027-presale-締切前"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cinderella-special-race-day-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaコラボのX投稿企画は12月31日23時59分の締切まであと3日で、#私の担当アイドルホース付きで投稿できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "netkeiba-cinderella-special-race-day-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-netkeiba-cinderella-special-race-day-2026-締切前",
+     "sched-2026-12-28-netkeiba-cinderella-special-race-day-2026-締切前-src1",
+     "sched-2026-12-28-netkeiba-cinderella-special-race-day-2026-締切前-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "reason": "その他",
+    "note": "出典変更は物販の在庫表示のみで、イベントは12/27に終了済み"
+   },
+   {
+    "dedup_key": "yamanashi-walk-wander-2026-fan-report",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で、イベントも終了済み"
+   },
+   {
+    "dedup_key": "shibuya-shimamura-community-video-25000-views",
+    "reason": "個人の話題",
+    "note": "個人の投稿。ファン面(culture)はgeneral面のみ"
+   },
+   {
+    "dedup_key": "ikebukuro-akiha-15th-anniversary-2026",
+    "reason": "面違い",
+    "note": "個人の祝福投稿。ファン面(culture)はgeneral面のみ"
+   },
+   {
+    "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+    "reason": "既報",
+    "note": "配信チケット販売は12/24・12/26に既報。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "cg-toybox-new-year-playback-2026",
+    "reason": "個人の話題",
+    "note": "個人の提案投稿"
+   },
+   {
+    "dedup_key": "cg-fan-ar-yokohama-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のAR投稿"
+   },
+   {
+    "dedup_key": "cg-yamanashi-walk-wander-end-2026",
+    "reason": "過年度",
+    "note": "イベントは12/27に終了済み。終了の謝意投稿のみ"
+   },
+   {
+    "dedup_key": "cinderella-girls-10th-memorial-live-bluray-box",
+    "reason": "既報",
+    "note": "収録内容・PV・発売日は12/20までの記事に掲載済み"
+   },
+   {
+    "dedup_key": "cinderella-segaluckykuji-vol3-passion",
+    "reason": "既報",
+    "note": "12/26の記事で販売期間・価格を報じ済み。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "saya-matsubara-birthday-2026",
+    "reason": "面違い",
+    "note": "誕生日の祝福はfan面(general)の話題で、cg面の記事基準に満たない"
+   },
+   {
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "reason": "既報",
+    "note": "同じBlu-ray BOXで内容は既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

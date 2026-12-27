@@ -1,0 +1,1034 @@
+{
+ "decisions": {
+  "sidem-wanna-step-in-nagano-day1-free-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "deramasu-sidem-special-site-update-20260713": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "10月31日に終了済み、変更は感謝文言のみ"
+  },
+  "sidem-fantastic-battle-fes-wanna-step-in-nagano-day1-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-fbfes-wsi-nagano-stream-tickets-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-archive-watchalong-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wsi-makuhari-genba-tickets-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事で既報、期日も遠い"
+  },
+  "sidem-fbfes-wanna-step-in-2027-makuhari-stream": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26記事で既報"
+  },
+  "sidem-fbfes-wsi-archive-watchalong-2027": {
+   "action": "article",
+   "angle": "幕張前に長野公演のアーカイブ同時視聴上映会が1月9日から開催決定し、長野公演の配信チケットは2027年1月25日まで買える。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wsi-blu-ray-2027": {
+   "action": "article",
+   "angle": "「F＠NTASTIC BATTLE FES ～Wanna step in～」LIVE Blu-rayが2027年9月8日に発売決定し、通常版26,400円・アソビストア特装版34,650円、店舗別特典も公開された。",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wsi-blu-ray-tokuten-1-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-blu-ray-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wsi-blu-ray-tokuten-2-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-blu-ray-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fanfes-wsi-nagano-setlist-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-wanna-step-in-nagano-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-wanna-step-in-nagano-2026": {
+   "action": "article",
+   "angle": "長野公演の全4公演が終了し、セットリストが公式ページで公開された。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-wanna-step-in-bluray": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-blu-ray-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-passion-song-shuffle-promi2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "締切12/27で終了済み"
+  },
+  "sidem-simeji-mfes-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人投稿の招待リンクのみ"
+  },
+  "sidem-wanna-step-in-nagano-day2-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-screening-new-connections-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-live-fan-reactions-2026-12-28-1": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-infinite-octave-fan-interpretation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-first-live-fan-report-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-stream-fan-reaction-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-free-stream-fan-reaction-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-archive-fan-post-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-card-exchange-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wsi-ticket-fan-post-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-sunny-parfait-balloon-merch-request-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-day1-noon-archive-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27記事で既報"
+  },
+  "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-charmen-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-mix-spice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-live-fan-reactions-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-nagano-stamp-rally-fan-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fanfes-nagano-day2-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fanfes-nagano-day1-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fbfes-wanna-step-in-nagano-day2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27記事で既報"
+  },
+  "sidem-toma-curry-bread-nagano-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-fanfes-nagano-day2-stage-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fanfes-nagano-day1-audience-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fanfes-nagano-day2-unit-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-fanfes-nagano-day1-setlist-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿"
+  },
+  "sidem-wanna-step-in-nagano-day2-afternoon-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-nagano-day2night-archive",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-stage-costume-museum-life-size-panels-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注は12/27で終了、既報"
+  },
+  "sidem-wanna-step-in-nagano-day2-night-sameday-tickets-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-nagano-day2-cha-men-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-nagano-day2-mix-spice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-day2-night-show-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-day2-afternoon-show-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-day2-fan-flowers-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み"
+  },
+  "sidem-promi2027-song-shuffle": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "締切12/27で終了済み、既報"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-wanna-step-in-nagano-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wsi-nagano-day2night-archive": {
+   "action": "article",
+   "angle": "長野公演DAY2の昼・夜の最速版アーカイブがASOBI STAGEで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fbfes-wanna-step-in-nagano-day1-afternoon-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み・既報"
+  },
+  "sidem-wanna-step-in-nagano-announcements-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-wanna-step-in-nagano-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-wanna-step-in-blu-ray": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-fbfes-wsi-blu-ray-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-whats-it-taste-like-bitter-cd-2026": {
+   "action": "article",
+   "angle": "「What's it taste like? Bitter」CDが2027年3月10日に発売され、初回限定盤は5,500円。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事で既報"
+  },
+  "sidem-315-episode-one-panel-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27記事で既報"
+  },
+  "sidem-home-project-jupiter-illustration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事で既報"
+  },
+  "sidem-bookstore-collab-stores-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27記事で既報"
+  },
+  "sidem-2dmv-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "新事実なし"
+  },
+  "sidem-kazashite-kikeru-producer-card-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "新事実なし"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "アニメイト札幌・山形・川越・広島のMフェスラベル缶は本日が最終販売日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fbfes-wsi-archive-watchalong-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "幕張前に長野公演のアーカイブ同時視聴上映会が1月9日から開催決定し、長野公演の配信チケットは2027年1月25日まで買える。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-fbfes-wsi-archive-watchalong-2027",
+    "candidate_ids": [
+     "202612272335-watch-3",
+     "202612272335-watch-0"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-blu-ray-2027",
+    "brand": "sidem",
+    "rank": "large",
+    "angle": "「F＠NTASTIC BATTLE FES ～Wanna step in～」LIVE Blu-rayが2027年9月8日に発売決定し、通常版26,400円・アソビストア特装版34,650円、店舗別特典も公開された。",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "sidem-fbfes-wsi-blu-ray-2027",
+    "candidate_ids": [
+     "202612272335-watch-4",
+     "202612272335-watch-5",
+     "202612272335-watch-6",
+     "202612272335-watch-8",
+     "202612272335-watch-7",
+     "202612272335-watch-9",
+     "202612280230-grok-102",
+     "202612280230-grok-223",
+     "202612272335-explore-17",
+     "202612280230-grok-194",
+     "202612280230-grok-258"
+    ]
+   },
+   {
+    "slug": "sidem-wanna-step-in-nagano-2026",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "長野公演の全4公演が終了し、セットリストが公式ページで公開された。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-wanna-step-in-nagano-2026",
+    "candidate_ids": [
+     "202612272335-explore-16",
+     "202612272335-watch-10",
+     "202612280230-grok-99",
+     "202612280230-grok-193",
+     "202612280230-grok-257"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-nagano-day2night-archive",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演DAY2の昼・夜の最速版アーカイブがASOBI STAGEで公開された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-fbfes-wsi-nagano-day2night-archive",
+    "candidate_ids": [
+     "202612280230-grok-100",
+     "202612280230-grok-90"
+    ]
+   },
+   {
+    "slug": "sidem-whats-it-taste-like-bitter-cd-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「What's it taste like? Bitter」CDが2027年3月10日に発売され、初回限定盤は5,500円。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-whats-it-taste-like-bitter-cd-2026",
+    "candidate_ids": [
+     "202612280230-grok-209",
+     "202612280230-grok-277"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイト札幌・山形・川越・広島のMフェスラベル缶は本日が最終販売日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-sidem-mfes-label-cans-2026-終了",
+     "sched-2026-12-28-sidem-mfes-label-cans-2026-終了-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day1-free-preview-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "deramasu-sidem-special-site-update-20260713",
+    "reason": "過年度",
+    "note": "10月31日に終了済み、変更は感謝文言のみ"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-wanna-step-in-nagano-day1-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-makuhari-genba-tickets-2026",
+    "reason": "既報",
+    "note": "12/25記事で既報、期日も遠い"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-2027-makuhari-stream",
+    "reason": "既報",
+    "note": "12/26記事で既報"
+   },
+   {
+    "dedup_key": "sidem-passion-song-shuffle-promi2027",
+    "reason": "既報",
+    "note": "締切12/27で終了済み"
+   },
+   {
+    "dedup_key": "sidem-simeji-mfes-gacha-2026",
+    "reason": "出典不足",
+    "note": "個人投稿の招待リンクのみ"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day2-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-screening-new-connections-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-live-fan-reactions-2026-12-28-1",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-infinite-octave-fan-interpretation-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-first-live-fan-report-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-stream-fan-reaction-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-free-stream-fan-reaction-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-archive-fan-post-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-card-exchange-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-wsi-ticket-fan-post-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-sunny-parfait-balloon-merch-request-2026-12-28",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-day1-noon-archive-delay-2026",
+    "reason": "既報",
+    "note": "12/27記事で既報"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-2026-nagano-venue-sales",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-charmen-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-mix-spice-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-live-fan-reactions-2026-12-27",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-stamp-rally-fan-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day2-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day1-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-nagano-day2-2026",
+    "reason": "既報",
+    "note": "12/27記事で既報"
+   },
+   {
+    "dedup_key": "sidem-toma-curry-bread-nagano-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day2-stage-reaction-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day1-audience-reactions-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day2-unit-reaction-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-nagano-day1-setlist-reaction-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-stage-costume-museum-life-size-panels-2026",
+    "reason": "既報",
+    "note": "受注は12/27で終了、既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day2-night-sameday-tickets-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-nagano-day2-cha-men-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-nagano-day2-mix-spice-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day2-night-show-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day2-afternoon-show-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-day2-fan-flowers-2026",
+    "reason": "既報",
+    "note": "終了済み"
+   },
+   {
+    "dedup_key": "sidem-promi2027-song-shuffle",
+    "reason": "既報",
+    "note": "締切12/27で終了済み、既報"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-nagano-day1-afternoon-stream-2026",
+    "reason": "既報",
+    "note": "終了済み・既報"
+   },
+   {
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "reason": "既報",
+    "note": "12/25記事で既報"
+   },
+   {
+    "dedup_key": "sidem-315-episode-one-panel-2026-12-27",
+    "reason": "既報",
+    "note": "12/27記事で既報"
+   },
+   {
+    "dedup_key": "sidem-home-project-jupiter-illustration-2026",
+    "reason": "既報",
+    "note": "12/25記事で既報"
+   },
+   {
+    "dedup_key": "sidem-bookstore-collab-stores-2026",
+    "reason": "既報",
+    "note": "12/27記事で既報"
+   },
+   {
+    "dedup_key": "sidem-2dmv-goods-2026",
+    "reason": "既報",
+    "note": "新事実なし"
+   },
+   {
+    "dedup_key": "sidem-kazashite-kikeru-producer-card-2026",
+    "reason": "既報",
+    "note": "新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -592,5 +592,37 @@
   "src_candidate_id": "202612270231-grok-121",
   "companion_of": "sched-2027-01-22-sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026-締切前",
   "src_dedup_key": "sidem-fantastic-battle-fes-nagano-day2-afternoon-preview-2026"
+ },
+ {
+  "id": "sched-2027-01-22-sidem-fbfes-wsi-nagano-stream-tickets-2026-締切前",
+  "dedup_key": "sidem-fbfes-wsi-nagano-stream-tickets-2026",
+  "brand": "sidem",
+  "subject": "SideM長野公演 配信チケット販売終了まで3日",
+  "kind": "締切前",
+  "note": "配信チケット・定点カメラ映像を買えるのは1月25日18時まで",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-25",
+  "title": "SideMF@NFES 長野公演 配信チケット・定点カメラ映像",
+  "url": "https://idolmaster-official.jp/news/01_20675",
+  "source_type": "公式",
+  "facts": [
+   "見出し: 配信チケット＆定点カメラ映像販売中！",
+   "販売期間: 2026年11月25日(水)12:00～2027年1月25日(月)18:00(予定)",
+   "受付URL: https://asobistage.asobistore.jp/event/sidem_fbfes_wsi_nagano/ticket",
+   "ファンタスティック配信ストーリーパック 27,200円（税込・機能利用料込）",
+   "ファンタスティック配信パック 18,400円（税込・機能利用料込）",
+   "配信ストーリーセット 各13,700円（税込・機能利用料込）",
+   "配信チケット 各4,900円（税込・機能利用料込）",
+   "定点カメラ映像 各1,800円（税込・機能利用料込）",
+   "定点カメラ映像は、ファンタスティック配信ストーリーパック・ファンタスティック配信パック・対象公演の配信ストーリーセット・対象公演の配信チケットのいずれかを購入した人のみ購入可",
+   "各券種のセット内容等の詳細は販売ページで確認",
+   "ASOBI STOREの利用規約およびイベント公式サイトの内容に同意の上で申し込み",
+   "エンゲージメント: 中",
+   "言及アイドル: Jupiter、Altessimo、Beit、W、Café Parade、もふもふえん、S.E.M、C.FIRST"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-01-25",
+  "src_candidate_id": "202612272335-watch-0"
  }
 ]

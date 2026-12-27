@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "valiv-audio-drama-vol-3-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月27日号の「ヴイアラ、差し入れボイスとドラマVol.3販売」に同じ内容(販売期間・ゲスト・特典)が載っている。新しい事実も当日のトリガーも無い。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "valiv-audio-drama-vol-3-2026",
+    "reason": "既報",
+    "note": "12月27日号の「ヴイアラ、差し入れボイスとドラマVol.3販売」に同じ内容(販売期間・ゲスト・特典)が載っている。新しい事実も当日のトリガーも無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

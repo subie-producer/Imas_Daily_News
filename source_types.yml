@@ -558,6 +558,7 @@ video_channels:
     - aikatsu-academy     # 合議で追加: 他作品アイカツ!の公式CH。アイマス公演出演はコラボ先。相手の公式は誤り
     - whatsupmcdonalds    # 合議で追加: アイマスコラボの販売元・主催者として公式YouTubeで直接発信
   ファン:
+    - まをう-f5i             # 合議で追加: 個人の解説チャンネル。ゆっくり解説動画を投稿
     - by_the_beat         # 合議で追加: 相手の演者は誤り。IM作品を演じておらず、IM曲カバーはファン創作
     - ui_shig             # 合議で追加: 本人の個人チャンネル。自身のオリジナル曲・ダンスカバーを個人で発信
     - 315プロ演奏企画           # 合議で追加: ファンPらが運営する演奏動画・告知の発信。会社や事務所の表示なし
@@ -587,6 +588,7 @@ video_ids:
     - FmY_wkaA_AM         # 機械で追加: @aikatsu-academy「【アイカツ！のどじまん】アイカツ！シリーズの楽曲を中心に、楽」
     - YUWiY_qt3jM         # 機械で追加: @whatsupmcdonalds「今度いつきみに会えるのかな covered by 如月千早」
   ファン:
+    - C7DLm-fD2NE         # 機械で追加: @まをう-f5i「HIF「ガラクタロード」花海佑芽解説動画　#学マス　#学園ア」
     - kmP74YgjYl4         # 機械で追加: @by_the_beat「【cover】Alice or Guilty / BY TH」
     - 3PisZShL-sA         # 機械で追加: @ui_shig「「一旦愛して♡ / 765プロ」踊ってみた！with 宇宙ち」
     - GVlg5R8_yv4         # 機械で追加: @315プロ演奏企画「「リフレインアトリウム」を弦あそ会で演奏してみた【 #315」
@@ -772,6 +774,8 @@ x_accounts:
     - asobistore
     - imas_musicradio
   演者:
+    - s_hitomi_           # 合議で追加: 関根瞳本人の投稿と見える
+    - annakoto117         # 合議で追加: 八巻アンナ本人の投稿と見える
     - al_tox              # 合議で追加: 長谷川明子(演者)本人によるSSG特番出演の報告の要約
     - 81pro_official      # 合議で追加: 所属事務所の公式アカウントで所属者の出演告知
     - inoue_honokuma      # 合議で追加: 出演者本人の発信。シンデレラガールズ特別ステージ出演告知
@@ -815,6 +819,7 @@ x_accounts:
     - famitsu
     - GamerNeJp
   二次情報:
+    - VTuberNewsJP        # 合議で追加: VTuber情報の媒体、公式コラボ動画を紹介して伝える
     - Media__Trendy       # 合議で追加: 学マスの配布・ガシャ日程を他所の発表からまとめた媒体
     - appbank             # 合議で追加: メディアとして公式発表の受注情報を言い換えて伝達。販売元はアソビストア
     - imassc_gameo        # 合議で追加: 公式の試聴動画公開を伝える。自主取材の形跡なし
@@ -829,6 +834,61 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yamaishi            # 合議で追加: 個人アカウントによるグッズの使用感の投稿
+    - uzu_22              # 合議で追加: 個人アカウントによるトレーディングカード交換募集
+    - uov_2yan            # 合議で追加: 個人アカウントによる忘年会での楽曲の投稿
+    - tumami0414          # 合議で追加: 個人アカウントによるイベント参加レポート
+    - the_8975            # 合議で追加: 個人アカウントによるライブ感想イラスト
+    - tanakin_xp          # 合議で追加: 個人アカウントによるファンアート投稿
+    - tabizuki_photo      # 合議で追加: 個人アカウントによる名刺交換の報告
+    - rin_W_F_SideM       # 合議で追加: 個人アカウントによるユニット演出への感想
+    - ranzenranzen        # 合議で追加: 個人アカウントによるコラボへのファンの反応
+    - okasiga_meippai     # 合議で追加: 個人アカウントによるぬいぐるみを連れた訪問投稿
+    - nokotsudo           # 合議で追加: 個人アカウントによるライブ公演の感想
+    - new_nobunaga50      # 合議で追加: 個人アカウントによるライブ配信視聴の感想
+    - nato_mamiya         # 合議で追加: 個人アカウントによる公演の提案投稿
+    - mutumutu333         # 合議で追加: 個人アカウントによるイベント参加の訪問報告
+    - mutu_ki2002         # 合議で追加: 個人アカウントによるガチャ招待投稿
+    - mutabetai           # 合議で追加: 個人アカウントによる商品化の要望投稿
+    - mocchi_3ki          # 合議で追加: 個人アカウントによるミリシタのメンテナンスへの反応
+    - mmnopasta_dayo      # 合議で追加: 個人アカウントによるライブMCへの感想
+    - miturugi_1106       # 合議で追加: 個人アカウントによるツアマスカード交換募集
+    - mio0                # 合議で追加: 個人アカウントによるミリシタのスクショ投稿
+    - ljyeaster2          # 合議で追加: 個人アカウントによるミリシタのスクショ投稿
+    - kujikasusokuho      # 合議で追加: 個人の価格速報。媒体や団体の表示なし。価格を伝えるだけでは二次情報ではない
+    - katsusanP           # 合議で追加: 個人が参加したコラボとオーディションの報告
+    - kasino0000          # 合議で追加: 個人アカウントによるSideMライブ演出への反応
+    - juno_RELOAD         # 合議で追加: 個人アカウントによるガシャ開催中の投稿
+    - insectron           # 合議で追加: 個人アカウントによる池袋晶葉の誕生祝い投稿
+    - imeru_251           # 合議で追加: 個人アカウントによる配信アーカイブの投稿
+    - hadmeiykl           # 合議で追加: 個人アカウントによる無料配信への反応
+    - fyo1IvF41d24288     # 合議で追加: 個人アカウントによる忘年会の楽曲披露の投稿
+    - fukupiano1203       # 合議で追加: 個人によるライブ前BGMの演奏投稿
+    - exp_akatsuki        # 合議で追加: 個人によるコラボイベントの参加報告
+    - dragon10152602      # 合議で追加: 個人アカウントによるガシャへの反応投稿
+    - doseitaaan          # 合議で追加: 個人アカウントによる配信チケットの投稿
+    - cosmic2521          # 合議で追加: 個人が公演を人に勧めた投稿
+    - butaotome_ranko     # 合議で追加: 個人アカウントによるSideMライブ配信の感想
+    - beacropp            # 合議で追加: 個人アカウントによる横浜市のAR投稿
+    - asarineko3          # 合議で追加: 個人アカウントによるライブ演出への感想
+    - ariaria93           # 合議で追加: 個人によるライブ感想記事
+    - arasham32           # 合議で追加: 個人アカウントによるセットリストへの感想
+    - ananothe555         # 合議で追加: 個人アカウントによるライブの感想投稿
+    - aki87556            # 合議で追加: 個人が現地で鑑賞した感想
+    - Yoshimin30P         # 合議で追加: 個人アカウントによるツアマスのハイスコア報告
+    - YPureee             # 合議で追加: 個人アカウントによるSideMライブ映像への反応
+    - Tbeezrcorn          # 合議で追加: 個人アカウントによるコラボ手ぬぐいの額装投稿
+    - Takutote            # 合議で追加: 個人が自作のコミュ編集動画を投稿
+    - Shungic_P           # 合議で追加: 個人が切り抜き動画を投稿
+    - Sh1_ze              # 合議で追加: 個人アカウントによるミリシタ劇場の投稿
+    - Selene_Umi_         # 合議で追加: 個人アカウントによるツアマスのプレイ報告
+    - MikaNmm08           # 合議で追加: 個人アカウントによる上映会後の忘年会の投稿
+    - Dorry_Sena1207      # 合議で追加: 個人アカウントによるガシャの投稿
+    - Bag1945             # 合議で追加: 個人アカウントによるファンアート投稿
+    - Aoi0909seija        # 合議で追加: 個人アカウントによるガシャ結果共有
+    - 77lin_sub           # 合議で追加: 個人アカウントによるSideM配信・上映会の感想
+    - 2is0kaka            # 合議で追加: 個人アカウントによるバトフェスの振り返り感想
+    - 0fuyu___            # 合議で追加: 個人アカウントによるツアマスカード交換募集の投稿
     - yukimi_omoti        # 合議で追加: 個人のキャンペーン当選報告
     - yu_ri1002           # 合議で追加: 個人による公演の演出感想
     - wonaml              # 合議で追加: 個人によるライブ回顧の投稿
@@ -1614,6 +1674,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - mira_fignote        # 合議で追加: 春日未来の原型(造形)の初公開、制作側の一次発信と見える
     - round1_fanevent     # 合議で追加: ROUND1のコラボキャンペーンを実施する側
     - netkeibaSTORE       # 合議で追加: netkeibaの販売元、コラボ商品の販売
     - dollymatejapan      # 合議で追加: DOLLYMATEのキャストドール予約(販売元)
@@ -1798,6 +1859,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  note.com/ariaria93: ファン                      # 合議で追加: 個人アカウントの一人称の感想記事。個人に紐づくのでファン
   note.com/keep_9512: ファン                      # 合議で追加: 個人のnoteで、ライブ現地参加の備忘録。運営は個人
   ch.nicovideo.jp/shogi: 当事者                   # 合議で追加: 一般の配信サービス「ニコニコ」内の将棋チャンネル。アイマス作品とは無関係
   note.com/poteto000129: ファン                   # 合議で追加: 個人のnoteアカウント。個人が日刊ニュースまとめを執筆し、会社情報・運営者情報
@@ -1880,6 +1942,15 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=omdUv80NLLg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137118880053285103(公式)。告知は灯里愛夏の自作切り抜きShortの投稿で、リンク先がその動画本体
+  shop.asobistore.jp/products/detail/256417-00-00-t_as_sp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2137145070524809580(公式)。同じLive Blu-rayの発売告知で案内された商品ページ
+  marshmallow-qa.com/cmdwumv8rod8u4j?t=DpiUQp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136797177360093252(公式)。名古屋プロミの告知で案内されたマシュマロ投稿先
+  forms.cloud.microsoft/r/R0gA0uLWp7: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2135707982856167520(公式)。ライブ衣装リクエストの告知で案内された回答フォーム
+  docs.google.com/forms/d/e/1FAIpQLSdVIIm4wk6BFklfwP41CgMk01vtZOlKKot9qBkozaflrB1iaw: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136797177360093252(公式)。名古屋プロミの告知で案内されたランキング回答フォーム
+  asobiticket2.asobistore.jp/receptions/ffdd1017-f620-4ebd-8de7-ade7231eb949: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20689(公式)。ノクチル公演の一般販売告知で案内された受付ページ
+  asobistage.asobistore.jp/event/sidem_fbfes_wsi_nagano/archive/day1night: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2136805471201939827(公式)。同じ公演のDAY1夜公演アーカイブ視聴ページ
+  asobistage.asobistore.jp/event/sidem_fbfes_wsi_nagano/archive/day1aft: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2136752529824534990(公式)。同じ公演のDAY1昼公演アーカイブ視聴ページ
+  youtube.com/watch?v=I7hUp44MEic: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2136661436156047532(公式)。同じ長野DAY1昼公演の冒頭無料生配信ページ。告知内容と一致
   youtube.com/watch?v=mKm4VvzlsfY: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136748864061264008(公式)。「Observer 踊ってみた with 水宮枢さん」の動画。告知と同じ動画
   docs.google.com/forms/d/e/1FAIpQLSd_O2z7AAozacqh1P4ZsFeAu4_iysZTNcHJFcn1UZgccRQI6g: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136783111975567675(公式)。12月度プロジェクト活動アンケートのフォーム。告知と同じ募集
   asobiticket2.asobistore.jp/receptions/8a173361-16e9-46ca-8ef5-c80368f203b9: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20636(公式)。同長野公演の当日券(A席)申込。告知の物販にチケット必要。相手は誤り

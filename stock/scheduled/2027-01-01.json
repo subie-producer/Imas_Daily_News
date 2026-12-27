@@ -1095,5 +1095,83 @@
   "src_candidate_id": "202612270231-grok-179",
   "companion_of": "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売",
   "src_dedup_key": "valiv-8th-single-release-2027"
+ },
+ {
+  "id": "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了",
+  "dedup_key": "valiv-producer-meeting-2024-premiere-2026",
+  "brand": "dsva",
+  "subject": "プロミ2024 夜の部の公開期限",
+  "kind": "終了",
+  "note": "23:59まで夜の部を視聴できる最終日",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-01",
+  "title": "ヴイアラ プロミ2024の期間限定上映",
+  "url": "https://idolmaster-official.jp/news/01_20720",
+  "source_type": "公式",
+  "facts": [
+   "3rdLIVE＆MEETING開催を記念し、2024年開催の「PROJECT IM@S vα-liv PRODUCER MEETING 2024 -FROM NOW ON!!!-」を期間限定上映する。",
+   "昼の部のプレミア公開: 12月30日（水）12:00～。公開期限: 2026年12月31日（木）23:59。",
+   "夜の部のプレミア公開: 12月31日（木）12:00～。公開期限: 2027年1月1日（金）23:59。",
+   "ヴイアラ公式チャンネルでプレミア公開予定。",
+   "プロデューサーミーティングがどのようなイベントか分かる企画として紹介され、3rdLIVE＆MEETINGで初めてプロミに参加する人にも勧められている。",
+   "エンゲージメント: 中"
+  ],
+  "via": "explore",
+  "verify": "confirmed",
+  "event_date": "2026-12-30",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612270735-explore-11"
+ },
+ {
+  "id": "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了-src1",
+  "dedup_key": "valiv-producer-meeting-2024-premiere-2026",
+  "brand": "dsva",
+  "subject": "プロミ2024 夜の部の公開期限",
+  "kind": "終了",
+  "note": "23:59まで夜の部を視聴できる最終日",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-01",
+  "title": "vα-liv PRODUCER MEETING 2024を期間限定プレミア公開",
+  "url": "https://x.com/valiv_official/status/2136778798209335497",
+  "source_type": "公式",
+  "facts": [
+   "vα-liv PRODUCER MEETING 2024の期間限定上映（限定プレミア公開）が決定。",
+   "昼の部: 12月30日(水)12:00～",
+   "夜の部: 12月31日(木)12:00～",
+   "公開期限（昼の部）: 2026年12月31日(木)23:59まで",
+   "公開期限（夜の部）: 2027年1月1日(金)23:59まで",
+   "エンゲージメント: 中",
+   "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612280230-grok-139",
+  "companion_of": "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了",
+  "src_dedup_key": "valiv-producer-meeting-2024-premiere-2026"
+ },
+ {
+  "id": "sched-2027-01-01-tours-new-year-login-bonus-title-2027-開始",
+  "dedup_key": "tours-new-year-login-bonus-title-2027",
+  "brand": "joint",
+  "subject": "ツアマス 新年称号とログインボーナス",
+  "kind": "開始",
+  "note": "0時から新年の称号を獲得でき、ログインボーナスも7時から始まる",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-01",
+  "title": "ツアマスの新年ログインボーナスと称号",
+  "url": "https://x.com/TOURS_imas/status/2137111261133389835",
+  "source_type": "公式",
+  "facts": [
+   "ログインボーナス期間: 1/1 07:00～1/11 23:59",
+   "称号獲得期間: 1/1 0:00 ～ 23:59",
+   "2026年1月1日に称号を獲得済みの方は、新たに称号の獲得はありません。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-11",
+  "src_candidate_id": "202612280230-grok-168"
  }
 ]

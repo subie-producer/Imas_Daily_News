@@ -2455,5 +2455,74 @@
   "src_candidate_id": "202612270231-grok-220",
   "companion_of": "sched-2027-01-11-valiv-interim-review-2026-3-締切",
   "src_dedup_key": "valiv-midterm-ability-review-2026-round-3"
+ },
+ {
+  "id": "sched-2027-01-11-tours-new-year-login-bonus-title-2027-終了",
+  "dedup_key": "tours-new-year-login-bonus-title-2027",
+  "brand": "joint",
+  "subject": "ツアマス 新年ログインボーナス",
+  "kind": "終了",
+  "note": "23:59までの最終日、ログインボーナスを受け取れる",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-11",
+  "title": "ツアマスの新年ログインボーナスと称号",
+  "url": "https://x.com/TOURS_imas/status/2137111261133389835",
+  "source_type": "公式",
+  "facts": [
+   "ログインボーナス期間: 1/1 07:00～1/11 23:59",
+   "称号獲得期間: 1/1 0:00 ～ 23:59",
+   "2026年1月1日に称号を獲得済みの方は、新たに称号の獲得はありません。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-11",
+  "src_candidate_id": "202612280230-grok-168"
+ },
+ {
+  "id": "sched-2027-01-11-mirai-the-animation-prototype-2026-終了",
+  "dedup_key": "mirai-the-animation-prototype-2026",
+  "brand": "million",
+  "subject": "MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@",
+  "kind": "終了",
+  "note": "コトブキヤ秋葉原館5Fで春日未来の原型を展示で見られる最終日",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-11",
+  "title": "春日未来-The Animation-の原型初公開",
+  "url": "https://x.com/mira_fignote/status/2137090841319706784",
+  "source_type": "当事者",
+  "facts": [
+   "コトブキヤより、アニメ『アイドルマスター ミリオンライブ！』の「春日未来-The Animation-」の原型が初公開された。",
+   "同商品はメモリアルフィギュア第3弾。",
+   "原型は「MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@」の会場で展示されている。",
+   "リンク: https://x.com/i/article/2137089525872553985",
+   "エンゲージメント: 中",
+   "言及アイドル: 春日未来"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612280230-grok-211"
+ },
+ {
+  "id": "sched-2027-01-11-mirai-the-animation-prototype-2026-終了-src1",
+  "dedup_key": "mirai-the-animation-prototype-2026",
+  "brand": "million",
+  "subject": "MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@",
+  "kind": "終了",
+  "note": "コトブキヤ秋葉原館5Fで春日未来の原型を展示で見られる最終日",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-11",
+  "title": "アイドルマスター ポータル「《明日12/26(土)から！》【ミリオン】「MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@」が開催！！✨」(2026-12-25)",
+  "url": "https://idolmaster-official.jp/news/01_20678",
+  "source_type": "公式",
+  "facts": [
+   "「MILLIONSTARS 2026⇒2027 大忘年会×新年会 in KOTOBUKIY@」はコトブキヤ秋葉原館5Fで2026年12月26日から2027年1月11日まで開催される。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612280230-grok-211",
+  "companion_of": "sched-2027-01-11-mirai-the-animation-prototype-2026-終了",
+  "src_dedup_key": "mirai-the-animation-prototype-2026"
  }
 ]

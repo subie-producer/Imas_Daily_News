@@ -1,0 +1,90 @@
+{
+ "decisions": {
+  "oathone-revival-screening-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26号が販売・視聴期間・券種・価格を報じ済み。1/11開始・1/26終了は3日以内でなく新事実なし"
+  },
+  "chihaya-oathone-revival": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同じリバイバル上映の二次情報。12-26号の記事と同内容で新事実なし"
+  },
+  "765-million-mitenui-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-25号が全52人・1月24日まで受注を報じ済み。締切は3日以内でなく新事実なし"
+  },
+  "765as-oathone-revival-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26号の記事と同じ内容(期間・券種・価格)。当日のトリガー無し"
+  },
+  "mili-sita-chihaya-yakusoku-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "近日実装予定とスペシャルコミュ公開予定は12-25号で報道済み。実装日などの新事実・当日のトリガー無し"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "oathone-revival-screening-2026",
+    "reason": "既報",
+    "note": "12-26号が販売・視聴期間・券種・価格を報じ済み。1/11開始・1/26終了は3日以内でなく新事実なし"
+   },
+   {
+    "dedup_key": "chihaya-oathone-revival",
+    "reason": "既報",
+    "note": "同じリバイバル上映の二次情報。12-26号の記事と同内容で新事実なし"
+   },
+   {
+    "dedup_key": "765-million-mitenui-2026",
+    "reason": "既報",
+    "note": "12-25号が全52人・1月24日まで受注を報じ済み。締切は3日以内でなく新事実なし"
+   },
+   {
+    "dedup_key": "765as-oathone-revival-2027",
+    "reason": "既報",
+    "note": "12-26号の記事と同じ内容(期間・券種・価格)。当日のトリガー無し"
+   },
+   {
+    "dedup_key": "mili-sita-chihaya-yakusoku-2026",
+    "reason": "既報",
+    "note": "近日実装予定とスペシャルコミュ公開予定は12-25号で報道済み。実装日などの新事実・当日のトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

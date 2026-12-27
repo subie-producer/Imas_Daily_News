@@ -1,0 +1,908 @@
+{
+ "decisions": {
+  "valiv-3rdlive-ticket-sales-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26の記事と同内容。今日のトリガー無し"
+  },
+  "valiv-promi-2024-screening": {
+   "action": "article",
+   "angle": "プロミ2024の限定上映は30日12時(昼の部)から。昼の部は31日23時59分、夜の部は1月1日23時59分まで視聴できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公開期限が3日以内に迫る"
+  },
+  "valiv-nagoya-producer-meeting-survey-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27のここ好き企画の記事と同内容。締切は1/11"
+  },
+  "valiv-first-live-free-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-qonnect-as-one-commu-voice": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の差し入れボイスの記事と同内容"
+  },
+  "valiv-audio-drama-vol3-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の記事で既報"
+  },
+  "valiv-synq-album-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の『SYNQ』の記事で既報"
+  },
+  "valiv-synq-3000-challenge-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の記事で既報"
+  },
+  "valiv-3rdlive-tickets-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26の名古屋先着・東京3次先行の記事と同内容"
+  },
+  "valiv-producer-meeting-2024-limited-screening-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-nagoya-producer-meeting-participation-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27のプロミ企画の記事と同内容"
+  },
+  "valiv-new-year-space-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の忘年会スペースの記事と同内容"
+  },
+  "valiv-qonnect-as-one-commu-voice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "差し入れボイスは12/27に既報"
+  },
+  "valiv-qonnect-as-one-nagoya-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26の名古屋先着発売の記事と同内容"
+  },
+  "valiv-qonnect-as-one-tokyo-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26の東京3次先行の記事と同内容"
+  },
+  "valiv-qonnect-as-one-gift-voice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "差し入れボイスは12/27に既報"
+  },
+  "valiv-nagoya-kokosuki-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27のここ好き企画の記事と同内容"
+  },
+  "valiv-nagoya-music-messages-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の名古屋プロミ企画の記事と同内容。回答は1/11まで"
+  },
+  "valiv-2nd-live-premiere-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は会場物販の時間・場所で、12/27の物販の記事と同内容"
+  },
+  "valiv-3rd-nagoya-general-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26に既報"
+  },
+  "valiv-3rd-tokyo-general-third-ticket-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26に既報"
+  },
+  "valiv-nagoya-music-message-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-1stlive-free-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rd-live-gift-voice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-nagaretsuite-release-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27の新曲配信の記事で既報。配信日は1/1"
+  },
+  "valiv-7th-singles-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-8th-singles-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-3rd-live-ticket-sales-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26に既報"
+  },
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ドラマVol.3は12/27に既報"
+  },
+  "valiv-3rd-live-omimai-voice-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-1st-live-free-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "v-livelive-one-on-one-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。1on1は12/27に記事済み"
+  },
+  "v-livelive-leatora-cosmo-training-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "manaka-self-edited-short-2026-12-27": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "manaka-short-video-2026-12-27",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-cosmo-suisei-dance-short-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第3回能力評価は12/27に既報。締切は1/11"
+  },
+  "valiv-fan-cut-clip-youtube-shorts-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿"
+  },
+  "valiv-fan-one-on-one-goods-report-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想"
+  },
+  "valiv-letora-one-on-one-report-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "参加者個人の投稿"
+  },
+  "valiv-qonnect-ticket-sales-2026-dec": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rd-live-meeting-ticket-round-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "公演概要・チケットは既報"
+  },
+  "valiv-release-schedule-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27のリリース予定の記事で既報"
+  },
+  "valiv-synq-3000-campaign-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-online-one-on-one-concluded-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "終了済みの1on1。27日の開催記事で既報"
+  },
+  "manaka-short-video-2026-12-27": {
+   "action": "article",
+   "angle": "ヴイアライブ公式が灯里愛夏のショート動画「最凶最悪の初見殺し」をYouTubeで公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式のShort動画。自作切り抜きの投稿も統合"
+  },
+  "valiv-online-one-on-one-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に「1on1本日開催」で記事済み"
+  },
+  "valiv-3rdlive-nagoya-kokosuki-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報"
+  },
+  "valiv-december-activity-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報。締切は1/11"
+  },
+  "valiv-x-space-bonenkai-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に既報。開催は31日"
+  },
+  "valiv-3rdlive-qonnect-as-one-ticket-sales-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "公演日程・チケットは既報"
+  },
+  "valiv-fan-art-chat-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン企画"
+  },
+  "valiv-asobinotes-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "26日の配信は終了済み。12/26に記事済み"
+  },
+  "valiv-3rdlive-meeting-ticket-2027": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING 2次先行の当選者は、12月31日23時59分の入金期限まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 65,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。va-liv-3rd-live-meeting-2026を統合"
+  },
+  "valiv-asobinotes-song-relay-2026": {
+   "action": "article",
+   "angle": "ASOBINOTES歌枠リレー配信が今日28日から、灯里愛夏・上水流宇宙・レトラの各チャンネルで始まる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-meeting-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-onsen-1stlive-free-release": {
+   "action": "article",
+   "angle": "vα-liv 1stLIVEが音泉の番組ページで、今日13時から1月3日23時59分まで期間限定で無料公開される。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。音泉・1stLIVE無料公開の各主題を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-promi-2024-screening",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "プロミ2024の限定上映は30日12時(昼の部)から。昼の部は31日23時59分、夜の部は1月1日23時59分まで視聴できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "valiv-promi-2024-screening",
+    "candidate_ids": [
+     "202612270735-explore-11",
+     "202612280230-grok-139",
+     "202612271234-explore-4"
+    ]
+   },
+   {
+    "slug": "dsva-manaka-short-video-2026-12-27",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライブ公式が灯里愛夏のショート動画「最凶最悪の初見殺し」をYouTubeで公開した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "manaka-short-video-2026-12-27",
+    "candidate_ids": [
+     "202612280230-grok-148",
+     "202612280230-grok-129"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-3rdlive-meeting-ticket-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING 2次先行の当選者は、12月31日23時59分の入金期限まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 65,
+    "dedup_key": "valiv-3rdlive-meeting-ticket-2027",
+    "candidate_ids": [
+     "sched-2026-12-28-valiv-3rdlive-meeting-ticket-2027-締切前",
+     "sched-2026-12-28-valiv-3rdlive-meeting-ticket-2027-締切前-src1",
+     "sched-2026-12-28-va-liv-3rd-live-meeting-2026-締切前",
+     "sched-2026-12-28-va-liv-3rd-live-meeting-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-asobinotes-song-relay-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ASOBINOTES歌枠リレー配信が今日28日から、灯里愛夏・上水流宇宙・レトラの各チャンネルで始まる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "valiv-asobinotes-song-relay-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-valiv-asobinotes-song-relay-2026-開始"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-onsen-1stlive-free-release",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "vα-liv 1stLIVEが音泉の番組ページで、今日13時から1月3日23時59分まで期間限定で無料公開される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "valiv-onsen-1stlive-free-release",
+    "candidate_ids": [
+     "sched-2026-12-28-valiv-onsen-1stlive-free-release-開始",
+     "202612270735-explore-13",
+     "202612271834-explore-11",
+     "202612280230-explore-7",
+     "202612280230-grok-137",
+     "202612280230-grok-140",
+     "202612280230-grok-185",
+     "202612280230-grok-199",
+     "202612280230-grok-249",
+     "202612280230-grok-250",
+     "202612280230-grok-262",
+     "202612280230-grok-265"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-3rdlive-ticket-sales-2026",
+    "reason": "既報",
+    "note": "12/25・12/26の記事と同内容。今日のトリガー無し"
+   },
+   {
+    "dedup_key": "valiv-nagoya-producer-meeting-survey-2027",
+    "reason": "既報",
+    "note": "12/27のここ好き企画の記事と同内容。締切は1/11"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-commu-voice",
+    "reason": "既報",
+    "note": "12/27の差し入れボイスの記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-audio-drama-vol3-2026",
+    "reason": "既報",
+    "note": "12/27の記事で既報"
+   },
+   {
+    "dedup_key": "valiv-synq-album-2027",
+    "reason": "既報",
+    "note": "12/27の『SYNQ』の記事で既報"
+   },
+   {
+    "dedup_key": "valiv-synq-3000-challenge-2027",
+    "reason": "既報",
+    "note": "12/27の記事で既報"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-tickets-2026",
+    "reason": "既報",
+    "note": "12/26の名古屋先着・東京3次先行の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-nagoya-producer-meeting-participation-2027",
+    "reason": "既報",
+    "note": "12/27のプロミ企画の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-new-year-space-2026",
+    "reason": "既報",
+    "note": "12/27の忘年会スペースの記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-commu-voice-2026",
+    "reason": "既報",
+    "note": "差し入れボイスは12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-nagoya-ticket-2026",
+    "reason": "既報",
+    "note": "12/26の名古屋先着発売の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-tokyo-ticket-2026",
+    "reason": "既報",
+    "note": "12/25・12/26の東京3次先行の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-gift-voice-2026",
+    "reason": "既報",
+    "note": "差し入れボイスは12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-nagoya-kokosuki-survey-2026",
+    "reason": "既報",
+    "note": "12/27のここ好き企画の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-nagoya-music-messages-2026",
+    "reason": "既報",
+    "note": "12/27の名古屋プロミ企画の記事と同内容。回答は1/11まで"
+   },
+   {
+    "dedup_key": "valiv-2nd-live-premiere-2026",
+    "reason": "既報",
+    "note": "出典の変更は会場物販の時間・場所で、12/27の物販の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-3rd-nagoya-general-ticket-2026",
+    "reason": "既報",
+    "note": "12/26に既報"
+   },
+   {
+    "dedup_key": "valiv-3rd-tokyo-general-third-ticket-2026",
+    "reason": "既報",
+    "note": "12/25・12/26に既報"
+   },
+   {
+    "dedup_key": "valiv-nagoya-music-message-2026",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-gift-voice-2026",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-nagaretsuite-release-2027",
+    "reason": "既報",
+    "note": "12/27の新曲配信の記事で既報。配信日は1/1"
+   },
+   {
+    "dedup_key": "valiv-7th-singles-2027",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-8th-singles-2027",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-ticket-sales-2026",
+    "reason": "既報",
+    "note": "12/25・12/26に既報"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-updates-2026",
+    "reason": "既報",
+    "note": "ドラマVol.3は12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-omimai-voice-2026",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "v-livelive-one-on-one-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。1on1は12/27に記事済み"
+   },
+   {
+    "dedup_key": "v-livelive-leatora-cosmo-training-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "valiv-cosmo-suisei-dance-short-2026",
+    "reason": "既報",
+    "note": "第3回能力評価は12/27に既報。締切は1/11"
+   },
+   {
+    "dedup_key": "valiv-fan-cut-clip-youtube-shorts-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファン投稿"
+   },
+   {
+    "dedup_key": "valiv-fan-one-on-one-goods-report-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の感想"
+   },
+   {
+    "dedup_key": "valiv-letora-one-on-one-report-2026-12-27",
+    "reason": "個人の話題",
+    "note": "参加者個人の投稿"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-meeting-ticket-round-2026",
+    "reason": "既報",
+    "note": "公演概要・チケットは既報"
+   },
+   {
+    "dedup_key": "valiv-release-schedule-2027",
+    "reason": "既報",
+    "note": "12/27のリリース予定の記事で既報"
+   },
+   {
+    "dedup_key": "valiv-synq-3000-campaign-2027",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-online-one-on-one-concluded-2026",
+    "reason": "過年度",
+    "note": "終了済みの1on1。27日の開催記事で既報"
+   },
+   {
+    "dedup_key": "valiv-online-one-on-one-2026-12-27",
+    "reason": "既報",
+    "note": "12/27に「1on1本日開催」で記事済み"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+    "reason": "既報",
+    "note": "12/27に既報"
+   },
+   {
+    "dedup_key": "valiv-december-activity-survey-2026",
+    "reason": "既報",
+    "note": "12/27に既報。締切は1/11"
+   },
+   {
+    "dedup_key": "valiv-x-space-bonenkai-2026-12-31",
+    "reason": "既報",
+    "note": "12/27に既報。開催は31日"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-qonnect-as-one-ticket-sales-2026",
+    "reason": "既報",
+    "note": "公演日程・チケットは既報"
+   },
+   {
+    "dedup_key": "valiv-fan-art-chat-2026-12",
+    "reason": "同人・ファン主催",
+    "note": "ファン企画"
+   },
+   {
+    "dedup_key": "valiv-asobinotes-stream-2026",
+    "reason": "既報",
+    "note": "26日の配信は終了済み。12/26に記事済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "decisions": {
+  "toursmaster-fan-score-updates-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。単体では記事にしない"
+  },
+  "toursmaster-fan-play-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のプレイ報告"
+  },
+  "natsuha-plush-toursmaster-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  "toursmaster-fan-event-play-2026-12-27": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のプレイ報告"
+  },
+  "producer-report-2026": {
+   "action": "article",
+   "angle": "2026年の1年間のプロデュース活動を画像にまとめる「プロデュースレポート」機能が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fullahead-toursmas-christmas-lottery-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "一販売店の投稿で残り口数のみ。公式の発表ではない"
+  },
+  "tours-new-year-login-bonus-title-2027": {
+   "action": "article",
+   "angle": "ツアマスで1月1日7時から11日23時59分まで新年ログインボーナスを実施し、称号は1日限定で獲得できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "moiw2025-cardfolio-premium-restock": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月24日号で再販売を記事化済み。新しい事実・トリガーなし"
+  },
+  "tours-fuyuko-community-guide-2026-12": {
+   "action": "article",
+   "angle": "ツアマスで信頼度コミュと見たツアーモードのコミュを、モード選択画面の右下から振り返れると公式が案内した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "battle-fes-moiw-iwsf-fan-reaction-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。culture は general 面のみ"
+  },
+  "tours-year-end-play-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  "iwsf-livestream-viewing-return-request-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の要望投稿"
+  },
+  "deramas-deremasu-million-2027": {
+   "action": "article",
+   "angle": "名鉄観光サービスの「でらます」がシンデレラガールズ・ミリオンライブ！とコラボし、2027年2月26日〜4月25日に開催、KVが公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "carried 2回目。既報なし、日程は新情報"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!アソビストア2次先行の当選者は、12月31日23時59分の入金締切まであと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)"
+  },
+  "tours-christmas-commu-2026": {
+   "action": "article",
+   "angle": "ツアマスのクリスマスコミュ(29日1時59分まで)とログインボーナス(本日23時59分まで)が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)"
+  },
+  "sidem-shiny-sparkle-showdown-stream-2027": {
+   "action": "article",
+   "angle": "「Still blue」の配信チケット販売は本日18時、アーカイブ視聴は23時59分まで。あわせてSideM×シャニマス対バン生配信が1月15日19時に決定した。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。対バン生配信の決定とライブ日程(2027年6月5・6日横浜アリーナ)は既報に無い新情報"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-producer-report-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "2026年の1年間のプロデュース活動を画像にまとめる「プロデュースレポート」機能が公開された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "producer-report-2026",
+    "candidate_ids": [
+     "202612280230-grok-166"
+    ]
+   },
+   {
+    "slug": "joint-tours-new-year-login-bonus-title-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスで1月1日7時から11日23時59分まで新年ログインボーナスを実施し、称号は1日限定で獲得できる。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-new-year-login-bonus-title-2027",
+    "candidate_ids": [
+     "202612280230-grok-168"
+    ]
+   },
+   {
+    "slug": "joint-tours-fuyuko-community-guide-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスで信頼度コミュと見たツアーモードのコミュを、モード選択画面の右下から振り返れると公式が案内した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-fuyuko-community-guide-2026-12",
+    "candidate_ids": [
+     "202612280230-grok-170"
+    ]
+   },
+   {
+    "slug": "joint-deramas-deremasu-million-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "名鉄観光サービスの「でらます」がシンデレラガールズ・ミリオンライブ！とコラボし、2027年2月26日〜4月25日に開催、KVが公開された。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "deramas-deremasu-million-2027",
+    "candidate_ids": [
+     "202612260232-grok-218"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "CLASH M@TCH!!アソビストア2次先行の当選者は、12月31日23時59分の入金締切まであと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 50,
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "candidate_ids": [
+     "sched-2026-12-28-clash-match-2027-asobistore-2jisenkou-締切前"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-commu-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのクリスマスコミュ(29日1時59分まで)とログインボーナス(本日23時59分まで)が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tours-christmas-commu-2026",
+    "candidate_ids": [
+     "sched-2026-12-28-tours-christmas-commu-2026-終了"
+    ]
+   },
+   {
+    "slug": "joint-sidem-shiny-sparkle-showdown-stream-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "「Still blue」の配信チケット販売は本日18時、アーカイブ視聴は23時59分まで。あわせてSideM×シャニマス対バン生配信が1月15日19時に決定した。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-shiny-sparkle-showdown-stream-2027",
+    "candidate_ids": [
+     "sched-2026-12-28-sidem-shiny-sparkle-showdown-stream-2027-終了",
+     "sched-2026-12-28-sidem-shiny-sparkle-showdown-stream-2027-終了-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "toursmaster-fan-score-updates-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。単体では記事にしない"
+   },
+   {
+    "dedup_key": "toursmaster-fan-play-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のプレイ報告"
+   },
+   {
+    "dedup_key": "natsuha-plush-toursmaster-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人の投稿"
+   },
+   {
+    "dedup_key": "toursmaster-fan-event-play-2026-12-27",
+    "reason": "個人の話題",
+    "note": "個人のプレイ報告"
+   },
+   {
+    "dedup_key": "fullahead-toursmas-christmas-lottery-2026",
+    "reason": "出典不足",
+    "note": "一販売店の投稿で残り口数のみ。公式の発表ではない"
+   },
+   {
+    "dedup_key": "moiw2025-cardfolio-premium-restock",
+    "reason": "既報",
+    "note": "12月24日号で再販売を記事化済み。新しい事実・トリガーなし"
+   },
+   {
+    "dedup_key": "battle-fes-moiw-iwsf-fan-reaction-2026-12",
+    "reason": "個人の話題",
+    "note": "ファン投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "tours-year-end-play-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿"
+   },
+   {
+    "dedup_key": "iwsf-livestream-viewing-return-request-2026-12",
+    "reason": "個人の話題",
+    "note": "個人の要望投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

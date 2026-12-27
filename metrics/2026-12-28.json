@@ -1,0 +1,163 @@
+{
+ "collect": [
+  {
+   "at": "2026-12-28T02:35:50+09:00",
+   "edition": "2026-12-28",
+   "started_at": "2026-12-28T02:00:20+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 360,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 1,
+    "explore:shiny": 2,
+    "explore:sidem": 0,
+    "explore:gakuen": 0,
+    "explore_failed:gakuen": 1,
+    "explore:dsva": 4,
+    "explore:joint-other": 0,
+    "explore:trend": 1,
+    "grok_week_searches": 540,
+    "grok:765as": 2,
+    "grok:cinderella": 12,
+    "grok:million": 8,
+    "grok:shiny": 30,
+    "grok:sidem": 53,
+    "grok:gakuen": 24,
+    "grok:dsva": 41,
+    "grok:joint-other": 9,
+    "grok:trend": 87,
+    "grok_searches:sidem": 9,
+    "grok_searches:shiny": 13,
+    "grok_searches:dsva": 9,
+    "grok_searches:gaku": 6,
+    "grok_searches:million": 13,
+    "grok_searches:joint": 6,
+    "grok_searches:765": 6,
+    "grok_searches:cg": 5,
+    "grok_searches:general": 8
+   },
+   "normalized": 280,
+   "added": 262,
+   "verify": {
+    "confirmed": 175,
+    "unconfirmed": 97,
+    "failed": 8
+   },
+   "duration_s": 2129
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2026-12-28T02:39:26+09:00",
+   "edition": "2026-12-28",
+   "started_at": "2026-12-28T02:00:20+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 555,
+   "elapsed_s": 221
+  }
+ ],
+ "compose": [
+  {
+   "at": "2026-12-28T03:49:19+09:00",
+   "edition": "2026-12-28",
+   "rounds": 4,
+   "approved": true,
+   "lint_green": true,
+   "planned": 44,
+   "written": 37,
+   "roundups": 1,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 263,
+    "covered": 263,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [],
+   "stages_min": {
+    "選定": 2.3589426398277284,
+    "執筆": 16.838554549217225,
+    "出典の判定": 1.1157012184460957,
+    "組版": 1.121495497226715,
+    "校閲": 0.5259260098139446,
+    "校閲1波": 0.5259260098139446
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "sidem-whats-it-taste-like-bitter-cd-2026",
+    "cg-popn-toybox-stream-revival-2026",
+    "million-year-end-countdown-login-bonus-2026",
+    "million-kotobukiya-pr-card-campaign-2026",
+    "general-noctchill-live-2027-sale",
+    "joint-deramas-deremasu-million-2027",
+    "million-mitenui-765-order-2026"
+   ],
+   "duration_s": 2938
+  }
+ ]
+}

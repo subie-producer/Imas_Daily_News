@@ -1091,5 +1091,29 @@
   "src_candidate_id": "sched-2026-12-27-shiny-noctchill-live-2027-tickets-発売-src1",
   "companion_of": "sched-2027-01-08-shiny-noctchill-general-ticket-sale-2026-締切",
   "src_dedup_key": "shiny-noctchill-live-2027-tickets"
+ },
+ {
+  "id": "sched-2027-01-08-tours-new-year-login-bonus-title-2027-締切前",
+  "dedup_key": "tours-new-year-login-bonus-title-2027",
+  "brand": "joint",
+  "subject": "ツアマス 新年ログインボーナス",
+  "kind": "締切前",
+  "note": "1月11日23:59の終了まで残り3日、ログインボーナスを受け取れる",
+  "reserved_on": "2026-12-28",
+  "occurs_on": "2027-01-11",
+  "title": "ツアマスの新年ログインボーナスと称号",
+  "url": "https://x.com/TOURS_imas/status/2137111261133389835",
+  "source_type": "公式",
+  "facts": [
+   "ログインボーナス期間: 1/1 07:00～1/11 23:59",
+   "称号獲得期間: 1/1 0:00 ～ 23:59",
+   "2026年1月1日に称号を獲得済みの方は、新たに称号の獲得はありません。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-11",
+  "src_candidate_id": "202612280230-grok-168"
  }
 ]

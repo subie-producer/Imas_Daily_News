@@ -1,0 +1,110 @@
+{
+ "decisions": {
+  "shiny-still-blue-live-call-reactions-2026": {
+   "action": "article",
+   "angle": "シャニマスライブ後、現地のコールの大小や配信・アーカイブ、コラボ会場のグッズ、誕生日、Tier表などファンの反応・楽しみ方をまとめて伝える。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。個別の投稿は主役にしない"
+  },
+  "million-kotobukiya-goods-stock-fan-report-2026-12-28": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-live-call-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "会場の快適さ・グッズ潤沢という感想としてファン面に統合"
+  },
+  "shiny-refrac7ions-archive-ended-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-live-call-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人投稿のみで出典不足。ファン面の一文に留める"
+  },
+  "gaku-tvcm-free-pull-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "個人投稿で未確認。学マス面のTVCM関連記事と同じ施策"
+  },
+  "fan-reaction-letora-snow-wings-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-live-call-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "歌唱への感想としてファン面に統合"
+  },
+  "fan-idol-marriage-tier-list-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-live-call-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン作成Tier表。ファン創作としてファン面に統合"
+  },
+  "imas-birthdays-2026-12-29": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-still-blue-live-call-reactions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "斉藤洋子・真鍋いつき・高山紗代子の祝福ムービー。紗代子単独はミリオン面が記事化済みなので、他2人を含む記念日の盛り上がりとして統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-shiny-still-blue-live-call-reactions-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "シャニマスライブ後、現地のコールの大小や配信・アーカイブ、コラボ会場のグッズ、誕生日、Tier表などファンの反応・楽しみ方をまとめて伝える。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-still-blue-live-call-reactions-2026",
+    "candidate_ids": [
+     "202612281234-explore-3",
+     "202612290225-grok-32",
+     "202612290225-grok-47",
+     "202612290225-grok-133",
+     "202612290225-grok-150",
+     "202612290225-grok-151"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-tvcm-free-pull-gasha-2026",
+    "reason": "重複",
+    "note": "個人投稿で未確認。学マス面のTVCM関連記事と同じ施策"
+   }
+  ],
+  "cross_brand": []
+ }
+}

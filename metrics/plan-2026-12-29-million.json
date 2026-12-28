@@ -1,0 +1,543 @@
+{
+ "decisions": {
+  "million-theater-days-emergency-maintenance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "mirishita-emergency-maintenance-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "mirishita-emergency-maintenance-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-theater-emergency-maintenance-update-2026-12-27": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典更新で12/28の対策理由と年明け再開見込みが加わった"
+  },
+  "million-theaterdays-unauthorized-access-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-renai-road-runner-idol-grand-prix-pv-delay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-renai-road-runner-idol-grand-prix-pv",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-countdown-2026-2027-delay": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-countdown-2026-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-9-5th-anniversary-24-7-livestream-schedule-change-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-countdown-2026-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-emergency-maintenance-2026": {
+   "action": "article",
+   "angle": "ミリシタの緊急メンテナンスは12月23日公表の不正アクセスへの対策で、サービス再開は年明け以降になる見込みと公式が案内した。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 90,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-countdown-2026-2027": {
+   "action": "article",
+   "angle": "12月31日23時40分ごろ予定の「ミリシタカウントダウン2026‐2027」配信が延期され、同時刻には9.5周年24/7配信で過去のコミュ上映会を流す予定に変わった。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "article",
+   "angle": "本日29日公開予定だった「恋愛ロードランナー」アイドルグランプリPVの公開が延期され、公開時期は未定になった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-95th-anniversary-live-stream-schedule-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-countdown-2026-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-december-29-character-birthday-list-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-maintenance-support-hashtag-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  "million-songs-image-song-game-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sayoko-birthday-fan-celebration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-kotobukiya-collab-fan-visit-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-akihabara-goods-fan-purchase-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "megumi-arc-flags-cosplay-costume-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture対象"
+  },
+  "million-shiny-za-maintenance-support-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-birthday-performance-fan-video-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-countdown-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファンの反応。ファン面はgeneral面の担当"
+  },
+  "million-sayoko-birthday-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-10th-live-fan-anticipation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sayoko-takayama-birthday-2026": {
+   "action": "article",
+   "angle": "12月29日は高山紗代子の誕生日で、ミリシタ公式が祝うよう呼びかけた。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月8日号に先行の受付期間・当落・入金期限まで掲載済み。締切(1月4日)は3日以内でない"
+  },
+  "sayoko-birthday-ar-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theater-days-service-restart-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-emergency-maintenance-restart-outlook-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-emergency-maintenance-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-95th-livestream-schedule-change-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-countdown-2026-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "画像の誤りの訂正投稿"
+  },
+  "million-year-end-countdown-login-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "サービス停止中で受け取れず、facts に当日の動きなし。続報予約と同じ施策"
+  },
+  "million-kotobukiya-pr-card-campaign-2026": {
+   "action": "article",
+   "angle": "「大忘年会×新年会 in KOTOBUKIY@」開催記念で、ログインか期間限定ミッション達成により1月11日までPRカードを獲得できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "サービス停止中のため、再開後の扱いは本文で確認"
+  },
+  "million-mitenui-765-order-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受注開始・52名・品目は12月25日号で既報。新事実も当日のトリガーも無い"
+  },
+  "million-2026-new-year-countdown-login-bonus": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "続報予約だが、緊急メンテ中でログインできず当日できる手続きが無い。facts にその日に起きることも無い"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-emergency-maintenance-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリシタの緊急メンテナンスは12月23日公表の不正アクセスへの対策で、サービス再開は年明け以降になる見込みと公式が案内した。",
+    "purpose": "新情報",
+    "lead_score": 90,
+    "dedup_key": "million-emergency-maintenance-2026",
+    "candidate_ids": [
+     "202612290225-explore-2",
+     "202612280732-explore-1",
+     "202612281234-explore-2",
+     "202612281835-explore-6",
+     "update-1cc171875705",
+     "202612290225-grok-45",
+     "202612282333-explore-1",
+     "202612290225-grok-157",
+     "202612290225-grok-167"
+    ]
+   },
+   {
+    "slug": "million-countdown-2026-2027",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "12月31日23時40分ごろ予定の「ミリシタカウントダウン2026‐2027」配信が延期され、同時刻には9.5周年24/7配信で過去のコミュ上映会を流す予定に変わった。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "million-countdown-2026-2027",
+    "candidate_ids": [
+     "202612290225-explore-3",
+     "202612282333-explore-3",
+     "202612282333-explore-4",
+     "202612290225-explore-5",
+     "202612290225-grok-170"
+    ]
+   },
+   {
+    "slug": "million-renai-road-runner-idol-grand-prix-pv",
+    "brand": "million",
+    "rank": "small",
+    "angle": "本日29日公開予定だった「恋愛ロードランナー」アイドルグランプリPVの公開が延期され、公開時期は未定になった。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "candidate_ids": [
+     "202612290225-explore-4",
+     "202612282333-explore-2"
+    ]
+   },
+   {
+    "slug": "million-sayoko-takayama-birthday-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "12月29日は高山紗代子の誕生日で、ミリシタ公式が祝うよう呼びかけた。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sayoko-takayama-birthday-2026",
+    "candidate_ids": [
+     "202612290225-grok-39"
+    ]
+   },
+   {
+    "slug": "million-kotobukiya-pr-card-campaign-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "「大忘年会×新年会 in KOTOBUKIY@」開催記念で、ログインか期間限定ミッション達成により1月11日までPRカードを獲得できる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "million-kotobukiya-pr-card-campaign-2026",
+    "candidate_ids": [
+     "202612270735-explore-4"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "fan-december-29-character-birthday-list-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-maintenance-support-hashtag-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "million-songs-image-song-game-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sayoko-birthday-fan-celebration-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-kotobukiya-collab-fan-visit-2026-12-28",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-akihabara-goods-fan-purchase-2026-12-28",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "megumi-arc-flags-cosplay-costume-2026-12-28",
+    "reason": "面違い",
+    "note": "ファン創作はgeneral面のculture対象"
+   },
+   {
+    "dedup_key": "million-shiny-za-maintenance-support-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-birthday-performance-fan-video-2026-12-28",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-countdown-reactions-2026",
+    "reason": "個人の話題",
+    "note": "ファンの反応。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "million-sayoko-birthday-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-10th-live-fan-anticipation-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "12月8日号に先行の受付期間・当落・入金期限まで掲載済み。締切(1月4日)は3日以内でない"
+   },
+   {
+    "dedup_key": "sayoko-birthday-ar-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-year-end-countdown-login-bonus-2026",
+    "reason": "その他",
+    "note": "サービス停止中で受け取れず、facts に当日の動きなし。続報予約と同じ施策"
+   },
+   {
+    "dedup_key": "million-mitenui-765-order-2026",
+    "reason": "既報",
+    "note": "受注開始・52名・品目は12月25日号で既報。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "million-2026-new-year-countdown-login-bonus",
+    "reason": "その他",
+    "note": "続報予約だが、緊急メンテ中でログインできず当日できる手続きが無い。facts にその日に起きることも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

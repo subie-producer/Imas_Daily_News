@@ -1060,5 +1060,56 @@
   "src_candidate_id": "202612270231-grok-197",
   "companion_of": "sched-2027-01-24-valiv-3rdlive-meeting-qonnect-as-one-2027-ticket-sales-締切",
   "src_dedup_key": "valiv-tokyo-3rd-ticket-2027"
+ },
+ {
+  "id": "sched-2027-01-24-cg-yamanashi-walk-wander-2026-終了",
+  "dedup_key": "cg-yamanashi-walk-wander-2026",
+  "brand": "cg",
+  "subject": "やまなし WALK & WANDER 事後通販 最終日",
+  "kind": "終了",
+  "note": "事後通販の最終日で、オンラインストアで購入できる最後の日",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-01-24",
+  "title": "出典の更新: デレマス山梨周遊イベント、本日開幕",
+  "url": "https://imas-cinderella-yamanashi.com/2026/goods",
+  "source_type": "当事者",
+  "facts": [
+   "変更後(12月28日7時35分に読んだ版): STORE",
+   "変更後(12月28日7時35分に読んだ版): 事後通販",
+   "変更後(12月28日7時35分に読んだ版): コラボグッズ",
+   "変更後(12月28日7時35分に読んだ版): ONLINE STORE",
+   "変更後(12月28日7時35分に読んだ版): 事後通販の取扱商品を見る",
+   "変更後(12月28日7時35分に読んだ版): STORE",
+   "変更後(12月28日7時35分に読んだ版): 事後通販",
+   "変更前(12月20日7時35分に読んだ版): 全取扱商品(予定)",
+   "グッズ案内ページは事後通販の期間を2027年1月5日から1月24日までとし、イベント終了後の通販にも購入特典を付ける予定と記載している。"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "src_candidate_id": "update-df51c2a70c22"
+ },
+ {
+  "id": "sched-2027-01-24-cg-yamanashi-walk-wander-2026-終了-src1",
+  "dedup_key": "cg-yamanashi-walk-wander-2026",
+  "brand": "cg",
+  "subject": "やまなし WALK & WANDER 事後通販 最終日",
+  "kind": "終了",
+  "note": "事後通販の最終日で、オンラインストアで購入できる最後の日",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-01-24",
+  "title": "出典の更新: デレマス山梨周遊イベント、本日開幕",
+  "url": "https://imas-cinderella-yamanashi.com/2026/information",
+  "source_type": "当事者",
+  "facts": [
+   "変更後(12月28日18時40分に読んだ版): STORE",
+   "変更後(12月28日18時40分に読んだ版): 事後通販",
+   "変更後(12月28日18時40分に読んだ版): STORE",
+   "変更後(12月28日18時40分に読んだ版): 事後通販"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "src_candidate_id": "update-f4e8bb49418a",
+  "companion_of": "sched-2027-01-24-cg-yamanashi-walk-wander-2026-終了",
+  "src_dedup_key": "cg-yamanashi-walk-wander-2026"
  }
 ]

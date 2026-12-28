@@ -1,0 +1,563 @@
+{
+ "decisions": {
+  "sidem-fbfes-wanna-step-in-bluray-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のBlu-ray記事に店舗別特典が全て記載済み"
+  },
+  "sidem-wanna-step-in-nagano-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のセットリスト記事と同内容"
+  },
+  "sidem-fbfes-wsi-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のBlu-ray発売記事と同内容"
+  },
+  "sidem-wanna-step-in-archive-watch-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28に同時視聴上映会の記事あり、日程も同じ"
+  },
+  "sidem-wanna-step-in-makuhari-ticket-general-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-25の記事と同内容、締切1/16は3日以内でない"
+  },
+  "sidem-whats-it-taste-like-spicy-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "source_changeは再生数等の表示の変化のみ"
+  },
+  "sidem-fbfes-nagano-2026-archive": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケット価格・期間・アーカイブは12-26〜28の記事で既報"
+  },
+  "sidem-fbfes-nagano-2026-survey": {
+   "action": "article",
+   "angle": "長野公演の公演アンケートが12月28日18時から2027年2月7日23時59分まで実施され、回答にはバンダイナムコIDとASOBI STORE会員登録が必要で、粗品はない。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にアンケートの記載なし"
+  },
+  "sidem-fbfes-wsi-bluray-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "特装版の定点映像特典Discも12-28記事に記載済み"
+  },
+  "sidem-wanna-step-in-bluray": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のBlu-ray記事と同内容"
+  },
+  "sidem-wanna-step-in-nagano-watch-party-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28に同時視聴上映会の記事あり"
+  },
+  "sidem-wanna-step-in-makuhari-streaming-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26に幕張配信チケットの記事あり"
+  },
+  "sidem-wanna-step-in-live-blu-ray": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のBlu-ray記事と同内容"
+  },
+  "sidem-nagano-fan-visits-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-word-of-mouth-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-milk-bread-discussion-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-campaign-fan-reaction-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "imas-song-quiz-fan-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作のクイズ。個人の投稿でもある"
+  },
+  "sidem-nagano-quiz-fan-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。sidem面にculture枠なし"
+  },
+  "sidem-nagano-live-attendee-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-local-fan-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-battle-dialogue-fan-comment-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-battle-fest-song-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-jupiter-fan-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-w-fan-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-fbfes-wsi-nagano-day2night-archive": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28にDAY2昼夜の最速版アーカイブ記事あり"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "幕張公演と連動する315プロエピソードのAltessimo『確かな自信』とBeit『より糸の家』が2027年1月7日に公開・販売開始される。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報は長野連動編のみ。幕張連動の発表は新情報"
+  },
+  "sidem-wsi-nagano-jupiter-message-video-2026": {
+   "action": "article",
+   "angle": "長野公演で上映したJupiter(天ヶ瀬冬馬・御手洗翔太・伊集院北斗)のメッセージ動画が、イベント公式サイトで公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報本文にメッセージ動画の記載なし"
+  },
+  "sidem-fanfes-wanna-step-in-nagano-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信チケット価格・期間は12-28記事に記載済み"
+  },
+  "sidem-wanna-step-in-nagano-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のセットリスト記事と同内容"
+  },
+  "sidem-wanna-step-in-bluray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-28のBlu-ray記事と同内容"
+  },
+  "sidem-whats-it-taste-like-bitter-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11月11日付記事で既報、新事実も当日のトリガーも無い"
+  },
+  "sidem-home-project-jupiter-illustration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-25記事で既報、新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fbfes-nagano-2026-survey",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演の公演アンケートが12月28日18時から2027年2月7日23時59分まで実施され、回答にはバンダイナムコIDとASOBI STORE会員登録が必要で、粗品はない。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-fbfes-nagano-2026-survey",
+    "candidate_ids": [
+     "202612281835-watch-1"
+    ]
+   },
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "幕張公演と連動する315プロエピソードのAltessimo『確かな自信』とBeit『より糸の家』が2027年1月7日に公開・販売開始される。",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612290225-grok-84",
+     "202612290225-grok-85",
+     "202612290225-grok-86",
+     "202612290225-grok-87"
+    ]
+   },
+   {
+    "slug": "sidem-wsi-nagano-jupiter-message-video-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "長野公演で上映したJupiter(天ヶ瀬冬馬・御手洗翔太・伊集院北斗)のメッセージ動画が、イベント公式サイトで公開された。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "sidem-wsi-nagano-jupiter-message-video-2026",
+    "candidate_ids": [
+     "202612290225-grok-88"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-fbfes-wanna-step-in-bluray-bonus-2026",
+    "reason": "既報",
+    "note": "12-28のBlu-ray記事に店舗別特典が全て記載済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-2026",
+    "reason": "既報",
+    "note": "12-28のセットリスト記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-blu-ray-2027",
+    "reason": "既報",
+    "note": "12-28のBlu-ray発売記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-archive-watch-2027",
+    "reason": "既報",
+    "note": "12-28に同時視聴上映会の記事あり、日程も同じ"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-makuhari-ticket-general-2027",
+    "reason": "既報",
+    "note": "12-25の記事と同内容、締切1/16は3日以内でない"
+   },
+   {
+    "dedup_key": "sidem-whats-it-taste-like-spicy-2027",
+    "reason": "その他",
+    "note": "source_changeは再生数等の表示の変化のみ"
+   },
+   {
+    "dedup_key": "sidem-fbfes-nagano-2026-archive",
+    "reason": "既報",
+    "note": "配信チケット価格・期間・アーカイブは12-26〜28の記事で既報"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-bluray-2026",
+    "reason": "既報",
+    "note": "特装版の定点映像特典Discも12-28記事に記載済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-bluray",
+    "reason": "既報",
+    "note": "12-28のBlu-ray記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-watch-party-2027",
+    "reason": "既報",
+    "note": "12-28に同時視聴上映会の記事あり"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-makuhari-streaming-tickets",
+    "reason": "既報",
+    "note": "12-26に幕張配信チケットの記事あり"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-live-blu-ray",
+    "reason": "既報",
+    "note": "12-28のBlu-ray記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-nagano-fan-visits-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-word-of-mouth-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-milk-bread-discussion-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-campaign-fan-reaction-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作のクイズ。個人の投稿でもある"
+   },
+   {
+    "dedup_key": "sidem-nagano-quiz-fan-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。sidem面にculture枠なし"
+   },
+   {
+    "dedup_key": "sidem-nagano-live-attendee-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-local-fan-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-battle-dialogue-fan-comment-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-battle-fest-song-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-jupiter-fan-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-w-fan-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-nagano-day2night-archive",
+    "reason": "既報",
+    "note": "12-28にDAY2昼夜の最速版アーカイブ記事あり"
+   },
+   {
+    "dedup_key": "sidem-fanfes-wanna-step-in-nagano-archive-2026",
+    "reason": "既報",
+    "note": "配信チケット価格・期間は12-28記事に記載済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-setlist-2026",
+    "reason": "既報",
+    "note": "12-28のセットリスト記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-bluray-2027",
+    "reason": "既報",
+    "note": "12-28のBlu-ray記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-whats-it-taste-like-bitter-cd-2026",
+    "reason": "既報",
+    "note": "11月11日付記事で既報、新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "sidem-home-project-jupiter-illustration-2026",
+    "reason": "既報",
+    "note": "12-25記事で既報、新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

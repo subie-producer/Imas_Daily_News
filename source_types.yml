@@ -153,6 +153,9 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - pamisoku.com          # 合議で追加: 他所の発表やX投稿を「報じられている」と写すまとめ媒体。自ら取材した形跡なし
+  - aayyy.org             # 合議で追加: 攻略記事。公開情報を集めて編集し、取材の形跡なし
+  - topibako.com          # 合議で追加: 署名は編集部のみ。公式発表やXの投稿を紹介・言い換えた速報まとめ
   - esusokuhou.blog.jp    # 他所の SS を集めて載せるまとめサイト
   - yoridukoya.doorblog.jp # 合議で追加: 運営者情報なし。他者のX投稿を写したまとめ記事の媒体
   - xtrends.today         # 合議で追加: 運営情報で公開データの集計と明記。独自取材の形跡なし
@@ -322,6 +325,7 @@ party_paths:
   - site.nicovideo.jp                           # ニコニコの運営(ドワンゴ)だけが告知を出すサイト。利用者の投稿の場ではない
 
 party_domains:
+  - city.fukuroi.shizuoka.jp # 合議で追加: 袋井市ブランド戦略課が自ら告知するふたマス企画。自治体は当事者
   - puyoodoll.com         # 合議で追加: 学マス秦谷美鈴のドールを受注販売する会社。特商法表示で販売業者を確認
   - dolk.jp               # 合議で追加: 特定商取引法表記で販売業者。トップで葛城リーリヤのキャストドール受注を告知
   - cygames.co.jp         # デレステ・シンデレラガールズの開発会社
@@ -834,6 +838,44 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - zuramaru_201        # 合議で追加: 個人アカウントによるAR写真の投稿
+    - yukinoyado_dere     # 合議で追加: 個人アカウントによる楽曲選びの遊び
+    - wowataro_8720s      # 合議で追加: 個人が作成したファンツールの紹介
+    - ururupyon12         # 合議で追加: 個人が作成したTier表の投稿
+    - tom3111xak          # 合議で追加: 個人アカウントによる現地参加の感想
+    - tachi0105           # 合議で追加: 個人アカウントによるグッズ在庫への言及
+    - super_kawa          # 合議で追加: 個人アカウントによる長野でのファン集合の投稿
+    - shorn_774           # 合議で追加: 個人アカウントによるアーカイブ終了の報告
+    - shiny_star475       # 合議で追加: 個人が書いたファン小説
+    - sawamaru_game       # 合議で追加: 個人アカウントによるガシャ開催の投稿
+    - rondegozaru_17      # 合議で追加: 個人アカウントによるSideMを勧める投稿
+    - rias3pak            # 合議で追加: 個人アカウントによる誕生日の祝福
+    - regulus_las         # 合議で追加: 個人が制作したクイズへの正解投稿
+    - palmasgyu           # 合議で追加: 個人アカウントによる誕生日の祝福
+    - nekocha_3           # 合議で追加: 個人アカウントによるキャンペーンの喜びの投稿
+    - moaP                # 合議で追加: 個人アカウントによる公演や楽曲の考察・感想
+    - mark_asarut4        # 合議で追加: 個人アカウントによるガシャの投稿
+    - konamono_love8      # 合議で追加: 個人アカウントによるライブの感想
+    - kishimuno           # 合議で追加: 個人アカウントによるファン記事
+    - khkwgc              # 合議で追加: 個人アカウントによる配信視聴の反応
+    - inoopy_39           # 合議で追加: 個人アカウントによる誕生日の祝福
+    - inarihouju          # 合議で追加: 個人が自作した衣装の制作投稿
+    - hotmilk_cafe2       # 合議で追加: 個人アカウントによる動画の共有
+    - fujiya17            # 合議で追加: 個人アカウントによるAR撮影の投稿
+    - ejb_mugi            # 合議で追加: 個人アカウントによる上映の感想
+    - daihagane1          # 合議で追加: 個人アカウントによるガシャを回した投稿
+    - chihiro_bet         # 合議で追加: 個人アカウントによる公演への感想
+    - c_na_am             # 合議で追加: 個人アカウントによる配信完走の報告
+    - bluecat33           # 合議で追加: 個人アカウントによる商品購入の話題
+    - ansa81434456        # 合議で追加: 個人アカウントによるコラボ店舗の訪問報告
+    - Zyamnosoko          # 合議で追加: 個人アカウントによるライブの感想
+    - Yoysn_ptk0330       # 合議で追加: 個人アカウントによる応援投稿
+    - S_mizki             # 合議で追加: 個人アカウントによるキャンペーン賞品の受取報告
+    - ORENO_AKIYOSHI      # 合議で追加: 個人アカウントによるカウントダウンへの反応
+    - KasuPxjwn           # 合議で追加: 個人アカウントによるグッズ購入の報告
+    - HikariAjsdf         # 合議で追加: 個人アカウントによるライブ待ちの投稿
+    - GoIDiu3aXX71647     # 合議で追加: 個人アカウントによる忘年会へのファン反応
+    - 490Minaduki         # 合議で追加: 個人アカウントによるガシャ投稿。個人の発信
     - yamaishi            # 合議で追加: 個人アカウントによるグッズの使用感の投稿
     - uzu_22              # 合議で追加: 個人アカウントによるトレーディングカード交換募集
     - uov_2yan            # 合議で追加: 個人アカウントによる忘年会での楽曲の投稿
@@ -1942,6 +1984,8 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  www.chugai-contents.jp/blog/event/c109/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20583(公式)。コミケ109の中外鉱業特設ページ。告知と同じ催しの案内
+  www.animate-onlineshop.jp/corner/cc/shinycolors-idolmaster-1218goods/cd/5028/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20628(公式)。REFRAC7IONSジャケットアイテムの通販商品ページ（予約受付中）
   youtube.com/watch?v=omdUv80NLLg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137118880053285103(公式)。告知は灯里愛夏の自作切り抜きShortの投稿で、リンク先がその動画本体
   shop.asobistore.jp/products/detail/256417-00-00-t_as_sp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_official/status/2137145070524809580(公式)。同じLive Blu-rayの発売告知で案内された商品ページ
   marshmallow-qa.com/cmdwumv8rod8u4j?t=DpiUQp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136797177360093252(公式)。名古屋プロミの告知で案内されたマシュマロ投稿先

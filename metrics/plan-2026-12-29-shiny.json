@@ -1,0 +1,565 @@
+{
+ "decisions": {
+  "futamasu-fukuroi-goods-2027": {
+   "action": "cross_brand",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "joint-futamas-fukuroi-goods-2027",
+   "reason": "",
+   "note": "合同面が記事化済み"
+  },
+  "lisani-tokyo-2027": {
+   "action": "article",
+   "angle": "LISANI！TOKYO 2027(ストレイライト出演)のチケット一般発売が2027年1月8日12時に始まると出典が更新された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-competition-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-shiny-competition-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-christmas-login-bonus-2026": {
+   "action": "article",
+   "angle": "クリスマスログインボーナスは本日12月29日23時59分で終了する。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "unconfirmed。出典は執筆側で確認"
+  },
+  "shiny-party-december-2026": {
+   "action": "roundup",
+   "angle": "開催中のシャイニーパーティ in December(1月3日23時59分まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-masters-fes-2026-12": {
+   "action": "roundup",
+   "angle": "12月マスターズフェス開催中(ランキング報酬でフォイル化アイテム)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-new-year-missions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-axe8-stamp-gacha-rerun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-axe8-special-idol-stamp-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-hazuki-stamp-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-hazuki-stamp-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-reroll-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-redraw-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hazuki-year-end-package-2026": {
+   "action": "roundup",
+   "angle": "はづきさんの歳末駆け込みパッケージ販売中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-collection-ticket-stepup-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twocolor-stepup-selection-ticket-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-fan-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "article",
+   "angle": "Song for Prism PJ:REFRAC7IONSジャケットアイテムコレクションのランダム缶バッジが再販され、1月11日23:59まで受付中。",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "キーはSideM名だが内容はシャニマス。素材10件"
+  },
+  "shiny-tenka-birthday-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26号で既報。ガシャは12/26最終日"
+  },
+  "shiny-anna-birthday-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25・12/26号で大崎姉妹の誕生日施策として既報、終了済み"
+  },
+  "shiny-live-costume-request": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/26号で既報。締切1/3は3日超先"
+  },
+  "shiny-9th-goods-preorder-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-9th-unit-produce-multi-pouch-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-day2-watchparty-archive-2026": {
+   "action": "article",
+   "angle": "REFRAC7IONS DAY2同時視聴会のアーカイブが公開され、彼岸流の楽曲(散花・紅花・還り水)も視聴できる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "彼岸流アーカイブ紹介を統合"
+  },
+  "shiny-refrac7ions-higannagare-archive-songs-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-refrac7ions-day2-watchparty-archive-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-shiny-refrac7ions-day1-viewing-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "fan-shiny-refrac7ions-closing-song-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "shiny-twocolor-stepup-selection-ticket-2026": {
+   "action": "roundup",
+   "angle": "72時間限定トワコレセレチケ付きステップアップガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-9th-unit-produce-multi-pouch-2026": {
+   "action": "article",
+   "angle": "シャニマス9th公式グッズ事前販売で、シーズの二人が考案したリバーシブルのマルチポーチが案内され、受注は1月17日まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "9th事前販売の主題を統合。受注日は既報と突き合わせて執筆"
+  },
+  "shiny-refrac7ions-live-survey-2026": {
+   "action": "article",
+   "angle": "REFRAC7IONSライブ本公演のアンケートが実施され、回答期限は1月4日まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-hazuki-stamp-gasha-2026": {
+   "action": "roundup",
+   "angle": "ゆく年くる年 特訓はづきさん付きスタンプガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-redraw-gasha-2026": {
+   "action": "roundup",
+   "angle": "ゆく年くる年 1日1回引き直しガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-axe8-special-idol-stamp-gasha-2026": {
+   "action": "roundup",
+   "angle": "復刻AXE8特別アイドルセレチケ付きスタンプガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-new-year-missions-2026": {
+   "action": "roundup",
+   "angle": "年末年始特別ミッション開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-live-2027-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号で既報。締切1/8は3日超先で新事実なし"
+  },
+  "shiny-chugai-comiket109-2026": {
+   "action": "article",
+   "angle": "コミケ109が本日開幕し、東京ビッグサイト南3ホールの中外鉱業ブース(No.2241)でシャニマス新作グッズを買える。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約・開幕"
+  },
+  "shiny-competition-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-shiny-competition-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-shiny-competition-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-shiny-competition-december-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-shiny-competition-december-2026": {
+   "action": "article",
+   "angle": "シャニソンのシャイニーコンペティションは本日20:59が最終で、その後ランキング集計(21:00〜12月30日11:59)に入り、結果は12月30日12時から発表される。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・締切)4主題を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-lisani-tokyo-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "LISANI！TOKYO 2027(ストレイライト出演)のチケット一般発売が2027年1月8日12時に始まると出典が更新された。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "lisani-tokyo-2027",
+    "candidate_ids": [
+     "update-c7300f310825"
+    ]
+   },
+   {
+    "slug": "shiny-christmas-login-bonus-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "クリスマスログインボーナスは本日12月29日23時59分で終了する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "202612281835-explore-8"
+    ]
+   },
+   {
+    "slug": "shiny-sidem-tableware-produce-2026-12",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "Song for Prism PJ:REFRAC7IONSジャケットアイテムコレクションのランダム缶バッジが再販され、1月11日23:59まで受付中。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "candidate_ids": [
+     "202612290225-grok-48",
+     "202612290225-grok-81",
+     "202612290225-grok-83",
+     "202612290225-grok-91",
+     "202612290225-grok-163",
+     "202612290225-grok-168",
+     "202612290225-grok-169",
+     "202612290225-grok-176",
+     "202612290225-grok-180",
+     "202612290225-grok-196"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-day2-watchparty-archive-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "REFRAC7IONS DAY2同時視聴会のアーカイブが公開され、彼岸流の楽曲(散花・紅花・還り水)も視聴できる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-refrac7ions-day2-watchparty-archive-2026",
+    "candidate_ids": [
+     "202612290225-grok-54",
+     "202612290225-grok-172",
+     "202612290225-grok-173",
+     "202612290225-grok-174",
+     "202612290225-grok-55"
+    ]
+   },
+   {
+    "slug": "shiny-9th-unit-produce-multi-pouch-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス9th公式グッズ事前販売で、シーズの二人が考案したリバーシブルのマルチポーチが案内され、受注は1月17日まで。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-9th-unit-produce-multi-pouch-2026",
+    "candidate_ids": [
+     "202612290225-grok-59",
+     "202612290225-grok-53"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-live-survey-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "REFRAC7IONSライブ本公演のアンケートが実施され、回答期限は1月4日まで。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-refrac7ions-live-survey-2026",
+    "candidate_ids": [
+     "202612290225-grok-62"
+    ]
+   },
+   {
+    "slug": "shiny-chugai-comiket109-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "コミケ109が本日開幕し、東京ビッグサイト南3ホールの中外鉱業ブース(No.2241)でシャニマス新作グッズを買える。",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "shiny-chugai-comiket109-2026",
+    "candidate_ids": [
+     "sched-2026-12-29-shiny-chugai-comiket109-2026-開幕",
+     "sched-2026-12-29-shiny-chugai-comiket109-2026-開幕-src1"
+    ]
+   },
+   {
+    "slug": "shiny-shiny-competition-december-2026",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シャニソンのシャイニーコンペティションは本日20:59が最終で、その後ランキング集計(21:00〜12月30日11:59)に入り、結果は12月30日12時から発表される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-shiny-competition-december-2026",
+    "candidate_ids": [
+     "sched-2026-12-29-shiny-shiny-competition-december-2026-締切",
+     "202612281835-explore-7",
+     "sched-2026-12-29-shiny-competition-2026-終了",
+     "sched-2026-12-29-shiny-song-shiny-competition-2026-締切"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中のシャイニーパーティ in December(1月3日23時59分まで)",
+    "lead_score": 0,
+    "dedup_key": "shiny-party-december-2026",
+    "candidate_ids": [
+     "202612281835-explore-9",
+     "202612290225-explore-6",
+     "202612290225-grok-49",
+     "202612290225-explore-11",
+     "202612290225-grok-61",
+     "202612290225-grok-58",
+     "202612290225-grok-63",
+     "202612290225-grok-64",
+     "202612290225-grok-65",
+     "202612290225-grok-66",
+     "202612290225-explore-7",
+     "202612290225-explore-8",
+     "202612290225-explore-9",
+     "202612290225-explore-10",
+     "202612290225-explore-12"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-still-blue-fan-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "shiny-tenka-birthday-gacha-2026",
+    "reason": "既報",
+    "note": "12/25・12/26号で既報。ガシャは12/26最終日"
+   },
+   {
+    "dedup_key": "shiny-anna-birthday-gacha-2026",
+    "reason": "既報",
+    "note": "12/25・12/26号で大崎姉妹の誕生日施策として既報、終了済み"
+   },
+   {
+    "dedup_key": "shiny-live-costume-request",
+    "reason": "既報",
+    "note": "12/24・12/26号で既報。締切1/3は3日超先"
+   },
+   {
+    "dedup_key": "fan-shiny-refrac7ions-day1-viewing-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "fan-shiny-refrac7ions-closing-song-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "shiny-noctchill-live-2027-tickets",
+    "reason": "既報",
+    "note": "12/27号で既報。締切1/8は3日超先で新事実なし"
+   }
+  ],
+  "cross_brand": [
+   {
+    "slug": "joint-futamas-fukuroi-goods-2027",
+    "dedup_key": "futamasu-fukuroi-goods-2027",
+    "note": "合同面が記事化済み"
+   }
+  ]
+ }
+}

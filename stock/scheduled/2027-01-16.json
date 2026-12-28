@@ -826,5 +826,32 @@
   "event_date": "2027-01-16",
   "link_from": "https://imasnews765.com/?p=32804",
   "src_candidate_id": "202612251236-watch-6"
+ },
+ {
+  "id": "sched-2027-01-16-futamas-fukuroi-goods-2027-発売",
+  "dedup_key": "futamas-fukuroi-goods-2027",
+  "brand": "joint",
+  "subject": "袋井市「ふたマス!!!!!!グッズ」販売開始",
+  "kind": "発売",
+  "note": "14時から袋井市内3カ所で有栖川夏葉のマンホールデザイングッズを買える",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-01-16",
+  "title": "袋井市「ふたマス!!!!!!グッズ」販売開始日発表",
+  "url": "https://idolmaster-official.jp/news/01_20704",
+  "source_type": "公式",
+  "facts": [
+   "2026.12.28掲載",
+   "静岡県袋井市の担当アイドルは有栖川夏葉",
+   "マンホールデザインを使用した「ふたマス!!!!!!グッズ」を販売",
+   "販売開始: 1月16日(土)14時から",
+   "販売場所・グッズラインナップの詳細は袋井市公式ホームページに掲載",
+   "エンゲージメント: 中",
+   "言及アイドル: 有栖川夏葉"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-16",
+  "link_from": "https://x.com/imas_official/status/2137375493737640075",
+  "src_candidate_id": "202612290225-grok-136"
  }
 ]

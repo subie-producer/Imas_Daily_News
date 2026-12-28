@@ -1,0 +1,447 @@
+{
+ "decisions": {
+  "gaku-hikihoudai-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "引き放題ガシャは12/26に記事済み。トレンド入りは個人投稿ベースで未確認"
+  },
+  "gaku-misuzu-dollymate-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26・12/28に記事済み。受注開始は昨日で、新事実も当日トリガーも無い"
+  },
+  "gaku-hikihoudai-x-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "引き放題ガシャは既報。トレンド順位のみで新事実なし"
+  },
+  "gaku-comic-189": {
+   "action": "article",
+   "angle": "公式Xが学マス4コマ第189話「星南への道しるべ」を公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-dmm-pc-ranking-2026-12-28": {
+   "action": "article",
+   "angle": "12月28日19時時点のDMM GAMES PCゲームランキングで、学マスが前週5位から首位に浮上した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-newstar-academy-year-end-stream-fan-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面のみ"
+  },
+  "gaku-tv-cm-saki-2026": {
+   "action": "article",
+   "angle": "公式が「テレビCM 咲季編」を公開し、見かけたら「#ガシャ引きまくろうぜ」で知らせるよう呼びかけた。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-hif-archive-screening-day2-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に記事済みで上映も終了"
+  },
+  "gaku-hif-day2-stream-wrap-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "上映終了後のお礼投稿のみ"
+  },
+  "gaku-metamorphose-10m-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28に記事済み"
+  },
+  "fan-gaku-show-by-rock-song-picks-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン記事。ファン面はgeneral面のみ"
+  },
+  "gaku-tvc-commercial-free-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "引き放題ガシャは既報。個人投稿で新事実なし"
+  },
+  "gaku-bose-nenkai-day2-fan-screenshots-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-bose-nenkai-kotone-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-first-live-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-tvc-commercial-unlimited-gacha-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "引き放題ガシャは既報。個人投稿"
+  },
+  "gaku-machibouke-vol-3-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gaku-temari-fan-novel-itsuka-jiman-no-ippin-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。ファン面はgeneral面のみ"
+  },
+  "gaku-skill-card-maker-fan-tool-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "非公式のファンツール"
+  },
+  "gaku-jewel-wednesday-2026-12-23": {
+   "action": "article",
+   "angle": "学マ水曜日のジュエル250個は12月30日4時59分で配布終了。今日が受け取れる最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fumo-2026-winter-amiami": {
+   "action": "article",
+   "angle": "ふもふもぬいぐるみ6種のあみあみ通販が今日10時30分頃に受付開始し、2027年2月14日まで申し込める(発送は4月頃、受注生産ではない)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "会場購入とは別行動のため分ける"
+  },
+  "gaku-fumo-2026-winter-c109": {
+   "action": "article",
+   "angle": "コミケ109のGiftブース(No.1272)で、ふもふもぬいぐるみ6種の先行販売が今日10時30分から始まる。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "gakumasu-gift-fumofumo-c109-2026を統合"
+  },
+  "gaku-merry-christmas-login-bonus-2026": {
+   "action": "article",
+   "angle": "クリスマス記念ログインボーナスは1月1日4時59分まで。2日ログインでプラチナ10連チケットとジュエル2500個を受け取れる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内"
+  },
+  "gakumasu-gift-fumofumo-c109-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fumo-2026-winter-c109",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコミケ先行販売"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-comic-189",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "公式Xが学マス4コマ第189話「星南への道しるべ」を公開した。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "gaku-comic-189",
+    "candidate_ids": [
+     "202612290225-explore-14"
+    ]
+   },
+   {
+    "slug": "gaku-dmm-pc-ranking-2026-12-28",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "12月28日19時時点のDMM GAMES PCゲームランキングで、学マスが前週5位から首位に浮上した。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-dmm-pc-ranking-2026-12-28",
+    "candidate_ids": [
+     "202612290225-explore-15"
+    ]
+   },
+   {
+    "slug": "gaku-tv-cm-saki-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "公式が「テレビCM 咲季編」を公開し、見かけたら「#ガシャ引きまくろうぜ」で知らせるよう呼びかけた。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-tv-cm-saki-2026",
+    "candidate_ids": [
+     "202612290225-grok-94"
+    ]
+   },
+   {
+    "slug": "gaku-jewel-wednesday-2026-12-23",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マ水曜日のジュエル250個は12月30日4時59分で配布終了。今日が受け取れる最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-jewel-wednesday-2026-12-23",
+    "candidate_ids": [
+     "sched-2026-12-29-gaku-jewel-wednesday-2026-12-23-終了",
+     "sched-2026-12-29-gaku-jewel-wednesday-2026-12-23-終了-src1",
+     "sched-2026-12-29-gaku-jewel-wednesday-2026-12-23-締切"
+    ]
+   },
+   {
+    "slug": "gaku-fumo-2026-winter-amiami",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ふもふもぬいぐるみ6種のあみあみ通販が今日10時30分頃に受付開始し、2027年2月14日まで申し込める(発送は4月頃、受注生産ではない)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-fumo-2026-winter-amiami",
+    "candidate_ids": [
+     "sched-2026-12-29-gaku-fumo-2026-winter-amiami-発売",
+     "sched-2026-12-29-gaku-fumo-2026-winter-amiami-発売-src1"
+    ]
+   },
+   {
+    "slug": "gaku-fumo-2026-winter-c109",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "コミケ109のGiftブース(No.1272)で、ふもふもぬいぐるみ6種の先行販売が今日10時30分から始まる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "gaku-fumo-2026-winter-c109",
+    "candidate_ids": [
+     "sched-2026-12-29-gaku-fumo-2026-winter-c109-開幕",
+     "sched-2026-12-29-gaku-fumo-2026-winter-c109-開幕-src1",
+     "sched-2026-12-29-gakumasu-gift-fumofumo-c109-2026-開幕"
+    ]
+   },
+   {
+    "slug": "gaku-merry-christmas-login-bonus-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "クリスマス記念ログインボーナスは1月1日4時59分まで。2日ログインでプラチナ10連チケットとジュエル2500個を受け取れる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-merry-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "sched-2026-12-29-gaku-merry-christmas-login-bonus-2026-締切前",
+     "sched-2026-12-29-gaku-merry-christmas-login-bonus-2026-締切前-src1",
+     "sched-2026-12-29-gaku-merry-christmas-login-bonus-2026-締切前-src2",
+     "sched-2026-12-29-gaku-merry-christmas-login-bonus-2026-締切前-src3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-hikihoudai-trend-2026",
+    "reason": "既報",
+    "note": "引き放題ガシャは12/26に記事済み。トレンド入りは個人投稿ベースで未確認"
+   },
+   {
+    "dedup_key": "gaku-misuzu-dollymate-2026",
+    "reason": "既報",
+    "note": "12/26・12/28に記事済み。受注開始は昨日で、新事実も当日トリガーも無い"
+   },
+   {
+    "dedup_key": "gaku-hikihoudai-x-trend-2026",
+    "reason": "既報",
+    "note": "引き放題ガシャは既報。トレンド順位のみで新事実なし"
+   },
+   {
+    "dedup_key": "gaku-newstar-academy-year-end-stream-fan-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面のみ"
+   },
+   {
+    "dedup_key": "gaku-hif-archive-screening-day2-2026",
+    "reason": "既報",
+    "note": "12/27に記事済みで上映も終了"
+   },
+   {
+    "dedup_key": "gaku-hif-day2-stream-wrap-2026",
+    "reason": "既報",
+    "note": "上映終了後のお礼投稿のみ"
+   },
+   {
+    "dedup_key": "gaku-metamorphose-10m-views-2026",
+    "reason": "既報",
+    "note": "12/28に記事済み"
+   },
+   {
+    "dedup_key": "fan-gaku-show-by-rock-song-picks-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン記事。ファン面はgeneral面のみ"
+   },
+   {
+    "dedup_key": "gaku-tvc-commercial-free-gacha-2026",
+    "reason": "既報",
+    "note": "引き放題ガシャは既報。個人投稿で新事実なし"
+   },
+   {
+    "dedup_key": "gaku-bose-nenkai-day2-fan-screenshots-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-bose-nenkai-kotone-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-first-live-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-tvc-commercial-unlimited-gacha-fan-post-2026",
+    "reason": "既報",
+    "note": "引き放題ガシャは既報。個人投稿"
+   },
+   {
+    "dedup_key": "gaku-machibouke-vol-3-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-temari-fan-novel-itsuka-jiman-no-ippin-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン創作。ファン面はgeneral面のみ"
+   },
+   {
+    "dedup_key": "gaku-skill-card-maker-fan-tool-2026",
+    "reason": "同人・ファン主催",
+    "note": "非公式のファンツール"
+   }
+  ],
+  "cross_brand": []
+ }
+}

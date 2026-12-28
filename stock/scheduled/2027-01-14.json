@@ -835,5 +835,57 @@
   "src_candidate_id": "202612260232-grok-124",
   "companion_of": "sched-2027-01-14-sidem-bookstore-collab-stores-2026-開幕",
   "src_dedup_key": "sidem-bookstore-collab-stores-2026"
+ },
+ {
+  "id": "sched-2027-01-14-shiny-9th-goods-preorder-2027-締切前",
+  "dedup_key": "shiny-9th-goods-preorder-2027",
+  "brand": "shiny",
+  "subject": "10-1th LIVE公式グッズ事前販売の受注締切まで3日",
+  "kind": "締切前",
+  "note": "ASOBI STOREでシーズ考案ポーチなど事前販売品を注文できる",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-01-17",
+  "title": "シャニマス9th公式グッズ事前販売",
+  "url": "https://x.com/shinyc_official/status/2137126353287717297",
+  "source_type": "公式",
+  "facts": [
+   "「シャニマス9th」公式グッズの事前販売を告知。",
+   "各ユニットが考案した、日常でも使いやすいアイテムを販売中。",
+   "桑山千雪からコメントが寄せられた。",
+   "受注は1/17(日)まで。",
+   "リンク: https://shop.asobistore.jp/feature/sc9th",
+   "エンゲージメント: 中",
+   "言及アイドル: 桑山千雪"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-17",
+  "src_candidate_id": "202612290225-grok-53"
+ },
+ {
+  "id": "sched-2027-01-14-shiny-9th-goods-preorder-2027-締切前-src1",
+  "dedup_key": "shiny-9th-goods-preorder-2027",
+  "brand": "shiny",
+  "subject": "10-1th LIVE公式グッズ事前販売の受注締切まで3日",
+  "kind": "締切前",
+  "note": "ASOBI STOREでシーズ考案ポーチなど事前販売品を注文できる",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-01-17",
+  "title": "シャニマス9th公式グッズ事前販売でシーズ考案マルチポーチを案内",
+  "url": "https://x.com/shinyc_official/status/2137488753379717210",
+  "source_type": "公式",
+  "facts": [
+   "「シャニマス9th」公式グッズ事前販売の案内。",
+   "UNIT PRODUCE GOODSとして、シーズの二人が考案したマルチポーチを紹介。",
+   "マルチポーチはリバーシブル仕様。",
+   "受注は1/17(日)まで。",
+   "リンク: https://shop.asobistore.jp/feature/sc9th",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612290225-grok-59",
+  "companion_of": "sched-2027-01-14-shiny-9th-goods-preorder-2027-締切前",
+  "src_dedup_key": "shiny-9th-unit-produce-multi-pouch-2026"
  }
 ]

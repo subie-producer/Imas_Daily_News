@@ -1,0 +1,324 @@
+{
+ "decisions": {
+  "deresute-service-resumption-compensation-2026": {
+   "action": "article",
+   "angle": "デレステが12月28日12時にサービスを再開し、長期メンテナンスのお詫びとして無償スタージュエル5,000個などの補てんを配布する。",
+   "purpose": "新情報",
+   "rank": "large",
+   "lead_score": 85,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開の事実と補てん内容の全文は未報道"
+  },
+  "deresute-service-resumed-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-compensation-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開の公式告知"
+  },
+  "deresute-service-resumes-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumption-compensation-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開と補てんの報道で同じ出来事"
+  },
+  "deresute-service-resumption-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "再開予定の告知は12月28日号で既報。再開済みで予定は意味を失った"
+  },
+  "cinderella-lucky-kuji-vol1-cute-extension": {
+   "action": "article",
+   "angle": "セガ ラッキーくじオンライン「シンデレラガールズ Vol.1キュート」は本日23時59分が販売最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。12月26日号に延長は既報"
+  },
+  "dejimas-cinderella-naha-2027-part2": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-dejimasu-naha-2026-phase2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2弾の発表"
+  },
+  "cg-dejimasu-naha-2026-phase2": {
+   "action": "article",
+   "angle": "那覇市「でじます」×シンデレラガールズの第2弾が1月29日から2月28日に開催され、KV・描き下ろしと、あみあみ同時受注のコラボグッズ(1月29日〜3月15日受付)が公開された。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "グッズ受注は同じ第2弾の発表として1記事にまとめる"
+  },
+  "cg-dejimasu-naha-2026-phase2-goods": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-dejimasu-naha-2026-phase2",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第2弾のグッズ受注"
+  },
+  "netkeiba-cg-goods-2026": {
+   "action": "article",
+   "angle": "netkeibaとのコラボ告知ページに、うま(馬)べこのステッカー・アクリルスタンド・ストラップ・ミニ巾着など新しい商品と価格が加わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新。既報はロブチェン6点まで。品目追加を新事実とする"
+  },
+  "cg-yamanashi-walk-wander-2026": {
+   "action": "article",
+   "angle": "山梨周遊『やまなし WALK & WANDER』のコラボグッズが、イベント終了後に事後通販の取扱商品として案内されている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新。事後通販の追加が変更点。詳細は素材が少なく校閲で確認"
+  },
+  "cg-yamanashi-walk-wander-end-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月27日に終了済みの周遊企画の終了報告。最終日は12月27日号で既報"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月3日までの受付と商品は12月12日号で既報。締切は3日以内でない"
+  },
+  "cg-popn-toybox-archive-resale-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "再販売中の案内で新しい事実も当日のトリガーも無い。配信期間は1月10日まで"
+  },
+  "popn-toybox-stream-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carried の理由どおり12月14日開始の再販売の再案内のみ。今号も新事実なし"
+  },
+  "cinderella-popn-toybox-fan-review-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の感想。単体では記事にしない"
+  },
+  "deresupo-ar-fan-photos-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面は general 面の担当"
+  },
+  "saito-yoko-birthday-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "個人のファン投稿。culture は general 面だけ"
+  },
+  "aoki-ruriko-marriage-announcement-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優個人の動向でアイマスの運営情報ではない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-yamanashi-walk-wander-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "山梨周遊『やまなし WALK & WANDER』のコラボグッズが、イベント終了後に事後通販の取扱商品として案内されている。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-yamanashi-walk-wander-2026",
+    "candidate_ids": [
+     "update-66f0c9465b74",
+     "update-df51c2a70c22",
+     "update-e42c14d8dd0f",
+     "update-db0637f3662c",
+     "update-f4e8bb49418a"
+    ]
+   },
+   {
+    "slug": "cg-dejimasu-naha-2026-phase2",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "那覇市「でじます」×シンデレラガールズの第2弾が1月29日から2月28日に開催され、KV・描き下ろしと、あみあみ同時受注のコラボグッズ(1月29日〜3月15日受付)が公開された。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "cg-dejimasu-naha-2026-phase2",
+    "candidate_ids": [
+     "202612281835-watch-3",
+     "202612281835-watch-4",
+     "202612290225-grok-158",
+     "202612290225-grok-200"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cg-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaとのコラボ告知ページに、うま(馬)べこのステッカー・アクリルスタンド・ストラップ・ミニ巾着など新しい商品と価格が加わった。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "netkeiba-cg-goods-2026",
+    "candidate_ids": [
+     "update-152e0479bfea"
+    ]
+   },
+   {
+    "slug": "cg-deresute-service-resumption-compensation-2026",
+    "brand": "cg",
+    "rank": "large",
+    "angle": "デレステが12月28日12時にサービスを再開し、長期メンテナンスのお詫びとして無償スタージュエル5,000個などの補てんを配布する。",
+    "purpose": "新情報",
+    "lead_score": 85,
+    "dedup_key": "deresute-service-resumption-compensation-2026",
+    "candidate_ids": [
+     "202612290225-explore-1",
+     "202612281835-explore-5",
+     "202612290225-explore-20"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-lucky-kuji-vol1-cute-extension",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "セガ ラッキーくじオンライン「シンデレラガールズ Vol.1キュート」は本日23時59分が販売最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-lucky-kuji-vol1-cute-extension",
+    "candidate_ids": [
+     "sched-2026-12-29-cinderella-lucky-kuji-vol1-cute-extension-締切",
+     "sched-2026-12-29-cinderella-lucky-kuji-vol1-cute-extension-締切-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deresute-service-resumption-2026",
+    "reason": "既報",
+    "note": "再開予定の告知は12月28日号で既報。再開済みで予定は意味を失った"
+   },
+   {
+    "dedup_key": "cinderella-popn-toybox-fan-review-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の感想。単体では記事にしない"
+   },
+   {
+    "dedup_key": "deresupo-ar-fan-photos-2026-12-28",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "cg-popn-toybox-archive-resale-2026",
+    "reason": "既報",
+    "note": "再販売中の案内で新しい事実も当日のトリガーも無い。配信期間は1月10日まで"
+   },
+   {
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "reason": "既報",
+    "note": "1月3日までの受付と商品は12月12日号で既報。締切は3日以内でない"
+   },
+   {
+    "dedup_key": "saito-yoko-birthday-fan-post-2026",
+    "reason": "面違い",
+    "note": "個人のファン投稿。culture は general 面だけ"
+   },
+   {
+    "dedup_key": "cg-yamanashi-walk-wander-end-2026",
+    "reason": "既報",
+    "note": "12月27日に終了済みの周遊企画の終了報告。最終日は12月27日号で既報"
+   },
+   {
+    "dedup_key": "aoki-ruriko-marriage-announcement-2026",
+    "reason": "個人の話題",
+    "note": "声優個人の動向でアイマスの運営情報ではない"
+   },
+   {
+    "dedup_key": "popn-toybox-stream-revival-2026",
+    "reason": "既報",
+    "note": "carried の理由どおり12月14日開始の再販売の再案内のみ。今号も新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

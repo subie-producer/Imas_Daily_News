@@ -220,5 +220,30 @@
   "src_candidate_id": "202612260232-grok-124",
   "companion_of": "sched-2027-02-07-sidem-bookstore-collab-stores-2026-終了",
   "src_dedup_key": "sidem-bookstore-collab-stores-2026"
+ },
+ {
+  "id": "sched-2027-02-07-sidem-fbfes-nagano-2026-survey-締切",
+  "dedup_key": "sidem-fbfes-nagano-2026-survey",
+  "brand": "sidem",
+  "subject": "F@NTASTIC BATTLE FES 長野公演アンケート",
+  "kind": "締切",
+  "note": "23:59が回答期限。この日まで回答できる",
+  "reserved_on": "2026-12-29",
+  "occurs_on": "2027-02-07",
+  "title": "F@NTASTIC BATTLE FES 長野公演 公演アンケート実施",
+  "url": "https://idolmaster-official.jp/news/01_20722",
+  "source_type": "公式",
+  "facts": [
+   "実施日時: 2026/12/28（月） 18:00 ~ 2027/2/7（日）23:59まで",
+   "※実施日時は全公演共通",
+   "アンケートの回答にはバンダイナムコIDの登録及びASOBI STOREの会員登録(無料)が必要",
+   "※本アンケートでの粗品プレゼント等はございません",
+   "アンケートサイトへのリンクあり(URLは本文に記載なし)",
+   "エンゲージメント: 低"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "deadline": "2027-02-07",
+  "src_candidate_id": "202612281835-watch-1"
  }
 ]

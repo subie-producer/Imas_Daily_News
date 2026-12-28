@@ -1,0 +1,162 @@
+{
+ "decisions": {
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "Vol.3の販売・ゲスト・特典・期間は12/27号の本文に全て記載済み。新事実も当日トリガーも無い"
+  },
+  "imas-year-end-stream-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更点はページ見出し・ログイン表示のみで読者に関わる変更なし。締切1/8も12/26号で既報、3日以内でもない"
+  },
+  "tours-prime-match-fes-match-6-2026": {
+   "action": "article",
+   "angle": "ツアマス「プライムマッチフェス」の第6マッチング期間が12月28日7時に始まり、1月3日25時59分までプラフェスPtを集められる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-birthday-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "萩原雪歩の誕生日施策は12/24号で記事済み(同じ施策)。新事実なし"
+  },
+  "futamas-fukuroi-goods-2027": {
+   "action": "article",
+   "angle": "静岡県袋井市(担当は有栖川夏葉)のマンホールデザインの「ふたマス!!!!!!グッズ」が1月16日14時に販売開始する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-mini-score-random-skill-2027": {
+   "action": "article",
+   "angle": "ツアマスの第2回ミニスコアランキング「新年の運試し！？ ランダムスキル限定大会」が1月1日7時から6日25時59分まで開催され、課題曲は《流れ星キセキ》(EXPERT)。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "tours-new-year-login-bonus-title-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "称号・ログボの期間は12/28号の本文と同一。新事実なし、期限・開始は3日以内の締切ではない"
+  },
+  "fan-tours-campaign-prize-received-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で未確認。過去のキャンペーンの賞品受け取り報告"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-prime-match-fes-match-6-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス「プライムマッチフェス」の第6マッチング期間が12月28日7時に始まり、1月3日25時59分までプラフェスPtを集められる。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "tours-prime-match-fes-match-6-2026",
+    "candidate_ids": [
+     "202612290225-grok-134"
+    ]
+   },
+   {
+    "slug": "joint-futamas-fukuroi-goods-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "静岡県袋井市(担当は有栖川夏葉)のマンホールデザインの「ふたマス!!!!!!グッズ」が1月16日14時に販売開始する。",
+    "purpose": "新情報",
+    "lead_score": 40,
+    "dedup_key": "futamas-fukuroi-goods-2027",
+    "candidate_ids": [
+     "202612290225-grok-136",
+     "202612290225-grok-194"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-random-skill-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスの第2回ミニスコアランキング「新年の運試し！？ ランダムスキル限定大会」が1月1日7時から6日25時59分まで開催され、課題曲は《流れ星キセキ》(EXPERT)。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "tours-mini-score-random-skill-2027",
+    "candidate_ids": [
+     "202612290225-grok-137",
+     "202612290225-grok-195"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-qonnect-as-one-updates-2026",
+    "reason": "既報",
+    "note": "Vol.3の販売・ゲスト・特典・期間は12/27号の本文に全て記載済み。新事実も当日トリガーも無い"
+   },
+   {
+    "dedup_key": "imas-year-end-stream-survey-2026",
+    "reason": "既報",
+    "note": "変更点はページ見出し・ログイン表示のみで読者に関わる変更なし。締切1/8も12/26号で既報、3日以内でもない"
+   },
+   {
+    "dedup_key": "tours-birthday-archive-2026",
+    "reason": "既報",
+    "note": "萩原雪歩の誕生日施策は12/24号で記事済み(同じ施策)。新事実なし"
+   },
+   {
+    "dedup_key": "tours-new-year-login-bonus-title-2027",
+    "reason": "既報",
+    "note": "称号・ログボの期間は12/28号の本文と同一。新事実なし、期限・開始は3日以内の締切ではない"
+   },
+   {
+    "dedup_key": "fan-tours-campaign-prize-received-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で未確認。過去のキャンペーンの賞品受け取り報告"
+   }
+  ],
+  "cross_brand": []
+ }
+}

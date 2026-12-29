@@ -779,5 +779,57 @@
   "verify": "confirmed",
   "deadline": "2027-01-04",
   "src_candidate_id": "202612290225-grok-62"
+ },
+ {
+  "id": "sched-2027-01-04-valiv-winter-break-2026-終了",
+  "dedup_key": "valiv-winter-break-2026",
+  "brand": "dsva",
+  "subject": "ヴイアライヴ 冬季休暇の最終日",
+  "kind": "終了",
+  "note": "冬季休暇の最終日。翌日から配信・SNS更新が再開される見込み",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-04",
+  "title": "ヴイアライヴが冬休みを告知",
+  "url": "https://x.com/UtagawaLetora/status/2137817998828482850",
+  "source_type": "公式",
+  "facts": [
+   "レトラがヴイアライヴは投稿当日から1月4日まで冬休みすると告知した。",
+   "レトラはファンに良い寝正月を過ごすよう呼びかけた。",
+   "エンゲージメント: 低",
+   "言及アイドル: レトラ",
+   "レトラはヴイアライヴが投稿当日から1月4日まで冬休みすると告知した。",
+   "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-29",
+  "deadline": "2027-01-04",
+  "src_candidate_id": "202612300223-grok-107"
+ },
+ {
+  "id": "sched-2027-01-04-valiv-winter-break-2026-終了-src1",
+  "dedup_key": "valiv-winter-break-2026",
+  "brand": "dsva",
+  "subject": "ヴイアライヴ 冬季休暇の最終日",
+  "kind": "終了",
+  "note": "冬季休暇の最終日。翌日から配信・SNS更新が再開される見込み",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-04",
+  "title": "ヴイアライヴの冬季休暇",
+  "url": "https://x.com/valiv_official/status/2135725589902602488",
+  "source_type": "公式",
+  "facts": [
+   "vα-liv公式は、ライバーアイドルが2026年12月30日(水)～2026年1月4日(月)まで冬季休暇を取ると告知した。",
+   "休暇期間中はメンバーの配信やSNSの更新を休止する。",
+   "一部の動画は休暇期間中も引き続き投稿する。",
+   "エンゲージメント: 低",
+   "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2026-12-30",
+  "src_candidate_id": "sched-2026-12-30-valiv-winter-break-2026-開始",
+  "companion_of": "sched-2027-01-04-valiv-winter-break-2026-終了",
+  "src_dedup_key": "valiv-winter-break-2026"
  }
 ]

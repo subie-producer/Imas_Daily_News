@@ -491,5 +491,54 @@
   "src_candidate_id": "202612250226-grok-175",
   "companion_of": "sched-2027-03-17-gaku-duet-song-collection-set-2027-発売",
   "src_dedup_key": "gaku-duet-crossfire"
+ },
+ {
+  "id": "sched-2027-03-17-shiny-7th-spiral-blu-ray-2027-発売",
+  "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+  "brand": "shiny",
+  "subject": "7th LIVE TOUR 螺旋 Blu-ray 発売",
+  "kind": "発売",
+  "note": "Blu-ray初回生産限定版が発売される予定日",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-03-17",
+  "title": "シャニマス7th LIVE TOUR螺旋 Blu-ray",
+  "url": "https://x.com/shinyc_official/status/2137745439118250069",
+  "source_type": "公式",
+  "facts": [
+   "◤￣￣￣￣￣￣￣￣￣￣￣￣◥",
+   "#シャニマス7thTOUR螺旋",
+   "✧ Blu-ray受注中 ✧",
+   "◣＿＿＿＿＿＿＿＿＿＿＿＿◢",
+   "アソビストア特装版は",
+   "「螺旋 -Halo around-」公演のライブ音源CDなど特典たっぷり✨",
+   "💿受注は【1/11(月)】まで！",
+   "📺ダイジェスト",
+   "リンク: https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+   "リンク: https://youtu.be/6RIHPgpKs4Q"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612300223-grok-187"
+ },
+ {
+  "id": "sched-2027-03-17-shiny-7th-spiral-blu-ray-2027-発売-src1",
+  "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+  "brand": "shiny",
+  "subject": "7th LIVE TOUR 螺旋 Blu-ray 発売",
+  "kind": "発売",
+  "note": "Blu-ray初回生産限定版が発売される予定日",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-03-17",
+  "title": "アソビストア「「シャニマス 7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」Blu-ray 【初回生産限定版】アソビストア特装版」",
+  "url": "https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+  "source_type": "公式",
+  "facts": [
+   "アソビストア商品ページの商品名は「シャニマス 7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」Blu-ray【初回生産限定版】アソビストア特装版。価格は77,000円（税込）、発売日は2027年3月17日（水）予定。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612300223-grok-187",
+  "companion_of": "sched-2027-03-17-shiny-7th-spiral-blu-ray-2027-発売",
+  "src_dedup_key": "shiny-7th-spiral-blu-ray-2027"
  }
 ]

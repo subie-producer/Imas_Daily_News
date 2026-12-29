@@ -1,0 +1,91 @@
+{
+ "decisions": {
+  "joint-jubilant-visiblive-fes-2027": {
+   "action": "article",
+   "angle": "JubilanTのアソビストアプレミアム会員先行とアイドリッシュセブンアプリ最速先行が、本日23時59分で受付終了",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の締切。当日のトリガー"
+  },
+  "tours-s2-tours-rare-restock-2026": {
+   "action": "article",
+   "angle": "ツアマス「S2弾ツアーズレア」が追加出荷され、12月30日以降順次一部店舗に入荷する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式発信の新しい知らせ。事実が少ないので短い記事"
+  },
+  "tours-prime-match-fes-match-6-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月29日号で期間・参加条件とも記事済み。新事実なし。終了は1月4日1:59で3日以内ではない"
+  },
+  "fullahead-osu-tours-lottery-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "一店舗の在庫状況の投稿(12月28日時点、未確認)。新しい発表でも当日のトリガーでもない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-s2-tours-rare-restock-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス「S2弾ツアーズレア」が追加出荷され、12月30日以降順次一部店舗に入荷する",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "tours-s2-tours-rare-restock-2026",
+    "candidate_ids": [
+     "202612300223-grok-136"
+    ]
+   },
+   {
+    "slug": "joint-jubilant-visiblive-fes-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "JubilanTのアソビストアプレミアム会員先行とアイドリッシュセブンアプリ最速先行が、本日23時59分で受付終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "joint-jubilant-visiblive-fes-2027",
+    "candidate_ids": [
+     "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切",
+     "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切-src1",
+     "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-prime-match-fes-match-6-2026",
+    "reason": "既報",
+    "note": "12月29日号で期間・参加条件とも記事済み。新事実なし。終了は1月4日1:59で3日以内ではない"
+   },
+   {
+    "dedup_key": "fullahead-osu-tours-lottery-2026",
+    "reason": "出典不足",
+    "note": "一店舗の在庫状況の投稿(12月28日時点、未確認)。新しい発表でも当日のトリガーでもない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

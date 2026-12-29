@@ -1,0 +1,110 @@
+{
+ "decisions": {
+  "imas-song-quiz-fan-site-2026": {
+   "action": "article",
+   "angle": "ファン制作の楽曲当てクイズに、ラジオ楽曲除外の設定と、9人以上の歌唱曲を「多人数歌唱曲」と表示する上級者モードが加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の変更後に、既報の12月2日の記事に無い機能が載っている"
+  },
+  "nanami-cosplay-comiket-2026-12-30": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "futamasu-tokoname-fan-trip-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本にまとめる。コミケ当日の七海コスプレ参加予定"
+  },
+  "futamasu-rinami-road-trip-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "futamasu-tokoname-fan-trip-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本にまとめる。鹿児島・熊本のふたマス莉波の撮影旅行"
+  },
+  "futamasu-tokoname-fan-trip-2026": {
+   "action": "article",
+   "angle": "年末年始、ふたマスを訪ねる旅やコスプレ参加、でじますスタンプラリーの完走報告がファンから寄せられた",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本。常滑・鹿児島/熊本の旅、七海コスプレ、でじますスタンプラリーを束ねる"
+  },
+  "dejimasu-stamp-rally-fan-report-2026-12-29": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "futamasu-tokoname-fan-trip-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面の1本にまとめる。スタンプラリー4周目完走の報告"
+  },
+  "shiny-still-blue-live-call-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月29日号の記事に、同じ3人の誕生日祝福動画が3本のリンクとともに載っている"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-song-quiz-fan-site-2026",
+    "brand": "general",
+    "rank": "small",
+    "angle": "ファン制作の楽曲当てクイズに、ラジオ楽曲除外の設定と、9人以上の歌唱曲を「多人数歌唱曲」と表示する上級者モードが加わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "candidate_ids": [
+     "update-ab756f3f8db9"
+    ]
+   },
+   {
+    "slug": "general-futamasu-tokoname-fan-trip-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "年末年始、ふたマスを訪ねる旅やコスプレ参加、でじますスタンプラリーの完走報告がファンから寄せられた",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "futamasu-tokoname-fan-trip-2026",
+    "candidate_ids": [
+     "202612300223-grok-142",
+     "202612300223-grok-15",
+     "202612300223-grok-141",
+     "202612300223-grok-143",
+     "202612300223-grok-144"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-still-blue-live-call-reactions-2026",
+    "reason": "既報",
+    "note": "12月29日号の記事に、同じ3人の誕生日祝福動画が3本のリンクとともに載っている"
+   }
+  ],
+  "cross_brand": []
+ }
+}

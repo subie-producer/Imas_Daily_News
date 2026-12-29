@@ -826,5 +826,32 @@
   "src_candidate_id": "sched-2026-12-27-shiny-noctchill-live-2027-tickets-発売-src1",
   "companion_of": "sched-2027-01-05-shiny-noctchill-general-ticket-sale-2026-締切前",
   "src_dedup_key": "shiny-noctchill-live-2027-tickets"
+ },
+ {
+  "id": "sched-2027-01-05-valiv-new-year-chat-stream-2027-開始",
+  "dedup_key": "valiv-new-year-chat-stream-2027",
+  "brand": "dsva",
+  "subject": "ヴイアラ3人の新年雑談配信",
+  "kind": "開始",
+  "note": "22時からヴイアラ公式chで上水流宇宙・灯里愛夏・レトラの新年雑談配信を視聴できる",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-05",
+  "title": "ヴイアラ3人の新年雑談配信",
+  "url": "https://x.com/valiv_official/status/2137745433615389174",
+  "source_type": "公式",
+  "facts": [
+   "ライバーアイドル3人の合同配信を実施すると告知。",
+   "2027.1.5(火) 22:00-",
+   "新年雑談配信。",
+   "配信先はヴイアラ公式Ch。",
+   "YouTube: https://youtube.com/live/WBrPu4mGRok",
+   "リンク: https://www.youtube.com/live/WBrPu4mGRok",
+   "エンゲージメント: 低",
+   "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-05",
+  "src_candidate_id": "202612300223-grok-118"
  }
 ]

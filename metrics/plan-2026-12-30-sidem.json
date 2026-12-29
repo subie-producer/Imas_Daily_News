@@ -1,0 +1,441 @@
+{
+ "decisions": {
+  "sidem-wanna-step-in-nagano-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信券種・価格・販売期間は12/28の記事に全て記載済み"
+  },
+  "sidem-wanna-step-in-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28にBlu-ray発売・価格・特典Discを記事化済み"
+  },
+  "sidem-wanna-step-in-bluray-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28記事と同内容"
+  },
+  "sidem-fanfes-wsi-nagano-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アーカイブ期間・価格は12/28の記事に記載済みで当日トリガーなし"
+  },
+  "sidem-fanfes-wsi-nagano-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29にアンケートを記事化済み"
+  },
+  "sidem-fbfes-wsi-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28記事に価格・品番・収録内容・特典まで記載済み"
+  },
+  "sidem-wanna-step-in-bluray-store-bonuses": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "店舗別特典は12/28のBlu-ray記事に記載済み"
+  },
+  "sidem-fbfes-wsi-nagano-archive-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アーカイブは12/28、アンケートは12/29に記事化済み"
+  },
+  "sidem-bookstore-collab-fan-reaction-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "sidem-platinum-mask-fan-share-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "sidem-nagano-fan-visit-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  "sidem-fantastic-battle-fes-wsi-fan-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "sidem-fan-fes-onsite-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-fan-fes-kanon-wink-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-idolish7-collab-fan-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。他面の記事と同一の施策でもない"
+  },
+  "sidem-nagano-fan-donation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-producer-live-fan-reports-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-nagano-fan-travel-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-hub-fan-thanks-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。HUBコラボは12/25に記事化済み"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25に商品・価格・特典・受注期限を記事化済み。締切1/5は3日以内でなく新事実なし"
+  },
+  "sidem-fbfes-wsi-linked-story-2026-12": {
+   "action": "article",
+   "angle": "幕張連動ストーリーのうち、12/29号で未報のCafé Parade『追憶の口どけ』、もふもふえん『かがやくキセキ』、C.FIRST『跳躍のバーテックス』、S.E.M『頑張るみんなへ、先生として』の4作が1月7日に公開・販売開始される",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/29号は4作(Altessimo・Beit・W・Jupiter)のみ。残り4作が新事実"
+  },
+  "sidem-kiriko-manhole-display-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人の投稿のみで公式の確認がない"
+  },
+  "sidem-fan-visit-joyama-zoo-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-fan-visits-nagano-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sidem-fanfes-wsi-fan-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  "sidem-whats-it-taste-like-bitter-cd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/11に記事化済みで新事実も当日トリガーもなし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+    "brand": "sidem",
+    "rank": "medium",
+    "angle": "幕張連動ストーリーのうち、12/29号で未報のCafé Parade『追憶の口どけ』、もふもふえん『かがやくキセキ』、C.FIRST『跳躍のバーテックス』、S.E.M『頑張るみんなへ、先生として』の4作が1月7日に公開・販売開始される",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+    "candidate_ids": [
+     "202612300223-grok-84",
+     "202612300223-grok-85",
+     "202612300223-grok-86",
+     "202612300223-grok-87",
+     "202612300223-grok-88",
+     "202612300223-grok-89",
+     "202612300223-grok-90",
+     "202612300223-grok-91"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-2026",
+    "reason": "既報",
+    "note": "配信券種・価格・販売期間は12/28の記事に全て記載済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-blu-ray-2027",
+    "reason": "既報",
+    "note": "12/28にBlu-ray発売・価格・特典Discを記事化済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-bluray-2026",
+    "reason": "既報",
+    "note": "12/28記事と同内容"
+   },
+   {
+    "dedup_key": "sidem-fanfes-wsi-nagano-archive-2026",
+    "reason": "既報",
+    "note": "アーカイブ期間・価格は12/28の記事に記載済みで当日トリガーなし"
+   },
+   {
+    "dedup_key": "sidem-fanfes-wsi-nagano-survey-2026",
+    "reason": "既報",
+    "note": "12/29にアンケートを記事化済み"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-blu-ray-2027",
+    "reason": "既報",
+    "note": "12/28記事に価格・品番・収録内容・特典まで記載済み"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-bluray-store-bonuses",
+    "reason": "既報",
+    "note": "店舗別特典は12/28のBlu-ray記事に記載済み"
+   },
+   {
+    "dedup_key": "sidem-fbfes-wsi-nagano-archive-survey-2026",
+    "reason": "既報",
+    "note": "アーカイブは12/28、アンケートは12/29に記事化済み"
+   },
+   {
+    "dedup_key": "sidem-bookstore-collab-fan-reaction-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "sidem-platinum-mask-fan-share-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "sidem-nagano-fan-visit-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-wsi-fan-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "sidem-fan-fes-onsite-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fan-fes-kanon-wink-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-idolish7-collab-fan-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。他面の記事と同一の施策でもない"
+   },
+   {
+    "dedup_key": "sidem-nagano-fan-donation-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-producer-live-fan-reports-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-nagano-fan-travel-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-hub-fan-thanks-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。HUBコラボは12/25に記事化済み"
+   },
+   {
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "reason": "既報",
+    "note": "12/25に商品・価格・特典・受注期限を記事化済み。締切1/5は3日以内でなく新事実なし"
+   },
+   {
+    "dedup_key": "sidem-kiriko-manhole-display-2026",
+    "reason": "出典不足",
+    "note": "個人の投稿のみで公式の確認がない"
+   },
+   {
+    "dedup_key": "sidem-fan-visit-joyama-zoo-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fan-visits-nagano-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sidem-fanfes-wsi-fan-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS感想"
+   },
+   {
+    "dedup_key": "sidem-whats-it-taste-like-bitter-cd-2026",
+    "reason": "既報",
+    "note": "11/11に記事化済みで新事実も当日トリガーもなし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

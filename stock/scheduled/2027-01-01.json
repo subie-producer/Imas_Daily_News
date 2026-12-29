@@ -1354,5 +1354,29 @@
   "verify": "confirmed",
   "deadline": "2027-01-04",
   "src_candidate_id": "202612290225-grok-62"
+ },
+ {
+  "id": "sched-2027-01-01-shiny-tsunagaru-kokoro-stage-2027-開始",
+  "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+  "brand": "shiny",
+  "subject": "283ステージイベント「繋がる心」ステージ",
+  "kind": "開始",
+  "note": "開始日。心得『繋がる心』を習得した状態でプロデュースできる",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-01",
+  "title": "283ステージイベント「繋がる心」ステージ",
+  "url": "https://x.com/imassc_official/status/2137790971450405320",
+  "source_type": "公式",
+  "facts": [
+   "283ステージイベント「『繋がる心』ステージ」を開催する。",
+   "イベント期間中は心得『繋がる心』を習得した状態で283ステージをプロデュースできる。",
+   "開催期間：2027年1月1日～2027年1月29日11:59（予定）。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-29",
+  "src_candidate_id": "202612300223-grok-65"
  }
 ]

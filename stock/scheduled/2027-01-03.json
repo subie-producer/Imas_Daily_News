@@ -1596,5 +1596,50 @@
   "event_date": "2026-12-28",
   "deadline": "2027-01-04",
   "src_candidate_id": "202612290225-grok-134"
+ },
+ {
+  "id": "sched-2027-01-03-cg-15th-orchestra-ticket-general-sale-2026-締切",
+  "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+  "brand": "cg",
+  "subject": "シンデレラガールズ15周年オーケストラ 現地一般販売の締切",
+  "kind": "締切",
+  "note": "23時59分が現地一般販売(先着)の最終受付。予定枚数に達し次第終了",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-03",
+  "title": "シンデレラガールズ オーケストラ公演チケット一般販売",
+  "url": "https://x.com/imas_CGofficial/status/2137745435817382040",
+  "source_type": "公式",
+  "facts": [
+   "シンデレラガールズ公式アカウントは、オーケストラ公演の一般販売（先着）を受付中と告知した。",
+   "同投稿は現地チケットの購入先として https://asobiticket2.asobistore.jp/receptions/df033b97-7a2c-4da3-a586-32ef2ac73469 を案内している。",
+   "同投稿は配信チケットも販売中と告知し、購入先として https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket を案内している。",
+   "リンク: https://asobiticket2.asobistore.jp/receptions/df033b97-7a2c-4da3-a586-32ef2ac73469",
+   "リンク: https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612300223-grok-21"
+ },
+ {
+  "id": "sched-2027-01-03-cg-15th-orchestra-ticket-general-sale-2026-締切-src1",
+  "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+  "brand": "cg",
+  "subject": "シンデレラガールズ15周年オーケストラ 現地一般販売の締切",
+  "kind": "締切",
+  "note": "23時59分が現地一般販売(先着)の最終受付。予定枚数に達し次第終了",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-03",
+  "title": "アイドルマスター ポータル「【シンデレラ】「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」現地チケットの一般販売（先着）＆公式リセールの実施が決定！受付は12月19日(土)よりスタート！」(2026年12月17日)",
+  "url": "https://idolmaster-official.jp/news/01_20397",
+  "source_type": "公式",
+  "facts": [
+   "現地チケットの一般販売（先着）の受付期間は2026年12月19日12時から2027年1月3日23時59分まで。先着受付で、予定枚数に達し次第終了する。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612300223-grok-21",
+  "companion_of": "sched-2027-01-03-cg-15th-orchestra-ticket-general-sale-2026-締切",
+  "src_dedup_key": "cg-15th-orchestra-ticket-general-sale-2026"
  }
 ]

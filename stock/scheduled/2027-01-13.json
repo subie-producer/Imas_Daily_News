@@ -370,5 +370,50 @@
   "src_candidate_id": "202612260232-grok-156",
   "companion_of": "sched-2027-01-13-gaku-live-tour-ssr50-gasha-2026-締切",
   "src_dedup_key": "gaku-live-tour-ssr50-gasha-2026"
+ },
+ {
+  "id": "sched-2027-01-13-cg-15th-orchestra-ticket-general-sale-2026-開始",
+  "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+  "brand": "cg",
+  "subject": "シンデレラガールズ15周年オーケストラ 視聴コメント付きアーカイブ視聴開始",
+  "kind": "開始",
+  "note": "18時から視聴コメント付きアーカイブ映像を視聴できる(1月20日23時59分まで)",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-13",
+  "title": "シンデレラガールズ オーケストラ公演チケット一般販売",
+  "url": "https://x.com/imas_CGofficial/status/2137745435817382040",
+  "source_type": "公式",
+  "facts": [
+   "シンデレラガールズ公式アカウントは、オーケストラ公演の一般販売（先着）を受付中と告知した。",
+   "同投稿は現地チケットの購入先として https://asobiticket2.asobistore.jp/receptions/df033b97-7a2c-4da3-a586-32ef2ac73469 を案内している。",
+   "同投稿は配信チケットも販売中と告知し、購入先として https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket を案内している。",
+   "リンク: https://asobiticket2.asobistore.jp/receptions/df033b97-7a2c-4da3-a586-32ef2ac73469",
+   "リンク: https://asobistage.asobistore.jp/event/cinderella_cg_15th_orchestra/ticket",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612300223-grok-21"
+ },
+ {
+  "id": "sched-2027-01-13-cg-15th-orchestra-ticket-general-sale-2026-開始-src1",
+  "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+  "brand": "cg",
+  "subject": "シンデレラガールズ15周年オーケストラ 視聴コメント付きアーカイブ視聴開始",
+  "kind": "開始",
+  "note": "18時から視聴コメント付きアーカイブ映像を視聴できる(1月20日23時59分まで)",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-13",
+  "title": "アイドルマスター ポータル「【シンデレラ】「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」配信チケットの販売がスタート！！」(2026年12月21日)",
+  "url": "https://idolmaster-official.jp/news/01_20605",
+  "source_type": "公式",
+  "facts": [
+   "視聴コメント付きアーカイブ映像の視聴期間は2027年1月13日18時から1月20日23時59分までの予定。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612300223-grok-21",
+  "companion_of": "sched-2027-01-13-cg-15th-orchestra-ticket-general-sale-2026-開始",
+  "src_dedup_key": "cg-15th-orchestra-ticket-general-sale-2026"
  }
 ]

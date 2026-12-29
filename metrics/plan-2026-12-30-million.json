@@ -1,0 +1,521 @@
+{
+ "decisions": {
+  "million-theater-days-emergency-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "再開は年明け以降の見込みは12/29号に掲載済み。新事実なし"
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の動画が非公開表示に変わっただけで、延期は12/29号に掲載済み"
+  },
+  "million-emergency-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28進捗報告は12/29号に掲載済み"
+  },
+  "million-countdown-stream-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "カウントダウン配信延期は12/29号に掲載済み。当日のトリガーなし"
+  },
+  "million-anniversary-247-stream-update-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の過去コミュ上映は12/29号に掲載済み。配信は明日で当日ではない"
+  },
+  "million-renai-roadrunner-pv-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PV延期は12/29号に掲載済み"
+  },
+  "million-theaterdays-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  "million-theater-days-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  "mirishita-maintenance-restart-after-new-year-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  "mirishita-countdown-postponed-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "カウントダウン配信延期は12/29号に掲載済み"
+  },
+  "mirishita-95th-live-stream-schedule-change-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の過去コミュ上映は12/29号に掲載済み"
+  },
+  "renai-road-runner-idol-grand-prix-pv-postponed-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "PV延期は12/29号に掲載済み"
+  },
+  "million-live-theater-days-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  "million-dress-code-cocktail-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。出典も未確認"
+  },
+  "million-maintenance-screenshot-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。この面にファン面は無い"
+  },
+  "sayoko-birthday-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面で扱う"
+  },
+  "million-live-countdown-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "sayoko-birthday-celebrations-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。ファン面はgeneral面で扱う"
+  },
+  "sayoko-birthday-novel-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。ファン面はgeneral面で扱う"
+  },
+  "sayoko-birthday-illustration-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。ファン面はgeneral面で扱う"
+  },
+  "million-maintenance-screenshot-support-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。この面にファン面は無い"
+  },
+  "million-maintenance-music-sharing-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "takayama-sayoko-birthday-fan-posts-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン投稿。ファン面はgeneral面で扱う"
+  },
+  "sayoko-takayama-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "誕生日の祝福は12/29号に掲載済み"
+  },
+  "million-countdown-2026-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に掲載済み。配信は明日で当日ではない"
+  },
+  "million-theater-days-outage-fan-reaction-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theater-days-outage-fan-reaction-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "million-theater-days-fan-song-request-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "roco-manhole-card-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告。出典も未確認"
+  },
+  "million-kotobukiya-pr-card-campaign-2026": {
+   "action": "article",
+   "angle": "大忘年会×新年会の記念キャンペーンで、ログインや期間限定ミッションの達成により、覚醒済みでオファーが発生するPRカードを獲得できる(1月11日まで)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/26号の開幕記事にPRカードの記述は無く、新しい事実"
+  },
+  "million-year-end-countdown-login-bonus-2026": {
+   "action": "article",
+   "angle": "年越しカウントダウンログインボーナスは2027年1月1日23時59分で終了。7回のログインでミリオンジュエル計500個",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了まで2日。12/26号の運営まとめに掲載済みだが、終了が3日以内に迫るトリガーあり"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-kotobukiya-pr-card-campaign-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "大忘年会×新年会の記念キャンペーンで、ログインや期間限定ミッションの達成により、覚醒済みでオファーが発生するPRカードを獲得できる(1月11日まで)",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "million-kotobukiya-pr-card-campaign-2026",
+    "candidate_ids": [
+     "202612270735-explore-4"
+    ]
+   },
+   {
+    "slug": "million-year-end-countdown-login-bonus-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "年越しカウントダウンログインボーナスは2027年1月1日23時59分で終了。7回のログインでミリオンジュエル計500個",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "million-year-end-countdown-login-bonus-2026",
+    "candidate_ids": [
+     "202612270735-explore-3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-theater-days-emergency-maintenance-2026",
+    "reason": "既報",
+    "note": "再開は年明け以降の見込みは12/29号に掲載済み。新事実なし"
+   },
+   {
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "reason": "既報",
+    "note": "出典の動画が非公開表示に変わっただけで、延期は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "million-emergency-maintenance-2026",
+    "reason": "既報",
+    "note": "12/28進捗報告は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "million-countdown-stream-delay-2026",
+    "reason": "既報",
+    "note": "カウントダウン配信延期は12/29号に掲載済み。当日のトリガーなし"
+   },
+   {
+    "dedup_key": "million-anniversary-247-stream-update-2026",
+    "reason": "既報",
+    "note": "12/31の過去コミュ上映は12/29号に掲載済み。配信は明日で当日ではない"
+   },
+   {
+    "dedup_key": "million-renai-roadrunner-pv-delay-2026",
+    "reason": "既報",
+    "note": "PV延期は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "million-theaterdays-maintenance-2026",
+    "reason": "既報",
+    "note": "12/29号に掲載済みの内容と同じ"
+   },
+   {
+    "dedup_key": "million-theater-days-maintenance-2026",
+    "reason": "既報",
+    "note": "12/29号に掲載済みの内容と同じ"
+   },
+   {
+    "dedup_key": "mirishita-maintenance-restart-after-new-year-2026",
+    "reason": "既報",
+    "note": "12/29号に掲載済みの内容と同じ"
+   },
+   {
+    "dedup_key": "mirishita-countdown-postponed-2026",
+    "reason": "既報",
+    "note": "カウントダウン配信延期は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "mirishita-95th-live-stream-schedule-change-2026",
+    "reason": "既報",
+    "note": "12/31の過去コミュ上映は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "renai-road-runner-idol-grand-prix-pv-postponed-2026",
+    "reason": "既報",
+    "note": "PV延期は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "million-live-theater-days-maintenance-2026",
+    "reason": "既報",
+    "note": "12/29号に掲載済みの内容と同じ"
+   },
+   {
+    "dedup_key": "million-dress-code-cocktail-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。出典も未確認"
+   },
+   {
+    "dedup_key": "million-maintenance-screenshot-posts-2026",
+    "reason": "個人の話題",
+    "note": "ファン投稿。この面にファン面は無い"
+   },
+   {
+    "dedup_key": "sayoko-birthday-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面で扱う"
+   },
+   {
+    "dedup_key": "million-live-countdown-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "sayoko-birthday-celebrations-2026",
+    "reason": "個人の話題",
+    "note": "ファン投稿。ファン面はgeneral面で扱う"
+   },
+   {
+    "dedup_key": "sayoko-birthday-novel-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン創作。ファン面はgeneral面で扱う"
+   },
+   {
+    "dedup_key": "sayoko-birthday-illustration-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン創作。ファン面はgeneral面で扱う"
+   },
+   {
+    "dedup_key": "million-maintenance-screenshot-support-2026",
+    "reason": "個人の話題",
+    "note": "ファン投稿。この面にファン面は無い"
+   },
+   {
+    "dedup_key": "million-maintenance-music-sharing-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "takayama-sayoko-birthday-fan-posts-2026",
+    "reason": "個人の話題",
+    "note": "ファン投稿。ファン面はgeneral面で扱う"
+   },
+   {
+    "dedup_key": "sayoko-takayama-birthday-2026",
+    "reason": "既報",
+    "note": "誕生日の祝福は12/29号に掲載済み"
+   },
+   {
+    "dedup_key": "million-countdown-2026-2027",
+    "reason": "既報",
+    "note": "12/29号に掲載済み。配信は明日で当日ではない"
+   },
+   {
+    "dedup_key": "million-theater-days-outage-fan-reaction-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-theater-days-outage-fan-reaction-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "million-theater-days-fan-song-request-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "roco-manhole-card-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告。出典も未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

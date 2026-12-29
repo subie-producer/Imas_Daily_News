@@ -1,0 +1,380 @@
+{
+ "decisions": {
+  "dejimas-naha-cg-phase-2-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29の記事に同じ内容(日程・7人・受注期間・発送時期)"
+  },
+  "deresute-service-resumption-compensation-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "補てん内容は12/29記事で既報。再開の同一出来事"
+  },
+  "cg-naha-dejimas-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は第2弾の受注期間・発送時期の追記で、12/29記事に既出"
+  },
+  "deresute-service-resumption-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開・補てん・一部機能の継続メンテは12/29記事で既報"
+  },
+  "ruriko-aoki-marriage-announcement-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "声優個人の私生活の発表"
+  },
+  "deresute-service-resume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再開の知らせ。内容は既報"
+  },
+  "live-carnival-2026-winter-rescheduled": {
+   "action": "article",
+   "angle": "12月23日開始予定だったデレステ「LIVE Carnival〜2026 Winter〜」が、2027年1月20日0時から2月2日20時59分の開催に変更される予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "新日程は既報の本文に無い"
+  },
+  "deresute-service-resumes-2026": {
+   "action": "article",
+   "angle": "デレステ長期停止の原因はNHNテコラスの管理サーバーへの不正アクセスの痕跡で、同様に影響を受けたCygames他タイトルの再開状況も明らかになった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "補てん内容・再開は既報なので書かない。原因と他タイトルの状況が新しい事実"
+  },
+  "cinderella-revival-popup-screenshots-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。cg面にfan記事は無い"
+  },
+  "uzuki-mutsumi-deresupo-ar-post-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "cg-premium-pass-free-pull-results-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  "cg-gacha-pull-report-2026-12-29-sachiko-em": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  "cg-gacha-pull-report-2026-12-29-kanade": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  "cg-popn-toybox-archive-resale-2026": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!!」の8月13日・14日公演(夕方・昼・夜)の配信アーカイブが、アソビステージで再販売中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報なし。popn-toybox-stream-revival-2026を統合"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12記事に1月17日まで・各5,000円が既出。締切まで18日で当日のトリガー無し"
+  },
+  "cinderella-orchestra-stream-digital-ticket-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートの現地チケットが一般販売(先着)で受付中。配信チケットも1月20日まで販売",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "配信側は既報。現地チケットの一般販売(先着)を新しい事実として書く"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12記事に1月3日まで・アクリルキーホルダーが既出。締切まで4日で当日のトリガー無し"
+  },
+  "cinderella-unit-quiz-fan-post-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-laila-costume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面"
+  },
+  "cg-dejimasu-naha-2026-phase2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29記事と同じ内容(同じ公式発表の別出典)"
+  },
+  "sayamatsubara-birthday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月28日の誕生日祝い投稿で当日を過ぎている。読者の行動も無い"
+  },
+  "popn-toybox-stream-revival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-archive-resale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信アーカイブ再販売の告知"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-live-carnival-2026-winter-rescheduled",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "12月23日開始予定だったデレステ「LIVE Carnival〜2026 Winter〜」が、2027年1月20日0時から2月2日20時59分の開催に変更される予定",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "live-carnival-2026-winter-rescheduled",
+    "candidate_ids": [
+     "202612300223-explore-1"
+    ]
+   },
+   {
+    "slug": "cg-deresute-service-resumes-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレステ長期停止の原因はNHNテコラスの管理サーバーへの不正アクセスの痕跡で、同様に影響を受けたCygames他タイトルの再開状況も明らかになった",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "deresute-service-resumes-2026",
+    "candidate_ids": [
+     "202612300223-explore-8",
+     "202612290733-explore-6",
+     "202612291233-explore-16",
+     "202612292332-explore-16",
+     "202612291233-explore-0",
+     "202612300223-explore-0",
+     "202612292332-explore-0"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-archive-resale-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Pop'n ToyBox!!」の8月13日・14日公演(夕方・昼・夜)の配信アーカイブが、アソビステージで再販売中",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-popn-toybox-archive-resale-2026",
+    "candidate_ids": [
+     "202612300223-grok-19",
+     "202612300223-grok-184",
+     "202612280230-grok-14",
+     "202612280230-grok-212"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-orchestra-stream-digital-ticket-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年オーケストラコンサートの現地チケットが一般販売(先着)で受付中。配信チケットも1月20日まで販売",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+    "candidate_ids": [
+     "202612300223-grok-21"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "dejimas-naha-cg-phase-2-2027",
+    "reason": "既報",
+    "note": "12/29の記事に同じ内容(日程・7人・受注期間・発送時期)"
+   },
+   {
+    "dedup_key": "cg-naha-dejimas-collab-2026",
+    "reason": "既報",
+    "note": "出典の変更は第2弾の受注期間・発送時期の追記で、12/29記事に既出"
+   },
+   {
+    "dedup_key": "ruriko-aoki-marriage-announcement-2026",
+    "reason": "個人の話題",
+    "note": "声優個人の私生活の発表"
+   },
+   {
+    "dedup_key": "cinderella-revival-popup-screenshots-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。cg面にfan記事は無い"
+   },
+   {
+    "dedup_key": "uzuki-mutsumi-deresupo-ar-post-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cg-premium-pass-free-pull-results-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人のガシャ結果投稿"
+   },
+   {
+    "dedup_key": "cg-gacha-pull-report-2026-12-29-sachiko-em",
+    "reason": "個人の話題",
+    "note": "個人のガシャ結果投稿"
+   },
+   {
+    "dedup_key": "cg-gacha-pull-report-2026-12-29-kanade",
+    "reason": "個人の話題",
+    "note": "個人のガシャ結果投稿"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12記事に1月17日まで・各5,000円が既出。締切まで18日で当日のトリガー無し"
+   },
+   {
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "reason": "既報",
+    "note": "12/12記事に1月3日まで・アクリルキーホルダーが既出。締切まで4日で当日のトリガー無し"
+   },
+   {
+    "dedup_key": "cinderella-unit-quiz-fan-post-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-laila-costume-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面"
+   },
+   {
+    "dedup_key": "cg-dejimasu-naha-2026-phase2",
+    "reason": "既報",
+    "note": "12/29記事と同じ内容(同じ公式発表の別出典)"
+   },
+   {
+    "dedup_key": "sayamatsubara-birthday-2026",
+    "reason": "その他",
+    "note": "12月28日の誕生日祝い投稿で当日を過ぎている。読者の行動も無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

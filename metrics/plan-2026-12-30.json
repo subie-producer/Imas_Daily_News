@@ -1,0 +1,949 @@
+{
+ "articles": [
+  {
+   "slug": "joint-tours-s2-tours-rare-restock-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "ツアマス「S2弾ツアーズレア」が追加出荷され、12月30日以降順次一部店舗に入荷する",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "tours-s2-tours-rare-restock-2026",
+   "candidate_ids": [
+    "202612300223-grok-136"
+   ]
+  },
+  {
+   "slug": "joint-jubilant-visiblive-fes-2027",
+   "brand": "joint",
+   "rank": "lead",
+   "angle": "JubilanTのアソビストアプレミアム会員先行とアイドリッシュセブンアプリ最速先行が、本日23時59分で受付終了",
+   "purpose": "期日の知らせ",
+   "lead_score": 70,
+   "dedup_key": "joint-jubilant-visiblive-fes-2027",
+   "candidate_ids": [
+    "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切",
+    "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切-src1",
+    "sched-2026-12-30-joint-jubilant-visiblive-fes-2027-締切-src2"
+   ]
+  },
+  {
+   "slug": "shiny-tsunagaru-kokoro-stage-2027",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "283ステージイベント「『繋がる心』ステージ」が1月1日から29日11:59まで開催され、心得を習得した状態でプロデュースできる",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+   "candidate_ids": [
+    "202612292332-explore-5",
+    "202612300223-grok-65"
+   ]
+  },
+  {
+   "slug": "shiny-7th-spiral-blu-ray-2027",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "シャニマス7th LIVE TOUR「螺旋」Blu-rayの受注は1月11日まで、アソビストア特装版にはライブ音源CDなどの特典が付く",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+   "candidate_ids": [
+    "202612300223-grok-187"
+   ]
+  },
+  {
+   "slug": "shiny-shiny-competition-december-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シャニソン「シャイニーコンペティション」は本日12時から結果発表期間に入り、1月25日11:59までランキング結果を確認できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "shiny-shiny-competition-december-2026",
+   "candidate_ids": [
+    "sched-2026-12-30-shiny-shiny-competition-december-2026-結果"
+   ]
+  },
+  {
+   "slug": "shiny-ops-roundup",
+   "brand": "shiny",
+   "rank": "roundup",
+   "angle": "開催中の運営施策(12月マスターズフェス・年末年始ミッション・ゆく年くる年ガシャ・トワコレ72時間ガシャ・はづきさんパッケージ・甘奈誕生日ガシャ・シャイニーパーティ)",
+   "lead_score": 0,
+   "dedup_key": "shiny-masters-fes-2026-12",
+   "candidate_ids": [
+    "202612291233-explore-5",
+    "202612291833-explore-3",
+    "202612290225-explore-6",
+    "202612291233-explore-6",
+    "202612291233-explore-7",
+    "202612291833-explore-4",
+    "202612292332-explore-10",
+    "202612300223-grok-69",
+    "202612290225-explore-11",
+    "202612291233-explore-8",
+    "202612291233-explore-9",
+    "202612291233-explore-10",
+    "202612300223-grok-70",
+    "202612281835-explore-9",
+    "202612291833-explore-2",
+    "202612291833-explore-5",
+    "202612291833-explore-6",
+    "202612291833-explore-7",
+    "202612290225-explore-12",
+    "202612292332-explore-7",
+    "202612292332-explore-9",
+    "202612292332-explore-11",
+    "202612300223-grok-55",
+    "202612292332-explore-12",
+    "202612300223-explore-3",
+    "202612300223-grok-56",
+    "202612300223-grok-60",
+    "202612300223-grok-61",
+    "202612300223-grok-68",
+    "202612290225-explore-7",
+    "202612290225-explore-9",
+    "202612290225-explore-10"
+   ]
+  },
+  {
+   "slug": "dsva-kamizuru-first-drinking-stream-completion-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "上水流宇宙が二十歳の初飲酒配信を行い、2026年最後の配信を終えた。年始にまた会うと報告",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "kamizuru-first-drinking-stream-completion-2026",
+   "candidate_ids": [
+    "202612300223-grok-106",
+    "202612300223-grok-105",
+    "202612300223-grok-135",
+    "202612300223-grok-151"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-winter-break-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "ヴイアライヴが本日から1月4日まで冬季休暇に入り、配信・SNS更新が休止になる",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "valiv-winter-break-2026",
+   "candidate_ids": [
+    "202612300223-grok-107",
+    "sched-2026-12-30-valiv-winter-break-2026-開始"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-3rd-live-onsite-ticket-secondary-payment-2026",
+   "brand": "dsva",
+   "rank": "medium",
+   "angle": "3rdLIVE＆MEETING現地チケット2次先行の当選者は、12月31日23時59分までに入金する",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "valiv-3rd-live-onsite-ticket-secondary-payment-2026",
+   "candidate_ids": [
+    "202612300223-grok-115"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-new-year-chat-stream-2027",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "ヴイアラ3人が1月5日22時から公式チャンネルで新年雑談配信を行う",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "valiv-new-year-chat-stream-2027",
+   "candidate_ids": [
+    "202612300223-grok-118"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-promi-2024-screening",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "PRODUCER MEETING 2024 昼の部が本日12時からヴイアラ公式チャンネルでプレミア公開され、31日23時59分まで視聴できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 70,
+   "dedup_key": "valiv-promi-2024-screening",
+   "candidate_ids": [
+    "sched-2026-12-30-valiv-promi-2024-screening-開始",
+    "sched-2026-12-30-valiv-promi-2024-screening-開始-src1",
+    "202612300223-grok-167",
+    "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始",
+    "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始-src1"
+   ]
+  },
+  {
+   "slug": "dsva-ops-roundup",
+   "brand": "dsva",
+   "rank": "roundup",
+   "angle": "定常運営まとめ: 12月28日〜29日のヴイアラ配信・更新(ラジオ第3回、4コマ、5万人記念切り抜き、年末雑談配信など)",
+   "lead_score": 0,
+   "dedup_key": "valiv-radio-egg-episode-3",
+   "candidate_ids": [
+    "202612290733-explore-3",
+    "202612291833-explore-12",
+    "202612300223-grok-113",
+    "202612300223-grok-116",
+    "202612300223-grok-119",
+    "202612292332-explore-15",
+    "202612300223-grok-111",
+    "202612300223-grok-120",
+    "202612300223-grok-121",
+    "202612300223-grok-164",
+    "202612300223-grok-194",
+    "202612300223-grok-198",
+    "202612300223-grok-199",
+    "202612300223-grok-200",
+    "202612300223-grok-145"
+   ]
+  },
+  {
+   "slug": "million-kotobukiya-pr-card-campaign-2026",
+   "brand": "million",
+   "rank": "small",
+   "angle": "大忘年会×新年会の記念キャンペーンで、ログインや期間限定ミッションの達成により、覚醒済みでオファーが発生するPRカードを獲得できる(1月11日まで)",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "million-kotobukiya-pr-card-campaign-2026",
+   "candidate_ids": [
+    "202612270735-explore-4"
+   ]
+  },
+  {
+   "slug": "million-year-end-countdown-login-bonus-2026",
+   "brand": "million",
+   "rank": "small",
+   "angle": "年越しカウントダウンログインボーナスは2027年1月1日23時59分で終了。7回のログインでミリオンジュエル計500個",
+   "purpose": "期日の知らせ",
+   "lead_score": 40,
+   "dedup_key": "million-year-end-countdown-login-bonus-2026",
+   "candidate_ids": [
+    "202612270735-explore-3"
+   ]
+  },
+  {
+   "slug": "sidem-fbfes-wsi-linked-story-2026-12",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "幕張連動ストーリーのうち、12/29号で未報のCafé Parade『追憶の口どけ』、もふもふえん『かがやくキセキ』、C.FIRST『跳躍のバーテックス』、S.E.M『頑張るみんなへ、先生として』の4作が1月7日に公開・販売開始される",
+   "purpose": "新情報",
+   "lead_score": 50,
+   "dedup_key": "sidem-fbfes-wsi-linked-story-2026-12",
+   "candidate_ids": [
+    "202612300223-grok-84",
+    "202612300223-grok-85",
+    "202612300223-grok-86",
+    "202612300223-grok-87",
+    "202612300223-grok-88",
+    "202612300223-grok-89",
+    "202612300223-grok-90",
+    "202612300223-grok-91"
+   ]
+  },
+  {
+   "slug": "cg-live-carnival-2026-winter-rescheduled",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "12月23日開始予定だったデレステ「LIVE Carnival〜2026 Winter〜」が、2027年1月20日0時から2月2日20時59分の開催に変更される予定",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "live-carnival-2026-winter-rescheduled",
+   "candidate_ids": [
+    "202612300223-explore-1"
+   ]
+  },
+  {
+   "slug": "cg-deresute-service-resumes-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "デレステ長期停止の原因はNHNテコラスの管理サーバーへの不正アクセスの痕跡で、同様に影響を受けたCygames他タイトルの再開状況も明らかになった",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "deresute-service-resumes-2026",
+   "candidate_ids": [
+    "202612300223-explore-8",
+    "202612290733-explore-6",
+    "202612291233-explore-16",
+    "202612292332-explore-16",
+    "202612291233-explore-0",
+    "202612300223-explore-0",
+    "202612292332-explore-0"
+   ]
+  },
+  {
+   "slug": "cg-popn-toybox-archive-resale-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "「Pop'n ToyBox!!」の8月13日・14日公演(夕方・昼・夜)の配信アーカイブが、アソビステージで再販売中",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "cg-popn-toybox-archive-resale-2026",
+   "candidate_ids": [
+    "202612300223-grok-19",
+    "202612300223-grok-184",
+    "202612280230-grok-14",
+    "202612280230-grok-212"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-orchestra-stream-digital-ticket-2026",
+   "brand": "cg",
+   "rank": "large",
+   "angle": "15周年オーケストラコンサートの現地チケットが一般販売(先着)で受付中。配信チケットも1月20日まで販売",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "cinderella-orchestra-stream-digital-ticket-2026",
+   "candidate_ids": [
+    "202612300223-grok-21"
+   ]
+  },
+  {
+   "slug": "gaku-metamorphose-ten-million-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "「メタモルフォーゼ」MVが1000万再生を突破し、初星学園チャンネルで4曲目(アイヴイ含め5曲目)、制作はcoalowl監督と報じられた",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "gaku-metamorphose-ten-million-2026",
+   "candidate_ids": [
+    "202612291233-explore-17",
+    "202612292332-explore-14"
+   ]
+  },
+  {
+   "slug": "gaku-tvc-m-temari-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "テレビCM手毬編が公式Xで公開され、見かけたら「#ガシャ引きまくろうぜ」で知らせるよう呼びかけた",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "gaku-tvc-m-temari-2026",
+   "candidate_ids": [
+    "202612300223-explore-6"
+   ]
+  },
+  {
+   "slug": "general-imas-song-quiz-fan-site-2026",
+   "brand": "general",
+   "rank": "small",
+   "angle": "ファン制作の楽曲当てクイズに、ラジオ楽曲除外の設定と、9人以上の歌唱曲を「多人数歌唱曲」と表示する上級者モードが加わった",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "imas-song-quiz-fan-site-2026",
+   "candidate_ids": [
+    "update-ab756f3f8db9"
+   ]
+  },
+  {
+   "slug": "general-futamasu-tokoname-fan-trip-2026",
+   "brand": "general",
+   "rank": "culture",
+   "angle": "年末年始、ふたマスを訪ねる旅やコスプレ参加、でじますスタンプラリーの完走報告がファンから寄せられた",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "futamasu-tokoname-fan-trip-2026",
+   "candidate_ids": [
+    "202612300223-grok-142",
+    "202612300223-grok-15",
+    "202612300223-grok-141",
+    "202612300223-grok-143",
+    "202612300223-grok-144"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "tours-prime-match-fes-match-6-2026",
+   "reason": "既報",
+   "note": "12月29日号で期間・参加条件とも記事済み。新事実なし。終了は1月4日1:59で3日以内ではない"
+  },
+  {
+   "dedup_key": "fullahead-osu-tours-lottery-2026",
+   "reason": "出典不足",
+   "note": "一店舗の在庫状況の投稿(12月28日時点、未確認)。新しい発表でも当日のトリガーでもない"
+  },
+  {
+   "dedup_key": "shiny-axe8-revival-2026",
+   "reason": "既報",
+   "note": "12/24・12/28号でAXE8復刻ガシャの開始を既報。新事実・当日トリガー無し"
+  },
+  {
+   "dedup_key": "shiny-count-out-2027",
+   "reason": "既報",
+   "note": "12/24号で「count out」1月1日開始と開催期間を既報。開始は明後日でトリガー外"
+  },
+  {
+   "dedup_key": "shiny-axe8-stamp-gasha-2026",
+   "reason": "既報",
+   "note": "AXE8復刻ガシャの重複(既報)"
+  },
+  {
+   "dedup_key": "shiny-live-song-completion-share-2026-12-30-a",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  {
+   "dedup_key": "shiny-live-song-completion-share-2026-12-30-b",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  {
+   "dedup_key": "shiny-refractions-fan-recaps-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "shiny-onsen-collab-fan-report-2026",
+   "reason": "個人の話題",
+   "note": "個人の体験投稿。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "shiny-karaoke-no-tetsujin-fan-visit-2026",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "shiny-cosplay-outfits-2026",
+   "reason": "個人の話題",
+   "note": "個人のコスプレ制作報告。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "shiny-live-song-coverage-sharing-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-live-survey-2026",
+   "reason": "既報",
+   "note": "12/29号で公演アンケート(1月4日まで)を既報。締切は4日後でトリガー外"
+  },
+  {
+   "dedup_key": "shiny-fan-song-picks-tool-2026",
+   "reason": "同人・ファン主催",
+   "note": "非公式ファンメイドサイト。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "shiny-9th-unit-produce-multi-pouch-2026",
+   "reason": "既報",
+   "note": "12/29号でシーズ考案ポーチを既報。受注締切1月17日はトリガー外"
+  },
+  {
+   "dedup_key": "shiny-live-costume-request-2026",
+   "reason": "既報",
+   "note": "12/24・12/26号で既報。締切1月3日は4日後でトリガー外"
+  },
+  {
+   "dedup_key": "futamas-fukuroi-goods-2027",
+   "reason": "既報",
+   "note": "12/29号で袋井市の有栖川夏葉ふたマスグッズ1月発売を既報。販売は1月16日"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-day2-watchparty-archive-2026",
+   "reason": "その他",
+   "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+  },
+  {
+   "dedup_key": "shiny-refrac7ions-higannagare-archive-songs-2026",
+   "reason": "その他",
+   "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+  },
+  {
+   "dedup_key": "shiny-axe8-stamp-gacha-rerun-2026",
+   "reason": "既報",
+   "note": "AXE8復刻ガシャの重複(既報)"
+  },
+  {
+   "dedup_key": "shiny-noctchill-live-2027-tickets",
+   "reason": "既報",
+   "note": "12/24・12/27号で一般販売と1月8日締切を既報。締切は9日後でトリガー外"
+  },
+  {
+   "dedup_key": "valiv-first-live-onsen-free-stream-2026",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み。期限は1月3日で3日以内でない"
+  },
+  {
+   "dedup_key": "valiv-radio-egg-start-2026",
+   "reason": "既報",
+   "note": "出典の変更はサイトのナビ表示のみで、読者に関わる変更なし"
+  },
+  {
+   "dedup_key": "valiv-asobinotes-utawaku-relay-2026",
+   "reason": "既報",
+   "note": "12-29に全18曲のセットリスト記事あり"
+  },
+  {
+   "dedup_key": "valiv-cosmo-vivid-cute-dance-short",
+   "reason": "既報",
+   "note": "12-29の記事で言及済み"
+  },
+  {
+   "dedup_key": "valiv-1st-live-onsen-free-release-2026",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み"
+  },
+  {
+   "dedup_key": "valiv-interim-evaluation-2026-3",
+   "reason": "既報",
+   "note": "12-27に記事済み。締切は1月11日で3日以内でない"
+  },
+  {
+   "dedup_key": "dsva-asobinotes-song-relay-setlist-2026",
+   "reason": "既報",
+   "note": "12-29の全18曲記事と同内容。個人投稿でもある"
+  },
+  {
+   "dedup_key": "fan-vialiv-doujinshi-report-2026-12-29",
+   "reason": "同人・ファン主催",
+   "note": "ファンの購入報告。ファン面は general 面の担当"
+  },
+  {
+   "dedup_key": "valiv-next-song-choreography-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで単体では記事にしない"
+  },
+  {
+   "dedup_key": "valiv-qonnect-as-one-updates-2026",
+   "reason": "既報",
+   "note": "1stLIVE無料公開と差し入れボイスはいずれも12-27・12-28に記事済み"
+  },
+  {
+   "dedup_key": "valiv-3rd-event-intro-special-2026",
+   "reason": "出典不足",
+   "note": "特番「ヴイアライベント入門」の日時が素材に無い"
+  },
+  {
+   "dedup_key": "valiv-nagoya-general-ticket-2027",
+   "reason": "既報",
+   "note": "12-26・12-27に記事済み。締切は1月24日"
+  },
+  {
+   "dedup_key": "valiv-cosmo-vivid-cute-short-2026",
+   "reason": "既報",
+   "note": "12-29の記事で言及済み"
+  },
+  {
+   "dedup_key": "valiv-qonnect-as-one-ticket-sales-2027",
+   "reason": "既報",
+   "note": "名古屋先着発売は12-26・12-27に記事済み"
+  },
+  {
+   "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+   "reason": "既報",
+   "note": "12-27に記事済み。回答期限は1月11日"
+  },
+  {
+   "dedup_key": "valiv-first-live-onsen-free-2026",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み"
+  },
+  {
+   "dedup_key": "valiv-x-space-year-end-2026",
+   "reason": "既報",
+   "note": "12-27に記事済み。当日のトリガーは明日"
+  },
+  {
+   "dedup_key": "million-theater-days-emergency-maintenance-2026",
+   "reason": "既報",
+   "note": "再開は年明け以降の見込みは12/29号に掲載済み。新事実なし"
+  },
+  {
+   "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+   "reason": "既報",
+   "note": "出典の動画が非公開表示に変わっただけで、延期は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "million-emergency-maintenance-2026",
+   "reason": "既報",
+   "note": "12/28進捗報告は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "million-countdown-stream-delay-2026",
+   "reason": "既報",
+   "note": "カウントダウン配信延期は12/29号に掲載済み。当日のトリガーなし"
+  },
+  {
+   "dedup_key": "million-anniversary-247-stream-update-2026",
+   "reason": "既報",
+   "note": "12/31の過去コミュ上映は12/29号に掲載済み。配信は明日で当日ではない"
+  },
+  {
+   "dedup_key": "million-renai-roadrunner-pv-delay-2026",
+   "reason": "既報",
+   "note": "PV延期は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "million-theaterdays-maintenance-2026",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  {
+   "dedup_key": "million-theater-days-maintenance-2026",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  {
+   "dedup_key": "mirishita-maintenance-restart-after-new-year-2026",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  {
+   "dedup_key": "mirishita-countdown-postponed-2026",
+   "reason": "既報",
+   "note": "カウントダウン配信延期は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "mirishita-95th-live-stream-schedule-change-2026",
+   "reason": "既報",
+   "note": "12/31の過去コミュ上映は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "renai-road-runner-idol-grand-prix-pv-postponed-2026",
+   "reason": "既報",
+   "note": "PV延期は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "million-live-theater-days-maintenance-2026",
+   "reason": "既報",
+   "note": "12/29号に掲載済みの内容と同じ"
+  },
+  {
+   "dedup_key": "million-dress-code-cocktail-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。出典も未確認"
+  },
+  {
+   "dedup_key": "million-maintenance-screenshot-posts-2026",
+   "reason": "個人の話題",
+   "note": "ファン投稿。この面にファン面は無い"
+  },
+  {
+   "dedup_key": "sayoko-birthday-fan-posts-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面で扱う"
+  },
+  {
+   "dedup_key": "million-live-countdown-fan-post-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sayoko-birthday-celebrations-2026",
+   "reason": "個人の話題",
+   "note": "ファン投稿。ファン面はgeneral面で扱う"
+  },
+  {
+   "dedup_key": "sayoko-birthday-novel-2026",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。ファン面はgeneral面で扱う"
+  },
+  {
+   "dedup_key": "sayoko-birthday-illustration-2026",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。ファン面はgeneral面で扱う"
+  },
+  {
+   "dedup_key": "million-maintenance-screenshot-support-2026",
+   "reason": "個人の話題",
+   "note": "ファン投稿。この面にファン面は無い"
+  },
+  {
+   "dedup_key": "million-maintenance-music-sharing-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "takayama-sayoko-birthday-fan-posts-2026",
+   "reason": "個人の話題",
+   "note": "ファン投稿。ファン面はgeneral面で扱う"
+  },
+  {
+   "dedup_key": "sayoko-takayama-birthday-2026",
+   "reason": "既報",
+   "note": "誕生日の祝福は12/29号に掲載済み"
+  },
+  {
+   "dedup_key": "million-countdown-2026-2027",
+   "reason": "既報",
+   "note": "12/29号に掲載済み。配信は明日で当日ではない"
+  },
+  {
+   "dedup_key": "million-theater-days-outage-fan-reaction-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "million-theater-days-outage-fan-reaction-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "million-theater-days-fan-song-request-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "roco-manhole-card-visit-2026",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告。出典も未確認"
+  },
+  {
+   "dedup_key": "sidem-wanna-step-in-nagano-2026",
+   "reason": "既報",
+   "note": "配信券種・価格・販売期間は12/28の記事に全て記載済み"
+  },
+  {
+   "dedup_key": "sidem-wanna-step-in-blu-ray-2027",
+   "reason": "既報",
+   "note": "12/28にBlu-ray発売・価格・特典Discを記事化済み"
+  },
+  {
+   "dedup_key": "sidem-wanna-step-in-bluray-2026",
+   "reason": "既報",
+   "note": "12/28記事と同内容"
+  },
+  {
+   "dedup_key": "sidem-fanfes-wsi-nagano-archive-2026",
+   "reason": "既報",
+   "note": "アーカイブ期間・価格は12/28の記事に記載済みで当日トリガーなし"
+  },
+  {
+   "dedup_key": "sidem-fanfes-wsi-nagano-survey-2026",
+   "reason": "既報",
+   "note": "12/29にアンケートを記事化済み"
+  },
+  {
+   "dedup_key": "sidem-fbfes-wsi-blu-ray-2027",
+   "reason": "既報",
+   "note": "12/28記事に価格・品番・収録内容・特典まで記載済み"
+  },
+  {
+   "dedup_key": "sidem-wanna-step-in-bluray-store-bonuses",
+   "reason": "既報",
+   "note": "店舗別特典は12/28のBlu-ray記事に記載済み"
+  },
+  {
+   "dedup_key": "sidem-fbfes-wsi-nagano-archive-survey-2026",
+   "reason": "既報",
+   "note": "アーカイブは12/28、アンケートは12/29に記事化済み"
+  },
+  {
+   "dedup_key": "sidem-bookstore-collab-fan-reaction-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "sidem-platinum-mask-fan-share-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "sidem-nagano-fan-visit-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  {
+   "dedup_key": "sidem-fantastic-battle-fes-wsi-fan-reactions-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  {
+   "dedup_key": "sidem-fan-fes-onsite-reactions-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-fan-fes-kanon-wink-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-idolish7-collab-fan-reaction-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。他面の記事と同一の施策でもない"
+  },
+  {
+   "dedup_key": "sidem-nagano-fan-donation-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-producer-live-fan-reports-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-nagano-fan-travel-posts-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-hub-fan-thanks-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。HUBコラボは12/25に記事化済み"
+  },
+  {
+   "dedup_key": "sidem-tableware-produce-2026-12",
+   "reason": "既報",
+   "note": "12/25に商品・価格・特典・受注期限を記事化済み。締切1/5は3日以内でなく新事実なし"
+  },
+  {
+   "dedup_key": "sidem-kiriko-manhole-display-2026",
+   "reason": "出典不足",
+   "note": "個人の投稿のみで公式の確認がない"
+  },
+  {
+   "dedup_key": "sidem-fan-visit-joyama-zoo-2026-12",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-fan-visits-nagano-2026-12",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "sidem-fanfes-wsi-fan-reactions-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS感想"
+  },
+  {
+   "dedup_key": "sidem-whats-it-taste-like-bitter-cd-2026",
+   "reason": "既報",
+   "note": "11/11に記事化済みで新事実も当日トリガーもなし"
+  },
+  {
+   "dedup_key": "dejimas-naha-cg-phase-2-2027",
+   "reason": "既報",
+   "note": "12/29の記事に同じ内容(日程・7人・受注期間・発送時期)"
+  },
+  {
+   "dedup_key": "cg-naha-dejimas-collab-2026",
+   "reason": "既報",
+   "note": "出典の変更は第2弾の受注期間・発送時期の追記で、12/29記事に既出"
+  },
+  {
+   "dedup_key": "ruriko-aoki-marriage-announcement-2026",
+   "reason": "個人の話題",
+   "note": "声優個人の私生活の発表"
+  },
+  {
+   "dedup_key": "cinderella-revival-popup-screenshots-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。cg面にfan記事は無い"
+  },
+  {
+   "dedup_key": "uzuki-mutsumi-deresupo-ar-post-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "cg-premium-pass-free-pull-results-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  {
+   "dedup_key": "cg-gacha-pull-report-2026-12-29-sachiko-em",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  {
+   "dedup_key": "cg-gacha-pull-report-2026-12-29-kanade",
+   "reason": "個人の話題",
+   "note": "個人のガシャ結果投稿"
+  },
+  {
+   "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+   "reason": "既報",
+   "note": "12/12記事に1月17日まで・各5,000円が既出。締切まで18日で当日のトリガー無し"
+  },
+  {
+   "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+   "reason": "既報",
+   "note": "12/12記事に1月3日まで・アクリルキーホルダーが既出。締切まで4日で当日のトリガー無し"
+  },
+  {
+   "dedup_key": "cinderella-unit-quiz-fan-post-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "fan-laila-costume-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面"
+  },
+  {
+   "dedup_key": "cg-dejimasu-naha-2026-phase2",
+   "reason": "既報",
+   "note": "12/29記事と同じ内容(同じ公式発表の別出典)"
+  },
+  {
+   "dedup_key": "sayamatsubara-birthday-2026",
+   "reason": "その他",
+   "note": "12月28日の誕生日祝い投稿で当日を過ぎている。読者の行動も無い"
+  },
+  {
+   "dedup_key": "gaku-dmm-pc-ranking-2026-12-28",
+   "reason": "既報",
+   "note": "12-29号で記事化済み。新事実なし"
+  },
+  {
+   "dedup_key": "gaku-comic-189",
+   "reason": "既報",
+   "note": "12-29号で第189話を記事化済み"
+  },
+  {
+   "dedup_key": "gaku-tvcampaign-free-pull-gacha-2026",
+   "reason": "既報",
+   "note": "12-26号で引き放題ガシャ(2月1日まで)を記事化済み。出典もファン投稿"
+  },
+  {
+   "dedup_key": "gaku-comiket-goods-sightings-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "gaku-popup-acrylic-stands-fan-post-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "gaku-round1-collab-fan-visit-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿。ROUND1施策は12-25号で既報"
+  },
+  {
+   "dedup_key": "gaku-glim-spanky-live-fan-post-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人の投稿。アイマス外の活動"
+  },
+  {
+   "dedup_key": "takeuchi-anna-metamorphose-post-2026",
+   "reason": "個人の話題",
+   "note": "関係者個人のSNS投稿のみ。新事実なし"
+  },
+  {
+   "dedup_key": "fan-karaoke-ready-2026-12-30",
+   "reason": "個人の話題",
+   "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+  },
+  {
+   "dedup_key": "fan-karaoke-watashitachi-2026-12-29",
+   "reason": "個人の話題",
+   "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+  },
+  {
+   "dedup_key": "fan-watch-million-6th-princess-kobe-day1-2026",
+   "reason": "個人の話題",
+   "note": "個人の視聴感想の投稿のみ。新しい公式の事実も当日のトリガーも無く、個人のSNS投稿は単体で記事にしない。"
+  },
+  {
+   "dedup_key": "shiny-still-blue-live-call-reactions-2026",
+   "reason": "既報",
+   "note": "12月29日号の記事に、同じ3人の誕生日祝福動画が3本のリンクとともに載っている"
+  }
+ ],
+ "editorial_slug": "joint-jubilant-visiblive-fes-2027",
+ "editorial_brand": "joint"
+}

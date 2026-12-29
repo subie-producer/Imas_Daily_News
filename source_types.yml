@@ -153,6 +153,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - nack5.co.jp           # 合議で追加: オリコン配信の記事で、声優の本人Xの結婚発表を写して伝えている
   - pamisoku.com          # 合議で追加: 他所の発表やX投稿を「報じられている」と写すまとめ媒体。自ら取材した形跡なし
   - aayyy.org             # 合議で追加: 攻略記事。公開情報を集めて編集し、取材の形跡なし
   - topibako.com          # 合議で追加: 署名は編集部のみ。公式発表やXの投稿を紹介・言い換えた速報まとめ
@@ -838,6 +839,63 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yuzu_ponz0813       # 合議で追加: 個人がでじますスタンプラリーの参加を報告
+    - yuyumaru315         # 合議で追加: 個人がSideMファンフェスの現地観覧レポートを投稿
+    - yudu_630p           # 合議で追加: 個人がSideMコラボへの感謝を込めた忘年会を投稿
+    - wyth_orenomano      # 合議で追加: 個人がミリシタのカウントダウンをめぐる投稿
+    - void_1017           # 合議で追加: 個人がミリシタのスクリーンショットで応援する投稿
+    - unchoco_x2P         # 合議で追加: 個人がミリシタの休止を受けた反応を投稿
+    - ttt9Bodewig9ttt     # 合議で追加: 個人が作ったシャニマス楽曲の選曲ツールを公開
+    - suji_niku           # 合議で追加: 個人が高山紗代子の誕生日を祝う投稿
+    - silver_1025         # 合議で追加: 個人がデレステガシャ3枚抜きを報告
+    - shoot_the_star7     # 合議で追加: 個人によるシャニマス楽曲回収率の共有投稿
+    - sd_zero_x           # 合議で追加: 個人が学マス×ROUND1コラボを楽しんだ投稿
+    - sawada_shingo       # 合議で追加: 個人がメンテナンス中のミリシタMVを共有し応援
+    - rosa125600          # 合議で追加: 個人が好きなミリシタのスクリーンショットを投稿
+    - rei_vn              # 合議で追加: 個人が七海のコスプレでコミケ参加を予定と投稿
+    - nico20230101        # 合議で追加: 個人が温泉とシャニマスのコラボを体験した投稿
+    - nabe4_iMas          # 合議で追加: 個人がヴイアラ同人誌を購入した投稿
+    - ms_warishita        # 合議で追加: 個人の地元投稿者がSideMファンの長野観光を歓迎
+    - mitoko_noko         # 合議で追加: 個人がSideMファンフェスのウインクへの反応を投稿
+    - menmoku             # 合議で追加: 個人がロコのマンホールカード目当てに町田市へ行った投稿
+    - makoto_net          # 合議で追加: 個人が高山紗代子と春日未来の小説を執筆・公開
+    - made_hiyoko         # 合議で追加: 個人がシャニマスのコスプレ衣装を制作した投稿
+    - lilis_765           # 合議で追加: 個人がデレステ無料10連ガシャの結果を投稿
+    - kplus390            # 合議で追加: 個人がSideM FANFESのライブ写真や振付への感想を投稿
+    - k_iruka417          # 合議で追加: 個人がヴイアラ歌枠リレーや配信の感想を投稿
+    - imagetimer          # 合議で追加: 個人がシンデレラガールズのユニット当てクイズ結果を共有
+    - hr_tbtb             # 合議で追加: 個人がライラの衣装制作の進捗を投稿
+    - hiro_brbr           # 合議で追加: 個人が歌枠で765PRO ALLSTARSの楽曲を歌唱した投稿
+    - hina219_            # 合議で追加: 個人が学マスファンとしてGLIM SPANKYのライブを報告
+    - highxjn             # 合議で追加: 個人が長野を楽しむSideMファンとして投稿
+    - gandansv            # 合議で追加: 個人がシャニマス楽曲のライブ回収率を共有
+    - fl0wer_silent       # 合議で追加: 個人がミリシタへの楽曲追加を願う投稿
+    - espeon1961700       # 合議で追加: 個人によるデレステ復活とMasque:Radeポップアップの投稿
+    - emmk0308            # 合議で追加: 個人によるSideMプロデューサーライブの現地報告
+    - douse_t             # 合議で追加: 個人による常滑などを巡るふたマスの旅の投稿
+    - cherrysky_9_12_     # 合議で追加: 個人がSideM書店コラボへの反応を投稿
+    - axl2ryo2pillow      # 合議で追加: 個人が歌枠で765PRO ALLSTARSの楽曲を歌唱した投稿
+    - asakim_9071         # 合議で追加: 個人によるシャニマス楽曲回収率の共有投稿
+    - apple_candy_318     # 合議で追加: 個人がレトラの年末歌枠配信を紹介する投稿
+    - aijyou_hodaka       # 合議で追加: 個人がSideMライブ後の長野市へふるさと納税した投稿
+    - _over_sun           # 合議で追加: 個人がデレステガシャでのキャラ獲得を報告
+    - Zz5JotTwxZV6TH2     # 合議で追加: 個人が学マス限定ポップアップのアクスタを購入した投稿
+    - ZVW30_Strada        # 合議で追加: 個人によるふたマス莉波の鹿児島・熊本撮影旅行の投稿
+    - Watamochi_0603      # 合議で追加: 個人がミリ6th Princess神戸を視聴した投稿
+    - UepongP             # 合議で追加: 個人がミリシタのログイン不可に対するファンの反応を投稿
+    - SanyutKouseinen     # 合議で追加: 個人が江東区のSideMマンホール展示を撮影した投稿
+    - Ootori_Pro          # 合議で追加: 個人が高山紗代子の誕生日イラストを投稿
+    - Nao_eeee            # 合議で追加: 個人が楽曲イメージのカクテルを制作した投稿
+    - Minniechan3232      # 合議で追加: 個人がSideM 3Dライブ動画を紹介する投稿
+    - Low_Position_       # 合議で追加: 個人によるシャニマス楽曲回収率の共有投稿
+    - HanaTare_PoYo       # 合議で追加: 個人が学マスTVCM記念ガシャの開催を紹介する投稿
+    - Fridger334          # 合議で追加: 個人が高山紗代子の誕生日を祝う投稿
+    - CcZdxd              # 合議で追加: 個人によるシャニマス楽曲回収率の共有投稿
+    - Bolick1025          # 合議で追加: 個人によるでじますスタンプラリー4周目の完走報告
+    - BanksiaSele         # 合議で追加: 個人がコミケで学マスグッズを見かけた報告
+    - 315P4               # 合議で追加: 個人によるSideM長野公演やFANFESの視聴・観覧の感想
+    - 2jettto             # 合議で追加: 個人が2026年のシャニマス関連ライブ参加を振り返る投稿
+    - 1019yt              # 合議で追加: 個人アカウントによるシャニマス楽曲回収率の共有投稿
     - zuramaru_201        # 合議で追加: 個人アカウントによるAR写真の投稿
     - yukinoyado_dere     # 合議で追加: 個人アカウントによる楽曲選びの遊び
     - wowataro_8720s      # 合議で追加: 個人が作成したファンツールの紹介
@@ -1984,6 +2042,14 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=r-0QWqbpO-U: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137552063580287418(公式)。告知された灯里愛夏の朝まな年末SPのページ
+  youtube.com/watch?v=gujEZ2FgH8o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2137796676492628003(公式)。告知されたレトラの年末雑談配信のページ
+  youtube.com/watch?v=WBrPu4mGRok: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2137745433615389174(公式)。告知された3人合同の新年雑談配信のページ
+  youtube.com/watch?v=FXxLrRluhN0: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/KamizuruCosmo/status/2137858669664776455(公式)。上水流宇宙の初飲酒配信のページで、告知と同じ
+  youtube.com/playlist?list=PLU79w-djXHIQ: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137758281129206066(公式)。年末年始の再生リストで、告知内容と同じ
+  xitter.cf/valiv_official/status/2137473643902816463: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/va-liv/comic(公式)。リンク元の4コマ第37話公開告知と同じ投稿(他の宣伝も併載)
+  shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/shinyc_official/status/2137745439118250069(公式)。リンク元は同ライブのBlu-ray受注告知で、リンク先はその受注ページ
+  youtube.com/watch?v=FTk-dpeDuWo: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137544888715739639(公式)。歌枠リレー灯里愛夏枠の終了報告と歌唱曲、同枠のアーカイブ案内
   www.chugai-contents.jp/blog/event/c109/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20583(公式)。コミケ109の中外鉱業特設ページ。告知と同じ催しの案内
   www.animate-onlineshop.jp/corner/cc/shinycolors-idolmaster-1218goods/cd/5028/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20628(公式)。REFRAC7IONSジャケットアイテムの通販商品ページ（予約受付中）
   youtube.com/watch?v=omdUv80NLLg: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137118880053285103(公式)。告知は灯里愛夏の自作切り抜きShortの投稿で、リンク先がその動画本体

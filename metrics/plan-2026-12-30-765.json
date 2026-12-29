@@ -1,0 +1,58 @@
+{
+ "decisions": {
+  "fan-karaoke-ready-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+  },
+  "fan-karaoke-watashitachi-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+  },
+  "fan-watch-million-6th-princess-kobe-day1-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の視聴感想の投稿のみ。新しい公式の事実も当日のトリガーも無く、個人のSNS投稿は単体で記事にしない。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "fan-karaoke-ready-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+   },
+   {
+    "dedup_key": "fan-karaoke-watashitachi-2026-12-29",
+    "reason": "個人の話題",
+    "note": "個人の歌枠配信の投稿のみ。出典は未確認のX投稿1件で、公式の発表ではない。"
+   },
+   {
+    "dedup_key": "fan-watch-million-6th-princess-kobe-day1-2026",
+    "reason": "個人の話題",
+    "note": "個人の視聴感想の投稿のみ。新しい公式の事実も当日のトリガーも無く、個人のSNS投稿は単体で記事にしない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

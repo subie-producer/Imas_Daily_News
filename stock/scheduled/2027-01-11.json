@@ -2560,5 +2560,54 @@
   "via": "grok",
   "verify": "unconfirmed",
   "src_candidate_id": "202612290225-grok-48"
+ },
+ {
+  "id": "sched-2027-01-11-shiny-7th-spiral-blu-ray-2027-締切",
+  "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+  "brand": "shiny",
+  "subject": "7th LIVE TOUR 螺旋 Blu-ray アソビストア特装版 受注",
+  "kind": "締切",
+  "note": "受注の最終日。アソビストアで特装版を注文できる",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-11",
+  "title": "シャニマス7th LIVE TOUR螺旋 Blu-ray",
+  "url": "https://x.com/shinyc_official/status/2137745439118250069",
+  "source_type": "公式",
+  "facts": [
+   "◤￣￣￣￣￣￣￣￣￣￣￣￣◥",
+   "#シャニマス7thTOUR螺旋",
+   "✧ Blu-ray受注中 ✧",
+   "◣＿＿＿＿＿＿＿＿＿＿＿＿◢",
+   "アソビストア特装版は",
+   "「螺旋 -Halo around-」公演のライブ音源CDなど特典たっぷり✨",
+   "💿受注は【1/11(月)】まで！",
+   "📺ダイジェスト",
+   "リンク: https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+   "リンク: https://youtu.be/6RIHPgpKs4Q"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612300223-grok-187"
+ },
+ {
+  "id": "sched-2027-01-11-shiny-7th-spiral-blu-ray-2027-締切-src1",
+  "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+  "brand": "shiny",
+  "subject": "7th LIVE TOUR 螺旋 Blu-ray アソビストア特装版 受注",
+  "kind": "締切",
+  "note": "受注の最終日。アソビストアで特装版を注文できる",
+  "reserved_on": "2026-12-30",
+  "occurs_on": "2027-01-11",
+  "title": "【公式】アイドルマスター ポータル（アイマス）「【シャニマス7th】「7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」Blu-ray受注中！ダイジェスト動画を公開✨」(2026年9月27日)",
+  "url": "https://idolmaster-official.jp/news/01_20018",
+  "source_type": "公式",
+  "facts": [
+   "2026年9月27日付の公式告知は、7th LIVE TOUR 螺旋 Blu-rayの受注中とダイジェスト映像の公開を案内している。商品ページに77,000円（税込）と記載され、アソビストア特装版の受注期間は2027年1月11日までと案内されている。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612300223-grok-187",
+  "companion_of": "sched-2027-01-11-shiny-7th-spiral-blu-ray-2027-締切",
+  "src_dedup_key": "shiny-7th-spiral-blu-ray-2027"
  }
 ]

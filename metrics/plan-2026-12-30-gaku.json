@@ -1,0 +1,197 @@
+{
+ "decisions": {
+  "gaku-dmm-pc-ranking-2026-12-28": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号で記事化済み。新事実なし"
+  },
+  "gaku-metamorphose-ten-million-2026": {
+   "action": "article",
+   "angle": "「メタモルフォーゼ」MVが1000万再生を突破し、初星学園チャンネルで4曲目(アイヴイ含め5曲目)、制作はcoalowl監督と報じられた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-28号に突破自体は既報。4曲目の位置づけ・スタッフ・約1ヵ月半など本文に無い事実のみ扱う"
+  },
+  "gaku-metamorphose-10m-views-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-metamorphose-ten-million-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出来事。公式X告知は素材に統合"
+  },
+  "gaku-comic-189": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号で第189話を記事化済み"
+  },
+  "gaku-tvc-m-temari-2026": {
+   "action": "article",
+   "angle": "テレビCM手毬編が公式Xで公開され、見かけたら「#ガシャ引きまくろうぜ」で知らせるよう呼びかけた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12-29号は咲季編のみ。手毬編は未報"
+  },
+  "gaku-tvcampaign-free-pull-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26号で引き放題ガシャ(2月1日まで)を記事化済み。出典もファン投稿"
+  },
+  "gaku-comiket-goods-sightings-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "gaku-popup-acrylic-stands-fan-post-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "gaku-round1-collab-fan-visit-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿。ROUND1施策は12-25号で既報"
+  },
+  "gaku-glim-spanky-live-fan-post-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。アイマス外の活動"
+  },
+  "takeuchi-anna-metamorphose-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "関係者個人のSNS投稿のみ。新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-metamorphose-ten-million-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「メタモルフォーゼ」MVが1000万再生を突破し、初星学園チャンネルで4曲目(アイヴイ含め5曲目)、制作はcoalowl監督と報じられた",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-metamorphose-ten-million-2026",
+    "candidate_ids": [
+     "202612291233-explore-17",
+     "202612292332-explore-14"
+    ]
+   },
+   {
+    "slug": "gaku-tvc-m-temari-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "テレビCM手毬編が公式Xで公開され、見かけたら「#ガシャ引きまくろうぜ」で知らせるよう呼びかけた",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-tvc-m-temari-2026",
+    "candidate_ids": [
+     "202612300223-explore-6"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-dmm-pc-ranking-2026-12-28",
+    "reason": "既報",
+    "note": "12-29号で記事化済み。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-comic-189",
+    "reason": "既報",
+    "note": "12-29号で第189話を記事化済み"
+   },
+   {
+    "dedup_key": "gaku-tvcampaign-free-pull-gacha-2026",
+    "reason": "既報",
+    "note": "12-26号で引き放題ガシャ(2月1日まで)を記事化済み。出典もファン投稿"
+   },
+   {
+    "dedup_key": "gaku-comiket-goods-sightings-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "gaku-popup-acrylic-stands-fan-post-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "gaku-round1-collab-fan-visit-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿。ROUND1施策は12-25号で既報"
+   },
+   {
+    "dedup_key": "gaku-glim-spanky-live-fan-post-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人の投稿。アイマス外の活動"
+   },
+   {
+    "dedup_key": "takeuchi-anna-metamorphose-post-2026",
+    "reason": "個人の話題",
+    "note": "関係者個人のSNS投稿のみ。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

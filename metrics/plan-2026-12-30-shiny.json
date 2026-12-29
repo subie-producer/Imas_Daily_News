@@ -1,0 +1,691 @@
+{
+ "decisions": {
+  "shiny-masters-fes-2026-12": {
+   "action": "roundup",
+   "angle": "開催中の運営施策(12月マスターズフェス・年末年始ミッション・ゆく年くる年ガシャ・トワコレ72時間ガシャ・はづきさんパッケージ・甘奈誕生日ガシャ・シャイニーパーティ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "マスターズフェス主題(同一出来事の重複3件を束ねる)"
+  },
+  "shiny-masters-fest-december-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-masters-fes-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-masters-fes-december-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-masters-fes-2026-12",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-missions-2026": {
+   "action": "roundup",
+   "angle": "年末年始特別ミッション(フェザージュエル300ほか)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一施策の重複5件を束ねる"
+  },
+  "shiny-year-end-new-year-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-missions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-special-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-missions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yearend-newyear-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-missions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-missions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-missions-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-hazuki-year-end-package-2026": {
+   "action": "roundup",
+   "angle": "はづきさんの歳末駆け込みパッケージ販売中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-hazuki-stamp-gasha-2026": {
+   "action": "roundup",
+   "angle": "ゆく年くる年 特訓はづきさん付きスタンプガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一ガシャの重複4件を束ねる"
+  },
+  "shiny-year-end-hazuki-stamp-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-hazuki-stamp-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-hazuki-stamp-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-hazuki-stamp-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-hazuki-stamp-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-hazuki-stamp-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-reroll-gasha-2026": {
+   "action": "roundup",
+   "angle": "ゆく年くる年 1日1回引き直しガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一ガシャの重複4件を束ねる"
+  },
+  "shiny-year-end-reroll-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-reroll-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-reroll-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-reroll-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-yukutoshi-reroll-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-year-end-reroll-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-collection-select-ticket-gasha-2026": {
+   "action": "roundup",
+   "angle": "72時間限定トワコレセレチケ付きステップアップガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同一ガシャの重複5件を束ねる"
+  },
+  "shiny-twilight-collection-ticket-stepup-2026-12": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-select-ticket-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twilight-72h-step-up-select-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-select-ticket-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-twocol-stepup-select-ticket-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-select-ticket-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-towakore-step-up-gasha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-twilight-collection-select-ticket-gasha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-gasha-2026": {
+   "action": "roundup",
+   "angle": "甘奈誕生日記念ガシャ・フォトパック販売中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-party-december-2026": {
+   "action": "roundup",
+   "angle": "シャイニーパーティ in December は1月3日23時59分まで",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-axe8-revival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/28号でAXE8復刻ガシャの開始を既報。新事実・当日トリガー無し"
+  },
+  "shiny-axe8-stamp-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "AXE8復刻ガシャの重複(既報)"
+  },
+  "shiny-axe8-stamp-gacha-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "AXE8復刻ガシャの重複(既報)"
+  },
+  "shiny-tsunagaru-kokoro-stage-2027": {
+   "action": "article",
+   "angle": "283ステージイベント「『繋がる心』ステージ」が1月1日から29日11:59まで開催され、心得を習得した状態でプロデュースできる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-count-out-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で「count out」1月1日開始と開催期間を既報。開始は明後日でトリガー外"
+  },
+  "shiny-shiny-competition-december-2026": {
+   "action": "article",
+   "angle": "シャニソン「シャイニーコンペティション」は本日12時から結果発表期間に入り、1月25日11:59までランキング結果を確認できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。結果発表期間の開始が当日"
+  },
+  "shiny-7th-spiral-blu-ray-2027": {
+   "action": "article",
+   "angle": "シャニマス7th LIVE TOUR「螺旋」Blu-rayの受注は1月11日まで、アソビストア特装版にはライブ音源CDなどの特典が付く",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-song-completion-share-2026-12-30-a": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  "shiny-live-song-completion-share-2026-12-30-b": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  "shiny-live-song-coverage-sharing-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿・非公式ファンツール"
+  },
+  "shiny-fan-song-picks-tool-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "非公式ファンメイドサイト。ファン面はgeneral面の担当"
+  },
+  "shiny-refractions-fan-recaps-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+  },
+  "shiny-onsen-collab-fan-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の体験投稿。ファン面はgeneral面の担当"
+  },
+  "shiny-karaoke-no-tetsujin-fan-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告。ファン面はgeneral面の担当"
+  },
+  "shiny-cosplay-outfits-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のコスプレ制作報告。ファン面はgeneral面の担当"
+  },
+  "shiny-refrac7ions-live-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号で公演アンケート(1月4日まで)を既報。締切は4日後でトリガー外"
+  },
+  "shiny-refrac7ions-day2-watchparty-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+  },
+  "shiny-refrac7ions-higannagare-archive-songs-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+  },
+  "shiny-9th-unit-produce-multi-pouch-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号でシーズ考案ポーチを既報。受注締切1月17日はトリガー外"
+  },
+  "shiny-live-costume-request-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/26号で既報。締切1月3日は4日後でトリガー外"
+  },
+  "futamas-fukuroi-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号で袋井市の有栖川夏葉ふたマスグッズ1月発売を既報。販売は1月16日"
+  },
+  "shiny-noctchill-live-2027-tickets": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24・12/27号で一般販売と1月8日締切を既報。締切は9日後でトリガー外"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-tsunagaru-kokoro-stage-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "283ステージイベント「『繋がる心』ステージ」が1月1日から29日11:59まで開催され、心得を習得した状態でプロデュースできる",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+    "candidate_ids": [
+     "202612292332-explore-5",
+     "202612300223-grok-65"
+    ]
+   },
+   {
+    "slug": "shiny-7th-spiral-blu-ray-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス7th LIVE TOUR「螺旋」Blu-rayの受注は1月11日まで、アソビストア特装版にはライブ音源CDなどの特典が付く",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+    "candidate_ids": [
+     "202612300223-grok-187"
+    ]
+   },
+   {
+    "slug": "shiny-shiny-competition-december-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン「シャイニーコンペティション」は本日12時から結果発表期間に入り、1月25日11:59までランキング結果を確認できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-shiny-competition-december-2026",
+    "candidate_ids": [
+     "sched-2026-12-30-shiny-shiny-competition-december-2026-結果"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "開催中の運営施策(12月マスターズフェス・年末年始ミッション・ゆく年くる年ガシャ・トワコレ72時間ガシャ・はづきさんパッケージ・甘奈誕生日ガシャ・シャイニーパーティ)",
+    "lead_score": 0,
+    "dedup_key": "shiny-masters-fes-2026-12",
+    "candidate_ids": [
+     "202612291233-explore-5",
+     "202612291833-explore-3",
+     "202612290225-explore-6",
+     "202612291233-explore-6",
+     "202612291233-explore-7",
+     "202612291833-explore-4",
+     "202612292332-explore-10",
+     "202612300223-grok-69",
+     "202612290225-explore-11",
+     "202612291233-explore-8",
+     "202612291233-explore-9",
+     "202612291233-explore-10",
+     "202612300223-grok-70",
+     "202612281835-explore-9",
+     "202612291833-explore-2",
+     "202612291833-explore-5",
+     "202612291833-explore-6",
+     "202612291833-explore-7",
+     "202612290225-explore-12",
+     "202612292332-explore-7",
+     "202612292332-explore-9",
+     "202612292332-explore-11",
+     "202612300223-grok-55",
+     "202612292332-explore-12",
+     "202612300223-explore-3",
+     "202612300223-grok-56",
+     "202612300223-grok-60",
+     "202612300223-grok-61",
+     "202612300223-grok-68",
+     "202612290225-explore-7",
+     "202612290225-explore-9",
+     "202612290225-explore-10"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-axe8-revival-2026",
+    "reason": "既報",
+    "note": "12/24・12/28号でAXE8復刻ガシャの開始を既報。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "shiny-count-out-2027",
+    "reason": "既報",
+    "note": "12/24号で「count out」1月1日開始と開催期間を既報。開始は明後日でトリガー外"
+   },
+   {
+    "dedup_key": "shiny-axe8-stamp-gasha-2026",
+    "reason": "既報",
+    "note": "AXE8復刻ガシャの重複(既報)"
+   },
+   {
+    "dedup_key": "shiny-live-song-completion-share-2026-12-30-a",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿・非公式ファンツール"
+   },
+   {
+    "dedup_key": "shiny-live-song-completion-share-2026-12-30-b",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿・非公式ファンツール"
+   },
+   {
+    "dedup_key": "shiny-refractions-fan-recaps-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "shiny-onsen-collab-fan-report-2026",
+    "reason": "個人の話題",
+    "note": "個人の体験投稿。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "shiny-karaoke-no-tetsujin-fan-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "shiny-cosplay-outfits-2026",
+    "reason": "個人の話題",
+    "note": "個人のコスプレ制作報告。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "shiny-live-song-coverage-sharing-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿・非公式ファンツール"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-live-survey-2026",
+    "reason": "既報",
+    "note": "12/29号で公演アンケート(1月4日まで)を既報。締切は4日後でトリガー外"
+   },
+   {
+    "dedup_key": "shiny-fan-song-picks-tool-2026",
+    "reason": "同人・ファン主催",
+    "note": "非公式ファンメイドサイト。ファン面はgeneral面の担当"
+   },
+   {
+    "dedup_key": "shiny-9th-unit-produce-multi-pouch-2026",
+    "reason": "既報",
+    "note": "12/29号でシーズ考案ポーチを既報。受注締切1月17日はトリガー外"
+   },
+   {
+    "dedup_key": "shiny-live-costume-request-2026",
+    "reason": "既報",
+    "note": "12/24・12/26号で既報。締切1月3日は4日後でトリガー外"
+   },
+   {
+    "dedup_key": "futamas-fukuroi-goods-2027",
+    "reason": "既報",
+    "note": "12/29号で袋井市の有栖川夏葉ふたマスグッズ1月発売を既報。販売は1月16日"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day2-watchparty-archive-2026",
+    "reason": "その他",
+    "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-higannagare-archive-songs-2026",
+    "reason": "その他",
+    "note": "アーカイブ視聴・配信チケット販売は12月28日で終了済み"
+   },
+   {
+    "dedup_key": "shiny-axe8-stamp-gacha-rerun-2026",
+    "reason": "既報",
+    "note": "AXE8復刻ガシャの重複(既報)"
+   },
+   {
+    "dedup_key": "shiny-noctchill-live-2027-tickets",
+    "reason": "既報",
+    "note": "12/24・12/27号で一般販売と1月8日締切を既報。締切は9日後でトリガー外"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "decisions": {
+  "valiv-radio-egg-episode-3": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: 12月28日〜29日のヴイアラ配信・更新(ラジオ第3回、4コマ、5万人記念切り抜き、年末雑談配信など)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-first-live-onsen-free-stream-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み。期限は1月3日で3日以内でない"
+  },
+  "valiv-radio-egg-start-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更はサイトのナビ表示のみで、読者に関わる変更なし"
+  },
+  "valiv-asobinotes-utawaku-relay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29に全18曲のセットリスト記事あり"
+  },
+  "valiv-comic-37": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: ヴイアラ4コマ第37話の公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-cosmo-vivid-cute-dance-short": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29の記事で言及済み"
+  },
+  "valiv-1st-live-onsen-free-release-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み"
+  },
+  "valiv-comic-37-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-comic-37",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ4コマ第37話"
+  },
+  "valiv-interim-evaluation-2026-3": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27に記事済み。締切は1月11日で3日以内でない"
+  },
+  "kamizuru-first-drinking-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kamizuru-first-drinking-stream-completion-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "告知"
+  },
+  "kamizuru-first-drinking-stream-completion-2026": {
+   "action": "article",
+   "angle": "上水流宇宙が二十歳の初飲酒配信を行い、2026年最後の配信を終えた。年始にまた会うと報告",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "告知3件と配信実施をまとめる"
+  },
+  "valiv-winter-break-2026": {
+   "action": "article",
+   "angle": "ヴイアライヴが本日から1月4日まで冬季休暇に入り、配信・SNS更新が休止になる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。一部動画は投稿"
+  },
+  "dsva-asobinotes-song-relay-setlist-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29の全18曲記事と同内容。個人投稿でもある"
+  },
+  "fan-vialiv-doujinshi-report-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの購入報告。ファン面は general 面の担当"
+  },
+  "letora-snow-wings-cover-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "letora-chat-stream-2026-12-29",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ年末雑談配信(カバー公開は12-29に記事済み)"
+  },
+  "valiv-next-song-choreography-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみで単体では記事にしない"
+  },
+  "tomori-year-end-playlists-2026": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: 灯里愛夏の年末年始向け再生リスト案内",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-3rd-live-onsite-ticket-secondary-payment-2026": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING現地チケット2次先行の当選者は、12月31日23時59分までに入金する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が明日。12-28にも記事あり、期日の伝え直し"
+  },
+  "letora-chat-stream-2026-12-29": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: レトラの年末雑談配信",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-new-year-chat-stream-2027": {
+   "action": "article",
+   "angle": "ヴイアラ3人が1月5日22時から公式チャンネルで新年雑談配信を行う",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "新規告知"
+  },
+  "manaka-50000-subscribers-clip-2026": {
+   "action": "roundup",
+   "angle": "定常運営まとめ: 灯里愛夏の5万人記念切り抜き動画公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1stLIVE無料公開と差し入れボイスはいずれも12-27・12-28に記事済み"
+  },
+  "valiv-3rd-event-intro-special-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "特番「ヴイアライベント入門」の日時が素材に無い"
+  },
+  "valiv-nagoya-general-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26・12-27に記事済み。締切は1月24日"
+  },
+  "valiv-cosmo-vivid-cute-short-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29の記事で言及済み"
+  },
+  "valiv-kamizuru-twenty-drinking-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kamizuru-first-drinking-stream-completion-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信の実施"
+  },
+  "tonkotsu-shoyu-ova-ramen-stream-buzz-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tomori-year-end-playlists-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ再生リスト案内"
+  },
+  "valiv-cosmo-first-drinking-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "kamizuru-first-drinking-stream-completion-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "告知"
+  },
+  "valiv-qonnect-as-one-ticket-sales-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "名古屋先着発売は12-26・12-27に記事済み"
+  },
+  "valiv-producer-meeting-2024-limited-screening-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じプロミ2024上映"
+  },
+  "valiv-3rdlive-nagoya-kokosuki-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27に記事済み。回答期限は1月11日"
+  },
+  "valiv-first-live-onsen-free-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27・12-28に記事済み"
+  },
+  "valiv-x-space-year-end-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-27に記事済み。当日のトリガーは明日"
+  },
+  "valiv-promi-2024-screening": {
+   "action": "article",
+   "angle": "PRODUCER MEETING 2024 昼の部が本日12時からヴイアラ公式チャンネルでプレミア公開され、31日23時59分まで視聴できる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。夜の部は31日12時から"
+  },
+  "valiv-producer-meeting-2024-premiere-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。同じプロミ2024上映"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-kamizuru-first-drinking-stream-completion-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が二十歳の初飲酒配信を行い、2026年最後の配信を終えた。年始にまた会うと報告",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "kamizuru-first-drinking-stream-completion-2026",
+    "candidate_ids": [
+     "202612300223-grok-106",
+     "202612300223-grok-105",
+     "202612300223-grok-135",
+     "202612300223-grok-151"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-winter-break-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアライヴが本日から1月4日まで冬季休暇に入り、配信・SNS更新が休止になる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "valiv-winter-break-2026",
+    "candidate_ids": [
+     "202612300223-grok-107",
+     "sched-2026-12-30-valiv-winter-break-2026-開始"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-3rd-live-onsite-ticket-secondary-payment-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "3rdLIVE＆MEETING現地チケット2次先行の当選者は、12月31日23時59分までに入金する",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "valiv-3rd-live-onsite-ticket-secondary-payment-2026",
+    "candidate_ids": [
+     "202612300223-grok-115"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-new-year-chat-stream-2027",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアラ3人が1月5日22時から公式チャンネルで新年雑談配信を行う",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "valiv-new-year-chat-stream-2027",
+    "candidate_ids": [
+     "202612300223-grok-118"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-promi-2024-screening",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "PRODUCER MEETING 2024 昼の部が本日12時からヴイアラ公式チャンネルでプレミア公開され、31日23時59分まで視聴できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "valiv-promi-2024-screening",
+    "candidate_ids": [
+     "sched-2026-12-30-valiv-promi-2024-screening-開始",
+     "sched-2026-12-30-valiv-promi-2024-screening-開始-src1",
+     "202612300223-grok-167",
+     "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始",
+     "sched-2026-12-30-valiv-producer-meeting-2024-premiere-2026-開始-src1"
+    ]
+   },
+   {
+    "slug": "dsva-ops-roundup",
+    "brand": "dsva",
+    "rank": "roundup",
+    "angle": "定常運営まとめ: 12月28日〜29日のヴイアラ配信・更新(ラジオ第3回、4コマ、5万人記念切り抜き、年末雑談配信など)",
+    "lead_score": 0,
+    "dedup_key": "valiv-radio-egg-episode-3",
+    "candidate_ids": [
+     "202612290733-explore-3",
+     "202612291833-explore-12",
+     "202612300223-grok-113",
+     "202612300223-grok-116",
+     "202612300223-grok-119",
+     "202612292332-explore-15",
+     "202612300223-grok-111",
+     "202612300223-grok-120",
+     "202612300223-grok-121",
+     "202612300223-grok-164",
+     "202612300223-grok-194",
+     "202612300223-grok-198",
+     "202612300223-grok-199",
+     "202612300223-grok-200",
+     "202612300223-grok-145"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-first-live-onsen-free-stream-2026",
+    "reason": "既報",
+    "note": "12-27・12-28に記事済み。期限は1月3日で3日以内でない"
+   },
+   {
+    "dedup_key": "valiv-radio-egg-start-2026",
+    "reason": "既報",
+    "note": "出典の変更はサイトのナビ表示のみで、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "valiv-asobinotes-utawaku-relay-2026",
+    "reason": "既報",
+    "note": "12-29に全18曲のセットリスト記事あり"
+   },
+   {
+    "dedup_key": "valiv-cosmo-vivid-cute-dance-short",
+    "reason": "既報",
+    "note": "12-29の記事で言及済み"
+   },
+   {
+    "dedup_key": "valiv-1st-live-onsen-free-release-2026",
+    "reason": "既報",
+    "note": "12-27・12-28に記事済み"
+   },
+   {
+    "dedup_key": "valiv-interim-evaluation-2026-3",
+    "reason": "既報",
+    "note": "12-27に記事済み。締切は1月11日で3日以内でない"
+   },
+   {
+    "dedup_key": "dsva-asobinotes-song-relay-setlist-2026",
+    "reason": "既報",
+    "note": "12-29の全18曲記事と同内容。個人投稿でもある"
+   },
+   {
+    "dedup_key": "fan-vialiv-doujinshi-report-2026-12-29",
+    "reason": "同人・ファン主催",
+    "note": "ファンの購入報告。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "valiv-next-song-choreography-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみで単体では記事にしない"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-updates-2026",
+    "reason": "既報",
+    "note": "1stLIVE無料公開と差し入れボイスはいずれも12-27・12-28に記事済み"
+   },
+   {
+    "dedup_key": "valiv-3rd-event-intro-special-2026",
+    "reason": "出典不足",
+    "note": "特番「ヴイアライベント入門」の日時が素材に無い"
+   },
+   {
+    "dedup_key": "valiv-nagoya-general-ticket-2027",
+    "reason": "既報",
+    "note": "12-26・12-27に記事済み。締切は1月24日"
+   },
+   {
+    "dedup_key": "valiv-cosmo-vivid-cute-short-2026",
+    "reason": "既報",
+    "note": "12-29の記事で言及済み"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-ticket-sales-2027",
+    "reason": "既報",
+    "note": "名古屋先着発売は12-26・12-27に記事済み"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+    "reason": "既報",
+    "note": "12-27に記事済み。回答期限は1月11日"
+   },
+   {
+    "dedup_key": "valiv-first-live-onsen-free-2026",
+    "reason": "既報",
+    "note": "12-27・12-28に記事済み"
+   },
+   {
+    "dedup_key": "valiv-x-space-year-end-2026",
+    "reason": "既報",
+    "note": "12-27に記事済み。当日のトリガーは明日"
+   }
+  ],
+  "cross_brand": []
+ }
+}

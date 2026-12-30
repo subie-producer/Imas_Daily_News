@@ -1,0 +1,1088 @@
+{
+ "decisions": {
+  "shiny-coherent-light-free-2026": {
+   "action": "article",
+   "angle": "『コヒーレントライト』#30「見上げた空【後編】」が12月29日に公開された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-year-end-missions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-30号のまとめに内容あり。期限は1/12で当日トリガー無し"
+  },
+  "shiny-song-itsuka-no-kimi-e-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-itsukanokimie-implementation",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-camera-mode-songs-7-2026": {
+   "action": "article",
+   "angle": "シャニソンの新カメラモード対応曲第7弾が追加予定で、新たに9曲で定点カメラと縦画面フォーカスが使える",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-event-daiben-wa-iranai-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-itsukanokimie-implementation",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-gacha-ashita-no-sora-wa-bokura-iro-2026": {
+   "action": "article",
+   "angle": "ノクチルのピックアップガシャ「明日の空は僕ら色」が近日開催、パルミエーレインビューの4名が登場予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-gacha-refrac7ions-revival-2026": {
+   "action": "article",
+   "angle": "シャニソンで「PJ: REFRAC7IONS」復刻ピックアップガシャが近日開催、めぐる・雛菜・恋鐘・果穂が再登場予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-fan-art-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人投稿のまとめ"
+  },
+  "shiny-9th-goods-presale-2027": {
+   "action": "article",
+   "angle": "シャニマス9thグッズ事前販売で、各ユニット考案の日常使いアイテムと冬優子のコメント、プロフィール帳風キーホルダーが紹介された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "受注は1/17まで"
+  },
+  "shiny-live-costume-request": {
+   "action": "article",
+   "angle": "ライブ衣装リクエストのアンケートは1月3日23:59まで、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cometic-addを統合"
+  },
+  "shiny-tsunagaru-kokoro-stage-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-30号で記事化済み、新事実無し"
+  },
+  "shiny-count-out-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-24号で1月1日開始を記事化済み。開始は明日"
+  },
+  "shiny-kyoto-tabimas-visit-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告"
+  },
+  "shiny-toru-bridal-outfit-fan-post-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のファン投稿"
+  },
+  "shiny-song-database-display-fix-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人作成データベースの修正"
+  },
+  "shiny-kyoto-collab-benefit-fan-report-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の取得報告"
+  },
+  "shiny-comike-fan-goods-haul-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人の購入報告、同人本が中心"
+  },
+  "shiny-fumage-revival-jewels-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-login-bonus-pass-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-login-pass-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-revival-pickup-gacha-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パック(Fumage復刻ガシャ、美琴ガシャ、誕生日ガシャとパック、グランスノーフレイクスなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 11:59終了"
+  },
+  "shiny-mikoto-heavenly-harmony-gacha-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 11:59終了"
+  },
+  "shiny-prism-camera-mode-song-update-7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-camera-mode-songs-7-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-fumage-revival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-gacha-refrac7ions-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noc-turning-sky-gacha-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-gacha-ashita-no-sora-wa-bokura-iro-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noc-event-daiben-wa-iranai-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-itsukanokimie-implementation",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-9th-goods-preorder-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-9th-goods-presale-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noc-itsuka-no-kimi-e-song-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-itsukanokimie-implementation",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-21・12-22・12-27号に価格・品目あり。締切は1/24"
+  },
+  "shiny-new-year-card-2027": {
+   "action": "article",
+   "angle": "2027年もゲーム内のお気に入りアイドルから年賀状が届く。設定はメニュー→プロフィール・名刺、コラボアイドルは対象外",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-gran-snowflakes-pickup-gacha-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 23:59終了"
+  },
+  "shiny-christmas-costume-rerun-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-mano-christmas-outfit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じクリスマス衣装の販売終了"
+  },
+  "shiny-mano-christmas-costume-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-mano-christmas-outfit-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-amana-birthday-packs-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 23:59終了"
+  },
+  "shiny-tenka-birthday-packs-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 23:59終了"
+  },
+  "shiny-amana-birthday-gacha-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 23:59終了"
+  },
+  "shiny-tenka-birthday-gacha-2026": {
+   "action": "roundup",
+   "angle": "本日終了する開催中ガシャ・パックの観点",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/31 23:59終了"
+  },
+  "shiny-axe8-stamp-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-24・12-28号で記事化済み、終了日の記載も無い"
+  },
+  "shiny-refrac7ions-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "アンケートは12-29号で記事化済み、アーカイブは12/28終了"
+  },
+  "shiny-refrac7ions-day2-watchparty-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "アーカイブ・配信券は12/28に終了済み"
+  },
+  "shiny-refrac7ions-higannagare-archive-songs-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "アーカイブは12/28に終了済み"
+  },
+  "shiny-axe8-stamp-gacha-rerun-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "shiny-axe8-stamp-gasha-2026と同じ。既報"
+  },
+  "shiny-karaoke-tetsujin-concept-room-2026": {
+   "action": "article",
+   "angle": "シャニマス×カラオケの鉄人コラボは本日が最終日、等身大パネルとコンセプトルームを利用できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "refrac7ions版を統合"
+  },
+  "shiny-karaoke-tetsujin-refrac7ions-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-karaoke-tetsujin-concept-room-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-winter-campaign-free-gacha-2026": {
+   "action": "article",
+   "angle": "ウィンターキャンペーン2026の無料ガシャは本日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "全期間累計最大370連"
+  },
+  "shiny-fumage-login-pass-2026": {
+   "action": "article",
+   "angle": "Fumageログインボーナスパスは本日11:59まで購入でき、15日の有効期間に11日ログインすれば無償ジュエルを全て獲得できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fumage-jewel-sale-2026": {
+   "action": "article",
+   "angle": "Fumage復刻記念の1回限定ジュエルセールは本日11:59:59まで、ASOBI STOREで1万円で有償ジュエル1万2000個",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "revival-jewels・shinyson版を統合"
+  },
+  "shiny-scenario-samuzora-pokapoka-2026": {
+   "action": "article",
+   "angle": "シナリオイベント「寒空ぽかぽか散歩旅」は本日23:59が最終、ミッションとポイント交換を済ませられる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-fumage-jewel-sale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fumage-jewel-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-chugai-comiket109-2026": {
+   "action": "article",
+   "angle": "コミケ109最終日、中外鉱業ブース(No.2241)でシャニマス新作グッズを16時まで購入できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-10-1th-live-2027": {
+   "action": "article",
+   "angle": "10-1th LIVE プレミアム会員最速先行は1月3日23:59まで、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "4/17・18東京体育館"
+  },
+  "shiny-christmas-present-special-commu-2026": {
+   "action": "article",
+   "angle": "2026クリスマスプレゼントスペシャルコミュは本日23:59が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-itsukanokimie-implementation": {
+   "action": "article",
+   "angle": "ノクチル「いつかのキミへ」の3DMVとライブ楽曲が本日12時に実装、新曲イベント「代弁はいらない」も開始",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "song・event・prism-daibenの各キーを統合"
+  },
+  "noctchill-283-live-2027-goods-final": {
+   "action": "article",
+   "angle": "ノクチル仙台公演の公式グッズ事前販売ファイナルは1月3日で受注終了、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ASOBI STORE"
+  },
+  "shiny-prism-daiben-wa-iranai-event-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-itsukanokimie-implementation",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-mano-christmas-outfit-2026": {
+   "action": "article",
+   "angle": "シャニソン真乃の新衣装「ブランシアヴィアネージュ」とクリスマス復刻衣装は本日23:59が販売期限",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-costume-request-cometic-add-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-costume-request",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-party-december-2026": {
+   "action": "article",
+   "angle": "シャニソン「シャイニーパーティ in December」は1月3日23:59まで、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "報酬は【ゆきかい銀花】黛冬優子"
+  },
+  "shiny-towakore-step-up-gasha-2026": {
+   "action": "article",
+   "angle": "72時間限定のトワコレセレチケ付きステップアップガシャは本日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "有償限定"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-coherent-light-free-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "『コヒーレントライト』#30「見上げた空【後編】」が12月29日に公開された",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-coherent-light-free-2026",
+    "candidate_ids": [
+     "202612300733-explore-2"
+    ]
+   },
+   {
+    "slug": "shiny-camera-mode-songs-7-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンの新カメラモード対応曲第7弾が追加予定で、新たに9曲で定点カメラと縦画面フォーカスが使える",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-camera-mode-songs-7-2026",
+    "candidate_ids": [
+     "202612310219-explore-2",
+     "202612310219-grok-45"
+    ]
+   },
+   {
+    "slug": "shiny-gacha-ashita-no-sora-wa-bokura-iro-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチルのピックアップガシャ「明日の空は僕ら色」が近日開催、パルミエーレインビューの4名が登場予定",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-gacha-ashita-no-sora-wa-bokura-iro-2026",
+    "candidate_ids": [
+     "202612310219-explore-4",
+     "202612310219-grok-47"
+    ]
+   },
+   {
+    "slug": "shiny-gacha-refrac7ions-revival-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンで「PJ: REFRAC7IONS」復刻ピックアップガシャが近日開催、めぐる・雛菜・恋鐘・果穂が再登場予定",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-gacha-refrac7ions-revival-2026",
+    "candidate_ids": [
+     "202612310219-explore-5",
+     "202612310219-grok-46"
+    ]
+   },
+   {
+    "slug": "shiny-9th-goods-presale-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス9thグッズ事前販売で、各ユニット考案の日常使いアイテムと冬優子のコメント、プロフィール帳風キーホルダーが紹介された",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-9th-goods-presale-2027",
+    "candidate_ids": [
+     "202612310219-grok-31",
+     "202612310219-grok-49"
+    ]
+   },
+   {
+    "slug": "shiny-live-costume-request",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ライブ衣装リクエストのアンケートは1月3日23:59まで、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-live-costume-request",
+    "candidate_ids": [
+     "202612310219-grok-32",
+     "202612310219-grok-52",
+     "202612310219-grok-133",
+     "sched-2026-12-31-shiny-live-costume-request-締切前",
+     "sched-2026-12-31-shiny-live-costume-request-cometic-add-2026-締切前",
+     "sched-2026-12-31-shiny-live-costume-request-cometic-add-2026-締切前-src1",
+     "sched-2026-12-31-shiny-live-costume-request-cometic-add-2026-締切前-src2"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-card-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "2027年もゲーム内のお気に入りアイドルから年賀状が届く。設定はメニュー→プロフィール・名刺、コラボアイドルは対象外",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-new-year-card-2027",
+    "candidate_ids": [
+     "202612310219-grok-53"
+    ]
+   },
+   {
+    "slug": "shiny-karaoke-tetsujin-concept-room-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニマス×カラオケの鉄人コラボは本日が最終日、等身大パネルとコンセプトルームを利用できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-karaoke-tetsujin-concept-room-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-karaoke-tetsujin-concept-room-2026-終了",
+     "sched-2026-12-31-shiny-karaoke-tetsujin-concept-room-2026-終了-src1",
+     "sched-2026-12-31-shiny-karaoke-tetsujin-refrac7ions-2026-終了",
+     "sched-2026-12-31-shiny-karaoke-tetsujin-refrac7ions-2026-終了-src1",
+     "sched-2026-12-31-shiny-karaoke-tetsujin-refrac7ions-2026-終了-src2"
+    ]
+   },
+   {
+    "slug": "shiny-winter-campaign-free-gacha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ウィンターキャンペーン2026の無料ガシャは本日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-winter-campaign-free-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-終了",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-終了-src1",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-終了-src2",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-終了-src3",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-終了-src4",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src1",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src2",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src3",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src4",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src5",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src6",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src7",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src8",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src9",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src10",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src11",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src12",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src13",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src14",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src15",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src16",
+     "sched-2026-12-31-shiny-winter-campaign-free-gacha-2026-締切-src17"
+    ]
+   },
+   {
+    "slug": "shiny-fumage-login-pass-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Fumageログインボーナスパスは本日11:59まで購入でき、15日の有効期間に11日ログインすれば無償ジュエルを全て獲得できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-fumage-login-pass-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src1",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src2",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src3",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src4",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src5",
+     "sched-2026-12-31-shiny-fumage-login-pass-2026-締切-src6",
+     "202612310219-grok-42"
+    ]
+   },
+   {
+    "slug": "shiny-fumage-jewel-sale-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "Fumage復刻記念の1回限定ジュエルセールは本日11:59:59まで、ASOBI STOREで1万円で有償ジュエル1万2000個",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-fumage-jewel-sale-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src1",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src2",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src3",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src4",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src5",
+     "sched-2026-12-31-shiny-fumage-jewel-sale-2026-締切-src6",
+     "202612310219-grok-41",
+     "sched-2026-12-31-shinyson-fumage-jewel-sale-2026-締切",
+     "sched-2026-12-31-shinyson-fumage-jewel-sale-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-scenario-samuzora-pokapoka-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シナリオイベント「寒空ぽかぽか散歩旅」は本日23:59が最終、ミッションとポイント交換を済ませられる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-scenario-samuzora-pokapoka-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-終了",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-終了-src1",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src1",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src2",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src3",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src4",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src5",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src6",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src7",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src8",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src9",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src10",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src11",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src12",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src13",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src14",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src15",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src16",
+     "sched-2026-12-31-shiny-scenario-samuzora-pokapoka-2026-締切-src17"
+    ]
+   },
+   {
+    "slug": "shiny-chugai-comiket109-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "コミケ109最終日、中外鉱業ブース(No.2241)でシャニマス新作グッズを16時まで購入できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-chugai-comiket109-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽",
+     "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽-src1",
+     "sched-2026-12-31-shiny-chugai-comiket109-2026-終了"
+    ]
+   },
+   {
+    "slug": "shiny-10-1th-live-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "10-1th LIVE プレミアム会員最速先行は1月3日23:59まで、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-10-1th-live-2027",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-10-1th-live-2027-締切前",
+     "sched-2026-12-31-shiny-10-1th-live-2027-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-christmas-present-special-commu-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "2026クリスマスプレゼントスペシャルコミュは本日23:59が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-christmas-present-special-commu-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src1",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src2",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src3",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src4",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src5",
+     "sched-2026-12-31-shiny-christmas-present-special-commu-2026-締切-src6"
+    ]
+   },
+   {
+    "slug": "shiny-itsukanokimie-implementation",
+    "brand": "shiny",
+    "rank": "large",
+    "angle": "ノクチル「いつかのキミへ」の3DMVとライブ楽曲が本日12時に実装、新曲イベント「代弁はいらない」も開始",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "shiny-itsukanokimie-implementation",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-itsukanokimie-implementation-開始",
+     "202612310219-explore-1",
+     "202612310219-explore-3",
+     "202612310219-grok-48",
+     "202612310219-grok-50",
+     "sched-2026-12-31-shiny-prism-daiben-wa-iranai-event-2026-開始"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-283-live-2027-goods-final",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチル仙台公演の公式グッズ事前販売ファイナルは1月3日で受注終了、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "noctchill-283-live-2027-goods-final",
+    "candidate_ids": [
+     "sched-2026-12-31-noctchill-283-live-2027-goods-final-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-song-mano-christmas-outfit-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン真乃の新衣装「ブランシアヴィアネージュ」とクリスマス復刻衣装は本日23:59が販売期限",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-song-mano-christmas-outfit-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-song-mano-christmas-outfit-2026-締切",
+     "202612310219-grok-55",
+     "202612310219-grok-56"
+    ]
+   },
+   {
+    "slug": "shiny-party-december-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン「シャイニーパーティ in December」は1月3日23:59まで、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-party-december-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-party-december-2026-締切前",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src1",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src2",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src3",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src4",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src5",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src6",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src7",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src8",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src9",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src10",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src11",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src12",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src13",
+     "sched-2026-12-31-shiny-party-december-2026-締切前-src14"
+    ]
+   },
+   {
+    "slug": "shiny-towakore-step-up-gasha-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "72時間限定のトワコレセレチケ付きステップアップガシャは本日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-towakore-step-up-gasha-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src1",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src2",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src3",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src4",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src5",
+     "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src6"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "本日終了する開催中ガシャ・パック(Fumage復刻ガシャ、美琴ガシャ、誕生日ガシャとパック、グランスノーフレイクスなど)",
+    "lead_score": 0,
+    "dedup_key": "shiny-fumage-revival-pickup-gacha-2026",
+    "candidate_ids": [
+     "202612310219-grok-43",
+     "202612310219-grok-44",
+     "202612310219-grok-54",
+     "202612310219-grok-57",
+     "202612310219-grok-58",
+     "202612310219-grok-59",
+     "202612310219-grok-60"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-year-end-missions-2026",
+    "reason": "既報",
+    "note": "12-30号のまとめに内容あり。期限は1/12で当日トリガー無し"
+   },
+   {
+    "dedup_key": "shiny-still-blue-fan-art-2026",
+    "reason": "個人の話題",
+    "note": "個人投稿のまとめ"
+   },
+   {
+    "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+    "reason": "既報",
+    "note": "12-30号で記事化済み、新事実無し"
+   },
+   {
+    "dedup_key": "shiny-count-out-2027",
+    "reason": "既報",
+    "note": "12-24号で1月1日開始を記事化済み。開始は明日"
+   },
+   {
+    "dedup_key": "shiny-kyoto-tabimas-visit-2026",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告"
+   },
+   {
+    "dedup_key": "shiny-toru-bridal-outfit-fan-post-2026",
+    "reason": "個人の話題",
+    "note": "個人のファン投稿"
+   },
+   {
+    "dedup_key": "shiny-song-database-display-fix-2026",
+    "reason": "個人の話題",
+    "note": "個人作成データベースの修正"
+   },
+   {
+    "dedup_key": "shiny-kyoto-collab-benefit-fan-report-2026",
+    "reason": "個人の話題",
+    "note": "個人の取得報告"
+   },
+   {
+    "dedup_key": "shiny-comike-fan-goods-haul-2026",
+    "reason": "同人・ファン主催",
+    "note": "個人の購入報告、同人本が中心"
+   },
+   {
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "reason": "既報",
+    "note": "12-21・12-22・12-27号に価格・品目あり。締切は1/24"
+   },
+   {
+    "dedup_key": "shiny-axe8-stamp-gasha-2026",
+    "reason": "既報",
+    "note": "12-24・12-28号で記事化済み、終了日の記載も無い"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-survey-2026",
+    "reason": "既報",
+    "note": "アンケートは12-29号で記事化済み、アーカイブは12/28終了"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-day2-watchparty-archive-2026",
+    "reason": "その他",
+    "note": "アーカイブ・配信券は12/28に終了済み"
+   },
+   {
+    "dedup_key": "shiny-refrac7ions-higannagare-archive-songs-2026",
+    "reason": "その他",
+    "note": "アーカイブは12/28に終了済み"
+   },
+   {
+    "dedup_key": "shiny-axe8-stamp-gacha-rerun-2026",
+    "reason": "重複",
+    "note": "shiny-axe8-stamp-gasha-2026と同じ。既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

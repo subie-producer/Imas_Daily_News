@@ -351,5 +351,32 @@
   "verify": "confirmed",
   "event_date": "2027-01-02",
   "src_candidate_id": "202612251839-watch-22"
+ },
+ {
+  "id": "sched-2027-01-02-tours-new-year-sale-lottery-2027-開始",
+  "dedup_key": "tours-new-year-sale-lottery-2027",
+  "brand": "joint",
+  "subject": "ツアマス新春初売りくじ",
+  "kind": "開始",
+  "note": "マロンの隠れ家【秋葉原店】で11時開店、全20口のくじに参加できる",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-02",
+  "title": "ツアマス新春初売りくじを告知",
+  "url": "https://x.com/maron_akiba/status/2138188912426209713",
+  "source_type": "当事者",
+  "facts": [
+   "店頭開催の新春初売りは1月2日11時開店と告知された。",
+   "キャンペーン【PARALLEL/特別】確定Ver.のくじを実施すると告知された。",
+   "1口はカード2枚入りで、価格は5,000円と告知された。",
+   "くじは全20口と告知された。",
+   "画像のカードから1枚と、挟みカード1枚（CP）が入ると告知された。",
+   "一度の会計での購入数制限を設ける予定と告知された。",
+   "運試しくじと説明された。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2027-01-02",
+  "src_candidate_id": "202612310219-grok-95"
  }
 ]

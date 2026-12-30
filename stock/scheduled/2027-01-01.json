@@ -1378,5 +1378,80 @@
   "event_date": "2027-01-01",
   "deadline": "2027-01-29",
   "src_candidate_id": "202612300223-grok-65"
+ },
+ {
+  "id": "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前",
+  "dedup_key": "shiny-chugai-comiket109-2026",
+  "brand": "shiny",
+  "subject": "中外鉱業 コミケ109シャニマス新作グッズ 通販予約締切",
+  "kind": "締切前",
+  "note": "通販予約の締切(1月4日23:59)まであと3日。予約するならこの時期までに申し込める",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-04",
+  "title": "中外鉱業 新作グッズ コミックマーケット109で販売（シャイニーカラーズ）",
+  "url": "https://idolmaster-official.jp/news/01_20583",
+  "source_type": "公式",
+  "facts": [
+   "中外鉱業の「アイドルマスター シャイニーカラーズ」新作グッズが「コミックマーケット109」で販売決定",
+   "ゲーム内イラストを使用した商品、ライブやイベントで活躍する応援グッズ、日常使いの商品などを展開",
+   "開催日: 2026年12月29日(火)〜12月31日(木)",
+   "時間: 10:30～17:00（1・2日目のみ。最終日3日目は16:00）",
+   "会場: 東京ビッグサイト 南展示棟 南3ホール",
+   "ブース: 中外鉱業ブース（No.2241）",
+   "特設サイト: https://www.chugai-contents.jp/blog/event/c109/",
+   "お問合せ先: 中外鉱業株式会社 https://www.chugai-contents.jp/",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-29",
+  "deadline": "2026-12-31",
+  "src_candidate_id": "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽"
+ },
+ {
+  "id": "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前-src1",
+  "dedup_key": "shiny-chugai-comiket109-2026",
+  "brand": "shiny",
+  "subject": "中外鉱業 コミケ109シャニマス新作グッズ 通販予約締切",
+  "kind": "締切前",
+  "note": "通販予約の締切(1月4日23:59)まであと3日。予約するならこの時期までに申し込める",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-04",
+  "title": "中外鉱業「コミックマーケット109｜中外鉱業株式会社」",
+  "url": "https://www.chugai-contents.jp/blog/event/c109/",
+  "source_type": "公式",
+  "facts": [
+   "通販予約の締切は2027年1月4日23時59分。シャニマス商品は2027年3月以降お届け予定。一部商品は準備数に達し次第、予約受付を終了する場合がある。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽",
+  "companion_of": "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前",
+  "src_dedup_key": "shiny-chugai-comiket109-2026"
+ },
+ {
+  "id": "sched-2027-01-01-sidem-315pronight-december-25-teaser-video-2026-終了",
+  "dedup_key": "sidem-315pronight-december-25-teaser-video-2026",
+  "brand": "sidem",
+  "subject": "315プロNight! 12月25日放送回タイムシフト公開終了",
+  "kind": "終了",
+  "note": "23:59までニコ生で12/25放送回のタイムシフトを視聴できる最終日",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-01",
+  "title": "315プロNight! 12月25日放送回のチラ見せ聞かせ動画公開",
+  "url": "https://x.com/SideM_lantis/status/2138107827629478144",
+  "source_type": "準公式",
+  "facts": [
+   "12/25(金)放送回の『チラ見せ聞かせ』動画公開が告知された。",
+   "パーソナリティは神原大地さん、永野由祐さん、高塚智人さん。",
+   "本編タイムシフトとして https://live.nicovideo.jp/watch/lv352038449 が案内された。",
+   "番組ページには2027/1/1(金)23:59まで公開中と記載されている。",
+   "リンク: https://live.nicovideo.jp/watch/lv352038449",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2027-01-01",
+  "src_candidate_id": "202612310219-grok-64"
  }
 ]

@@ -153,6 +153,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - gogotsu.com           # 合議で追加: 公式SNS・運営案内の言い換え。独自取材の形跡なし
   - nack5.co.jp           # 合議で追加: オリコン配信の記事で、声優の本人Xの結婚発表を写して伝えている
   - pamisoku.com          # 合議で追加: 他所の発表やX投稿を「報じられている」と写すまとめ媒体。自ら取材した形跡なし
   - aayyy.org             # 合議で追加: 攻略記事。公開情報を集めて編集し、取材の形跡なし
@@ -604,6 +605,8 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - 1MpKENW5nV4         # 機械で追加: @imas-official「【学マス】CM「わっはっは 引きまくろうぜ！ ことね編」【ア」
+    - n0Frnyc7STg         # 機械で追加: @project_imas_va-liv「【期間限定】＜全編公開＞PRODUCER MEETING 2」
     - JGwqkAazUWs         # 機械で追加: @imas-official「【DAY2】学園アイドルマスター The 2nd Perio」
     - x6gyI2Cul-o         # @imas-official「プライスレス ドーナッCyu♡ | Pop'n ToyBox!!」
     - kGYw2sS49c0         # @KamizuruCosmo「DIAMOND JOKER 踊ってみた」
@@ -839,6 +842,33 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - yobi_hin            # 合議で追加: 個人アカウント。ファンイラストの投稿
+    - urp_0204            # 合議で追加: 個人アカウント。公式ガシャ情報の紹介
+    - tjliner2            # 合議で追加: 個人アカウント。年末振り返りの投稿
+    - tamaki69i           # 合議で追加: 個人アカウント。ファンアートのまとめ
+    - takuya_returnee     # 合議で追加: 個人アカウント。ゲーム復帰の報告
+    - takeishihara09      # 合議で追加: 個人アカウント。イベント感想の投稿
+    - stArlight_go5       # 合議で追加: 個人運営とみられるデータベースの修正報告
+    - soybeans0926        # 合議で追加: 個人アカウント。衣装オーダー写真の紹介
+    - sito_45             # 合議で追加: 個人アカウント。MOIW視聴会の報告
+    - riodetora22         # 合議で追加: 個人アカウント。特典取得の報告
+    - reon_foxound        # 合議で追加: 個人アカウント。担当アイドルを見せる呼びかけへの投稿
+    - mirimirap           # 合議で追加: 個人アカウント。ファンアートの投稿
+    - knee_volm           # 合議で追加: 個人アカウント。キャンペーン利用の報告
+    - himax357            # 合議で追加: 個人アカウント。グッズ初購入の投稿
+    - hana_magi_          # 合議で追加: 個人アカウント。公式ガシャ情報の紹介
+    - gekioko_Tamon17     # 合議で追加: 個人アカウント。感謝イラストの投稿
+    - dousenP             # 合議で追加: 個人アカウント。制作関係の根拠なし
+    - dokudami_kamone     # 合議で追加: 個人アカウント。ファン投稿の動画の紹介
+    - arinon_gamer        # 合議で追加: 個人アカウント。ガシャ結果の投稿
+    - OtakudayO_0402      # 合議で追加: 個人アカウント。痛バッグ案の投稿
+    - LxavierAsakura      # 合議で追加: 個人アカウント。ゲーム内カードへの投稿
+    - Honeyteap           # 合議で追加: 個人アカウント。ライブのレポート投稿
+    - Honey__Lime         # 合議で追加: 個人アカウント。同人誌・グッズ購入の報告
+    - Bearawberry         # 合議で追加: 個人アカウント。ミリシタ色紙への応募報告
+    - Amashio_1204        # 合議で追加: 個人アカウント。学マスクイズ挑戦の投稿
+    - 740Gintoki          # 合議で追加: 個人アカウント。コラボ訪問の報告
+    - 711R                # 合議で追加: 個人アカウント。アニメ各話動画の共有
     - yuzu_ponz0813       # 合議で追加: 個人がでじますスタンプラリーの参加を報告
     - yuyumaru315         # 合議で追加: 個人がSideMファンフェスの現地観覧レポートを投稿
     - yudu_630p           # 合議で追加: 個人がSideMコラボへの感謝を込めた忘年会を投稿
@@ -1774,6 +1804,8 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - kbooks_live         # 合議で追加: K-BOOKSの店舗。SideMグッズの取扱い
+    - animatekashiwa      # 合議で追加: アニメイト柏の販売元。CD予約受付の一次発信
     - mira_fignote        # 合議で追加: 春日未来の原型(造形)の初公開、制作側の一次発信と見える
     - round1_fanevent     # 合議で追加: ROUND1のコラボキャンペーンを実施する側
     - netkeibaSTORE       # 合議で追加: netkeibaの販売元、コラボ商品の販売
@@ -1959,6 +1991,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  note.com/honey_tea: ファン                      # 合議で追加: 個人アカウントの一人称の感想・レポ。会社概要なし、運営は個人
   note.com/ariaria93: ファン                      # 合議で追加: 個人アカウントの一人称の感想記事。個人に紐づくのでファン
   note.com/keep_9512: ファン                      # 合議で追加: 個人のnoteで、ライブ現地参加の備忘録。運営は個人
   ch.nicovideo.jp/shogi: 当事者                   # 合議で追加: 一般の配信サービス「ニコニコ」内の将棋チャンネル。アイマス作品とは無関係
@@ -2042,6 +2075,9 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  nicovideo.jp/watch/lv352038449: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2138107827629478144(準公式)。元投稿は12/25放送回の本編タイムシフトとしてこのページを案内。リンク先も同じ
+  www.4gamer.net/games/056/G105650/20261208039/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2138252257993097504(公式)。リンク先は告知の「4Gamer歌謡祭2026」の掲載記事そのもので、同じ企画を扱
+  youtube.com/watch?v=L77JPC1tnfI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2137745429483901076(公式)。リンク元は同じ動画の切り抜き公開告知で、リンク先がその動画そのもの
   youtube.com/watch?v=r-0QWqbpO-U: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/TomoriManaka/status/2137552063580287418(公式)。告知された灯里愛夏の朝まな年末SPのページ
   youtube.com/watch?v=gujEZ2FgH8o: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/UtagawaLetora/status/2137796676492628003(公式)。告知されたレトラの年末雑談配信のページ
   youtube.com/watch?v=WBrPu4mGRok: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2137745433615389174(公式)。告知された3人合同の新年雑談配信のページ

@@ -1,0 +1,67 @@
+{
+ "decisions": {
+  "765-anime-free-stream-2026": {
+   "action": "article",
+   "angle": "アニメ「アイドルマスター」全25話が、本日から2027年3月31日までYouTubeアイドルマスターchで無料公開される(英語字幕対応)",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 80,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式発表・未報の新情報"
+  },
+  "xr-live-reflection-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人ブログの振り返り感想で、新しい発表ではない。出典も未確認"
+  },
+  "oathone-collab-dress-fan-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿1件のみで単体記事にしない。出典も未確認"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-anime-free-stream-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "アニメ「アイドルマスター」全25話が、本日から2027年3月31日までYouTubeアイドルマスターchで無料公開される(英語字幕対応)",
+    "purpose": "新情報",
+    "lead_score": 80,
+    "dedup_key": "765-anime-free-stream-2026",
+    "candidate_ids": [
+     "202612310219-grok-11",
+     "202612310219-grok-124"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "xr-live-reflection-2026",
+    "reason": "個人の話題",
+    "note": "個人ブログの振り返り感想で、新しい発表ではない。出典も未確認"
+   },
+   {
+    "dedup_key": "oathone-collab-dress-fan-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿1件のみで単体記事にしない。出典も未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

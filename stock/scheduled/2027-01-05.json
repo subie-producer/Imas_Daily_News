@@ -853,5 +853,29 @@
   "verify": "confirmed",
   "event_date": "2027-01-05",
   "src_candidate_id": "202612300223-grok-118"
+ },
+ {
+  "id": "sched-2027-01-05-gaku-wednesday-gacha-ticket-2026-12-30-締切",
+  "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-30",
+  "brand": "gaku",
+  "subject": "学マ水曜日ガシャチケット配布 終了",
+  "kind": "締切",
+  "note": "1/6 4:59の終了前日。ログインしてチケットを受け取れる最後の日",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-06",
+  "title": "学マ水曜日ガシャチケット配布",
+  "url": "https://x.com/gkmas_official/status/2138107824429584777",
+  "source_type": "公式",
+  "facts": [
+   "今週は『学マ水曜日ガシャチケット × 1』を配布中です。",
+   "ログインで「ガラクタロードことね・佑芽ガシャ」を1回引けます。",
+   "配布期間：2027/1/6(水)4:59まで (予定)",
+   "エンゲージメント: 中",
+   "言及アイドル: 藤田ことね、花海佑芽"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-06",
+  "src_candidate_id": "202612310219-grok-77"
  }
 ]

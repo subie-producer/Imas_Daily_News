@@ -1,0 +1,449 @@
+{
+ "decisions": {
+  "gaku-comic-189": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号で記事化済み、新情報なし"
+  },
+  "gaku-lalaport-popup-2027": {
+   "action": "article",
+   "angle": "ららぽーととのコラボポップアップが2027年1月14日から順次開催、描き下ろしグッズとデジタルスタンプラリー",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-umebegrazia-figure": {
+   "action": "article",
+   "angle": "花海佑芽 Begrazia Ver.の1/7フィギュアが予約受付中、第2弾の秦谷美鈴は1月受注開始予定",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-cm-wahha-kotone-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-kotone-tv-cm-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ ことね編CM"
+  },
+  "gaku-tvc-commercial-unlimited-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26号で引き放題ガシャ報道済み、個人投稿"
+  },
+  "gaku-unlimited-gacha-player-report-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "imas-song-quiz-fan-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作サイトの個人投稿"
+  },
+  "gaku-christmas-login-bonus-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-merry-christmas-login-bonus-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じログボ"
+  },
+  "gaku-year-end-thanksgiving-jewels-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-year-end-jewel-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じジュエル配布"
+  },
+  "gaku-kotone-tv-cm-2026": {
+   "action": "article",
+   "angle": "学マスのテレビCM「ことね編」が公開、公式は#ガシャ引きまくろうぜで投稿を呼びかけ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-30": {
+   "action": "article",
+   "angle": "今週の学マ水曜日ガシャチケットで「ガラクタロードことね・佑芽ガシャ」を1回引ける、配布は1月6日4時59分まで",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup成立せず小記事"
+  },
+  "gaku-ume-fan-art-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のファンアート投稿"
+  },
+  "gaku-battlespirits-collab-booster-2027": {
+   "action": "article",
+   "angle": "バトスピ「輝けるアイドル」BOXのAmazon予約価格が税込6,300円と表示(前回報道は6,384円)、2月7日以降キャンセル不可",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格が既報(6384円)と異なる"
+  },
+  "gaku-tvcampaign-unlimited-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "引き放題ガシャは12-26号で報道済み、個人投稿"
+  },
+  "gaku-metamorphose-ten-million-2026": {
+   "action": "article",
+   "angle": "「メタモルフォーゼ」MVの1000万再生は初星学園チャンネル4曲目、制作スタッフと曲のテーマを報道が紹介",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(12-28)に無い4曲目・スタッフ情報が新事実"
+  },
+  "gaku-metamorphose-10m-views-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-metamorphose-ten-million-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ出来事"
+  },
+  "gaku-garakuta-road-disc2-exchange-2026": {
+   "action": "article",
+   "angle": "「ガラクタロード」特装盤Disc2の12cmCD交換受付は本日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-mission-pass-2026-12": {
+   "action": "article",
+   "angle": "12月ミッションパスは1月1日4時59分終了、本日が最終日でプレミアム報酬は最大5,000ジュエル",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-3rd-period-becoming-2027-premium-lottery": {
+   "action": "article",
+   "angle": "「The 3rd Period BeComing;」アソビストアプレミアム12か月会員先行抽選は1月3日23時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内"
+  },
+  "gaku-year-end-jewel-2026": {
+   "action": "article",
+   "angle": "年末感謝祭記念ジュエル250個の受取期限は本日23時59分",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-fumo-2026-winter-c109": {
+   "action": "article",
+   "angle": "コミケ109最終日、Giftブースで学マスふもふも6種を16時まで販売、通販は2月14日まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gaku-merry-christmas-login-bonus-2026": {
+   "action": "article",
+   "angle": "クリスマス記念ログインボーナスは1月1日4時59分終了、本日が最後の受け取り日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "gakumasu-gift-fumofumo-c109-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fumo-2026-winter-c109",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じコミケ販売"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-lalaport-popup-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "ららぽーととのコラボポップアップが2027年1月14日から順次開催、描き下ろしグッズとデジタルスタンプラリー",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-lalaport-popup-2027",
+    "candidate_ids": [
+     "202612301833-explore-4"
+    ]
+   },
+   {
+    "slug": "gaku-umebegrazia-figure",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "花海佑芽 Begrazia Ver.の1/7フィギュアが予約受付中、第2弾の秦谷美鈴は1月受注開始予定",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-umebegrazia-figure",
+    "candidate_ids": [
+     "202612302333-explore-3"
+    ]
+   },
+   {
+    "slug": "gaku-kotone-tv-cm-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マスのテレビCM「ことね編」が公開、公式は#ガシャ引きまくろうぜで投稿を呼びかけ",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-kotone-tv-cm-2026",
+    "candidate_ids": [
+     "202612310219-grok-76",
+     "202612310219-explore-6"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-gacha-ticket-2026-12-30",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "今週の学マ水曜日ガシャチケットで「ガラクタロードことね・佑芽ガシャ」を1回引ける、配布は1月6日4時59分まで",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-30",
+    "candidate_ids": [
+     "202612310219-grok-77"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-collab-booster-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトスピ「輝けるアイドル」BOXのAmazon予約価格が税込6,300円と表示(前回報道は6,384円)、2月7日以降キャンセル不可",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-battlespirits-collab-booster-2027",
+    "candidate_ids": [
+     "202612310219-grok-79"
+    ]
+   },
+   {
+    "slug": "gaku-metamorphose-ten-million-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「メタモルフォーゼ」MVの1000万再生は初星学園チャンネル4曲目、制作スタッフと曲のテーマを報道が紹介",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-metamorphose-ten-million-2026",
+    "candidate_ids": [
+     "202612291233-explore-17",
+     "202612292332-explore-14"
+    ]
+   },
+   {
+    "slug": "gaku-garakuta-road-disc2-exchange-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「ガラクタロード」特装盤Disc2の12cmCD交換受付は本日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-garakuta-road-disc2-exchange-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-garakuta-road-disc2-exchange-2026-締切",
+     "sched-2026-12-31-gaku-garakuta-road-disc2-exchange-2026-締切-src1"
+    ]
+   },
+   {
+    "slug": "gaku-mission-pass-2026-12",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "12月ミッションパスは1月1日4時59分終了、本日が最終日でプレミアム報酬は最大5,000ジュエル",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-mission-pass-2026-12",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-mission-pass-2026-12-終了"
+    ]
+   },
+   {
+    "slug": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "「The 3rd Period BeComing;」アソビストアプレミアム12か月会員先行抽選は1月3日23時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 45,
+    "dedup_key": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-3rd-period-becoming-2027-premium-lottery-締切前",
+     "sched-2026-12-31-gaku-3rd-period-becoming-2027-premium-lottery-締切前-src1"
+    ]
+   },
+   {
+    "slug": "gaku-year-end-jewel-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "年末感謝祭記念ジュエル250個の受取期限は本日23時59分",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-year-end-jewel-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-year-end-jewel-2026-締切",
+     "202612310219-grok-75"
+    ]
+   },
+   {
+    "slug": "gaku-fumo-2026-winter-c109",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "コミケ109最終日、Giftブースで学マスふもふも6種を16時まで販売、通販は2月14日まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-fumo-2026-winter-c109",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-fumo-2026-winter-c109-千秋楽",
+     "sched-2026-12-31-gaku-fumo-2026-winter-c109-千秋楽-src1",
+     "sched-2026-12-31-gakumasu-gift-fumofumo-c109-2026-千秋楽"
+    ]
+   },
+   {
+    "slug": "gaku-merry-christmas-login-bonus-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "クリスマス記念ログインボーナスは1月1日4時59分終了、本日が最後の受け取り日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "gaku-merry-christmas-login-bonus-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-gaku-merry-christmas-login-bonus-2026-締切",
+     "sched-2026-12-31-gaku-merry-christmas-login-bonus-2026-締切-src1",
+     "sched-2026-12-31-gaku-merry-christmas-login-bonus-2026-締切-src2",
+     "sched-2026-12-31-gaku-merry-christmas-login-bonus-2026-締切-src3",
+     "202612310219-grok-74"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-comic-189",
+    "reason": "既報",
+    "note": "12-29号で記事化済み、新情報なし"
+   },
+   {
+    "dedup_key": "gaku-tvc-commercial-unlimited-gacha-2026",
+    "reason": "既報",
+    "note": "12-26号で引き放題ガシャ報道済み、個人投稿"
+   },
+   {
+    "dedup_key": "gaku-unlimited-gacha-player-report-2026-12-31",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作サイトの個人投稿"
+   },
+   {
+    "dedup_key": "gaku-ume-fan-art-2026-12-31",
+    "reason": "個人の話題",
+    "note": "個人のファンアート投稿"
+   },
+   {
+    "dedup_key": "gaku-tvcampaign-unlimited-gacha-2026",
+    "reason": "既報",
+    "note": "引き放題ガシャは12-26号で報道済み、個人投稿"
+   }
+  ],
+  "cross_brand": []
+ }
+}

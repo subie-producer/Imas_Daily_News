@@ -128,5 +128,27 @@
   "src_candidate_id": "202612230734-grok-12",
   "companion_of": "sched-2027-02-02-gaku-shiun-hare-no-hi-outfit-gacha-2027-締切前",
   "src_dedup_key": "gaku-furisode-omamori-support-card-2027"
+ },
+ {
+  "id": "sched-2027-02-02-live-carnival-2026-winter-rescheduled-終了",
+  "dedup_key": "live-carnival-2026-winter-rescheduled",
+  "brand": "cg",
+  "subject": "デレステ「LIVE Carnival～2026 Winter～」終了",
+  "kind": "終了",
+  "note": "20時59分までイベントに参加できる最終日。",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-02-02",
+  "title": "「LIVE Carnival～2026 Winter～」開催日程変更",
+  "url": "https://gamewith.jp/gamedb/183/articles/68009",
+  "source_type": "二次情報",
+  "facts": [
+   "12月23日(水)に始まる予定だったイベント「LIVE Carnival～2026 Winter～」は、2027年1月20日(水)0時から2027年2月2日(火)20時59分までの開催に変更される予定。",
+   "エンゲージメント: 高"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "event_date": "2027-01-20",
+  "deadline": "2027-02-02",
+  "src_candidate_id": "202612300223-explore-1"
  }
 ]

@@ -84,5 +84,52 @@
   "event_date": "2026-12-31",
   "deadline": "2027-03-31",
   "src_candidate_id": "202612242339-watch-5"
+ },
+ {
+  "id": "sched-2027-03-08-765-anime-free-stream-2026-終了",
+  "dedup_key": "765-anime-free-stream-2026",
+  "brand": "765",
+  "subject": "アニメ「アイドルマスター」無料公開の最終日",
+  "kind": "終了",
+  "note": "公式告知ページ記載の公開期間の最終日で、YouTubeアイドルマスターchで全25話を無料で見られる最後の日。",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-03-08",
+  "title": "アニメ「アイドルマスター」全25話をYouTubeで無料公開",
+  "url": "https://idolmaster-official.jp/news/01_20715",
+  "source_type": "公式",
+  "facts": [
+   "アニメ「アイドルマスター」全25話を無料公開する。",
+   "公開場所はYouTubeアイドルマスターch。",
+   "公開期間: 本日から2027年3月31日まで。",
+   "アニメ「アイドルマスター」は英語字幕に対応している。",
+   "エンゲージメント: 高",
+   "公式告知ページの「Period」欄では、THE IDOLM@STERの公開期間は2027年3月8日までと記載されている。"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "deadline": "2027-03-31",
+  "link_from": "https://x.com/imas_official/status/2138296562954772947",
+  "src_candidate_id": "202612310219-grok-11"
+ },
+ {
+  "id": "sched-2027-03-08-765-anime-free-stream-2026-終了-src1",
+  "dedup_key": "765-anime-free-stream-2026",
+  "brand": "765",
+  "subject": "アニメ「アイドルマスター」無料公開の最終日",
+  "kind": "終了",
+  "note": "公式告知ページ記載の公開期間の最終日で、YouTubeアイドルマスターchで全25話を無料で見られる最後の日。",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-03-08",
+  "title": "アニメ「アイドルマスター」全25話をYouTubeで無料公開",
+  "url": "https://x.com/imas_official/status/2138296562954772947",
+  "source_type": "公式",
+  "facts": [
+   "アニメ「アイドルマスター」全25話をYouTube アイドルマスターchにて無料公開！THE IDOLM@STER anime series is now streaming for FREE!  #idolmaster https://idolmaster-official.jp/news/01_20715"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612310219-grok-124",
+  "companion_of": "sched-2027-03-08-765-anime-free-stream-2026-終了",
+  "src_dedup_key": "765-anime-free-stream-2026"
  }
 ]

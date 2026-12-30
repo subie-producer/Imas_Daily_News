@@ -615,6 +615,7 @@
   subject: シャニソン ノクチル楽曲イベント「いつかのキミへ」
   watch: 開催期間などの詳細(12月23日19時から紹介予定。判明次第 triggers へ)
   added_on: '2026-12-22'
+  removed_on: '2026-12-31'
 - dedup_key: gaku-wafer-5-2027
   brand: gaku
   subject: 学園アイドルマスター ウエハース5
@@ -640,3 +641,13 @@
   subject: ミリシタ 12月26日夜の緊急メンテナンスの詳細
   watch: 「進捗があり次第報告」とされた緊急メンテナンスの原因・終了時刻・復旧報告(判明次第 triggers へ)
   added_on: '2026-12-27'
+- dedup_key: shiny-gacha-ashita-no-sora-wa-bokura-iro-2026
+  brand: shiny
+  subject: シャニソン ノクチル「明日の空は僕ら色」ピックアップガシャ
+  watch: 「近日開催」とされた開催日時・期間(判明次第 triggers へ)
+  added_on: '2026-12-31'
+- dedup_key: shiny-gacha-refrac7ions-revival-2026
+  brand: shiny
+  subject: 'シャニソン PJ: REFRAC7IONS復刻ピックアップガシャ'
+  watch: 「近日開催」とされた開催日時・期間(判明次第 triggers へ)
+  added_on: '2026-12-31'

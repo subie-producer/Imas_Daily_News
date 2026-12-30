@@ -1,0 +1,100 @@
+{
+ "shiny-towakore-step-up-gasha-2026": {
+  "title": "72時間限定のトワコレセレチケ付きステップアップガシャは本日が最終日",
+  "stage": "執筆で見送り",
+  "why": "SOURCE_MISMATCH 公式投稿で確認できたのは72時間限定の開催とガシャ内容で、終了日を12月31日とする記載はない。投稿時刻は12月29日0時1分であり、72時間の開催期間とも12月31日終了は整合しないため、期日を軸にした記事の中核を確かめられない。",
+  "candidate_ids": [
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src1",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src2",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src3",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src4",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src5",
+   "sched-2026-12-31-shiny-towakore-step-up-gasha-2026-終了-src6"
+  ]
+ },
+ "cg-popn-toybox-stream-archive-revival-2026": {
+  "title": "Pop'n ToyBox!!の8月13・14日公演の配信アーカイブが再販売されている",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 12月29日・30日の公式投稿は、『Pop'n ToyBox!!』配信アーカイブが再販売中で、8月13日・14日の夕方・昼・夜公演を視聴できるという内容である。配信アーカイブの再販売開始と対象公演は12月14日付の記事で、販売中であることと",
+  "candidate_ids": [
+   "202612310219-grok-23",
+   "202612310219-grok-128",
+   "202612300223-grok-19"
+  ]
+ },
+ "gaku-lalaport-popup-2027": {
+  "title": "ららぽーととのコラボポップアップが2027年1月14日から順次開催、描き下ろしグッズとデジタルスタンプラリー",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS ららぽーととのコラボ開催日・会場、描き下ろし企画、デジタルスタンプラリーは、11月7日と12月22日の本紙記事ですでに報じている。今回の素材で確認できた内容に新しい事実はない。",
+  "candidate_ids": [
+   "202612301833-explore-4"
+  ]
+ },
+ "gaku-umebegrazia-figure": {
+  "title": "花海佑芽 Begrazia Ver.の1/7フィギュアが予約受付中、第2弾の秦谷美鈴は1月受注開始予定",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 花海佑芽 Begrazia Ver.フィギュアの予約期間・価格・発売予定と、秦谷美鈴フィギュアの2027年1月受注開始予定は、2026年12月4日付の既報で伝えている。今回確認した記事にも、それらを更新する新しい事実はない。",
+  "candidate_ids": [
+   "202612302333-explore-3"
+  ]
+ },
+ "sidem-jubilant-refrain-cd-2027": {
+  "title": "Jupiter×TRIGGERのコラボCD「Jubilant Refrain」のJupiter盤が2,750円と判明し、収録曲と初回封入のCD先行抽選申込券も明らかになった",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS Jupiter盤・TRIGGER盤の価格、発売日、収録曲、初回封入のCD先行抽選申込券は、2026年12月1日付の公式・準公式告知で確認でき、12月2日号ですでに報じている。今回の2026年12月30日付投稿は予約受付中との案内で、新しい事",
+  "candidate_ids": [
+   "202612310219-grok-61"
+  ]
+ },
+ "sidem-315pronight-january-2027-broadcast": {
+  "title": "『315プロNight!』は2027年1月1日の放送が休みで、1月8日から再開し、公録の出演者も発表された",
+  "stage": "執筆で見送り",
+  "why": "NOT_NEWS 2026年12月30日の投稿は、1月1日の放送休止、1月8日からの再開、公録出演者を案内しているが、同じ内容は本紙の2026年12月13日付記事で既報である。新たな事実が確認できない。",
+  "candidate_ids": [
+   "202612310219-grok-63"
+  ]
+ },
+ "gaku-metamorphose-ten-million-2026": {
+  "title": "学マス「メタモルフォーゼ」MV、coalowlが監督",
+  "stage": "書き直しで見送り",
+  "why": "NOT_NEWS 記事の中核は、公開済みMVの制作クレジットと曲のテーマの紹介であり、2026年12月31日時点の新しい発表・発生事実がない。1000万再生突破は既報であるため、記事として掲載しない。",
+  "candidate_ids": [
+   "202612291233-explore-17",
+   "202612292332-explore-14"
+  ]
+ },
+ "cg-idolmaster-anime-free-youtube-2026-winter": {
+  "title": "アイマスアニメ全25話、YouTube無料公開開始",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 同じ無料公開の告知は号の別記事で扱うため、本記事を紙面から外す。",
+  "candidate_ids": [
+   "sched-2026-12-31-idolmaster-anime-free-youtube-2026-winter-開始",
+   "202612310219-watch-0",
+   "202612310219-grok-105"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "765-anime-free-stream-2026"
+   ]
+  }
+ },
+ "general-fans-share-anime-idolmaster-episodes-2026": {
+  "title": "アイマスアニメ無料公開、ファンの年末投稿",
+  "stage": "書き直しで見送り",
+  "why": "OTHER 校閲指摘I1により、この記事は同じ無料公開の知らせを扱う重複記事として削除対象とされている。",
+  "candidate_ids": [
+   "202612310219-grok-12",
+   "202612310219-grok-38",
+   "202612310219-grok-94",
+   "202612310219-grok-96"
+  ],
+  "settled": {
+   "rule": "P1",
+   "dup_of": [
+    "765-anime-free-stream-2026"
+   ]
+  }
+ }
+}

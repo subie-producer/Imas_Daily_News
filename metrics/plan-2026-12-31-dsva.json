@@ -1,0 +1,669 @@
+{
+ "decisions": {
+  "valiv-3rdlive-meeting-ticket-2027": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING現地チケット2次先行の当選者入金は本日12月31日23時59分が最終期限で、過ぎると権利を失う",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "2次先行入金の5件を統合"
+  },
+  "va-liv-3rd-live-meeting-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-meeting-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "アソビストア側の同じ2次先行入金"
+  },
+  "valiv-3rd-live-second-presale-payment-deadline-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-meeting-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ入金締切"
+  },
+  "valiv-3rdlive-onsite-ticket-second-round-payment-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-meeting-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ入金締切"
+  },
+  "valiv-3rd-live-onsite-ticket-secondary-payment-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-3rdlive-meeting-ticket-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ入金締切(当選確認はアソビチケットFAQ)"
+  },
+  "valiv-promi-2024-screening": {
+   "action": "article",
+   "angle": "PRODUCER MEETING 2024の夜の部が本日12時からプレミア公開、昼の部は本日23:59で公開終了",
+   "purpose": "期日の知らせ",
+   "rank": "large",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プロミ2024の7件を統合。夜の部は2027年1月1日23:59まで"
+  },
+  "valiv-producer-meeting-2024-premiere-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ上映"
+  },
+  "valiv-producer-meeting-2024-screening-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ上映"
+  },
+  "valiv-producer-meeting-2024-daytime-release-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "昼の部の公開期限"
+  },
+  "valiv-producer-meeting-2024-daytime-premiere-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "昼の部"
+  },
+  "valiv-producer-meeting-2024-premiere-daytime-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "昼の部"
+  },
+  "valiv-producer-meeting-2024-evening-premiere-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "夜の部"
+  },
+  "valiv-producer-meeting-2024-night-release-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-promi-2024-screening",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "夜の部"
+  },
+  "valiv-onsen-1stlive-free-release": {
+   "action": "article",
+   "angle": "音泉での1stLIVE無料公開は1月3日23:59の終了まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "音泉の3件を統合"
+  },
+  "valiv-radio-egg-episode-3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ音泉の無料公開(終了3日前)"
+  },
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "音泉限定公開の告知"
+  },
+  "valiv-x-space-bonenkai-2026-12-31": {
+   "action": "article",
+   "angle": "ヴイアラ公式Xの忘年会スペースが本日22:30から開催",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)"
+  },
+  "valiv-cosmo-dance-short-2026-12-30": {
+   "action": "article",
+   "angle": "vα-liv公式が上水流宇宙の踊ってみたショート「チカっとチカ千花っ♡」を公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12月30日の更新まとめに無い新規"
+  },
+  "va-liv-3rdlive-nagoya-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-26号で名古屋先着発売を記事化済み。新事実・当日のトリガー無し"
+  },
+  "valiv-3rdlive-meeting-nagoya-general-sales-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "名古屋先着発売は12-26号で記事化済み"
+  },
+  "valiv-qonnect-as-one-tickets-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "名古屋公演の概要は既報"
+  },
+  "valiv-3rd-live-meeting-tickets-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "名古屋先着発売は12-26号で記事化済み"
+  },
+  "valiv-2026-third-midterm-assessment": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "第3回能力評価は12-27号で記事化済み。締切1月11日で3日以内でない"
+  },
+  "valiv-2026-midterm-evaluation-3": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-midterm-evaluation-2026-round-3": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-2026-third-interim-ability-review": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-new-year-chat-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-30号で記事化済み。配信は1月5日"
+  },
+  "valiv-four-panel-episode-37-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-30号のまとめで記事化済み"
+  },
+  "valiv-comic-37-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-letora-snow-wings-cover-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号で記事化済み"
+  },
+  "valiv-radio-egg-episode-3": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "灯里愛夏5万人記念切り抜きは12-30号で記事化済み"
+  },
+  "valiv-manaka-50k-highlight-clip-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-stream-lineup-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "29日の配信は終了済みで12-30号で既報"
+  },
+  "valiv-streams-2026-12-29": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "letora-year-end-chat-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-year-end-streams-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "valiv-asobinotes-utawaku-relay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月28日の配信は終了済みで既報"
+  },
+  "va-liv-fan-first-merch-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "va-liv-next-life-choreography-story-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿による裏話。公式出典無し"
+  },
+  "fan-comic-manaka-senior-idols-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン創作。culture は general 面のみ"
+  },
+  "fan-video-train-valiv-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン投稿。culture は general 面のみ"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-cosmo-dance-short-2026-12-30",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "vα-liv公式が上水流宇宙の踊ってみたショート「チカっとチカ千花っ♡」を公開",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "valiv-cosmo-dance-short-2026-12-30",
+    "candidate_ids": [
+     "202612310219-grok-88"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-3rdlive-meeting-ticket-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "3rdLIVE＆MEETING現地チケット2次先行の当選者入金は本日12月31日23時59分が最終期限で、過ぎると権利を失う",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "valiv-3rdlive-meeting-ticket-2027",
+    "candidate_ids": [
+     "sched-2026-12-31-valiv-3rdlive-meeting-ticket-2027-締切",
+     "sched-2026-12-31-valiv-3rdlive-meeting-ticket-2027-締切-src1",
+     "202612301232-explore-7",
+     "202612302333-explore-5",
+     "sched-2026-12-31-va-liv-3rd-live-meeting-2026-締切",
+     "sched-2026-12-31-va-liv-3rd-live-meeting-2026-締切-src1",
+     "sched-2026-12-31-valiv-3rd-live-onsite-ticket-secondary-payment-2026-締切"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-onsen-1stlive-free-release",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "音泉での1stLIVE無料公開は1月3日23:59の終了まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "valiv-onsen-1stlive-free-release",
+    "candidate_ids": [
+     "sched-2026-12-31-valiv-onsen-1stlive-free-release-締切前",
+     "202612310219-grok-139",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src1",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src2",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src3",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src4",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src5",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src6",
+     "sched-2026-12-31-valiv-radio-egg-episode-3-2026-締切前-src7"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-promi-2024-screening",
+    "brand": "dsva",
+    "rank": "large",
+    "angle": "PRODUCER MEETING 2024の夜の部が本日12時からプレミア公開、昼の部は本日23:59で公開終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "valiv-promi-2024-screening",
+    "candidate_ids": [
+     "sched-2026-12-31-valiv-promi-2024-screening-開始",
+     "sched-2026-12-31-valiv-promi-2024-screening-開始-src1",
+     "sched-2026-12-31-valiv-promi-2024-screening-終了",
+     "sched-2026-12-31-valiv-promi-2024-screening-終了-src1",
+     "202612300733-explore-5",
+     "202612310219-grok-110",
+     "202612301232-explore-9",
+     "202612302333-explore-9",
+     "202612310219-grok-86",
+     "202612310219-grok-135",
+     "202612310219-grok-136",
+     "202612310219-grok-87",
+     "202612310219-grok-111",
+     "sched-2026-12-31-valiv-producer-meeting-2024-premiere-2026-開始",
+     "sched-2026-12-31-valiv-producer-meeting-2024-premiere-2026-開始-src1",
+     "sched-2026-12-31-valiv-producer-meeting-2024-screening-2026-締切",
+     "sched-2026-12-31-valiv-producer-meeting-2024-screening-2026-開始"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-x-space-bonenkai-2026-12-31",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "ヴイアラ公式Xの忘年会スペースが本日22:30から開催",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "valiv-x-space-bonenkai-2026-12-31",
+    "candidate_ids": [
+     "sched-2026-12-31-valiv-x-space-bonenkai-2026-12-31-開始",
+     "sched-2026-12-31-valiv-x-space-bonenkai-2026-12-31-開始-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-2026-third-midterm-assessment",
+    "reason": "既報",
+    "note": "第3回能力評価は12-27号で記事化済み。締切1月11日で3日以内でない"
+   },
+   {
+    "dedup_key": "valiv-four-panel-episode-37-2026",
+    "reason": "既報",
+    "note": "12-30号のまとめで記事化済み"
+   },
+   {
+    "dedup_key": "valiv-letora-snow-wings-cover-2026",
+    "reason": "既報",
+    "note": "12-29号で記事化済み"
+   },
+   {
+    "dedup_key": "valiv-stream-lineup-2026-12-29",
+    "reason": "既報",
+    "note": "29日の配信は終了済みで12-30号で既報"
+   },
+   {
+    "dedup_key": "valiv-comic-37-2026",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-2026-midterm-evaluation-3",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-radio-egg-episode-3",
+    "reason": "既報",
+    "note": "灯里愛夏5万人記念切り抜きは12-30号で記事化済み"
+   },
+   {
+    "dedup_key": "valiv-midterm-evaluation-2026-round-3",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-streams-2026-12-29",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-new-year-chat-2027",
+    "reason": "既報",
+    "note": "12-30号で記事化済み。配信は1月5日"
+   },
+   {
+    "dedup_key": "valiv-manaka-50k-highlight-clip-2026",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "va-liv-3rdlive-nagoya-ticket-2027",
+    "reason": "既報",
+    "note": "12-26号で名古屋先着発売を記事化済み。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "va-liv-fan-first-merch-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "va-liv-next-life-choreography-story-2026",
+    "reason": "個人の話題",
+    "note": "個人の投稿による裏話。公式出典無し"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-meeting-nagoya-general-sales-2027",
+    "reason": "既報",
+    "note": "名古屋先着発売は12-26号で記事化済み"
+   },
+   {
+    "dedup_key": "valiv-2026-third-interim-ability-review",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-tickets-2027",
+    "reason": "既報",
+    "note": "名古屋公演の概要は既報"
+   },
+   {
+    "dedup_key": "fan-comic-manaka-senior-idols-2026-12-30",
+    "reason": "同人・ファン主催",
+    "note": "ファン創作。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-video-train-valiv-2026-12-30",
+    "reason": "同人・ファン主催",
+    "note": "ファン投稿。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-meeting-tickets-2027",
+    "reason": "既報",
+    "note": "名古屋先着発売は12-26号で記事化済み"
+   },
+   {
+    "dedup_key": "letora-year-end-chat-2026",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-year-end-streams-2026",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "valiv-asobinotes-utawaku-relay-2026",
+    "reason": "既報",
+    "note": "12月28日の配信は終了済みで既報"
+   }
+  ],
+  "cross_brand": []
+ }
+}

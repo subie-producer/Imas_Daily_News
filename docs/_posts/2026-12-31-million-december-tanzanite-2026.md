@@ -1,0 +1,37 @@
+---
+slug: million-december-tanzanite-2026
+edition: "2026-12-31"
+brand: million
+src: 公式
+rank: small
+corrected: false
+corrections: []
+candidate_ids:
+- sched-2026-12-31-million-december-tanzanite-2026-締切
+- sched-2026-12-31-million-december-tanzanite-2026-締切-src1
+- sched-2026-12-31-million-december-tanzanite-2026-締切-src2
+- sched-2026-12-31-million-december-tanzanite-2026-締切-src3
+- sched-2026-12-31-million-december-tanzanite-2026-締切-src4
+title: ミリシタ、タンザナイトの販売は本日23時59分まで
+lede: ミリシタの12月誕生石「タンザナイト」は本日23時59分まで販売中で、無償ミリオンジュエル150個で購入できる。
+tags:
+- ミリオンライブ
+- ミリシタ
+- 誕生日
+- 締切
+sources:
+- label: ミリオンライブ！ シアターデイズ【公式】「12月誕生石『タンザナイト』のHappy Price販売」(2026年12月1日)
+  url: https://x.com/imasml_theater/status/2127419631266562446
+  type: 公式
+event_date: "2026-12-31"
+title_fact_ids:
+- F1
+- F2
+lede_fact_ids:
+- F1
+- F2
+- F3
+---
+12月誕生石「タンザナイト」のHappy Price販売は、本日23時59分に終了する。無償ミリオンジュエル150個で購入できる。 <!-- F1 F2 F3 -->
+
+購入場所は「劇場＞ナビ＞ショップ＞アクセサリー購入＞誕生石」。 <!-- F4 -->

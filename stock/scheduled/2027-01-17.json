@@ -1350,5 +1350,57 @@
   "src_candidate_id": "202612300223-grok-143",
   "companion_of": "sched-2027-01-17-dejimasu-stamp-rally-fan-report-2026-12-29-終了",
   "src_dedup_key": "dejimasu-stamp-rally-fan-report-2026-12-29"
+ },
+ {
+  "id": "sched-2027-01-17-shiny-9th-goods-presale-2027-締切",
+  "dedup_key": "shiny-9th-goods-presale-2027",
+  "brand": "shiny",
+  "subject": "シャニマス9th公式グッズ事前販売",
+  "kind": "締切",
+  "note": "受注の最終日、事前販売グッズを注文できる",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-17",
+  "title": "シャニマス9th公式グッズ事前販売",
+  "url": "https://x.com/shinyc_official/status/2137851120324329574",
+  "source_type": "公式",
+  "facts": [
+   "シャニマス9thの公式グッズ事前販売を実施中。",
+   "各ユニットが考案した、日常でも使いやすいアイテムを販売中。",
+   "黛冬優子からコメントが寄せられた。",
+   "受注は1/17(日)まで。",
+   "リンク: https://shop.asobistore.jp/feature/sc9th",
+   "エンゲージメント: 中",
+   "言及アイドル: 黛冬優子"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-17",
+  "src_candidate_id": "202612310219-grok-31"
+ },
+ {
+  "id": "sched-2027-01-17-shiny-9th-goods-presale-2027-締切-src1",
+  "dedup_key": "shiny-9th-goods-presale-2027",
+  "brand": "shiny",
+  "subject": "シャニマス9th公式グッズ事前販売",
+  "kind": "締切",
+  "note": "受注の最終日、事前販売グッズを注文できる",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-17",
+  "title": "シャニマス9th公式グッズ事前販売",
+  "url": "https://x.com/shinyc_official/status/2138107828565106839",
+  "source_type": "公式",
+  "facts": [
+   "シャニマス9thの公式グッズ事前販売を案内した。",
+   "プロフィール帳風デザインのキーホルダーを紹介した。",
+   "受注は1/17(日)まで（投稿記載。リンク先ページは別公演のグッズページ内容を表示しており、販売条件の裏付けには用いていない）。",
+   "リンク: https://shop.asobistore.jp/feature/sc9th",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-17",
+  "src_candidate_id": "202612310219-grok-49",
+  "companion_of": "sched-2027-01-17-shiny-9th-goods-presale-2027-締切",
+  "src_dedup_key": "shiny-9th-goods-preorder-2027"
  }
 ]

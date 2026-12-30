@@ -1,0 +1,321 @@
+{
+ "decisions": {
+  "sidem-fanfes-wanna-step-in-nagano-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28号の長野公演アーカイブ・チケット記事と12/29号のアンケート記事に同内容。新事実なし"
+  },
+  "sidem-fantastic-battle-fes-nagano-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出典の変更は公式ニュース一覧の入れ替わりで、読者に関わる変更なし"
+  },
+  "sidem-wanna-step-in-nagano-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28号のアーカイブ・配信券記事に既出。価格・期間とも同じ"
+  },
+  "sidem-wanna-step-in-nagano-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号にアンケート記事あり。締切は2月7日で当日のトリガーなし"
+  },
+  "sidem-315pronight-preview-2026-12-25": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315pronight-december-25-teaser-video-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ12/25放送回のチラ見せ動画の知らせ"
+  },
+  "sidem-jubilant-refrain-cd-2027": {
+   "action": "article",
+   "angle": "Jupiter×TRIGGERのコラボCD「Jubilant Refrain」のJupiter盤が2,750円と判明し、収録曲と初回封入のCD先行抽選申込券も明らかになった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/2号は発売日2月24日のみ。価格・収録内容・封入特典は新事実"
+  },
+  "sidem-315pronight-february-2027-personalities": {
+   "action": "article",
+   "angle": "『315プロNight!』2027年2月のパーソナリティに渡辺紘さん、中田祐矢さん、中島ヨシキさんが発表された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315pronight-january-2027-broadcast": {
+   "action": "article",
+   "angle": "『315プロNight!』は2027年1月1日の放送が休みで、1月8日から再開し、公録の出演者も発表された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-315pronight-december-25-teaser-video-2026": {
+   "action": "article",
+   "angle": "12月25日放送回の本編タイムシフトは2027年1月1日23時59分まで視聴でき、チラ見せ聞かせ動画も公開されている",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "視聴期限が2日後。12/25号は動画の公開を報じたのみで、タイムシフトの期限は未報"
+  },
+  "kbooks-sidem-goods-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "書店の営業案内の投稿のみ。新商品も期日もなく、読者の行動につながる事実がない"
+  },
+  "sidem-bookstore-collab-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号「SideM書店コラボ、実施店リスト公開」と同じ施策。開始は1月14日でトリガーなし"
+  },
+  "sidem-animate-disaster-alarm-goods-2026": {
+   "action": "article",
+   "angle": "アニメイト通販で「SideM 315の防災セット」(17,600円)と「防犯ブザー」(各2,860円)の予約受付が始まり、発売日は2027年6月4日",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-fan-collab-visits-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿で、単体では記事にしない"
+  },
+  "sidem-fan-introduction-itabag-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人のSNS投稿。劇場版SideMの話題でも新情報はない"
+  },
+  "sidem-fan-fes-wanna-step-in-nagano-archive-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28号のアーカイブ記事と同じ内容"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号に受注開始の記事あり。今回は秋山隼人のサンプル紹介のみ。締切は1月5日で3日以内ではない"
+  },
+  "sidem-oyayubi-props-design": {
+   "action": "article",
+   "angle": "SideM親指プロップス全6種(各900円)の通販受注は1月3日23時59分まで。締切の3日前",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。12/21号に受注開始の記事あり"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-jubilant-refrain-cd-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Jupiter×TRIGGERのコラボCD「Jubilant Refrain」のJupiter盤が2,750円と判明し、収録曲と初回封入のCD先行抽選申込券も明らかになった",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-jubilant-refrain-cd-2027",
+    "candidate_ids": [
+     "202612310219-grok-61"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-february-2027-personalities",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "『315プロNight!』2027年2月のパーソナリティに渡辺紘さん、中田祐矢さん、中島ヨシキさんが発表された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-315pronight-february-2027-personalities",
+    "candidate_ids": [
+     "202612310219-grok-62"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-january-2027-broadcast",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "『315プロNight!』は2027年1月1日の放送が休みで、1月8日から再開し、公録の出演者も発表された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-315pronight-january-2027-broadcast",
+    "candidate_ids": [
+     "202612310219-grok-63"
+    ]
+   },
+   {
+    "slug": "sidem-315pronight-december-25-teaser-video-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "12月25日放送回の本編タイムシフトは2027年1月1日23時59分まで視聴でき、チラ見せ聞かせ動画も公開されている",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "sidem-315pronight-december-25-teaser-video-2026",
+    "candidate_ids": [
+     "202612310219-grok-64",
+     "202612301833-explore-3"
+    ]
+   },
+   {
+    "slug": "sidem-animate-disaster-alarm-goods-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイト通販で「SideM 315の防災セット」(17,600円)と「防犯ブザー」(各2,860円)の予約受付が始まり、発売日は2027年6月4日",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "sidem-animate-disaster-alarm-goods-2026",
+    "candidate_ids": [
+     "202612310219-grok-68"
+    ]
+   },
+   {
+    "slug": "sidem-oyayubi-props-design",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM親指プロップス全6種(各900円)の通販受注は1月3日23時59分まで。締切の3日前",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-oyayubi-props-design",
+    "candidate_ids": [
+     "sched-2026-12-31-sidem-oyayubi-props-design-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-fanfes-wanna-step-in-nagano-archive-2026",
+    "reason": "既報",
+    "note": "12/28号の長野公演アーカイブ・チケット記事と12/29号のアンケート記事に同内容。新事実なし"
+   },
+   {
+    "dedup_key": "sidem-fantastic-battle-fes-nagano-2026",
+    "reason": "既報",
+    "note": "出典の変更は公式ニュース一覧の入れ替わりで、読者に関わる変更なし"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-archive-2026",
+    "reason": "既報",
+    "note": "12/28号のアーカイブ・配信券記事に既出。価格・期間とも同じ"
+   },
+   {
+    "dedup_key": "sidem-wanna-step-in-nagano-survey-2026",
+    "reason": "既報",
+    "note": "12/29号にアンケート記事あり。締切は2月7日で当日のトリガーなし"
+   },
+   {
+    "dedup_key": "kbooks-sidem-goods-2026-12-30",
+    "reason": "その他",
+    "note": "書店の営業案内の投稿のみ。新商品も期日もなく、読者の行動につながる事実がない"
+   },
+   {
+    "dedup_key": "sidem-bookstore-collab-2027",
+    "reason": "既報",
+    "note": "12/27号「SideM書店コラボ、実施店リスト公開」と同じ施策。開始は1月14日でトリガーなし"
+   },
+   {
+    "dedup_key": "sidem-fan-collab-visits-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿で、単体では記事にしない"
+   },
+   {
+    "dedup_key": "sidem-fan-introduction-itabag-2026",
+    "reason": "個人の話題",
+    "note": "ファン個人のSNS投稿。劇場版SideMの話題でも新情報はない"
+   },
+   {
+    "dedup_key": "sidem-fan-fes-wanna-step-in-nagano-archive-2026",
+    "reason": "既報",
+    "note": "12/28号のアーカイブ記事と同じ内容"
+   },
+   {
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "reason": "既報",
+    "note": "12/25号に受注開始の記事あり。今回は秋山隼人のサンプル紹介のみ。締切は1月5日で3日以内ではない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

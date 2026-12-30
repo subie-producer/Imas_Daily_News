@@ -1,0 +1,276 @@
+{
+ "decisions": {
+  "imas-year-end-stream-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更後の facts はメニュー等の表示のみ。期限1月8日は12/26の記事に既出"
+  },
+  "tours-prime-match-fes-ranking-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "ランキング表示の更新のみで、新しい発表や当日のトリガーが無い"
+  },
+  "tourmas-christmas-lottery-sold-out-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "一店舗の売り切れ報告で、読者が取る行動が無い"
+  },
+  "tours-new-year-sale-lottery-2027": {
+   "action": "article",
+   "angle": "ツアマス新春初売りくじが1月2日11時の開店から実施、1口5,000円・全20口と告知された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "店舗の告知のみで、記事にできるかは校閲が判断"
+  },
+  "tours-event-rank-player-comments-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の感想"
+  },
+  "tours-event-community-player-reaction-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿の感想"
+  },
+  "tours-live-photo-fuyuko-set-2026-12": {
+   "action": "article",
+   "angle": "ツアマス公式が、S2弾ツアーズレアの演出セットver.Fuyukoを使ったライブフォトを紹介",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式の紹介投稿"
+  },
+  "tours-live-photo-nandodemo-2026-12-26-a06a41a7": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+  },
+  "tours-live-photo-sos-2026-12-26-c3185371": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+  },
+  "tours-live-photo-go-my-way-2026-12-28-65f2e502": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+  },
+  "p-repo-arcade-game-option-added-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人の投稿のみで、公式の確認が無い"
+  },
+  "imas-year-end-thanks-2026-961-and-new-plans": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人の投稿による発言の伝聞のみ"
+  },
+  "clash-match-2027-asobistore-2jisenkou": {
+   "action": "article",
+   "angle": "CLASH M@TCH!!アソビストア一般会員2次先行の当選者入金は、本日12月31日23時59分が最終期限",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。当日の締切"
+  },
+  "tours-christmas-commu-period-correction-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-christmas-commu-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じクリスマスコミュの再生期間。終了の知らせに統合"
+  },
+  "tours-christmas-commu-2026": {
+   "action": "article",
+   "angle": "ツアマスのクリスマスコミュは本日12月31日25時59分(翌1時59分)が再生の最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。再生期間の訂正の主題を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-tours-new-year-sale-lottery-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス新春初売りくじが1月2日11時の開店から実施、1口5,000円・全20口と告知された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "tours-new-year-sale-lottery-2027",
+    "candidate_ids": [
+     "202612310219-grok-95"
+    ]
+   },
+   {
+    "slug": "joint-tours-live-photo-fuyuko-set-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス公式が、S2弾ツアーズレアの演出セットver.Fuyukoを使ったライブフォトを紹介",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "tours-live-photo-fuyuko-set-2026-12",
+    "candidate_ids": [
+     "202612310219-grok-99"
+    ]
+   },
+   {
+    "slug": "joint-clash-match-2027-asobistore-2jisenkou",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "CLASH M@TCH!!アソビストア一般会員2次先行の当選者入金は、本日12月31日23時59分が最終期限",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "clash-match-2027-asobistore-2jisenkou",
+    "candidate_ids": [
+     "sched-2026-12-31-clash-match-2027-asobistore-2jisenkou-締切"
+    ]
+   },
+   {
+    "slug": "joint-tours-christmas-commu-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマスのクリスマスコミュは本日12月31日25時59分(翌1時59分)が再生の最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "tours-christmas-commu-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-tours-christmas-commu-2026-終了",
+     "sched-2026-12-31-tours-christmas-commu-2026-終了-src1",
+     "sched-2026-12-31-tours-christmas-commu-period-correction-2026-終了"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-year-end-stream-survey-2026",
+    "reason": "既報",
+    "note": "変更後の facts はメニュー等の表示のみ。期限1月8日は12/26の記事に既出"
+   },
+   {
+    "dedup_key": "tours-prime-match-fes-ranking-2026",
+    "reason": "その他",
+    "note": "ランキング表示の更新のみで、新しい発表や当日のトリガーが無い"
+   },
+   {
+    "dedup_key": "tourmas-christmas-lottery-sold-out-2026",
+    "reason": "出典不足",
+    "note": "一店舗の売り切れ報告で、読者が取る行動が無い"
+   },
+   {
+    "dedup_key": "tours-event-rank-player-comments-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の感想"
+   },
+   {
+    "dedup_key": "tours-event-community-player-reaction-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿の感想"
+   },
+   {
+    "dedup_key": "tours-live-photo-nandodemo-2026-12-26-a06a41a7",
+    "reason": "個人の話題",
+    "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+   },
+   {
+    "dedup_key": "tours-live-photo-sos-2026-12-26-c3185371",
+    "reason": "個人の話題",
+    "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+   },
+   {
+    "dedup_key": "tours-live-photo-go-my-way-2026-12-28-65f2e502",
+    "reason": "個人の話題",
+    "note": "プレイヤー個人のライブフォト。運営の発表ではない"
+   },
+   {
+    "dedup_key": "p-repo-arcade-game-option-added-2026-12",
+    "reason": "出典不足",
+    "note": "個人の投稿のみで、公式の確認が無い"
+   },
+   {
+    "dedup_key": "imas-year-end-thanks-2026-961-and-new-plans",
+    "reason": "出典不足",
+    "note": "個人の投稿による発言の伝聞のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

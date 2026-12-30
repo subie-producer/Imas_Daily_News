@@ -1,0 +1,501 @@
+{
+ "decisions": {
+  "deresute-service-resumption-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号の記事に再開・補てん・LIVE PARTY継続まで掲載済み"
+  },
+  "deresute-service-resumption-compensation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号の補てん記事と同内容"
+  },
+  "deresute-service-resumed-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号の記事と同内容"
+  },
+  "netkeiba-cg-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "変更後の版が「在庫なし」のみで、読者に関わる変更か判断できない"
+  },
+  "cg-apple-of-my-ai-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "商品一覧の名称差のみで品目の追加・終了か判別できず、12/24号で一覧の変動は報じ済み"
+  },
+  "anime-idolmaster-free-youtube-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "idolmaster-anime-free-youtube-2026-winter",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ無料公開の知らせ"
+  },
+  "fan-thanks-yamanashi-collab-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "cg-illumination-dere-supo-ar-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "cg-4gamer-kayousai-2026-hourglass": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-4gamer-song-festival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ4Gamer歌謡祭の記事"
+  },
+  "cinderella-player-premium-pass-pull-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "未確認の個人投稿"
+  },
+  "cinderella-favorite-idol-show-and-tell-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。cg面にculture枠は無い"
+  },
+  "cg-4gamer-song-festival-2026": {
+   "action": "article",
+   "angle": "4Gamer歌謡祭2026のアニバーサリーステージで、シンデレラガールズ15周年記念曲「HOURGLASS」を乙倉悠貴・喜多見柚・桐生つかさ・望月聖・関裕美の5人が歌うと紹介された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!!もういっかい！」記念グッズと再受注品の販売は1月3日までで、終了まで残り3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "popn-toybox-again-goods-novel-2026を統合"
+  },
+  "cg-memory-pict-10th-royal-whiteday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号に価格・期間・発送まで掲載済み。受注締切は1月12日でまだ先"
+  },
+  "cg-popn-toybox-stream-archive-revival-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!の8月13・14日公演の配信アーカイブが再販売されている",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "cg-popn-toybox-archive-resale-2026を統合"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号に1月17日までの販売と価格を掲載済み。新事実・当日のトリガー無し"
+  },
+  "fan-deresute-asuka-card-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "idolmaster-anime-youtube-free-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "idolmaster-anime-free-youtube-2026-winter",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ無料公開の知らせ"
+  },
+  "cg-dejimasu-naha-2026-phase2": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号に開催期間・描き下ろし・受注日程を掲載済み"
+  },
+  "live-carnival-2026-winter-rescheduled": {
+   "action": "article",
+   "angle": "12月23日開始予定だったデレステ「LIVE Carnival～2026 Winter～」が、2027年1月20日0時から2月2日20時59分の開催に変更される",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は二次情報。執筆・校閲で確認"
+  },
+  "cg-popn-toybox-archive-resale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-stream-archive-revival-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信アーカイブ再販売"
+  },
+  "deresute-service-resume-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29号の記事と同内容"
+  },
+  "athome-xr-live-apple-of-my-ai-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-apple-of-my-ai-2027-presale",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約は同じ入金締切。グッズは12/24号等で既報"
+  },
+  "cg-apple-of-my-ai-2027-presale": {
+   "action": "article",
+   "angle": "「Apple of my アイ」二次先行の当選者の入金は本日12月31日23時59分が最終期限",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "popn-toybox-again-goods-novel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cinderella-pop-n-toybox-revival-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ記念グッズ・ノベルの1月3日締切"
+  },
+  "netkeiba-cinderella-special-race-day-2026": {
+   "action": "article",
+   "angle": "netkeibaコラボのX投稿企画「#私の担当アイドルホース」は本日12月31日23時59分が参加の最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "idolmaster-anime-free-youtube-2026-winter": {
+   "action": "article",
+   "angle": "アニメ「THE IDOLM@STER」全25話のYouTube無料公開が本日始まり、シンデレラガールズと合わせ2作品を英語字幕付きで視聴できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同内容の2キーを統合"
+  },
+  "cg-15th-orchestra-ticket-general-sale-2026": {
+   "action": "article",
+   "angle": "15周年記念オーケストラコンサートの現地一般販売(先着)は1月3日23時59分までで、締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "12/30号と同内容のため新事実は無く、締切3日前のトリガーで記事にする"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-4gamer-song-festival-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "4Gamer歌謡祭2026のアニバーサリーステージで、シンデレラガールズ15周年記念曲「HOURGLASS」を乙倉悠貴・喜多見柚・桐生つかさ・望月聖・関裕美の5人が歌うと紹介された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-4gamer-song-festival-2026",
+    "candidate_ids": [
+     "202612310219-grok-20",
+     "202612310219-grok-17",
+     "202612310219-grok-125"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Pop'n ToyBox!!もういっかい！」記念グッズと再受注品の販売は1月3日までで、終了まで残り3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "candidate_ids": [
+     "202612310219-grok-21",
+     "202612310219-grok-126",
+     "sched-2026-12-31-cinderella-pop-n-toybox-revival-goods-2026-締切前",
+     "sched-2026-12-31-popn-toybox-again-goods-novel-2026-締切前",
+     "sched-2026-12-31-popn-toybox-again-goods-novel-2026-締切前-src1",
+     "sched-2026-12-31-popn-toybox-again-goods-novel-2026-締切前-src2"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-stream-archive-revival-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!の8月13・14日公演の配信アーカイブが再販売されている",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "cg-popn-toybox-stream-archive-revival-2026",
+    "candidate_ids": [
+     "202612310219-grok-23",
+     "202612310219-grok-128",
+     "202612300223-grok-19"
+    ]
+   },
+   {
+    "slug": "cg-live-carnival-2026-winter-rescheduled",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "12月23日開始予定だったデレステ「LIVE Carnival～2026 Winter～」が、2027年1月20日0時から2月2日20時59分の開催に変更される",
+    "purpose": "新情報",
+    "lead_score": 70,
+    "dedup_key": "live-carnival-2026-winter-rescheduled",
+    "candidate_ids": [
+     "202612300223-explore-1"
+    ]
+   },
+   {
+    "slug": "cg-apple-of-my-ai-2027-presale",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Apple of my アイ」二次先行の当選者の入金は本日12月31日23時59分が最終期限",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cg-apple-of-my-ai-2027-presale",
+    "candidate_ids": [
+     "sched-2026-12-31-cg-apple-of-my-ai-2027-presale-締切",
+     "sched-2026-12-31-athome-xr-live-apple-of-my-ai-goods-2027-締切"
+    ]
+   },
+   {
+    "slug": "cg-netkeiba-cinderella-special-race-day-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "netkeibaコラボのX投稿企画「#私の担当アイドルホース」は本日12月31日23時59分が参加の最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "netkeiba-cinderella-special-race-day-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-netkeiba-cinderella-special-race-day-2026-締切",
+     "sched-2026-12-31-netkeiba-cinderella-special-race-day-2026-締切-src1",
+     "sched-2026-12-31-netkeiba-cinderella-special-race-day-2026-締切-src2"
+    ]
+   },
+   {
+    "slug": "cg-idolmaster-anime-free-youtube-2026-winter",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アニメ「THE IDOLM@STER」全25話のYouTube無料公開が本日始まり、シンデレラガールズと合わせ2作品を英語字幕付きで視聴できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "idolmaster-anime-free-youtube-2026-winter",
+    "candidate_ids": [
+     "sched-2026-12-31-idolmaster-anime-free-youtube-2026-winter-開始",
+     "202612310219-watch-0",
+     "202612310219-grok-105"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-general-sale-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年記念オーケストラコンサートの現地一般販売(先着)は1月3日23時59分までで、締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-cg-15th-orchestra-ticket-general-sale-2026-締切前",
+     "sched-2026-12-31-cg-15th-orchestra-ticket-general-sale-2026-締切前-src1",
+     "sched-2026-12-31-cg-15th-orchestra-ticket-general-sale-2026-締切前-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deresute-service-resumption-2026",
+    "reason": "既報",
+    "note": "12/29号の記事に再開・補てん・LIVE PARTY継続まで掲載済み"
+   },
+   {
+    "dedup_key": "deresute-service-resumption-compensation-2026",
+    "reason": "既報",
+    "note": "12/29号の補てん記事と同内容"
+   },
+   {
+    "dedup_key": "deresute-service-resumed-2026",
+    "reason": "既報",
+    "note": "12/29号の記事と同内容"
+   },
+   {
+    "dedup_key": "netkeiba-cg-goods-2026",
+    "reason": "出典不足",
+    "note": "変更後の版が「在庫なし」のみで、読者に関わる変更か判断できない"
+   },
+   {
+    "dedup_key": "cg-apple-of-my-ai-goods-2026",
+    "reason": "出典不足",
+    "note": "商品一覧の名称差のみで品目の追加・終了か判別できず、12/24号で一覧の変動は報じ済み"
+   },
+   {
+    "dedup_key": "fan-thanks-yamanashi-collab-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cg-illumination-dere-supo-ar-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cinderella-player-premium-pass-pull-2026-12-31",
+    "reason": "個人の話題",
+    "note": "未確認の個人投稿"
+   },
+   {
+    "dedup_key": "cinderella-favorite-idol-show-and-tell-2026-12-30",
+    "reason": "個人の話題",
+    "note": "個人の投稿。cg面にculture枠は無い"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-royal-whiteday-2026",
+    "reason": "既報",
+    "note": "12/24号に価格・期間・発送まで掲載済み。受注締切は1月12日でまだ先"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12号に1月17日までの販売と価格を掲載済み。新事実・当日のトリガー無し"
+   },
+   {
+    "dedup_key": "fan-deresute-asuka-card-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "cg-dejimasu-naha-2026-phase2",
+    "reason": "既報",
+    "note": "12/29号に開催期間・描き下ろし・受注日程を掲載済み"
+   },
+   {
+    "dedup_key": "deresute-service-resume-2026",
+    "reason": "既報",
+    "note": "12/29号の記事と同内容"
+   }
+  ],
+  "cross_brand": []
+ }
+}

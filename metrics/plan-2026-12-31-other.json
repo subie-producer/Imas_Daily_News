@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "shiny-10-1th-premium-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "shiny面の shiny-10-1th-live-2027(同じ先行受付・1月3日23:59締切)が記事にしており、新しい事実もない。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "shiny-10-1th-premium-ticket-2027",
+    "reason": "重複",
+    "note": "shiny面の shiny-10-1th-live-2027(同じ先行受付・1月3日23:59締切)が記事にしており、新しい事実もない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

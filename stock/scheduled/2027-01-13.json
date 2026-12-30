@@ -415,5 +415,71 @@
   "src_candidate_id": "202612300223-grok-21",
   "companion_of": "sched-2027-01-13-cg-15th-orchestra-ticket-general-sale-2026-開始",
   "src_dedup_key": "cg-15th-orchestra-ticket-general-sale-2026"
+ },
+ {
+  "id": "sched-2027-01-13-sidem-animate-disaster-alarm-goods-2026-締切",
+  "dedup_key": "sidem-animate-disaster-alarm-goods-2026",
+  "brand": "sidem",
+  "subject": "SideM 防災セット・防犯ブザー予約締切",
+  "kind": "締切",
+  "note": "23:59までアニメイト通販・ムービック通販で予約できる最終日",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-13",
+  "title": "アニメイトでSideM防災セットと防犯ブザーを予約受付",
+  "url": "https://www.animate-onlineshop.jp/products/list.php?sci=0&smt=%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC+SideM&ss=5&sl=40&nf=1&spc=1&scc=&ssy=2027&ssm=6&sey=2027&sem=6&nd%5B%5D=7&utm_source=twitter&utm_medium=social&utm_campaign=animate_md_search_%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC+SideM_20261230",
+  "source_type": "当事者",
+  "facts": [
+   "アニメイト通販で『アイドルマスター SideM 315の防災セット』を予約受付中。価格は17,600円（税込）、発売日は2027年6月4日。",
+   "アニメイト通販で『アイドルマスター SideM 防犯ブザー』を予約受付中。各2,860円（税込）、発売日は2027年6月4日。",
+   "防犯ブザーの商品ページには眉見鋭心、花園百々人、天峰秀、古論クリス、北村想楽、葛之葉雨彦、九十九一希、兜大吾、秋月涼、牙崎漣、円城寺道流、大河タケル、山下次郎、舞田類、硲道夫、姫野かのん、橘志狼、岡村直央、水嶋咲、卯月巻緒、アスラン＝ベルゼビュートⅡ世、東雲荘一郎、神谷幸広、黒野玄武、紅井朱雀、伊瀬谷四季、若里春名、榊夏来、冬美旬、秋山隼人、清澄九郎、華村翔真、猫柳キリオ、信玄誠司、木村龍、握野英雄、蒼井享介、蒼井悠介、渡辺みのりの各デザインが掲載されている。",
+   "エンゲージメント: 中",
+   "言及アイドル: 眉見鋭心、花園百々人、天峰秀、古論クリス、北村想楽、葛之葉雨彦、九十九一希、兜大吾、秋月涼、牙崎漣、円城寺道流、大河タケル、山下次郎、舞田類、硲道夫、姫野かのん、橘志狼、岡村直央、水嶋咲、卯月巻緒、アスラン＝ベルゼビュートⅡ世、東雲荘一郎、神谷幸広、黒野玄武、紅井朱雀、伊瀬谷四季、若里春名、榊夏来、冬美旬、秋山隼人、清澄九郎、華村翔真、猫柳キリオ、信玄誠司、木村龍、握野英雄、蒼井享介、蒼井悠介、渡辺みのり"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "link_from": "https://x.com/animateinfo/status/2138183363219312771",
+  "src_candidate_id": "202612310219-grok-68"
+ },
+ {
+  "id": "sched-2027-01-13-sidem-animate-disaster-alarm-goods-2026-締切-src1",
+  "dedup_key": "sidem-animate-disaster-alarm-goods-2026",
+  "brand": "sidem",
+  "subject": "SideM 防災セット・防犯ブザー予約締切",
+  "kind": "締切",
+  "note": "23:59までアニメイト通販・ムービック通販で予約できる最終日",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-13",
+  "title": "ムービック「アイドルマスター SideM 防災セット／防犯ブザー」",
+  "url": "https://www.movic.jp/shop/special/sidem_bousaiset.aspx",
+  "source_type": "当事者",
+  "facts": [
+   "ムービック通販の商品ページは注文受付期間を2026年12月1日17時から2027年1月13日23時59分まで、発送予定時期を2027年6月4日頃発売予定と記載。取り扱い販路はアニメイト通販とムービック通販。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612310219-grok-68",
+  "companion_of": "sched-2027-01-13-sidem-animate-disaster-alarm-goods-2026-締切",
+  "src_dedup_key": "sidem-animate-disaster-alarm-goods-2026"
+ },
+ {
+  "id": "sched-2027-01-13-sidem-animate-disaster-alarm-goods-2026-締切-src2",
+  "dedup_key": "sidem-animate-disaster-alarm-goods-2026",
+  "brand": "sidem",
+  "subject": "SideM 防災セット・防犯ブザー予約締切",
+  "kind": "締切",
+  "note": "23:59までアニメイト通販・ムービック通販で予約できる最終日",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-13",
+  "title": "PR TIMES「『アイドルマスター SideM』より、315の防災セット・防犯ブザーが受注生産商品で登場！」(2026年12月1日)",
+  "url": "https://prtimes.com/main/html/rd/p/000009263.000016756.html",
+  "source_type": "当事者",
+  "facts": [
+   "株式会社アニメイトホールディングスが2026年12月1日17時に掲載したプレスリリースは、株式会社ムービックのSideM防災セットと防犯ブザーについて、受注期間を2026年12月1日から2027年1月13日まで、アニメイト通販・ムービック通信販売等で予約受付中と記載している。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612310219-grok-68",
+  "companion_of": "sched-2027-01-13-sidem-animate-disaster-alarm-goods-2026-締切",
+  "src_dedup_key": "sidem-animate-disaster-alarm-goods-2026"
  }
 ]

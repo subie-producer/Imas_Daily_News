@@ -831,5 +831,55 @@
   "src_candidate_id": "sched-2026-12-30-valiv-winter-break-2026-開始",
   "companion_of": "sched-2027-01-04-valiv-winter-break-2026-終了",
   "src_dedup_key": "valiv-winter-break-2026"
+ },
+ {
+  "id": "sched-2027-01-04-shiny-chugai-comiket109-2026-締切",
+  "dedup_key": "shiny-chugai-comiket109-2026",
+  "brand": "shiny",
+  "subject": "中外鉱業 コミケ109シャニマス新作グッズ 通販予約締切",
+  "kind": "締切",
+  "note": "通販予約の最終日(23:59まで)。シャニマス商品は2027年3月以降のお届け予定",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-04",
+  "title": "中外鉱業 新作グッズ コミックマーケット109で販売（シャイニーカラーズ）",
+  "url": "https://idolmaster-official.jp/news/01_20583",
+  "source_type": "公式",
+  "facts": [
+   "中外鉱業の「アイドルマスター シャイニーカラーズ」新作グッズが「コミックマーケット109」で販売決定",
+   "ゲーム内イラストを使用した商品、ライブやイベントで活躍する応援グッズ、日常使いの商品などを展開",
+   "開催日: 2026年12月29日(火)〜12月31日(木)",
+   "時間: 10:30～17:00（1・2日目のみ。最終日3日目は16:00）",
+   "会場: 東京ビッグサイト 南展示棟 南3ホール",
+   "ブース: 中外鉱業ブース（No.2241）",
+   "特設サイト: https://www.chugai-contents.jp/blog/event/c109/",
+   "お問合せ先: 中外鉱業株式会社 https://www.chugai-contents.jp/",
+   "エンゲージメント: 中"
+  ],
+  "via": "watch",
+  "verify": "confirmed",
+  "event_date": "2026-12-29",
+  "deadline": "2026-12-31",
+  "src_candidate_id": "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽"
+ },
+ {
+  "id": "sched-2027-01-04-shiny-chugai-comiket109-2026-締切-src1",
+  "dedup_key": "shiny-chugai-comiket109-2026",
+  "brand": "shiny",
+  "subject": "中外鉱業 コミケ109シャニマス新作グッズ 通販予約締切",
+  "kind": "締切",
+  "note": "通販予約の最終日(23:59まで)。シャニマス商品は2027年3月以降のお届け予定",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-04",
+  "title": "中外鉱業「コミックマーケット109｜中外鉱業株式会社」",
+  "url": "https://www.chugai-contents.jp/blog/event/c109/",
+  "source_type": "公式",
+  "facts": [
+   "通販予約の締切は2027年1月4日23時59分。シャニマス商品は2027年3月以降お届け予定。一部商品は準備数に達し次第、予約受付を終了する場合がある。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "sched-2026-12-31-shiny-chugai-comiket109-2026-千秋楽",
+  "companion_of": "sched-2027-01-04-shiny-chugai-comiket109-2026-締切",
+  "src_dedup_key": "shiny-chugai-comiket109-2026"
  }
 ]

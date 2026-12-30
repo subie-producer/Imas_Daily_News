@@ -196,5 +196,34 @@
   "src_candidate_id": "202612251236-watch-0",
   "companion_of": "sched-2027-02-06-shiny-orchestra-radiant-chord-2027-結果",
   "src_dedup_key": "shiny-orchestra-concert-2027-radiant-chord"
+ },
+ {
+  "id": "sched-2027-02-06-gaku-battlespirits-collab-booster-2027-締切",
+  "dedup_key": "gaku-battlespirits-collab-booster-2027",
+  "brand": "gaku",
+  "subject": "バトスピ学マスコラボブースター Amazon予約のキャンセル期限",
+  "kind": "締切",
+  "note": "2月7日以降はキャンセルできなくなる前の最終日で、予約内容を見直せる",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-02-07",
+  "title": "バトルスピリッツ コラボブースター 学園アイドルマスター 輝けるアイドル",
+  "url": "https://www.amazon.co.jp/dp/B0HN6T84GW",
+  "source_type": "当事者",
+  "facts": [
+   "商品名: バトルスピリッツ コラボブースター 学園アイドルマスター 輝けるアイドル【26RCB03】",
+   "商品形態: BOX",
+   "1BOX：16パック入り",
+   "全104種",
+   "価格: 6,300円(税込)",
+   "発売予定日: 2027年2月27日",
+   "予約受付中",
+   "この商品は、2027年2月7日以降は予約注文をキャンセルすることができません。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-02-27",
+  "link_from": "https://x.com/tomo00000526/status/2138296556595937716",
+  "src_candidate_id": "202612310219-grok-79"
  }
 ]

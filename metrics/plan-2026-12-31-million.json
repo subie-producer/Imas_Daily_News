@@ -1,0 +1,329 @@
+{
+ "decisions": {
+  "million-emergency-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号で再開は年明け以降と既報。新事実・当日トリガー無し"
+  },
+  "million-live-maintenance-new-year-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号の記事と同内容(12/28の進捗報告)"
+  },
+  "million-countdown-2026-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-9-5th-anniversary-24-7-livestream-schedule-change-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "延期済みで同時刻は過去コミュ上映。同じ出来事として統合"
+  },
+  "million-renai-road-runner-idol-grand-prix-pv": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号でPV延期を既報。新事実無し"
+  },
+  "mirishita-maintenance-restart-after-new-year-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12-29号と同内容"
+  },
+  "million-platinum-trust-13-outside-isotope-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "内容は再開見込みの既報。想定心理外は11月に終了済み"
+  },
+  "million-signed-illustration-campaign-b-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の応募表明の投稿のみ"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "先行の受付期間・当落・入金は12-08、12-25号で既報。締切1/4は3日以内でなく新事実も無い"
+  },
+  "fan-guitar-cover-sparkers-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の演奏動画。culture は general 面のみ"
+  },
+  "fan-mirishita-art-share-2026-12-31": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のファンアート投稿。culture は general 面のみ"
+  },
+  "million-december-tanzanite-2026": {
+   "action": "article",
+   "angle": "12月誕生石タンザナイトのHappy Price販売は本日23時59分まで、無償ミリオンジュエル150個で購入できる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "million-half-anniv-free-10-gacha-2026": {
+   "action": "article",
+   "angle": "10回プラチナガシャの1日1回無料キャンペーンは本日14時59分で終了、無料で引ける最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "素材は多いが主題の事実は少ない"
+  },
+  "million-blue-zeal-linkage-gacha-2026": {
+   "action": "article",
+   "angle": "ミリオンリンケージ「Blue Zeal：在りし日の青炎編」ガシャは本日14時59分まで。限定SSRの千早とジュリア、リンケージ限定マスターピースセットも同時刻に終了",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "マスターピースセットを統合した記事"
+  },
+  "million-blue-zeal-masterpiece-set-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-blue-zeal-linkage-gacha-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じリンケージ施策で終了時刻も同じ"
+  },
+  "million-9-5th-anniversary-24-7-livestream-schedule-change-2026": {
+   "action": "article",
+   "angle": "年越し配信「カウントダウン」は延期され、本日23時40分から9.5周年24/7配信で過去のコミュ上映会の映像が流れる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "カウントダウン延期の主題を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-december-tanzanite-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "12月誕生石タンザナイトのHappy Price販売は本日23時59分まで、無償ミリオンジュエル150個で購入できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "million-december-tanzanite-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-million-december-tanzanite-2026-締切",
+     "sched-2026-12-31-million-december-tanzanite-2026-締切-src1",
+     "sched-2026-12-31-million-december-tanzanite-2026-締切-src2",
+     "sched-2026-12-31-million-december-tanzanite-2026-締切-src3",
+     "sched-2026-12-31-million-december-tanzanite-2026-締切-src4"
+    ]
+   },
+   {
+    "slug": "million-half-anniv-free-10-gacha-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "10回プラチナガシャの1日1回無料キャンペーンは本日14時59分で終了、無料で引ける最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "million-half-anniv-free-10-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src1",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src2",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src3",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src4",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src5",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src6",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src7",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src8",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src9",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src10",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src11",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src12",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src13",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src14",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src15",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src16",
+     "sched-2026-12-31-million-half-anniv-free-10-gacha-2026-締切-src17"
+    ]
+   },
+   {
+    "slug": "million-blue-zeal-linkage-gacha-2026",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリオンリンケージ「Blue Zeal：在りし日の青炎編」ガシャは本日14時59分まで。限定SSRの千早とジュリア、リンケージ限定マスターピースセットも同時刻に終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "million-blue-zeal-linkage-gacha-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src1",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src2",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src3",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src4",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src5",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src6",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src7",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src8",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src9",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src10",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src11",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src12",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src13",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src14",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src15",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src16",
+     "sched-2026-12-31-million-blue-zeal-linkage-gacha-2026-締切-src17",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src1",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src2",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src3",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src4",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src5",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src6",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src7",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src8",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src9",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src10",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src11",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src12",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src13",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src14",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src15",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src16",
+     "sched-2026-12-31-million-blue-zeal-masterpiece-set-2026-締切-src17"
+    ]
+   },
+   {
+    "slug": "million-9-5th-anniversary-24-7-livestream-schedule-change-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "年越し配信「カウントダウン」は延期され、本日23時40分から9.5周年24/7配信で過去のコミュ上映会の映像が流れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "million-9-5th-anniversary-24-7-livestream-schedule-change-2026",
+    "candidate_ids": [
+     "sched-2026-12-31-million-9-5th-anniversary-24-7-livestream-schedule-change-2026-開始",
+     "sched-2026-12-31-million-9-5th-anniversary-24-7-livestream-schedule-change-2026-開始-src1",
+     "202612300733-explore-8",
+     "202612301232-explore-3",
+     "sched-2026-12-31-million-countdown-2026-2027-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-emergency-maintenance-2026",
+    "reason": "既報",
+    "note": "12-29号で再開は年明け以降と既報。新事実・当日トリガー無し"
+   },
+   {
+    "dedup_key": "million-live-maintenance-new-year-2026",
+    "reason": "既報",
+    "note": "12-29号の記事と同内容(12/28の進捗報告)"
+   },
+   {
+    "dedup_key": "million-renai-road-runner-idol-grand-prix-pv",
+    "reason": "既報",
+    "note": "12-29号でPV延期を既報。新事実無し"
+   },
+   {
+    "dedup_key": "mirishita-maintenance-restart-after-new-year-2026",
+    "reason": "既報",
+    "note": "12-29号と同内容"
+   },
+   {
+    "dedup_key": "million-platinum-trust-13-outside-isotope-2026",
+    "reason": "既報",
+    "note": "内容は再開見込みの既報。想定心理外は11月に終了済み"
+   },
+   {
+    "dedup_key": "million-signed-illustration-campaign-b-2026",
+    "reason": "個人の話題",
+    "note": "個人の応募表明の投稿のみ"
+   },
+   {
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "reason": "既報",
+    "note": "先行の受付期間・当落・入金は12-08、12-25号で既報。締切1/4は3日以内でなく新事実も無い"
+   },
+   {
+    "dedup_key": "fan-guitar-cover-sparkers-2026-12-31",
+    "reason": "個人の話題",
+    "note": "ファン個人の演奏動画。culture は general 面のみ"
+   },
+   {
+    "dedup_key": "fan-mirishita-art-share-2026-12-31",
+    "reason": "個人の話題",
+    "note": "個人のファンアート投稿。culture は general 面のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1262,5 +1262,68 @@
   "src_candidate_id": "202612300223-grok-21",
   "companion_of": "sched-2027-01-20-cg-15th-orchestra-ticket-general-sale-2026-締切",
   "src_dedup_key": "cg-15th-orchestra-ticket-general-sale-2026"
+ },
+ {
+  "id": "sched-2027-01-20-live-carnival-2026-winter-rescheduled-開始",
+  "dedup_key": "live-carnival-2026-winter-rescheduled",
+  "brand": "cg",
+  "subject": "デレステ「LIVE Carnival～2026 Winter～」開始",
+  "kind": "開始",
+  "note": "0時から延期されていたイベントが始まり、デレステで遊べる。",
+  "reserved_on": "2026-12-31",
+  "occurs_on": "2027-01-20",
+  "title": "「LIVE Carnival～2026 Winter～」開催日程変更",
+  "url": "https://gamewith.jp/gamedb/183/articles/68009",
+  "source_type": "二次情報",
+  "facts": [
+   "12月23日(水)に始まる予定だったイベント「LIVE Carnival～2026 Winter～」は、2027年1月20日(水)0時から2027年2月2日(火)20時59分までの開催に変更される予定。",
+   "エンゲージメント: 高"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "event_date": "2027-01-20",
+  "deadline": "2027-02-02",
+  "src_candidate_id": "202612300223-explore-1"
+ },
+ {
+  "id": "sched-2027-01-20-tours-live-photo-fuyuko-set-2026-12-終了",
+  "dedup_key": "tours-live-photo-fuyuko-set-2026-12",
+  "brand": "joint",
+  "subject": "ツアマス S2弾ツアーズレア導入期間終了",
+  "kind": "終了",
+  "note": "導入期間が1/21 1:59に終わる前日。S2弾ツアーズレアを入手できる最後の日",
+  "reserved_on": "2026-12-31",
+  "title": "ツアマス公式が冬優子の演出セットを使ったライブフォトを紹介",
+  "url": "https://x.com/TOURS_imas/status/2138107830851047746",
+  "source_type": "公式",
+  "facts": [
+   "ツアマス公式が『ツアマス』ハート盛りとしてライブフォトを紹介した。",
+   "紹介されたライブフォトは、S2弾ツアーズレアに収録されている『演出セット:ver.Fuyuko』を使っている。",
+   "公式投稿は、他の演出やSPアピールと組み合わせると、よりアイドルをキュートに撮影できると案内した。",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202612310219-grok-99"
+ },
+ {
+  "id": "sched-2027-01-20-tours-live-photo-fuyuko-set-2026-12-終了-src1",
+  "dedup_key": "tours-live-photo-fuyuko-set-2026-12",
+  "brand": "joint",
+  "subject": "ツアマス S2弾ツアーズレア導入期間終了",
+  "kind": "終了",
+  "note": "導入期間が1/21 1:59に終わる前日。S2弾ツアーズレアを入手できる最後の日",
+  "reserved_on": "2026-12-31",
+  "title": "【ツアマス】アイドルマスター ツアーズ 公式サイト「『S2弾Ex』が2026年12月22日より開始!」(2026.12.16)",
+  "url": "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/news/20261216.html",
+  "source_type": "公式",
+  "facts": [
+   "S2弾Exツアーズレアカードは全30種（ランダム）。導入期間は2026年12月22日7時から2027年1月20日25時59分まで。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202612310219-grok-99",
+  "companion_of": "sched-2027-01-20-tours-live-photo-fuyuko-set-2026-12-終了",
+  "src_dedup_key": "tours-live-photo-fuyuko-set-2026-12"
  }
 ]

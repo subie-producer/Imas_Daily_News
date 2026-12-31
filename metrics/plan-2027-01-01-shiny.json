@@ -1,0 +1,1220 @@
+{
+ "decisions": {
+  "shanison-nocchill-itsuka-no-kimie-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の楽曲・3DMV追加は同日の記事で既報"
+  },
+  "shanison-camera-mode-song-update-7": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "カメラ対応曲第7弾9曲追加は12/31の記事で既報"
+  },
+  "shanison-event-daiben-wa-iranai": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予告段階の内容で、開催は12/31に記事化済み"
+  },
+  "shiny-yukiakari-memories-gacha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/31 23:59に終了済み"
+  },
+  "shiny-christmas-costumes-holy-night-mariage-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/31 23:59に販売終了済み"
+  },
+  "shiny-mano-blancia-vianezue-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/31 23:59に販売終了済み"
+  },
+  "shiny-amana-birthday-packs-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み。12/31の記事で既報"
+  },
+  "shiny-tenka-birthday-packs-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "終了済み。12/31の記事で既報"
+  },
+  "shiny-noctchill-daiben-wa-iranai-2026": {
+   "action": "roundup",
+   "angle": "シャニソンのノクチル新曲イベント「代弁はいらない」開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-palmier-rainview-pickup-2026": {
+   "action": "roundup",
+   "angle": "シャニソンのノクチル新ピックアップガシャ(パルミエーレインビュー)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-card-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の記事と同内容"
+  },
+  "shiny-tsunagaru-kokoro-stage-2027": {
+   "action": "article",
+   "angle": "283ステージイベント「『繋がる心』ステージ」が本日開始し、心得を習得した状態でプロデュースできる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約:開始日"
+  },
+  "shiny-count-out-2027": {
+   "action": "article",
+   "angle": "シナリオイベント「count out」が本日開幕し、報酬はSSRサポート【ホームワーク】七草にちか",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約:開幕。報酬アイドルは新しい事実"
+  },
+  "shiny-new-year-pass-2027": {
+   "action": "article",
+   "angle": "160円の「2027新春記念パス」が販売開始、最大25日分で無償フェザージュエル最大4,150個などを獲得できる",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約:発売。報酬内訳が新しい事実"
+  },
+  "shiny-fuku-dance-stamp-gacha-2027": {
+   "action": "article",
+   "angle": "新UR七草にちか・有栖川夏葉が登場する「福が来りて舞い踊る」スタンプガシャが開催、P-URにTrue End2も",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "21,40を統合"
+  },
+  "shiny-release-888-lottery-gacha-2027": {
+   "action": "roundup",
+   "angle": "リリース8年8ヶ月8日記念の有償限定ガシャ(運試し・ステップアップ・スタンプ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shanison-dai-ben-wa-iranai-2026": {
+   "action": "roundup",
+   "angle": "シャニソンのノクチル新曲イベント「代弁はいらない」開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shanison-ashita-no-sora-wa-bokura-iro-2026": {
+   "action": "roundup",
+   "angle": "シャニソン「明日の空は僕ら色」ピックアップガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shanison-itsuka-no-kimi-e-3dmv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の記事で既報"
+  },
+  "shanison-camera-mode-mission-7-2026": {
+   "action": "roundup",
+   "angle": "定点カメラ・縦画面フォーカスモード記念ミッション第7弾が開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-888-anniversary-luck-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-release-888-lottery-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-nichika-natsuha-stamp-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fuku-dance-stamp-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-kimono-idol-select-step-up-gacha-2027": {
+   "action": "roundup",
+   "angle": "新年の有償限定ガシャ(着物アイドルセレクトなど)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-luck-gasha-2027": {
+   "action": "roundup",
+   "angle": "新年の有償限定ガシャ(新春超運試し)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-2027-p-idol-gasha": {
+   "action": "roundup",
+   "angle": "謹賀新年称号入り2027Pアイドルガシャ(1/11まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-costume-request-2027": {
+   "action": "article",
+   "angle": "ライブ衣装リクエストのアンケートは1月3日23:59まで、未着用のユニット衣装から選んで理由を回答",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切2日前。25,66を統合"
+  },
+  "shiny-9th-unit-produce-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25記事と同内容、締切1/17でトリガー無し"
+  },
+  "shiny-pj-refrac7ions-complete-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "事実が乏しい公式投稿"
+  },
+  "shiny-sonic-heart-and-signal-rerun-gasha-2026": {
+   "action": "roundup",
+   "angle": "Sonic Heart (and Signal)復刻ピックアップガシャ開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-palmier-rain-view-gasha-2026": {
+   "action": "roundup",
+   "angle": "ノクチル新ピックアップガシャ(パルミエーレインビュー)開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-kogane-30ms-kit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン製作の投稿"
+  },
+  "shiny-oogiri-buzz-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-new-year-fukubukuro-2027": {
+   "action": "article",
+   "angle": "天井社長の福袋パッケージが販売、ミニ招き猫と2027年1月1日付の各種確定ガシャチケットが入る",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "はづき・ピース付きパッケージも統合"
+  },
+  "shiny-towakore-support-hazuki-package-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-fukubukuro-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-towakore-produce-hazuki-package-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-fukubukuro-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-cast-collection-hazuki-package-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-fukubukuro-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-natsuha-piece-package-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-fukubukuro-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-nichika-piece-package-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-fukubukuro-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-ur-feather-jewel-sale-2027": {
+   "action": "roundup",
+   "angle": "新年・新UR記念のフェザージュエルセール(ブラウザ版限定)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-feather-jewel-increase-sale-2027": {
+   "action": "roundup",
+   "angle": "フェザージュエル増量セール(ブラウザ版限定)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-fuku-mai-odorugacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-fuku-dance-stamp-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-omikuji-2027": {
+   "action": "roundup",
+   "angle": "新年特別企画「シャニマスおみくじ」開催中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-2026-2027-new-year-card-gacha": {
+   "action": "roundup",
+   "angle": "2026-2027年 年賀状付きガシャ(ボイス付き)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-release-8-years-8-months-8-days-step-up-gacha": {
+   "action": "roundup",
+   "angle": "8年8ヶ月8日記念ステップアップガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-release-8-years-8-months-8-days-stamp-gacha": {
+   "action": "roundup",
+   "angle": "8年8ヶ月8日記念限定入りスタンプガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-2027-new-year-pass": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-pass-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-match-live-update-2027-01": {
+   "action": "roundup",
+   "angle": "MATCH LIVEの更新",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-283-stage-luka-chromatic-shift-outfit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ルカの衣装追加は12/24の記事で既報"
+  },
+  "shiny-song-2027-new-year-login-bonus": {
+   "action": "roundup",
+   "angle": "シャニソンのお正月ログインボーナス(毎日プリズムジュエル350個など)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-2027-new-year-title-bonus": {
+   "action": "roundup",
+   "angle": "シャニソン新春ガシャの謹賀新年称号30種",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-goods-final-2027": {
+   "action": "article",
+   "angle": "ノクチル公演グッズ事前販売ファイナルの受注は1月3日まで、価格とラインナップ",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切2日前"
+  },
+  "shiny-song-for-prism-carrier-payment-campaign-2027": {
+   "action": "roundup",
+   "angle": "シャニソンのキャリア決済キャンペーン(1/12まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-soniha-return-login-gacha-tickets-2027": {
+   "action": "roundup",
+   "angle": "ソニハ再登場記念のログインガシャチケット",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-itsuka-no-kimi-e-noctchill-3dmv-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31の記事で既報"
+  },
+  "shiny-fixed-camera-vertical-focus-mission-7-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shanison-camera-mode-mission-7-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-season-39-pass-2027": {
+   "action": "roundup",
+   "angle": "シーズン39「緋の日ことほぐ」シーズンパス(1/28まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-sonic-heart-login-bonus-pass-2027": {
+   "action": "roundup",
+   "angle": "Sonic Heart (and Signal)ログインボーナスパス",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-sonic-heart-photo-frames-2027": {
+   "action": "roundup",
+   "angle": "Sonic Heart (and Signal)フォトフレーム販売",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-sonic-heart-return-jewel-sale-2027": {
+   "action": "roundup",
+   "angle": "ソニハ復刻記念の1回限定ジュエルセール",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-refractions-soniha-stepup-rerun-2026": {
+   "action": "roundup",
+   "angle": "【復刻】PJ: REFRAC7IONS ソニハガシャのステップアップ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-sonic-heart-signal-rerun-2026": {
+   "action": "roundup",
+   "angle": "Sonic Heart (and Signal)復刻ピックアップガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-ashita-no-sora-stepup-2026": {
+   "action": "roundup",
+   "angle": "「明日の空は僕ら色」ステップアップガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-daiben-wa-iranai-2026": {
+   "action": "roundup",
+   "angle": "ノクチル新曲イベント「代弁はいらない」",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shinyson-noctchill-palmier-rainview-gacha-2026": {
+   "action": "roundup",
+   "angle": "ノクチル新ピックアップガシャ",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-7th-spiral-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/30の記事と同内容、締切1/11でトリガー無し"
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22・12/27の記事で既報、締切1/24でトリガー無し"
+  },
+  "shiny-live-costume-request": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-costume-request-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "fan-pooool-asakura-toru-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-new-year-pass-fan-reactions-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-fan-new-year-gacha-pull-nichika-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-fan-new-year-pass-gacha-pull-luka-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-fan-new-year-pass-gacha-pull-kogane-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-song-fan-new-year-gacha-pull-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-fan-new-year-gacha-pull-nichika-2027-b": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-song-fan-gacha-pull-amana-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-gasha-package-ending-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12/31までの終了告知"
+  },
+  "shiny-new-year-free-gacha-reports-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-towakore-step-up-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "歳末パッケージは12/31で販売終了"
+  },
+  "shiny-scenario-count-out-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-count-out-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-refrac7ions-live-survey-2026": {
+   "action": "article",
+   "angle": "「Still blue」公演アンケートの回答期限は1月4日、あと3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約:締切前"
+  },
+  "shiny-chugai-comiket109-2026": {
+   "action": "article",
+   "angle": "中外鉱業のコミケ109新作グッズ、通販予約は1月4日23:59まで",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約:締切前。会場販売は終了、通販予約が対象"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-tsunagaru-kokoro-stage-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "283ステージイベント「『繋がる心』ステージ」が本日開始し、心得を習得した状態でプロデュースできる",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+    "candidate_ids": [
+     "202612312334-explore-4",
+     "202701010222-grok-43",
+     "sched-2027-01-01-shiny-tsunagaru-kokoro-stage-2027-開始"
+    ]
+   },
+   {
+    "slug": "shiny-count-out-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "シナリオイベント「count out」が本日開幕し、報酬はSSRサポート【ホームワーク】七草にちか",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-count-out-2027",
+    "candidate_ids": [
+     "202612312334-explore-5",
+     "202701010222-explore-1",
+     "202701010222-grok-67",
+     "sched-2027-01-01-shiny-scenario-count-out-2027-開幕"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-pass-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "160円の「2027新春記念パス」が販売開始、最大25日分で無償フェザージュエル最大4,150個などを獲得できる",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "shiny-new-year-pass-2027",
+    "candidate_ids": [
+     "202701010222-explore-2",
+     "sched-2027-01-01-shiny-new-year-pass-2027-発売",
+     "202701010222-grok-68"
+    ]
+   },
+   {
+    "slug": "shiny-fuku-dance-stamp-gacha-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "新UR七草にちか・有栖川夏葉が登場する「福が来りて舞い踊る」スタンプガシャが開催、P-URにTrue End2も",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-fuku-dance-stamp-gacha-2027",
+    "candidate_ids": [
+     "202701010222-explore-3",
+     "202701010222-grok-41",
+     "202701010222-grok-150",
+     "202701010222-grok-151",
+     "202701010222-grok-152",
+     "202701010222-grok-61"
+    ]
+   },
+   {
+    "slug": "shiny-live-costume-request-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ライブ衣装リクエストのアンケートは1月3日23:59まで、未着用のユニット衣装から選んで理由を回答",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-live-costume-request-2027",
+    "candidate_ids": [
+     "202701010222-grok-46",
+     "202701010222-grok-153",
+     "202701010222-grok-89",
+     "202701010222-grok-156"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-fukubukuro-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "天井社長の福袋パッケージが販売、ミニ招き猫と2027年1月1日付の各種確定ガシャチケットが入る",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "shiny-new-year-fukubukuro-2027",
+    "candidate_ids": [
+     "202701010222-grok-53",
+     "202701010222-grok-54",
+     "202701010222-grok-55",
+     "202701010222-grok-56",
+     "202701010222-grok-57",
+     "202701010222-grok-58"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-final-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチル公演グッズ事前販売ファイナルの受注は1月3日まで、価格とラインナップ",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "candidate_ids": [
+     "202701010222-grok-73",
+     "202701010222-grok-154"
+    ]
+   },
+   {
+    "slug": "shiny-refrac7ions-live-survey-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「Still blue」公演アンケートの回答期限は1月4日、あと3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "shiny-refrac7ions-live-survey-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-shiny-refrac7ions-live-survey-2026-締切前"
+    ]
+   },
+   {
+    "slug": "shiny-chugai-comiket109-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "中外鉱業のコミケ109新作グッズ、通販予約は1月4日23:59まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-chugai-comiket109-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前",
+     "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前-src1"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "シャニソンのノクチル新曲イベント「代弁はいらない」開催中",
+    "lead_score": 0,
+    "dedup_key": "shiny-noctchill-daiben-wa-iranai-2026",
+    "candidate_ids": [
+     "202612311834-explore-7",
+     "202612311834-explore-8",
+     "202701010222-explore-4",
+     "202701010222-explore-5",
+     "202701010222-explore-6",
+     "202701010222-explore-8",
+     "202701010222-grok-42",
+     "202701010222-grok-44",
+     "202701010222-grok-45",
+     "202701010222-grok-49",
+     "202701010222-grok-50",
+     "202701010222-grok-59",
+     "202701010222-grok-60",
+     "202701010222-grok-62",
+     "202701010222-grok-63",
+     "202701010222-grok-65",
+     "202701010222-grok-66",
+     "202701010222-grok-69",
+     "202701010222-grok-71",
+     "202701010222-grok-72",
+     "202701010222-grok-74",
+     "202701010222-grok-75",
+     "202701010222-grok-78",
+     "202701010222-grok-79",
+     "202701010222-grok-80",
+     "202701010222-grok-81",
+     "202701010222-grok-82",
+     "202701010222-grok-83",
+     "202701010222-grok-84",
+     "202701010222-grok-85",
+     "202701010222-grok-86",
+     "202701010222-grok-40",
+     "202701010222-grok-77"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shanison-nocchill-itsuka-no-kimie-2026",
+    "reason": "既報",
+    "note": "12/31の楽曲・3DMV追加は同日の記事で既報"
+   },
+   {
+    "dedup_key": "shanison-camera-mode-song-update-7",
+    "reason": "既報",
+    "note": "カメラ対応曲第7弾9曲追加は12/31の記事で既報"
+   },
+   {
+    "dedup_key": "shanison-event-daiben-wa-iranai",
+    "reason": "既報",
+    "note": "予告段階の内容で、開催は12/31に記事化済み"
+   },
+   {
+    "dedup_key": "shiny-yukiakari-memories-gacha-2026",
+    "reason": "その他",
+    "note": "12/31 23:59に終了済み"
+   },
+   {
+    "dedup_key": "shiny-christmas-costumes-holy-night-mariage-2026",
+    "reason": "その他",
+    "note": "12/31 23:59に販売終了済み"
+   },
+   {
+    "dedup_key": "shiny-mano-blancia-vianezue-2026",
+    "reason": "その他",
+    "note": "12/31 23:59に販売終了済み"
+   },
+   {
+    "dedup_key": "shiny-amana-birthday-packs-2026",
+    "reason": "既報",
+    "note": "終了済み。12/31の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-tenka-birthday-packs-2026",
+    "reason": "既報",
+    "note": "終了済み。12/31の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-new-year-card-2027",
+    "reason": "既報",
+    "note": "12/31の記事と同内容"
+   },
+   {
+    "dedup_key": "shanison-itsuka-no-kimi-e-3dmv-2026",
+    "reason": "既報",
+    "note": "12/31の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-9th-unit-produce-goods-2027",
+    "reason": "既報",
+    "note": "12/25記事と同内容、締切1/17でトリガー無し"
+   },
+   {
+    "dedup_key": "shiny-pj-refrac7ions-complete-2026",
+    "reason": "その他",
+    "note": "事実が乏しい公式投稿"
+   },
+   {
+    "dedup_key": "fan-kogane-30ms-kit-2027",
+    "reason": "個人の話題",
+    "note": "ファン製作の投稿"
+   },
+   {
+    "dedup_key": "shiny-oogiri-buzz-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-283-stage-luka-chromatic-shift-outfit-2027",
+    "reason": "既報",
+    "note": "ルカの衣装追加は12/24の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-itsuka-no-kimi-e-noctchill-3dmv-2026",
+    "reason": "既報",
+    "note": "12/31の記事で既報"
+   },
+   {
+    "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+    "reason": "既報",
+    "note": "12/30の記事と同内容、締切1/11でトリガー無し"
+   },
+   {
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "reason": "既報",
+    "note": "12/22・12/27の記事で既報、締切1/24でトリガー無し"
+   },
+   {
+    "dedup_key": "fan-pooool-asakura-toru-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-new-year-pass-fan-reactions-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-fan-new-year-gacha-pull-nichika-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-fan-new-year-pass-gacha-pull-luka-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-fan-new-year-pass-gacha-pull-kogane-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-song-fan-new-year-gacha-pull-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-fan-new-year-gacha-pull-nichika-2027-b",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-song-fan-gacha-pull-amana-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-gasha-package-ending-2026",
+    "reason": "その他",
+    "note": "12/31までの終了告知"
+   },
+   {
+    "dedup_key": "shiny-new-year-free-gacha-reports-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-towakore-step-up-gasha-2026",
+    "reason": "その他",
+    "note": "歳末パッケージは12/31で販売終了"
+   }
+  ],
+  "cross_brand": []
+ }
+}

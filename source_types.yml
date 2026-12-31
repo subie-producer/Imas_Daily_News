@@ -153,6 +153,7 @@ x_mirror_domains:
 # --- 二次情報: 他所の発表を写して伝えている情報源(規程2.5) ---
 # 法人運営か個人運営かは問わない。自ら取材・発表していないものはここ。
 secondary_domains:
+  - teapaw.org            # 合議で追加: 公式Xの投稿を写す代理サイト。投稿の表示は身元の根拠にならない
   - gogotsu.com           # 合議で追加: 公式SNS・運営案内の言い換え。独自取材の形跡なし
   - nack5.co.jp           # 合議で追加: オリコン配信の記事で、声優の本人Xの結婚発表を写して伝えている
   - pamisoku.com          # 合議で追加: 他所の発表やX投稿を「報じられている」と写すまとめ媒体。自ら取材した形跡なし
@@ -605,6 +606,8 @@ video_ids:
     - sm18526341          # 機械で追加: nicovideo.jp/user/17835786「iM@S 6th Anniversary Live - キラ」
     - LSkzNm3AzHk         # 機械で追加: @TogawaNonoha「〖 世界のアソビ大全51 〗遊び…？いいえ、ののは vs ま」
   公式:
+    - fLQp3YzmA0k         # 機械で追加: @imas-official「【学マス】期間限定_初星フェス「ガラクタロード」_ことね_ラ」
+    - rZmQLcffzAQ         # 機械で追加: @imas-official「【1話】アニメ「アイドルマスター」【公式アニメ全話】【アイド」
     - 1MpKENW5nV4         # 機械で追加: @imas-official「【学マス】CM「わっはっは 引きまくろうぜ！ ことね編」【ア」
     - n0Frnyc7STg         # 機械で追加: @project_imas_va-liv「【期間限定】＜全編公開＞PRODUCER MEETING 2」
     - JGwqkAazUWs         # 機械で追加: @imas-official「【DAY2】学園アイドルマスター The 2nd Perio」
@@ -715,6 +718,7 @@ video_ids:
     - Y3n-42r-m0A   # 上水流宇宙(ヴイアラ)配信「朝活」
     - wgCWiC2SQPw   # アイドルマスターチャンネル(@imas-official)「CLASH M@TCH!!」開催決定PV
   準公式:
+    - F0Cv8oNlerc         # 機械で追加: @Lantis「315プロNight! チラ見せ聞かせ！第592回 #sid」
     - tlC3dksqoSo         # 機械で追加: @Lantis「【シャニマス】放課後クライマックスガールズ「After th」
     - C74dmQcEeEU         # 機械で追加: @Lantis「【SideM】THE IDOLM@STER SideM ～W」
     - 9_aPqal6h84         # 機械で追加: @ColumbiaMusicJp「【シンデレラガールズ】デレステ10thツアー千秋楽PV①【ア」
@@ -842,6 +846,40 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - zJHuCgjrFy6m3gA     # 合議で追加: 個人による新年初ガシャでの七草にちか獲得報告
+    - yktkmgkj            # 合議で追加: 個人によるTVCM記念ガシャ情報の共有
+    - wataru012           # 合議で追加: 個人によるプレミアムパス特典の無料10連の共有
+    - vzQFMn8kLCrMlWc     # 合議で追加: 個人による新春パスでの月岡恋鐘獲得報告
+    - tororouma25         # 合議で追加: 個人によるTVCM記念ガシャ情報の共有
+    - toneriko183         # 合議で追加: 個人による桜守歌織の温泉テーマのファンイラスト
+    - tantaka_p           # 合議で追加: 個人名義とみられるヴイアラプロミ昼の部アーカイブ案内
+    - shinou_zero         # 合議で追加: 個人による学マス花海咲季プラモ掲載の紹介
+    - pumpking113         # 合議で追加: 個人によるデレステ無料ガシャの情報共有
+    - palo_mayoiinu       # 合議で追加: 個人によるカードフォリオとMRカード収集の投稿
+    - ntkm_click          # 合議で追加: 個人による新春ガシャでの七草にちか獲得報告
+    - nidosuke            # 合議で追加: 個人によるトイボ公演のコール要望の投稿
+    - nan_nan_244         # 合議で追加: 個人による花海咲季のコスプレ写真の投稿
+    - mp89sm              # 合議で追加: 個人によるデレマスグッズ交換の募集
+    - mgmg58g             # 合議で追加: 個人によるリーリヤとの一年の振り返り投稿
+    - megalenp            # 合議で追加: 個人による月岡恋鐘の30MSキット完成報告
+    - mayamaya475405a     # 合議で追加: 個人によるシャニマス新春パスへの反応投稿
+    - machi_tw            # 合議で追加: 個人による浅倉透のカードとの出会いの投稿
+    - kuku89375969        # 合議で追加: 個人によるヴイアライヴ名古屋後の奈良訪問予定
+    - konoha_zilf         # 合議で追加: 個人によるシャニマス大喜利ブームへの言及
+    - haruteeru           # 合議で追加: 個人によるシャニソンでの大崎甘奈獲得報告
+    - hanabi_com          # 合議で追加: 個人の推し活の手紙にSideMのフレーズを投稿
+    - gita_TRPG           # 合議で追加: 個人による学マスソート結果の共有
+    - dutchryu            # 合議で追加: 個人によることねのライブ映像の紹介投稿
+    - bird_33_BOS         # 合議で追加: 個人が版画で作った年賀状の投稿
+    - ase0148             # 合議で追加: 個人によるミリオン関連の一年振り返り投稿
+    - akbc5key            # 合議で追加: 個人による学マスおみくじの投稿
+    - Varen_mgv           # 合議で追加: 個人による新年無料ガシャの結果投稿
+    - Tomm15mo            # 合議で追加: 個人による2027年ヴイアライヴ公演への参加予定の投稿
+    - Tebacochan1024      # 合議で追加: 個人による新春パス確定ガシャの結果報告
+    - SancZitah           # 合議で追加: 個人によるヴイアライヴ коラボ投票への参加投稿
+    - QUxNAzSggd2725      # 合議で追加: 個人によるシャニソン謹賀新年ガシャ結果の報告
+    - A24083Q             # 合議で追加: 個人による仁奈の動画への反応投稿
+    - 8NnrvNoyxCeU9vU     # 合議で追加: 個人のプレイヤーによる新年SSR登場の投稿
     - yobi_hin            # 合議で追加: 個人アカウント。ファンイラストの投稿
     - urp_0204            # 合議で追加: 個人アカウント。公式ガシャ情報の紹介
     - tjliner2            # 合議で追加: 個人アカウント。年末振り返りの投稿
@@ -2075,6 +2113,14 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=Bs5tpTqQGqQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2138651488863863216(公式)。道明寺歌鈴の1/1誕生日祝いムービーのページ
+  youtube.com/watch?v=4XxWhI58mnI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2138651488863863216(公式)。鷹富士茄子の1/1誕生日祝いムービーのページ
+  asobiticket2.asobistore.jp/receptions/5d5e9387-d1f9-4276-88fc-65cffc036dba: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20397(公式)。リンク元が挙げる1/11公演の受付URLと一致
+  asobiticket2.asobistore.jp/receptions/006e719b-e3ee-4fd6-9b4f-bb3a554334de: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20397(公式)。リンク元が挙げる1/12公演の一般販売受付URLと一致
+  x.com/i/status/2138651496640381160: 公式      # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2138663553704054826(公式)。新曲『流れついて至る根源』の配信ページで、告知と同じ曲
+  www.moguravr.com/vtuber-comment-2026/: 公式   # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2138581598505504933(公式)。告知は掲載記事の紹介で、リンク先が同じ記事
+  nex-tone.link/K7fkNFRHu: 公式                 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2136766866324590976(公式)。同じ新曲の配信ページで、告知の配信リンクと一致
+  youtube.com/watch?v=vvNMv4F1v2U: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2138222585607516233(公式)。リンク先は告知の夜公演『PRODUCER MEETING 2024』の全編公開動
   nicovideo.jp/watch/lv352038449: 準公式          # リンク元から引き継ぎ(合議で関係を確認): https://x.com/SideM_lantis/status/2138107827629478144(準公式)。元投稿は12/25放送回の本編タイムシフトとしてこのページを案内。リンク先も同じ
   www.4gamer.net/games/056/G105650/20261208039/: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_CGofficial/status/2138252257993097504(公式)。リンク先は告知の「4Gamer歌謡祭2026」の掲載記事そのもので、同じ企画を扱
   youtube.com/watch?v=L77JPC1tnfI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2137745429483901076(公式)。リンク元は同じ動画の切り抜き公開告知で、リンク先がその動画そのもの

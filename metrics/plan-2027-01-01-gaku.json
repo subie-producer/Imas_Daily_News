@@ -1,0 +1,486 @@
+{
+ "decisions": {
+  "gaku-yearend-thanks-jewel-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "受取期限は12/31 23:59で終了済み。12/31号に記事あり"
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31号と同内容。期限1/6は3日以内でない"
+  },
+  "kitamura-gakuen-new-year-cards-2027": {
+   "action": "article",
+   "angle": "学マス年賀状のキタムラ受付が追加受付として2027年1月12日23時59分まで延長され、お届けは1月下旬になる",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典変更。12/20締切の既報から締切・届け日が変わった"
+  },
+  "gaku-agitato-streaming-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "10/11の配信開始記事が既報"
+  },
+  "gaku-merry-christmas-login-bonus-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "感謝祭記念ジュエルの12/31期限は終了済み"
+  },
+  "gaku-gakumas-wednesday-ticket-2026-12-30": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-wednesday-gacha-ticket-2026-12-30",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配布。既報のため上で不採用"
+  },
+  "gaku-kotone-tv-cm-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31号でことね編を報じている"
+  },
+  "gaku-merry-christmas-login-2026": {
+   "action": "article",
+   "angle": "メリークリスマスログインボーナスは本日1月1日4時59分で終了する",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日が終了日"
+  },
+  "gaku-new-year-panel-mission-2027": {
+   "action": "article",
+   "angle": "「あけましておめでとうパネルミッション」が本日0時に始まり、終了は2月1日10時59分と生配信での告知から延長された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "引き放題ガシャコインなどの報酬"
+  },
+  "gaku-new-year-jewel-gift-2027": {
+   "action": "article",
+   "angle": "新年のお祝いとして、ジュエル2,500個が1月7日4時59分まで配布される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "エンゲージメント高。面の一面候補"
+  },
+  "gaku-fukubukuro-pack-2027": {
+   "action": "article",
+   "angle": "「福袋パック2027」の金(有償5,000ジュエル)と銀(有償2,500ジュエル)が2月1日4時59分まで登場する",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "パック販売開始"
+  },
+  "gaku-unit-select-pickup-gasha-2027": {
+   "action": "article",
+   "angle": "「新春記念！SSR1.5倍！ユニット限定セレクトピックアップガシャ」が1月13日9時59分まで開催される",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "Pアイドル3名を選べる。2026年6月までのユニット限定"
+  },
+  "gaku-tvc-m-unlimited-gasha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号で引き放題ガシャ(2/1まで)を報じ済み。新事実なし"
+  },
+  "gaku-tvc-memorial-unlimited-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "同上"
+  },
+  "gaku-unit-select-pickup-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-unit-select-pickup-gasha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じガシャ"
+  },
+  "gaku-lucky-bag-packs-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-fukubukuro-pack-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じパック"
+  },
+  "gakumasu-sort-result-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面は general 面の担当"
+  },
+  "saki-agitato-cosplay-photo-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。ファン面は general 面の担当"
+  },
+  "saki-cosplay-photo-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "同上"
+  },
+  "fan-new-year-ssr-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-liilia-year-reflection-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-gakumasu-omikuji-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "gakuen-saki-20th-anniv-plamodel": {
+   "action": "article",
+   "angle": "バンダイスピリッツ「30 MINUTES SISTERS 学園アイドルマスター 花海咲季(20th Anniv. YOU AND アイ!)」がヨドバシ.comに2,480円で掲載された",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は個人の投稿。出典が足りるかは執筆と校閲が判断"
+  },
+  "gaku-lalaport-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "開催日・会場・企画は11/7と12/22の記事で報じ済み。開始1/14は3日以内でない"
+  },
+  "gaku-umebegrazia-figure": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "予約期間・価格・発売予定は12/4付の既報。新事実なし"
+  },
+  "gaku-metamorphose-ten-million-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28号で1000万再生突破を報じ済み"
+  },
+  "gaku-metamorphose-10m-views-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28号に同内容の記事あり"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-kitamura-gakuen-new-year-cards-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マス年賀状のキタムラ受付が追加受付として2027年1月12日23時59分まで延長され、お届けは1月下旬になる",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "kitamura-gakuen-new-year-cards-2027",
+    "candidate_ids": [
+     "update-9ef9dc3bad91"
+    ]
+   },
+   {
+    "slug": "gaku-merry-christmas-login-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "メリークリスマスログインボーナスは本日1月1日4時59分で終了する",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "gaku-merry-christmas-login-2026",
+    "candidate_ids": [
+     "202701010222-explore-9"
+    ]
+   },
+   {
+    "slug": "gaku-new-year-panel-mission-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「あけましておめでとうパネルミッション」が本日0時に始まり、終了は2月1日10時59分と生配信での告知から延長された",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-new-year-panel-mission-2027",
+    "candidate_ids": [
+     "202701010222-explore-11",
+     "202701010222-grok-103"
+    ]
+   },
+   {
+    "slug": "gaku-new-year-jewel-gift-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "新年のお祝いとして、ジュエル2,500個が1月7日4時59分まで配布される",
+    "purpose": "新情報",
+    "lead_score": 60,
+    "dedup_key": "gaku-new-year-jewel-gift-2027",
+    "candidate_ids": [
+     "202701010222-explore-12",
+     "202701010222-grok-106"
+    ]
+   },
+   {
+    "slug": "gaku-fukubukuro-pack-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「福袋パック2027」の金(有償5,000ジュエル)と銀(有償2,500ジュエル)が2月1日4時59分まで登場する",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-fukubukuro-pack-2027",
+    "candidate_ids": [
+     "202701010222-explore-13",
+     "202701010222-grok-105"
+    ]
+   },
+   {
+    "slug": "gaku-unit-select-pickup-gasha-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「新春記念！SSR1.5倍！ユニット限定セレクトピックアップガシャ」が1月13日9時59分まで開催される",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "gaku-unit-select-pickup-gasha-2027",
+    "candidate_ids": [
+     "202701010222-explore-14",
+     "202701010222-grok-104"
+    ]
+   },
+   {
+    "slug": "gaku-gakuen-saki-20th-anniv-plamodel",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バンダイスピリッツ「30 MINUTES SISTERS 学園アイドルマスター 花海咲季(20th Anniv. YOU AND アイ!)」がヨドバシ.comに2,480円で掲載された",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gakuen-saki-20th-anniv-plamodel",
+    "candidate_ids": [
+     "202701010222-grok-140"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-yearend-thanks-jewel-2026",
+    "reason": "既報",
+    "note": "受取期限は12/31 23:59で終了済み。12/31号に記事あり"
+   },
+   {
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-30",
+    "reason": "既報",
+    "note": "12/31号と同内容。期限1/6は3日以内でない"
+   },
+   {
+    "dedup_key": "gaku-agitato-streaming-2026",
+    "reason": "既報",
+    "note": "10/11の配信開始記事が既報"
+   },
+   {
+    "dedup_key": "gaku-merry-christmas-login-bonus-2026",
+    "reason": "既報",
+    "note": "感謝祭記念ジュエルの12/31期限は終了済み"
+   },
+   {
+    "dedup_key": "gaku-kotone-tv-cm-2026",
+    "reason": "既報",
+    "note": "12/31号でことね編を報じている"
+   },
+   {
+    "dedup_key": "gaku-tvc-m-unlimited-gasha-2027",
+    "reason": "既報",
+    "note": "12/26号で引き放題ガシャ(2/1まで)を報じ済み。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-tvc-memorial-unlimited-gacha-2027",
+    "reason": "既報",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "gakumasu-sort-result-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "saki-agitato-cosplay-photo-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人の投稿。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "saki-cosplay-photo-2027-01-01",
+    "reason": "個人の話題",
+    "note": "同上"
+   },
+   {
+    "dedup_key": "fan-new-year-ssr-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-liilia-year-reflection-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-gakumasu-omikuji-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "gaku-lalaport-popup-2027",
+    "reason": "既報",
+    "note": "開催日・会場・企画は11/7と12/22の記事で報じ済み。開始1/14は3日以内でない"
+   },
+   {
+    "dedup_key": "gaku-umebegrazia-figure",
+    "reason": "既報",
+    "note": "予約期間・価格・発売予定は12/4付の既報。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-metamorphose-ten-million-2026",
+    "reason": "既報",
+    "note": "12/28号で1000万再生突破を報じ済み"
+   },
+   {
+    "dedup_key": "gaku-metamorphose-10m-views-2026",
+    "reason": "既報",
+    "note": "12/28号に同内容の記事あり"
+   },
+   {
+    "dedup_key": "gaku-gakumas-wednesday-ticket-2026-12-30",
+    "reason": "既報",
+    "note": "不採用の主題 gaku-wednesday-gacha-ticket-2026-12-30 へ統合: 12/31号と同内容。期限1/6は3日以内でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

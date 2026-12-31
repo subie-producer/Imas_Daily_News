@@ -1,0 +1,393 @@
+{
+ "decisions": {
+  "va-liv-2026-third-evaluation": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に合同面で1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+  },
+  "va-liv-3rd-live-ticket-payment-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "入金締切は12/31で終了済み。12/28・12/31に記事化済み"
+  },
+  "va-liv-new-year-chat-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/30に1月5日配信で記事化済み。当日のトリガー無し"
+  },
+  "valiv-promi-2024-screening": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-producer-meeting-2024-limited-screening-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "プロミ2024上映の公開期限の記事に統合"
+  },
+  "valiv-producer-meeting-2024-daytime-replay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-producer-meeting-2024-limited-screening-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "昼の部は終了済み。同じ上映企画として統合"
+  },
+  "valiv-producer-meeting-2024-night-replay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-producer-meeting-2024-limited-screening-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "夜の部の公開期限の記事に統合"
+  },
+  "valiv-nagaretsuite-itare-genkon-release-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagare-tsuitaru-kongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新曲の配信開始"
+  },
+  "valiv-year-end-space-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27・12/31に告知済みで、スペースは終了済み"
+  },
+  "mogulive-vtuber-comments-2026": {
+   "action": "article",
+   "angle": "MoguLiveがVTuber116組の年末コメントを掲載し、上水流宇宙・灯里愛夏・レトラも回答者に加わった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "上水流宇宙は1日2役でステージに立ったことを挙げた。外部媒体の企画で素材2件"
+  },
+  "v-liv-kep1er-fan-voting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ。Kep1erコラボは12/25に記事化済み"
+  },
+  "valiv-nagaretsuite-itaru-kongen": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagare-tsuitaru-kongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新曲(Spotify掲載)"
+  },
+  "fan-valiv-nara-collab-visit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "fan-valiv-song-relay-retrospective-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ。面違い(culture は general 面だけ)"
+  },
+  "fan-valiv-3rd-live-attendance-intent-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  "valiv-cosmo-dance-short-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31に同じ動画で記事化済み"
+  },
+  "valiv-nagaretsuite-itaru-kongen-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagare-tsuitaru-kongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新曲の配信開始告知"
+  },
+  "valiv-3rdlive-meeting-qonnect-as-one-2027": {
+   "action": "article",
+   "angle": "3rdLIVE＆MEETING公式ページで、名古屋・東京公演のゲスト出演者(土佐兄弟、電音部、ヴイアラバンドなど)が公演別に分かった",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出演者は灯里愛夏・上水流宇宙・レトラ。販売期間・価格は既報なので本文では扱わない"
+  },
+  "valiv-3rdlive-nagoya-kokosuki-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27に1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+  },
+  "valiv-nagaretsuite-itari-genkon-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagare-tsuitaru-kongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新曲の配信開始"
+  },
+  "valiv-nagaretsuiteitaru-genkon-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagare-tsuitaru-kongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ新曲の配信開始"
+  },
+  "valiv-nagare-tsuitaru-kongen-2027": {
+   "action": "article",
+   "angle": "FEATコンテスト褒賞楽曲「流れついて至る根源」が本日0時から各種音楽配信サービスで配信開始(Gyr0作詞・作曲、ヴイアラ歌唱)",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約の発売日。素材は配信リンク・Spotify掲載など多数。7th・8th Single日程は既報"
+  },
+  "valiv-producer-meeting-2024-premiere-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-producer-meeting-2024-limited-screening-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ上映企画の夜の部公開期限"
+  },
+  "valiv-producer-meeting-2024-limited-screening-2026": {
+   "action": "article",
+   "angle": "プロミ2024夜の部の公開は本日23時59分まで、最終日",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "昼の部は12/31で終了済み。視聴ページは夜の部のURL"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-mogulive-vtuber-comments-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "MoguLiveがVTuber116組の年末コメントを掲載し、上水流宇宙・灯里愛夏・レトラも回答者に加わった",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "mogulive-vtuber-comments-2026",
+    "candidate_ids": [
+     "202701010222-explore-18",
+     "202701010222-grok-125"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-3rdlive-meeting-qonnect-as-one-2027",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "3rdLIVE＆MEETING公式ページで、名古屋・東京公演のゲスト出演者(土佐兄弟、電音部、ヴイアラバンドなど)が公演別に分かった",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "valiv-3rdlive-meeting-qonnect-as-one-2027",
+    "candidate_ids": [
+     "202701010222-grok-127"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-nagare-tsuitaru-kongen-2027",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "FEATコンテスト褒賞楽曲「流れついて至る根源」が本日0時から各種音楽配信サービスで配信開始(Gyr0作詞・作曲、ヴイアラ歌唱)",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "valiv-nagare-tsuitaru-kongen-2027",
+    "candidate_ids": [
+     "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売",
+     "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src1",
+     "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src2",
+     "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src3",
+     "202701010222-explore-15",
+     "202701010222-grok-115",
+     "202701010222-grok-123",
+     "202701010222-grok-157",
+     "202701010222-grok-132",
+     "202701010222-grok-141"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-producer-meeting-2024-limited-screening-2026",
+    "brand": "dsva",
+    "rank": "medium",
+    "angle": "プロミ2024夜の部の公開は本日23時59分まで、最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "valiv-producer-meeting-2024-limited-screening-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-valiv-producer-meeting-2024-limited-screening-2026-締切",
+     "sched-2027-01-01-valiv-producer-meeting-2024-limited-screening-2026-締切-src1",
+     "202612311233-explore-2",
+     "202612311834-explore-12",
+     "202612312334-explore-9",
+     "202701010222-grok-116",
+     "202701010222-grok-117",
+     "202701010222-grok-121",
+     "202701010222-grok-126",
+     "202701010222-grok-133",
+     "202701010222-grok-137",
+     "202701010222-grok-158",
+     "202701010222-grok-159",
+     "202701010222-grok-160",
+     "202701010222-grok-161",
+     "202701010222-grok-163",
+     "sched-2027-01-01-valiv-promi-2024-screening-終了",
+     "sched-2027-01-01-valiv-promi-2024-screening-終了-src1",
+     "202612312334-explore-7",
+     "202612312334-explore-8",
+     "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了",
+     "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了-src1"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "va-liv-2026-third-evaluation",
+    "reason": "既報",
+    "note": "12/27に合同面で1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+   },
+   {
+    "dedup_key": "va-liv-3rd-live-ticket-payment-2027",
+    "reason": "既報",
+    "note": "入金締切は12/31で終了済み。12/28・12/31に記事化済み"
+   },
+   {
+    "dedup_key": "va-liv-new-year-chat-2027",
+    "reason": "既報",
+    "note": "12/30に1月5日配信で記事化済み。当日のトリガー無し"
+   },
+   {
+    "dedup_key": "valiv-year-end-space-2026",
+    "reason": "既報",
+    "note": "12/27・12/31に告知済みで、スペースは終了済み"
+   },
+   {
+    "dedup_key": "v-liv-kep1er-fan-voting-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ。Kep1erコラボは12/25に記事化済み"
+   },
+   {
+    "dedup_key": "fan-valiv-nara-collab-visit-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "fan-valiv-song-relay-retrospective-2026",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ。面違い(culture は general 面だけ)"
+   },
+   {
+    "dedup_key": "fan-valiv-3rd-live-attendance-intent-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿のみ"
+   },
+   {
+    "dedup_key": "valiv-cosmo-dance-short-2026-12-30",
+    "reason": "既報",
+    "note": "12/31に同じ動画で記事化済み"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+    "reason": "既報",
+    "note": "12/27に1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

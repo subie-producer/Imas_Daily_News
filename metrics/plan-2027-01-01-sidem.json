@@ -1,0 +1,94 @@
+{
+ "decisions": {
+  "sidem-315pronight-december-25-teaser-video-2026": {
+   "action": "article",
+   "angle": "「315プロNight!」12月25日放送回のタイムシフトは、本日1月1日23時59分で視聴終了",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。本日が最終日で当日のトリガーあり。"
+  },
+  "sidem-315pronight-592-preview-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "sidem-315pronight-december-25-teaser-video-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ神原・永野・高塚回のチラ見せ動画。同じ放送回の別出典なので統合。"
+  },
+  "sidem-oshi-letter-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のX投稿で、公式の発表ではない。"
+  },
+  "sidem-jubilant-refrain-cd-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・品番・収録・先行申込券は12/2号で既報。予約受付中の店舗投稿のみで、新事実も当日のトリガーも無い。"
+  },
+  "sidem-315pronight-january-2027-broadcast": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月休止・1/8再開・公録出演者は12/13号で既報。1/8まで7日あり、3日以内のトリガーに当たらない。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-315pronight-december-25-teaser-video-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロNight!」12月25日放送回のタイムシフトは、本日1月1日23時59分で視聴終了",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "sidem-315pronight-december-25-teaser-video-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-sidem-315pronight-december-25-teaser-video-2026-終了",
+     "202612311233-explore-0"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "sidem-oshi-letter-2027",
+    "reason": "個人の話題",
+    "note": "個人のX投稿で、公式の発表ではない。"
+   },
+   {
+    "dedup_key": "sidem-jubilant-refrain-cd-2027",
+    "reason": "既報",
+    "note": "価格・品番・収録・先行申込券は12/2号で既報。予約受付中の店舗投稿のみで、新事実も当日のトリガーも無い。"
+   },
+   {
+    "dedup_key": "sidem-315pronight-january-2027-broadcast",
+    "reason": "既報",
+    "note": "1月休止・1/8再開・公録出演者は12/13号で既報。1/8まで7日あり、3日以内のトリガーに当たらない。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

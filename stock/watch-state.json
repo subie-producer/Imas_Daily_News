@@ -1,17 +1,17 @@
 {
  "imas-portal": [
   "https://idolmaster-official.jp/news/01_20715",
-  "https://idolmaster-official.jp/news/01_20709",
   "https://idolmaster-official.jp/news/01_20722",
+  "https://idolmaster-official.jp/news/01_20709",
   "https://idolmaster-official.jp/news/01_20704",
   "https://idolmaster-official.jp/news/01_20675",
   "https://idolmaster-official.jp/news/01_20707",
   "https://idolmaster-official.jp/news/01_20717",
-  "https://idolmaster-official.jp/news/01_20721",
   "https://idolmaster-official.jp/news/01_20720",
+  "https://idolmaster-official.jp/news/01_20721",
   "https://idolmaster-official.jp/news/01_20703",
-  "https://idolmaster-official.jp/news/01_20706",
   "https://idolmaster-official.jp/news/01_20705",
+  "https://idolmaster-official.jp/news/01_20706",
   "https://idolmaster-official.jp/news/01_20716",
   "https://idolmaster-official.jp/news/01_20713",
   "https://idolmaster-official.jp/news/01_20645",
@@ -938,6 +938,8 @@
   "https://bandainamco-am.co.jp/am/vg/idolmaster-tours/news/20260824.html"
  ],
  "imasnews765": [
+  "https://imasnews765.com/?p=32749",
+  "https://imasnews765.com/?p=32819",
   "https://imasnews765.com/?p=32816",
   "https://imasnews765.com/?p=32813",
   "https://imasnews765.com/?p=32811",
@@ -1314,6 +1316,15 @@
    "source_type": "ファン",
    "csr": false,
    "given_up_at": "2026-12-28T23:31:09+09:00"
+  },
+  {
+   "source_id": "imasnews765",
+   "brand": "general",
+   "url": "https://imasnews765.com/?p=32819",
+   "title": "アニメ「アイドルマスター」全25話が3月31日まで無料公開",
+   "source_type": "ファン",
+   "csr": false,
+   "given_up_at": "2026-12-31T18:31:07+09:00"
   }
  ]
 }

@@ -1,0 +1,162 @@
+{
+ "collect": [
+  {
+   "at": "2027-01-01T02:24:23+09:00",
+   "edition": "2027-01-01",
+   "started_at": "2027-01-01T02:00:21+09:00",
+   "trigger": "timer",
+   "watch": {
+    "stats": {
+     "imas-portal": {
+      "found": 12,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-sidem": {
+      "found": 9,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "pylonport-million": {
+      "found": 8,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-shiny": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "lantis-sidem": {
+      "found": 5,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "columbia-imas": {
+      "found": 360,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "bnam-tours": {
+      "found": 71,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     },
+     "imasnews765": {
+      "found": 10,
+      "pages": 1,
+      "new": 0,
+      "deferred": 0
+     }
+    },
+    "new": 0,
+    "facted": 0,
+    "deferred": 0,
+    "blocked": 0,
+    "unavailable": 0
+   },
+   "per_query": {
+    "explore:765as": 0,
+    "explore:cinderella": 1,
+    "explore:million": 0,
+    "explore:shiny": 8,
+    "explore:sidem": 0,
+    "explore:gakuen": 6,
+    "explore:dsva": 4,
+    "explore:joint-other": 0,
+    "explore:trend": 1,
+    "grok_week_searches": 498,
+    "grok:765as": 3,
+    "grok:cinderella": 18,
+    "grok:million": 1,
+    "grok:shiny": 56,
+    "grok:sidem": 0,
+    "grok:gakuen": 6,
+    "grok:dsva": 20,
+    "grok:joint-other": 3,
+    "grok:trend": 37,
+    "grok_searches:gaku": 10,
+    "grok_searches:dsva": 9,
+    "grok_searches:cg": 5,
+    "grok_searches:765": 5,
+    "grok_searches:general": 6,
+    "grok_searches:million": 5,
+    "grok_searches:shiny": 11,
+    "grok_searches:joint": 6,
+    "grok_searches:sidem": 3
+   },
+   "normalized": 164,
+   "added": 158,
+   "verify": {
+    "confirmed": 94,
+    "unconfirmed": 68,
+    "failed": 2
+   },
+   "duration_s": 1442
+  }
+ ],
+ "collect_required": [
+  {
+   "at": "2027-01-01T02:27:39+09:00",
+   "edition": "2027-01-01",
+   "started_at": "2027-01-01T02:00:21+09:00",
+   "trigger": "timer",
+   "reserve_s": 420,
+   "left_s": 1242,
+   "elapsed_s": 201
+  }
+ ],
+ "compose": [
+  {
+   "at": "2027-01-01T03:54:26+09:00",
+   "edition": "2027-01-01",
+   "rounds": 4,
+   "approved": true,
+   "lint_green": true,
+   "planned": 38,
+   "written": 31,
+   "roundups": 2,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 185,
+    "covered": 185,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [],
+   "stages_min": {
+    "選定": 2.806686011950175,
+    "執筆": 18.29336334466934,
+    "出典の判定": 1.3539692123730978,
+    "組版": 1.1028833309809367,
+    "校閲": 0.6618572394053142,
+    "校閲1波": 0.6618572394053142
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "gaku-merry-christmas-login-2026",
+    "gaku-fukubukuro-pack-2027",
+    "gaku-gakuen-saki-20th-anniv-plamodel",
+    "dsva-valiv-3rdlive-meeting-qonnect-as-one-2027",
+    "cg-deresute-service-resumes-2026",
+    "cg-popn-toybox-archive-replay-2026",
+    "joint-sidem-tableware-produce-2026-12"
+   ],
+   "duration_s": 3245
+  }
+ ]
+}

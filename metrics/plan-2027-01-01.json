@@ -1,0 +1,1002 @@
+{
+ "articles": [
+  {
+   "slug": "joint-sidem-tableware-produce-2026-12",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "アイマスMOIW2025プレミアムパックが数量限定で再販され、DAY1・DAY2のBOXが各6,000円でアソビストアに並ぶ",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "sidem-tableware-produce-2026-12",
+   "candidate_ids": [
+    "202701010222-grok-131",
+    "202701010222-grok-138"
+   ]
+  },
+  {
+   "slug": "joint-tours-new-year-login-bonus-title-2027",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "新年の称号は本日1月1日0時から23時59分まで限定で、ログインボーナスは7時に始まり11日まで受け取れる",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "tours-new-year-login-bonus-title-2027",
+   "candidate_ids": [
+    "sched-2027-01-01-tours-new-year-login-bonus-title-2027-開始"
+   ]
+  },
+  {
+   "slug": "joint-tours-mini-score-random-skill-2027",
+   "brand": "joint",
+   "rank": "medium",
+   "angle": "第2回ミニスコアランキング「ランダムスキル限定大会」が本日7時に開始、《流れ星キセキ》EXPERTで6日25時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "tours-mini-score-random-skill-2027",
+   "candidate_ids": [
+    "sched-2027-01-01-tours-mini-score-random-skill-2027-開始",
+    "sched-2027-01-01-tours-mini-score-random-skill-2027-開始-src1"
+   ]
+  },
+  {
+   "slug": "joint-tours-prime-match-fes-match-6-2026",
+   "brand": "joint",
+   "rank": "small",
+   "angle": "プライムマッチフェス第6回マッチングは1月3日25時59分に終了するため、ツアーモードでのプラフェスPt集めは残り3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "tours-prime-match-fes-match-6-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-tours-prime-match-fes-match-6-2026-締切前"
+   ]
+  },
+  {
+   "slug": "shiny-tsunagaru-kokoro-stage-2027",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "283ステージイベント「『繋がる心』ステージ」が本日開始し、心得を習得した状態でプロデュースできる",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+   "candidate_ids": [
+    "202612312334-explore-4",
+    "202701010222-grok-43",
+    "sched-2027-01-01-shiny-tsunagaru-kokoro-stage-2027-開始"
+   ]
+  },
+  {
+   "slug": "shiny-count-out-2027",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "シナリオイベント「count out」が本日開幕し、報酬はSSRサポート【ホームワーク】七草にちか",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "shiny-count-out-2027",
+   "candidate_ids": [
+    "202612312334-explore-5",
+    "202701010222-explore-1",
+    "202701010222-grok-67",
+    "sched-2027-01-01-shiny-scenario-count-out-2027-開幕"
+   ]
+  },
+  {
+   "slug": "shiny-new-year-pass-2027",
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "160円の「2027新春記念パス」が販売開始、最大25日分で無償フェザージュエル最大4,150個などを獲得できる",
+   "purpose": "期日の知らせ",
+   "lead_score": 40,
+   "dedup_key": "shiny-new-year-pass-2027",
+   "candidate_ids": [
+    "202701010222-explore-2",
+    "sched-2027-01-01-shiny-new-year-pass-2027-発売",
+    "202701010222-grok-68"
+   ]
+  },
+  {
+   "slug": "shiny-fuku-dance-stamp-gacha-2027",
+   "brand": "shiny",
+   "rank": "medium",
+   "angle": "新UR七草にちか・有栖川夏葉が登場する「福が来りて舞い踊る」スタンプガシャが開催、P-URにTrue End2も",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "shiny-fuku-dance-stamp-gacha-2027",
+   "candidate_ids": [
+    "202701010222-explore-3",
+    "202701010222-grok-41",
+    "202701010222-grok-150",
+    "202701010222-grok-151",
+    "202701010222-grok-152",
+    "202701010222-grok-61"
+   ]
+  },
+  {
+   "slug": "shiny-live-costume-request-2027",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "ライブ衣装リクエストのアンケートは1月3日23:59まで、未着用のユニット衣装から選んで理由を回答",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "shiny-live-costume-request-2027",
+   "candidate_ids": [
+    "202701010222-grok-46",
+    "202701010222-grok-153",
+    "202701010222-grok-89",
+    "202701010222-grok-156"
+   ]
+  },
+  {
+   "slug": "shiny-new-year-fukubukuro-2027",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "天井社長の福袋パッケージが販売、ミニ招き猫と2027年1月1日付の各種確定ガシャチケットが入る",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "shiny-new-year-fukubukuro-2027",
+   "candidate_ids": [
+    "202701010222-grok-53",
+    "202701010222-grok-54",
+    "202701010222-grok-55",
+    "202701010222-grok-56",
+    "202701010222-grok-57",
+    "202701010222-grok-58"
+   ]
+  },
+  {
+   "slug": "shiny-noctchill-goods-final-2027",
+   "brand": "shiny",
+   "rank": "large",
+   "angle": "ノクチル公演グッズ事前販売ファイナルの受注は1月3日まで、価格とラインナップ",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "shiny-noctchill-goods-final-2027",
+   "candidate_ids": [
+    "202701010222-grok-73",
+    "202701010222-grok-154"
+   ]
+  },
+  {
+   "slug": "shiny-refrac7ions-live-survey-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "「Still blue」公演アンケートの回答期限は1月4日、あと3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 15,
+   "dedup_key": "shiny-refrac7ions-live-survey-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-shiny-refrac7ions-live-survey-2026-締切前"
+   ]
+  },
+  {
+   "slug": "shiny-chugai-comiket109-2026",
+   "brand": "shiny",
+   "rank": "small",
+   "angle": "中外鉱業のコミケ109新作グッズ、通販予約は1月4日23:59まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "shiny-chugai-comiket109-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前",
+    "sched-2027-01-01-shiny-chugai-comiket109-2026-締切前-src1"
+   ]
+  },
+  {
+   "slug": "shiny-ops-roundup",
+   "brand": "shiny",
+   "rank": "roundup",
+   "angle": "シャニソンのノクチル新曲イベント「代弁はいらない」開催中",
+   "lead_score": 0,
+   "dedup_key": "shiny-noctchill-daiben-wa-iranai-2026",
+   "candidate_ids": [
+    "202612311834-explore-7",
+    "202612311834-explore-8",
+    "202701010222-explore-4",
+    "202701010222-explore-5",
+    "202701010222-explore-6",
+    "202701010222-explore-8",
+    "202701010222-grok-42",
+    "202701010222-grok-44",
+    "202701010222-grok-45",
+    "202701010222-grok-49",
+    "202701010222-grok-50",
+    "202701010222-grok-59",
+    "202701010222-grok-60",
+    "202701010222-grok-62",
+    "202701010222-grok-63",
+    "202701010222-grok-65",
+    "202701010222-grok-66",
+    "202701010222-grok-69",
+    "202701010222-grok-71",
+    "202701010222-grok-72",
+    "202701010222-grok-74",
+    "202701010222-grok-75",
+    "202701010222-grok-78",
+    "202701010222-grok-79",
+    "202701010222-grok-80",
+    "202701010222-grok-81",
+    "202701010222-grok-82",
+    "202701010222-grok-83",
+    "202701010222-grok-84",
+    "202701010222-grok-85",
+    "202701010222-grok-86",
+    "202701010222-grok-40",
+    "202701010222-grok-77"
+   ]
+  },
+  {
+   "slug": "gaku-kitamura-gakuen-new-year-cards-2027",
+   "brand": "gaku",
+   "rank": "medium",
+   "angle": "学マス年賀状のキタムラ受付が追加受付として2027年1月12日23時59分まで延長され、お届けは1月下旬になる",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "kitamura-gakuen-new-year-cards-2027",
+   "candidate_ids": [
+    "update-9ef9dc3bad91"
+   ]
+  },
+  {
+   "slug": "gaku-merry-christmas-login-2026",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "メリークリスマスログインボーナスは本日1月1日4時59分で終了する",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "gaku-merry-christmas-login-2026",
+   "candidate_ids": [
+    "202701010222-explore-9"
+   ]
+  },
+  {
+   "slug": "gaku-new-year-panel-mission-2027",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "「あけましておめでとうパネルミッション」が本日0時に始まり、終了は2月1日10時59分と生配信での告知から延長された",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "gaku-new-year-panel-mission-2027",
+   "candidate_ids": [
+    "202701010222-explore-11",
+    "202701010222-grok-103"
+   ]
+  },
+  {
+   "slug": "gaku-new-year-jewel-gift-2027",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "新年のお祝いとして、ジュエル2,500個が1月7日4時59分まで配布される",
+   "purpose": "新情報",
+   "lead_score": 60,
+   "dedup_key": "gaku-new-year-jewel-gift-2027",
+   "candidate_ids": [
+    "202701010222-explore-12",
+    "202701010222-grok-106"
+   ]
+  },
+  {
+   "slug": "gaku-fukubukuro-pack-2027",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "「福袋パック2027」の金(有償5,000ジュエル)と銀(有償2,500ジュエル)が2月1日4時59分まで登場する",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "gaku-fukubukuro-pack-2027",
+   "candidate_ids": [
+    "202701010222-explore-13",
+    "202701010222-grok-105"
+   ]
+  },
+  {
+   "slug": "gaku-unit-select-pickup-gasha-2027",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "「新春記念！SSR1.5倍！ユニット限定セレクトピックアップガシャ」が1月13日9時59分まで開催される",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "gaku-unit-select-pickup-gasha-2027",
+   "candidate_ids": [
+    "202701010222-explore-14",
+    "202701010222-grok-104"
+   ]
+  },
+  {
+   "slug": "gaku-gakuen-saki-20th-anniv-plamodel",
+   "brand": "gaku",
+   "rank": "small",
+   "angle": "バンダイスピリッツ「30 MINUTES SISTERS 学園アイドルマスター 花海咲季(20th Anniv. YOU AND アイ!)」がヨドバシ.comに2,480円で掲載された",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "gakuen-saki-20th-anniv-plamodel",
+   "candidate_ids": [
+    "202701010222-grok-140"
+   ]
+  },
+  {
+   "slug": "cg-deresute-special-gacha-set-2027-01",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "デレステの1月スペシャルガシャセットが本日1月1日に販売開始、限定アイドルスカウトチケットなどを収録",
+   "purpose": "新情報",
+   "lead_score": 15,
+   "dedup_key": "deresute-special-gacha-set-2027-01",
+   "candidate_ids": [
+    "202701010222-grok-21"
+   ]
+  },
+  {
+   "slug": "cg-popn-toybox-archive-replay-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "Pop'n ToyBox!!の8月13日・14日公演の配信アーカイブがASOBI STAGEで再販売中",
+   "purpose": "新情報",
+   "lead_score": 20,
+   "dedup_key": "popn-toybox-archive-replay-2026",
+   "candidate_ids": [
+    "202701010222-grok-31",
+    "202701010222-grok-144",
+    "202612310219-grok-23",
+    "202612310219-grok-128",
+    "202612300223-grok-19"
+   ]
+  },
+  {
+   "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+   "brand": "cg",
+   "rank": "medium",
+   "angle": "「Pop'n ToyBox!! もういっかい！」開催記念グッズ・一部再受注の受付は1月3日まで、残り2日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+   "candidate_ids": [
+    "202701010222-grok-34",
+    "202701010222-grok-147"
+   ]
+  },
+  {
+   "slug": "cg-birthdays-2027-01-01",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "1月1日は鷹富士茄子と道明寺歌鈴の誕生日で、アイドルマスターチャンネルがお祝いムービーを公開",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "cg-birthdays-2027-01-01",
+   "candidate_ids": [
+    "202701010222-grok-136"
+   ]
+  },
+  {
+   "slug": "cg-deresute-service-resumes-2026",
+   "brand": "cg",
+   "rank": "small",
+   "angle": "デレステの約3週間の停止は、NHNテコラスの管理サーバーへの第三者による不正アクセスの痕跡が原因で、他のCygames作品もAWS移行後に再開していた",
+   "purpose": "新情報",
+   "lead_score": 30,
+   "dedup_key": "deresute-service-resumes-2026",
+   "candidate_ids": [
+    "202612300223-explore-8",
+    "202612310732-explore-0",
+    "202612291233-explore-16",
+    "202612300733-explore-0"
+   ]
+  },
+  {
+   "slug": "cg-15th-orchestra-ticket-sales-2027",
+   "brand": "cg",
+   "rank": "large",
+   "angle": "シンデレラ15周年オーケストラの現地一般販売は1月3日23時59分、公式リセールは1月4日9時59分まで",
+   "purpose": "期日の知らせ",
+   "lead_score": 45,
+   "dedup_key": "cg-15th-orchestra-ticket-sales-2027",
+   "candidate_ids": [
+    "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前",
+    "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前-src1",
+    "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前-src2"
+   ]
+  },
+  {
+   "slug": "cg-ops-roundup",
+   "brand": "cg",
+   "rank": "roundup",
+   "angle": "デレステ1月のガシャ開催スケジュール公開",
+   "lead_score": 0,
+   "dedup_key": "cg-gacha-schedule-2027-01",
+   "candidate_ids": [
+    "202701010222-explore-0",
+    "202701010222-grok-28",
+    "202701010222-grok-30",
+    "202701010222-grok-149",
+    "202701010222-grok-24"
+   ]
+  },
+  {
+   "slug": "dsva-mogulive-vtuber-comments-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "MoguLiveがVTuber116組の年末コメントを掲載し、上水流宇宙・灯里愛夏・レトラも回答者に加わった",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "mogulive-vtuber-comments-2026",
+   "candidate_ids": [
+    "202701010222-explore-18",
+    "202701010222-grok-125"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-3rdlive-meeting-qonnect-as-one-2027",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "3rdLIVE＆MEETING公式ページで、名古屋・東京公演のゲスト出演者(土佐兄弟、電音部、ヴイアラバンドなど)が公演別に分かった",
+   "purpose": "新情報",
+   "lead_score": 25,
+   "dedup_key": "valiv-3rdlive-meeting-qonnect-as-one-2027",
+   "candidate_ids": [
+    "202701010222-grok-127"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-nagare-tsuitaru-kongen-2027",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "FEATコンテスト褒賞楽曲「流れついて至る根源」が本日0時から各種音楽配信サービスで配信開始(Gyr0作詞・作曲、ヴイアラ歌唱)",
+   "purpose": "期日の知らせ",
+   "lead_score": 75,
+   "dedup_key": "valiv-nagare-tsuitaru-kongen-2027",
+   "candidate_ids": [
+    "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売",
+    "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src1",
+    "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src2",
+    "sched-2027-01-01-valiv-nagare-tsuitaru-kongen-2027-発売-src3",
+    "202701010222-explore-15",
+    "202701010222-grok-115",
+    "202701010222-grok-123",
+    "202701010222-grok-157",
+    "202701010222-grok-132",
+    "202701010222-grok-141"
+   ]
+  },
+  {
+   "slug": "dsva-valiv-producer-meeting-2024-limited-screening-2026",
+   "brand": "dsva",
+   "rank": "small",
+   "angle": "プロミ2024夜の部の公開は本日23時59分まで、最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "valiv-producer-meeting-2024-limited-screening-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-valiv-producer-meeting-2024-limited-screening-2026-締切",
+    "sched-2027-01-01-valiv-producer-meeting-2024-limited-screening-2026-締切-src1",
+    "202612311233-explore-2",
+    "202612311834-explore-12",
+    "202612312334-explore-9",
+    "202701010222-grok-116",
+    "202701010222-grok-117",
+    "202701010222-grok-121",
+    "202701010222-grok-126",
+    "202701010222-grok-133",
+    "202701010222-grok-137",
+    "202701010222-grok-158",
+    "202701010222-grok-159",
+    "202701010222-grok-160",
+    "202701010222-grok-161",
+    "202701010222-grok-163",
+    "sched-2027-01-01-valiv-promi-2024-screening-終了",
+    "sched-2027-01-01-valiv-promi-2024-screening-終了-src1",
+    "202612312334-explore-7",
+    "202612312334-explore-8",
+    "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了",
+    "sched-2027-01-01-valiv-producer-meeting-2024-premiere-2026-終了-src1"
+   ]
+  },
+  {
+   "slug": "million-10th-anniversary-live-2027",
+   "brand": "million",
+   "rank": "lead",
+   "angle": "ミリシタ10thLIVE(6月26・27日、Kアリーナ横浜)のアソビストアプレミアム12か月会員先行の受付が1月4日23時59分の締切まで3日、当落発表は1月16日13時",
+   "purpose": "期日の知らせ",
+   "lead_score": 60,
+   "dedup_key": "million-10th-anniversary-live-2027",
+   "candidate_ids": [
+    "sched-2027-01-01-million-10th-anniversary-live-2027-締切前",
+    "sched-2027-01-01-million-10th-anniversary-live-2027-締切前-src1",
+    "sched-2027-01-01-million-10th-anniversary-live-2027-締切前-src2",
+    "202612312334-explore-2",
+    "202701010222-grok-37",
+    "sched-2027-01-01-million-10th-anniversary-thanks-to-you-theater-days-2027-締切前",
+    "sched-2027-01-01-million-10th-anniversary-thanks-to-you-theater-days-2027-締切前-src1"
+   ]
+  },
+  {
+   "slug": "million-personal-pub-mirror-shizuka-2026",
+   "brand": "million",
+   "rank": "small",
+   "angle": "最上静香パーソナルパブミラー(14,800円)のASOBI STORE受注が1月4日23時59分の締切まで3日",
+   "purpose": "期日の知らせ",
+   "lead_score": 20,
+   "dedup_key": "million-personal-pub-mirror-shizuka-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-million-personal-pub-mirror-shizuka-2026-締切前"
+   ]
+  },
+  {
+   "slug": "million-2026-new-year-countdown-login-bonus",
+   "brand": "million",
+   "rank": "small",
+   "angle": "年越しカウントダウンログインボーナス(計500ミリオンジュエル)は本日1月1日が最終日",
+   "purpose": "期日の知らせ",
+   "lead_score": 25,
+   "dedup_key": "million-2026-new-year-countdown-login-bonus",
+   "candidate_ids": [
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src1",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src2",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src3",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src4",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src5",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src6",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src7",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src8",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src9",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src10",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src11",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src12",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src13",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src14",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src15",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src16",
+    "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src17"
+   ]
+  },
+  {
+   "slug": "sidem-315pronight-december-25-teaser-video-2026",
+   "brand": "sidem",
+   "rank": "small",
+   "angle": "「315プロNight!」12月25日放送回のタイムシフトは、本日1月1日23時59分で視聴終了",
+   "purpose": "期日の知らせ",
+   "lead_score": 30,
+   "dedup_key": "sidem-315pronight-december-25-teaser-video-2026",
+   "candidate_ids": [
+    "sched-2027-01-01-sidem-315pronight-december-25-teaser-video-2026-終了",
+    "202612311233-explore-0"
+   ]
+  },
+  {
+   "slug": "765-anime-free-stream-2026",
+   "brand": "765",
+   "rank": "small",
+   "angle": "アニメ「アイドルマスター」無料配信の期限は、公式告知の本文で2027年3月31日までと明記されており、前号で伝えた期間欄の3月8日とは異なる。",
+   "purpose": "新情報",
+   "lead_score": 50,
+   "dedup_key": "765-anime-free-stream-2026",
+   "candidate_ids": [
+    "202612311834-explore-13",
+    "202701010222-grok-20",
+    "202701010222-grok-139",
+    "202701010222-grok-143",
+    "202612312334-explore-0"
+   ]
+  },
+  {
+   "slug": "general-fan-woodblock-new-year-card-2027",
+   "brand": "general",
+   "rank": "culture",
+   "angle": "元日のアイマス界隈で、版画の年賀状やライブ映像の紹介、トイボ公演のコールを惜しむ声などファンの投稿が並んだ",
+   "purpose": "新情報",
+   "lead_score": 10,
+   "dedup_key": "fan-woodblock-new-year-card-2027",
+   "candidate_ids": [
+    "202701010222-grok-130",
+    "202701010222-grok-26",
+    "202701010222-grok-111"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "dedup_key": "idolmaster-tours-ranking-2026-12-30",
+   "reason": "その他",
+   "note": "ランキング掲載の更新のみで、新しい発表・期日が無い"
+  },
+  {
+   "dedup_key": "fullahead-imt-events-2027",
+   "reason": "出典不足",
+   "note": "店舗の予告投稿のみで、日時・内容が無く未確認"
+  },
+  {
+   "dedup_key": "shanison-nocchill-itsuka-no-kimie-2026",
+   "reason": "既報",
+   "note": "12/31の楽曲・3DMV追加は同日の記事で既報"
+  },
+  {
+   "dedup_key": "shanison-camera-mode-song-update-7",
+   "reason": "既報",
+   "note": "カメラ対応曲第7弾9曲追加は12/31の記事で既報"
+  },
+  {
+   "dedup_key": "shanison-event-daiben-wa-iranai",
+   "reason": "既報",
+   "note": "予告段階の内容で、開催は12/31に記事化済み"
+  },
+  {
+   "dedup_key": "shiny-yukiakari-memories-gacha-2026",
+   "reason": "その他",
+   "note": "12/31 23:59に終了済み"
+  },
+  {
+   "dedup_key": "shiny-christmas-costumes-holy-night-mariage-2026",
+   "reason": "その他",
+   "note": "12/31 23:59に販売終了済み"
+  },
+  {
+   "dedup_key": "shiny-mano-blancia-vianezue-2026",
+   "reason": "その他",
+   "note": "12/31 23:59に販売終了済み"
+  },
+  {
+   "dedup_key": "shiny-amana-birthday-packs-2026",
+   "reason": "既報",
+   "note": "終了済み。12/31の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-tenka-birthday-packs-2026",
+   "reason": "既報",
+   "note": "終了済み。12/31の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-new-year-card-2027",
+   "reason": "既報",
+   "note": "12/31の記事と同内容"
+  },
+  {
+   "dedup_key": "shanison-itsuka-no-kimi-e-3dmv-2026",
+   "reason": "既報",
+   "note": "12/31の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-9th-unit-produce-goods-2027",
+   "reason": "既報",
+   "note": "12/25記事と同内容、締切1/17でトリガー無し"
+  },
+  {
+   "dedup_key": "shiny-pj-refrac7ions-complete-2026",
+   "reason": "その他",
+   "note": "事実が乏しい公式投稿"
+  },
+  {
+   "dedup_key": "fan-kogane-30ms-kit-2027",
+   "reason": "個人の話題",
+   "note": "ファン製作の投稿"
+  },
+  {
+   "dedup_key": "shiny-oogiri-buzz-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-283-stage-luka-chromatic-shift-outfit-2027",
+   "reason": "既報",
+   "note": "ルカの衣装追加は12/24の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-itsuka-no-kimi-e-noctchill-3dmv-2026",
+   "reason": "既報",
+   "note": "12/31の記事で既報"
+  },
+  {
+   "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+   "reason": "既報",
+   "note": "12/30の記事と同内容、締切1/11でトリガー無し"
+  },
+  {
+   "dedup_key": "shiny-still-blue-memorial-goods-2026",
+   "reason": "既報",
+   "note": "12/22・12/27の記事で既報、締切1/24でトリガー無し"
+  },
+  {
+   "dedup_key": "fan-pooool-asakura-toru-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-new-year-pass-fan-reactions-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-fan-new-year-gacha-pull-nichika-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-fan-new-year-pass-gacha-pull-luka-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-fan-new-year-pass-gacha-pull-kogane-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-song-fan-new-year-gacha-pull-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-fan-new-year-gacha-pull-nichika-2027-b",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-song-fan-gacha-pull-amana-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-gasha-package-ending-2026",
+   "reason": "その他",
+   "note": "12/31までの終了告知"
+  },
+  {
+   "dedup_key": "shiny-new-year-free-gacha-reports-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "shiny-towakore-step-up-gasha-2026",
+   "reason": "その他",
+   "note": "歳末パッケージは12/31で販売終了"
+  },
+  {
+   "dedup_key": "gaku-yearend-thanks-jewel-2026",
+   "reason": "既報",
+   "note": "受取期限は12/31 23:59で終了済み。12/31号に記事あり"
+  },
+  {
+   "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-30",
+   "reason": "既報",
+   "note": "12/31号と同内容。期限1/6は3日以内でない"
+  },
+  {
+   "dedup_key": "gaku-agitato-streaming-2026",
+   "reason": "既報",
+   "note": "10/11の配信開始記事が既報"
+  },
+  {
+   "dedup_key": "gaku-merry-christmas-login-bonus-2026",
+   "reason": "既報",
+   "note": "感謝祭記念ジュエルの12/31期限は終了済み"
+  },
+  {
+   "dedup_key": "gaku-kotone-tv-cm-2026",
+   "reason": "既報",
+   "note": "12/31号でことね編を報じている"
+  },
+  {
+   "dedup_key": "gaku-tvc-m-unlimited-gasha-2027",
+   "reason": "既報",
+   "note": "12/26号で引き放題ガシャ(2/1まで)を報じ済み。新事実なし"
+  },
+  {
+   "dedup_key": "gaku-tvc-memorial-unlimited-gacha-2027",
+   "reason": "既報",
+   "note": "同上"
+  },
+  {
+   "dedup_key": "gakumasu-sort-result-2027-01-01",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面は general 面の担当"
+  },
+  {
+   "dedup_key": "saki-agitato-cosplay-photo-2027-01-01",
+   "reason": "個人の話題",
+   "note": "個人の投稿。ファン面は general 面の担当"
+  },
+  {
+   "dedup_key": "saki-cosplay-photo-2027-01-01",
+   "reason": "個人の話題",
+   "note": "同上"
+  },
+  {
+   "dedup_key": "fan-new-year-ssr-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "fan-liilia-year-reflection-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "fan-gakumasu-omikuji-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  {
+   "dedup_key": "gaku-lalaport-popup-2027",
+   "reason": "既報",
+   "note": "開催日・会場・企画は11/7と12/22の記事で報じ済み。開始1/14は3日以内でない"
+  },
+  {
+   "dedup_key": "gaku-umebegrazia-figure",
+   "reason": "既報",
+   "note": "予約期間・価格・発売予定は12/4付の既報。新事実なし"
+  },
+  {
+   "dedup_key": "gaku-metamorphose-ten-million-2026",
+   "reason": "既報",
+   "note": "12/28号で1000万再生突破を報じ済み"
+  },
+  {
+   "dedup_key": "gaku-metamorphose-10m-views-2026",
+   "reason": "既報",
+   "note": "12/28号に同内容の記事あり"
+  },
+  {
+   "dedup_key": "gaku-gakumas-wednesday-ticket-2026-12-30",
+   "reason": "既報",
+   "note": "不採用の主題 gaku-wednesday-gacha-ticket-2026-12-30 へ統合: 12/31号と同内容。期限1/6は3日以内でない"
+  },
+  {
+   "dedup_key": "deresute-service-resumption-trend-2026",
+   "reason": "既報",
+   "note": "再開は既報、トレンド入りのみ"
+  },
+  {
+   "dedup_key": "deresute-service-resumption-compensation-2026",
+   "reason": "既報",
+   "note": "補てん内容は12/29号で既報"
+  },
+  {
+   "dedup_key": "cg-anime-youtube-free-2026",
+   "reason": "既報",
+   "note": "12/25号で既報、新事実なし"
+  },
+  {
+   "dedup_key": "new-year-birthday-character-list-2027",
+   "reason": "出典不足",
+   "note": "個人投稿の一覧で出典が他作品のリンク"
+  },
+  {
+   "dedup_key": "fan-reaction-nina-video-2027-01-01",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿"
+  },
+  {
+   "dedup_key": "deresute-premium-pass-free-ten-pull-2027",
+   "reason": "個人の話題",
+   "note": "個人の結果報告"
+  },
+  {
+   "dedup_key": "cg-passion-lucky-kuji-trade-2026-12",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  {
+   "dedup_key": "cg-4gamer-song-festival-2026",
+   "reason": "既報",
+   "note": "12/31号で既報"
+  },
+  {
+   "dedup_key": "cardfolio-fan-collecting-2026",
+   "reason": "個人の話題",
+   "note": "個人の購入報告"
+  },
+  {
+   "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+   "reason": "既報",
+   "note": "12/12号で既報、締切1/17でまだ先"
+  },
+  {
+   "dedup_key": "cg-memory-pict-10th-royal-whiteday-2026",
+   "reason": "既報",
+   "note": "12/24号で既報、締切1/12でまだ先"
+  },
+  {
+   "dedup_key": "va-liv-2026-third-evaluation",
+   "reason": "既報",
+   "note": "12/27に合同面で1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+  },
+  {
+   "dedup_key": "va-liv-3rd-live-ticket-payment-2027",
+   "reason": "既報",
+   "note": "入金締切は12/31で終了済み。12/28・12/31に記事化済み"
+  },
+  {
+   "dedup_key": "va-liv-new-year-chat-2027",
+   "reason": "既報",
+   "note": "12/30に1月5日配信で記事化済み。当日のトリガー無し"
+  },
+  {
+   "dedup_key": "valiv-year-end-space-2026",
+   "reason": "既報",
+   "note": "12/27・12/31に告知済みで、スペースは終了済み"
+  },
+  {
+   "dedup_key": "v-liv-kep1er-fan-voting-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ。Kep1erコラボは12/25に記事化済み"
+  },
+  {
+   "dedup_key": "fan-valiv-nara-collab-visit-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "fan-valiv-song-relay-retrospective-2026",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ。面違い(culture は general 面だけ)"
+  },
+  {
+   "dedup_key": "fan-valiv-3rd-live-attendance-intent-2027",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿のみ"
+  },
+  {
+   "dedup_key": "valiv-cosmo-dance-short-2026-12-30",
+   "reason": "既報",
+   "note": "12/31に同じ動画で記事化済み"
+  },
+  {
+   "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+   "reason": "既報",
+   "note": "12/27に1月11日まで記事化済み。新事実なし、締切は3日以内でない"
+  },
+  {
+   "dedup_key": "mirishita-maintenance-2026-12",
+   "reason": "既報",
+   "note": "12/28・12/29号で再開は年明け以降と既報。新事実・当日トリガーなし"
+  },
+  {
+   "dedup_key": "million-emergency-maintenance-2026",
+   "reason": "既報",
+   "note": "prior(12/25〜12/29号)と同内容"
+  },
+  {
+   "dedup_key": "mirishita-maintenance-resume-2027",
+   "reason": "既報",
+   "note": "12/28・12/29号で既報"
+  },
+  {
+   "dedup_key": "mirishita-countdown-delay-2026",
+   "reason": "既報",
+   "note": "12/29・12/31号で延期と過去コミュ上映を既報"
+  },
+  {
+   "dedup_key": "million-fan-year-recap-2026",
+   "reason": "個人の話題",
+   "note": "個人の振り返り投稿"
+  },
+  {
+   "dedup_key": "fan-new-year-megumi-illustration-2027",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture対象"
+  },
+  {
+   "dedup_key": "fan-new-year-kaori-onsen-illustration-2027",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture対象"
+  },
+  {
+   "dedup_key": "sidem-oshi-letter-2027",
+   "reason": "個人の話題",
+   "note": "個人のX投稿で、公式の発表ではない。"
+  },
+  {
+   "dedup_key": "sidem-jubilant-refrain-cd-2027",
+   "reason": "既報",
+   "note": "価格・品番・収録・先行申込券は12/2号で既報。予約受付中の店舗投稿のみで、新事実も当日のトリガーも無い。"
+  },
+  {
+   "dedup_key": "sidem-315pronight-january-2027-broadcast",
+   "reason": "既報",
+   "note": "1月休止・1/8再開・公録出演者は12/13号で既報。1/8まで7日あり、3日以内のトリガーに当たらない。"
+  },
+  {
+   "dedup_key": "millionlive-year-end-maintenance-2026",
+   "reason": "出典不足",
+   "note": "ミリシタ運営の話題で、二次情報のみ・未確認。12/26の出来事で当日のトリガーも無い"
+  }
+ ],
+ "editorial_slug": "million-10th-anniversary-live-2027",
+ "editorial_brand": "million"
+}

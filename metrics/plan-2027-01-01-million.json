@@ -1,0 +1,237 @@
+{
+ "decisions": {
+  "mirishita-maintenance-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28・12/29号で再開は年明け以降と既報。新事実・当日トリガーなし"
+  },
+  "million-emergency-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "prior(12/25〜12/29号)と同内容"
+  },
+  "million-10th-live-ticket-advance-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-10th-anniversary-live-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行受付(1/4締切)の知らせ"
+  },
+  "mirishita-maintenance-resume-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28・12/29号で既報"
+  },
+  "mirishita-countdown-delay-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/29・12/31号で延期と過去コミュ上映を既報"
+  },
+  "million-fan-year-recap-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の振り返り投稿"
+  },
+  "million-10th-anniversary-thanks-to-you-theater-days-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "million-10th-anniversary-live-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行受付の続報予約。1記事に統合"
+  },
+  "fan-new-year-megumi-illustration-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture対象"
+  },
+  "fan-new-year-kaori-onsen-illustration-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "ファン創作はgeneral面のculture対象"
+  },
+  "million-10th-anniversary-live-2027": {
+   "action": "article",
+   "angle": "ミリシタ10thLIVE(6月26・27日、Kアリーナ横浜)のアソビストアプレミアム12か月会員先行の受付が1月4日23時59分の締切まで3日、当落発表は1月16日13時",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "3主題を統合。締切前の続報予約"
+  },
+  "million-personal-pub-mirror-shizuka-2026": {
+   "action": "article",
+   "angle": "最上静香パーソナルパブミラー(14,800円)のASOBI STORE受注が1月4日23時59分の締切まで3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "チケットとは別行動(グッズ受注)なので別記事"
+  },
+  "million-2026-new-year-countdown-login-bonus": {
+   "action": "article",
+   "angle": "年越しカウントダウンログインボーナス(計500ミリオンジュエル)は本日1月1日が最終日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了日のトリガー。roundupは3件未満のため単独"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-10th-anniversary-live-2027",
+    "brand": "million",
+    "rank": "medium",
+    "angle": "ミリシタ10thLIVE(6月26・27日、Kアリーナ横浜)のアソビストアプレミアム12か月会員先行の受付が1月4日23時59分の締切まで3日、当落発表は1月16日13時",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "candidate_ids": [
+     "sched-2027-01-01-million-10th-anniversary-live-2027-締切前",
+     "sched-2027-01-01-million-10th-anniversary-live-2027-締切前-src1",
+     "sched-2027-01-01-million-10th-anniversary-live-2027-締切前-src2",
+     "202612312334-explore-2",
+     "202701010222-grok-37",
+     "sched-2027-01-01-million-10th-anniversary-thanks-to-you-theater-days-2027-締切前",
+     "sched-2027-01-01-million-10th-anniversary-thanks-to-you-theater-days-2027-締切前-src1"
+    ]
+   },
+   {
+    "slug": "million-personal-pub-mirror-shizuka-2026",
+    "brand": "million",
+    "rank": "small",
+    "angle": "最上静香パーソナルパブミラー(14,800円)のASOBI STORE受注が1月4日23時59分の締切まで3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "million-personal-pub-mirror-shizuka-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-million-personal-pub-mirror-shizuka-2026-締切前"
+    ]
+   },
+   {
+    "slug": "million-2026-new-year-countdown-login-bonus",
+    "brand": "million",
+    "rank": "small",
+    "angle": "年越しカウントダウンログインボーナス(計500ミリオンジュエル)は本日1月1日が最終日",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "million-2026-new-year-countdown-login-bonus",
+    "candidate_ids": [
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src1",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src2",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src3",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src4",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src5",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src6",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src7",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src8",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src9",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src10",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src11",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src12",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src13",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src14",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src15",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src16",
+     "sched-2027-01-01-million-2026-new-year-countdown-login-bonus-終了-src17"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "mirishita-maintenance-2026-12",
+    "reason": "既報",
+    "note": "12/28・12/29号で再開は年明け以降と既報。新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "million-emergency-maintenance-2026",
+    "reason": "既報",
+    "note": "prior(12/25〜12/29号)と同内容"
+   },
+   {
+    "dedup_key": "mirishita-maintenance-resume-2027",
+    "reason": "既報",
+    "note": "12/28・12/29号で既報"
+   },
+   {
+    "dedup_key": "mirishita-countdown-delay-2026",
+    "reason": "既報",
+    "note": "12/29・12/31号で延期と過去コミュ上映を既報"
+   },
+   {
+    "dedup_key": "million-fan-year-recap-2026",
+    "reason": "個人の話題",
+    "note": "個人の振り返り投稿"
+   },
+   {
+    "dedup_key": "fan-new-year-megumi-illustration-2027",
+    "reason": "面違い",
+    "note": "ファン創作はgeneral面のculture対象"
+   },
+   {
+    "dedup_key": "fan-new-year-kaori-onsen-illustration-2027",
+    "reason": "面違い",
+    "note": "ファン創作はgeneral面のculture対象"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "decisions": {
+  "765-anime-free-stream-2026": {
+   "action": "article",
+   "angle": "アニメ「アイドルマスター」無料配信の期限は、公式告知の本文で2027年3月31日までと明記されており、前号で伝えた期間欄の3月8日とは異なる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "前号は期間欄の3月8日までと報じた。今回は本文の3月31日までという新しい事実があるため記事にする。"
+  },
+  "765-anime-free-release-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "765-anime-free-stream-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ無料配信の公式告知。期間の食い違い(本文3月31日/期間欄3月8日)の素材として統合する。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "765-anime-free-stream-2026",
+    "brand": "765",
+    "rank": "small",
+    "angle": "アニメ「アイドルマスター」無料配信の期限は、公式告知の本文で2027年3月31日までと明記されており、前号で伝えた期間欄の3月8日とは異なる。",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "765-anime-free-stream-2026",
+    "candidate_ids": [
+     "202612311834-explore-13",
+     "202701010222-grok-20",
+     "202701010222-grok-139",
+     "202701010222-grok-143",
+     "202612312334-explore-0"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

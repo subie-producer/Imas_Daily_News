@@ -1,0 +1,74 @@
+{
+ "decisions": {
+  "millionlive-year-end-maintenance-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "ミリシタ運営の話題で、二次情報のみ・未確認。12/26の出来事で当日のトリガーも無い"
+  },
+  "toybox-call-preservation-discussion-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "fan-woodblock-new-year-card-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面(culture)の1本にまとめる"
+  },
+  "fan-kotone-garbage-road-video-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "fan-woodblock-new-year-card-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン面(culture)の1本にまとめる。特定個人を主役にしない"
+  },
+  "fan-woodblock-new-year-card-2027": {
+   "action": "article",
+   "angle": "元日のアイマス界隈で、版画の年賀状やライブ映像の紹介、トイボ公演のコールを惜しむ声などファンの投稿が並んだ",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン創作・界隈の話題をまとめた culture 記事"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-fan-woodblock-new-year-card-2027",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "元日のアイマス界隈で、版画の年賀状やライブ映像の紹介、トイボ公演のコールを惜しむ声などファンの投稿が並んだ",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "fan-woodblock-new-year-card-2027",
+    "candidate_ids": [
+     "202701010222-grok-130",
+     "202701010222-grok-26",
+     "202701010222-grok-111"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "millionlive-year-end-maintenance-2026",
+    "reason": "出典不足",
+    "note": "ミリシタ運営の話題で、二次情報のみ・未確認。12/26の出来事で当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

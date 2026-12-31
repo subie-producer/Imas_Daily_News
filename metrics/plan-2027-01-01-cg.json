@@ -1,0 +1,438 @@
+{
+ "decisions": {
+  "deresute-service-resumed-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "再開・補てんは12/29号で既報"
+  },
+  "deresute-service-resumption-trend-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "再開は既報、トレンド入りのみ"
+  },
+  "deresute-service-resumption-compensation-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "補てん内容は12/29号で既報"
+  },
+  "cg-anime-youtube-free-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/25号で既報、新事実なし"
+  },
+  "cg-gacha-schedule-2027-01": {
+   "action": "roundup",
+   "angle": "デレステ1月のガシャ開催スケジュール公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-special-gacha-set-2027-01": {
+   "action": "article",
+   "angle": "デレステの1月スペシャルガシャセットが本日1月1日に販売開始、限定アイドルスカウトチケットなどを収録",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "販売開始日のため単独"
+  },
+  "new-year-birthday-character-list-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人投稿の一覧で出典が他作品のリンク"
+  },
+  "fan-reaction-nina-video-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿"
+  },
+  "deresute-daily-free-ten-pull-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-new-year-campaign-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じキャンペーンの個人投稿"
+  },
+  "deresute-premium-pass-free-ten-pull-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の結果報告"
+  },
+  "cg-passion-lucky-kuji-trade-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のグッズ交換募集"
+  },
+  "deresute-new-year-campaign-2027": {
+   "action": "roundup",
+   "angle": "新春ハッピーニューイヤーキャンペーン(1日1回10連無料・期間限定マニーショップ)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-ssr-scout-challenge-2027-01": {
+   "action": "roundup",
+   "angle": "1月のSSレアアイドル勧誘チャレンジ開始",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "popn-toybox-archive-replay-2026": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!の8月13日・14日公演の配信アーカイブがASOBI STAGEで再販売中",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ告知の主題3件を統合"
+  },
+  "cg-4gamer-song-festival-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31号で既報"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!! もういっかい！」開催記念グッズ・一部再受注の受付は1月3日まで、残り2日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切3日以内のトリガー"
+  },
+  "cardfolio-fan-collecting-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の購入報告"
+  },
+  "cg-birthdays-2027-01-01": {
+   "action": "article",
+   "angle": "1月1日は鷹富士茄子と道明寺歌鈴の誕生日で、アイドルマスターチャンネルがお祝いムービーを公開",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号で既報、締切1/17でまだ先"
+  },
+  "cg-memory-pict-10th-royal-whiteday-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/24号で既報、締切1/12でまだ先"
+  },
+  "cg-popn-toybox-stream-archive-revival-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "popn-toybox-archive-replay-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "cg-popn-toybox-archive-resale-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "popn-toybox-archive-replay-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-service-resumption-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "deresute-service-resumes-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "deresute-service-resumes-2026": {
+   "action": "article",
+   "angle": "デレステの約3週間の停止は、NHNテコラスの管理サーバーへの第三者による不正アクセスの痕跡が原因で、他のCygames作品もAWS移行後に再開していた",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "停止原因と他タイトルの状況が既報に無い新事実"
+  },
+  "cg-15th-orchestra-ticket-sales-2027": {
+   "action": "article",
+   "angle": "シンデレラ15周年オーケストラの現地一般販売は1月3日23時59分、公式リセールは1月4日9時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 45,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約。締切3日以内"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-deresute-special-gacha-set-2027-01",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレステの1月スペシャルガシャセットが本日1月1日に販売開始、限定アイドルスカウトチケットなどを収録",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "deresute-special-gacha-set-2027-01",
+    "candidate_ids": [
+     "202701010222-grok-21"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-archive-replay-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!の8月13日・14日公演の配信アーカイブがASOBI STAGEで再販売中",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "popn-toybox-archive-replay-2026",
+    "candidate_ids": [
+     "202701010222-grok-31",
+     "202701010222-grok-144",
+     "202612310219-grok-23",
+     "202612310219-grok-128",
+     "202612300223-grok-19"
+    ]
+   },
+   {
+    "slug": "cg-cinderella-pop-n-toybox-revival-goods-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "「Pop'n ToyBox!! もういっかい！」開催記念グッズ・一部再受注の受付は1月3日まで、残り2日",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "cinderella-pop-n-toybox-revival-goods-2026",
+    "candidate_ids": [
+     "202701010222-grok-34",
+     "202701010222-grok-147"
+    ]
+   },
+   {
+    "slug": "cg-birthdays-2027-01-01",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "1月1日は鷹富士茄子と道明寺歌鈴の誕生日で、アイドルマスターチャンネルがお祝いムービーを公開",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "cg-birthdays-2027-01-01",
+    "candidate_ids": [
+     "202701010222-grok-136"
+    ]
+   },
+   {
+    "slug": "cg-deresute-service-resumes-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "デレステの約3週間の停止は、NHNテコラスの管理サーバーへの第三者による不正アクセスの痕跡が原因で、他のCygames作品もAWS移行後に再開していた",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "deresute-service-resumes-2026",
+    "candidate_ids": [
+     "202612300223-explore-8",
+     "202612310732-explore-0",
+     "202612291233-explore-16",
+     "202612300733-explore-0"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-sales-2027",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "シンデレラ15周年オーケストラの現地一般販売は1月3日23時59分、公式リセールは1月4日9時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 45,
+    "dedup_key": "cg-15th-orchestra-ticket-sales-2027",
+    "candidate_ids": [
+     "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前",
+     "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前-src1",
+     "sched-2027-01-01-cg-15th-orchestra-ticket-sales-2027-締切前-src2"
+    ]
+   },
+   {
+    "slug": "cg-ops-roundup",
+    "brand": "cg",
+    "rank": "roundup",
+    "angle": "デレステ1月のガシャ開催スケジュール公開",
+    "lead_score": 0,
+    "dedup_key": "cg-gacha-schedule-2027-01",
+    "candidate_ids": [
+     "202701010222-explore-0",
+     "202701010222-grok-28",
+     "202701010222-grok-30",
+     "202701010222-grok-149",
+     "202701010222-grok-24"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "deresute-service-resumption-trend-2026",
+    "reason": "既報",
+    "note": "再開は既報、トレンド入りのみ"
+   },
+   {
+    "dedup_key": "deresute-service-resumption-compensation-2026",
+    "reason": "既報",
+    "note": "補てん内容は12/29号で既報"
+   },
+   {
+    "dedup_key": "cg-anime-youtube-free-2026",
+    "reason": "既報",
+    "note": "12/25号で既報、新事実なし"
+   },
+   {
+    "dedup_key": "new-year-birthday-character-list-2027",
+    "reason": "出典不足",
+    "note": "個人投稿の一覧で出典が他作品のリンク"
+   },
+   {
+    "dedup_key": "fan-reaction-nina-video-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿"
+   },
+   {
+    "dedup_key": "deresute-premium-pass-free-ten-pull-2027",
+    "reason": "個人の話題",
+    "note": "個人の結果報告"
+   },
+   {
+    "dedup_key": "cg-passion-lucky-kuji-trade-2026-12",
+    "reason": "個人の話題",
+    "note": "個人のグッズ交換募集"
+   },
+   {
+    "dedup_key": "cg-4gamer-song-festival-2026",
+    "reason": "既報",
+    "note": "12/31号で既報"
+   },
+   {
+    "dedup_key": "cardfolio-fan-collecting-2026",
+    "reason": "個人の話題",
+    "note": "個人の購入報告"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12号で既報、締切1/17でまだ先"
+   },
+   {
+    "dedup_key": "cg-memory-pict-10th-royal-whiteday-2026",
+    "reason": "既報",
+    "note": "12/24号で既報、締切1/12でまだ先"
+   }
+  ],
+  "cross_brand": []
+ }
+}

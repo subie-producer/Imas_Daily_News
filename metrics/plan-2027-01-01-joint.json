@@ -1,0 +1,137 @@
+{
+ "decisions": {
+  "idolmaster-tours-ranking-2026-12-30": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "ランキング掲載の更新のみで、新しい発表・期日が無い"
+  },
+  "fullahead-imt-events-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "店舗の予告投稿のみで、日時・内容が無く未確認"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "article",
+   "angle": "アイマスMOIW2025プレミアムパックが数量限定で再販され、DAY1・DAY2のBOXが各6,000円でアソビストアに並ぶ",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "facts は dedup_key の食器ではなくカードフォリオ。prior の食器・缶バッジとは別商品"
+  },
+  "tours-new-year-login-bonus-title-2027": {
+   "action": "article",
+   "angle": "新年の称号は本日1月1日0時から23時59分まで限定で、ログインボーナスは7時に始まり11日まで受け取れる",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開始のトリガー。称号は本日限りで逃すと取れない"
+  },
+  "tours-mini-score-random-skill-2027": {
+   "action": "article",
+   "angle": "第2回ミニスコアランキング「ランダムスキル限定大会」が本日7時に開始、《流れ星キセキ》EXPERTで6日25時59分まで",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日開始のトリガー。素材8件。毎日更新と1月7日12時の最終結果発表を添える"
+  },
+  "tours-prime-match-fes-match-6-2026": {
+   "action": "article",
+   "angle": "プライムマッチフェス第6回マッチングは1月3日25時59分に終了するため、ツアーモードでのプラフェスPt集めは残り3日",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内のトリガー。続報予約どおり記事にする"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-sidem-tableware-produce-2026-12",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "アイマスMOIW2025プレミアムパックが数量限定で再販され、DAY1・DAY2のBOXが各6,000円でアソビストアに並ぶ",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "candidate_ids": [
+     "202701010222-grok-131",
+     "202701010222-grok-138"
+    ]
+   },
+   {
+    "slug": "joint-tours-new-year-login-bonus-title-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "新年の称号は本日1月1日0時から23時59分まで限定で、ログインボーナスは7時に始まり11日まで受け取れる",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "tours-new-year-login-bonus-title-2027",
+    "candidate_ids": [
+     "sched-2027-01-01-tours-new-year-login-bonus-title-2027-開始"
+    ]
+   },
+   {
+    "slug": "joint-tours-mini-score-random-skill-2027",
+    "brand": "joint",
+    "rank": "medium",
+    "angle": "第2回ミニスコアランキング「ランダムスキル限定大会」が本日7時に開始、《流れ星キセキ》EXPERTで6日25時59分まで",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "tours-mini-score-random-skill-2027",
+    "candidate_ids": [
+     "sched-2027-01-01-tours-mini-score-random-skill-2027-開始",
+     "sched-2027-01-01-tours-mini-score-random-skill-2027-開始-src1"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-match-6-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "プライムマッチフェス第6回マッチングは1月3日25時59分に終了するため、ツアーモードでのプラフェスPt集めは残り3日",
+    "purpose": "期日の知らせ",
+    "lead_score": 15,
+    "dedup_key": "tours-prime-match-fes-match-6-2026",
+    "candidate_ids": [
+     "sched-2027-01-01-tours-prime-match-fes-match-6-2026-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "idolmaster-tours-ranking-2026-12-30",
+    "reason": "その他",
+    "note": "ランキング掲載の更新のみで、新しい発表・期日が無い"
+   },
+   {
+    "dedup_key": "fullahead-imt-events-2027",
+    "reason": "出典不足",
+    "note": "店舗の予告投稿のみで、日時・内容が無く未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

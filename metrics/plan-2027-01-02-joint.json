@@ -1,0 +1,185 @@
+{
+ "decisions": {
+  "imas-year-end-stream-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "変更前の行しかなく、締切1月8日23時59分は既報の本文どおり。表示の変化のみ。"
+  },
+  "tours-christmas-fes-2026-namco-osaka-stock": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "1店舗の1月1日16時時点の在庫投稿(未確認)。交換期限1月12日は3日以内でない。"
+  },
+  "tours-shakujii-campaign-availability-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。単体では記事にしない。"
+  },
+  "tourmas-fan-play-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のプレイ報告。"
+  },
+  "tourmas-last-one-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のラストワン獲得報告。"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "食器の受注(1月5日締切)はSideM単独の施策でSideM面の話題。カードフォリオ再販は12月24日号で既報。"
+  },
+  "tours-mini-score-random-skill-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日号が期間・ルールを報道済み。新事実なし。締切1月6日は3日以内でない。"
+  },
+  "deremilli-cast-message-yoshino-yoda-2027-01-01": {
+   "action": "article",
+   "angle": "デレミリ合同ライブの出演キャスト意気込み映像が1月1日から順次公開され、初日は依田芳乃役の高田憂希が登場した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式X。動画URLは投稿に無いので公式ライブページへ案内する。"
+  },
+  "tours-new-year-live-photo-fan-post-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の投稿。共同面ではculture対象外。"
+  },
+  "tours-new-year-sale-lottery-2027": {
+   "action": "article",
+   "angle": "マロンの隠れ家【秋葉原店】でツアマス新春初売りくじが本日11時開店から始まる(全20口、1口5,000円、会計ごとの購入数制限の予定)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(開始)。12月31日号で既報の内容を、当日の開始として伝え直す。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-deremilli-cast-message-yoshino-yoda-2027-01-01",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "デレミリ合同ライブの出演キャスト意気込み映像が1月1日から順次公開され、初日は依田芳乃役の高田憂希が登場した。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "deremilli-cast-message-yoshino-yoda-2027-01-01",
+    "candidate_ids": [
+     "202701020225-grok-125"
+    ]
+   },
+   {
+    "slug": "joint-tours-new-year-sale-lottery-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "マロンの隠れ家【秋葉原店】でツアマス新春初売りくじが本日11時開店から始まる(全20口、1口5,000円、会計ごとの購入数制限の予定)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 50,
+    "dedup_key": "tours-new-year-sale-lottery-2027",
+    "candidate_ids": [
+     "sched-2027-01-02-tours-new-year-sale-lottery-2027-開始"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-year-end-stream-survey-2026",
+    "reason": "既報",
+    "note": "変更前の行しかなく、締切1月8日23時59分は既報の本文どおり。表示の変化のみ。"
+   },
+   {
+    "dedup_key": "tours-christmas-fes-2026-namco-osaka-stock",
+    "reason": "出典不足",
+    "note": "1店舗の1月1日16時時点の在庫投稿(未確認)。交換期限1月12日は3日以内でない。"
+   },
+   {
+    "dedup_key": "tours-shakujii-campaign-availability-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。単体では記事にしない。"
+   },
+   {
+    "dedup_key": "tourmas-fan-play-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人のプレイ報告。"
+   },
+   {
+    "dedup_key": "tourmas-last-one-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人のラストワン獲得報告。"
+   },
+   {
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "reason": "面違い",
+    "note": "食器の受注(1月5日締切)はSideM単独の施策でSideM面の話題。カードフォリオ再販は12月24日号で既報。"
+   },
+   {
+    "dedup_key": "tours-mini-score-random-skill-2027",
+    "reason": "既報",
+    "note": "1月1日号が期間・ルールを報道済み。新事実なし。締切1月6日は3日以内でない。"
+   },
+   {
+    "dedup_key": "tours-new-year-live-photo-fan-post-2027",
+    "reason": "個人の話題",
+    "note": "ファン個人の投稿。共同面ではculture対象外。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

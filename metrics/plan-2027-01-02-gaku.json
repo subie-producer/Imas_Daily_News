@@ -1,0 +1,410 @@
+{
+ "decisions": {
+  "gaku-new-year-panel-mission-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号で記事化済み。終了日時延長も既報で、新事実・当日トリガーなし"
+  },
+  "gaku-unit-select-pickup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号と1/1号『限定セレクトガシャは1月13日まで』で既報"
+  },
+  "gaku-new-year-lucky-bag-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で種類・価格・期間とも既報。新事実なし"
+  },
+  "gaku-new-year-jewel-gift-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号で同内容を記事化済み"
+  },
+  "gkmas-shinnen-hoshi-unsei-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "応募は1/1 23:59で終了済み"
+  },
+  "gaku-battlespirits-collab-booster-2027": {
+   "action": "article",
+   "angle": "バトスピ学マスコラボブースターBOXのAmazon予約価格が、12/31号で報じた6,300円から6,384円の表示に変わった。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "source_change。価格の変更は読者に関わる"
+  },
+  "idolmaster-plush-new-year-shrine-visit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿。ファン面(general)向けで学面の記事にならない"
+  },
+  "gaku-mejirushi-accessory-stock-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "入荷検知Botの投稿のみ。公式の発表ではない"
+  },
+  "fan-hanami-saki-card-game-collabs-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿で、新しい発表ではない"
+  },
+  "gaku-tvc-commercial-free-pull-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号『引き放題ガシャ、2月1日23時59分まで』で既報。個人投稿"
+  },
+  "gaku-hatsuboshi-new-year-fortune-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "運試し企画は1/1 23:59で終了済み"
+  },
+  "gaku-shinshun-undameshi-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "企画は終了済みで、投稿は個人の結果報告"
+  },
+  "gaku-battlespirits-sleeves-2027": {
+   "action": "article",
+   "angle": "バトスピ『オフィシャルコラボスリーブ 学園アイドルマスター(2種セット)』が2027年2月27日発売予定として商品ページに掲載された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "価格は未掲載。公式ページの情報のみ"
+  },
+  "gaku-shinnen-hatsuboshi-fortune-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "企画は終了済み"
+  },
+  "gaku-tvcm-unlimited-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/26号で既報。ログボ・SSR50%ガシャも既報"
+  },
+  "gaku-mission-pass-2027-01": {
+   "action": "roundup",
+   "angle": "1月のミッションパス、お正月ログボ、衣装ショップの新髪型など、開催中の学マス運営情報",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ミッションパスは2/1 4:59まで。プレミアム報酬は最大5,000ジュエルと『ぴょこっとリボン』"
+  },
+  "gaku-mission-pass-ribbon-2027-01": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-mission-pass-2027-01",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ1月ミッションパスの報酬"
+  },
+  "gaku-new-year-login-bonus-2027": {
+   "action": "roundup",
+   "angle": "お正月ログボは5日間ログインで10連ガシャチケット2枚(1/13 4:59まで)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常運営まとめに入れる"
+  },
+  "gaku-costume-shop-ribbon-hairstyle-2027-01": {
+   "action": "roundup",
+   "angle": "衣装ショップに髪型『大きめリボン』が追加(紫雲清夏・葛城リーリヤ・秦谷美鈴)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "定常運営まとめに入れる"
+  },
+  "gaku-fanart-2139045677644865716": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のファンアート投稿。ファン面は general 面の担当"
+  },
+  "gaku-fukubukuro-pack-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で既報。新事実なし"
+  },
+  "gakuen-saki-20th-anniv-plamodel": {
+   "action": "article",
+   "angle": "バンダイスピリッツ『30 MINUTES SISTERS 学園アイドルマスター 花海咲季(20th Anniv. YOU AND アイ!)』がヨドバシ.comに2,480円で掲載された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典は個人の投稿経由。ヨドバシ.comの商品ページで確認する"
+  },
+  "gaku-lalaport-popup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "11/7号・12/22号で既報。開催は1/14で3日以内のトリガーではない"
+  },
+  "gaku-umebegrazia-figure": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/4号で既報。新事実なし"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-battlespirits-collab-booster-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトスピ学マスコラボブースターBOXのAmazon予約価格が、12/31号で報じた6,300円から6,384円の表示に変わった。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "gaku-battlespirits-collab-booster-2027",
+    "candidate_ids": [
+     "update-5d60782ff673"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-sleeves-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトスピ『オフィシャルコラボスリーブ 学園アイドルマスター(2種セット)』が2027年2月27日発売予定として商品ページに掲載された。",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "gaku-battlespirits-sleeves-2027",
+    "candidate_ids": [
+     "202701020225-grok-97"
+    ]
+   },
+   {
+    "slug": "gaku-gakuen-saki-20th-anniv-plamodel",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バンダイスピリッツ『30 MINUTES SISTERS 学園アイドルマスター 花海咲季(20th Anniv. YOU AND アイ!)』がヨドバシ.comに2,480円で掲載された。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gakuen-saki-20th-anniv-plamodel",
+    "candidate_ids": [
+     "202701010222-grok-140"
+    ]
+   },
+   {
+    "slug": "gaku-ops-roundup",
+    "brand": "gaku",
+    "rank": "roundup",
+    "angle": "1月のミッションパス、お正月ログボ、衣装ショップの新髪型など、開催中の学マス運営情報",
+    "lead_score": 0,
+    "dedup_key": "gaku-mission-pass-2027-01",
+    "candidate_ids": [
+     "202701020225-grok-102",
+     "202701020225-grok-104",
+     "202701020225-grok-105",
+     "202701020225-grok-103"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-new-year-panel-mission-2027",
+    "reason": "既報",
+    "note": "1/1号で記事化済み。終了日時延長も既報で、新事実・当日トリガーなし"
+   },
+   {
+    "dedup_key": "gaku-unit-select-pickup-2027",
+    "reason": "既報",
+    "note": "12/22号と1/1号『限定セレクトガシャは1月13日まで』で既報"
+   },
+   {
+    "dedup_key": "gaku-new-year-lucky-bag-2027",
+    "reason": "既報",
+    "note": "12/22号で種類・価格・期間とも既報。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-new-year-jewel-gift-2027",
+    "reason": "既報",
+    "note": "1/1号で同内容を記事化済み"
+   },
+   {
+    "dedup_key": "gkmas-shinnen-hoshi-unsei-2027",
+    "reason": "その他",
+    "note": "応募は1/1 23:59で終了済み"
+   },
+   {
+    "dedup_key": "idolmaster-plush-new-year-shrine-visit-2027",
+    "reason": "個人の話題",
+    "note": "個人の投稿。ファン面(general)向けで学面の記事にならない"
+   },
+   {
+    "dedup_key": "gaku-mejirushi-accessory-stock-2027-01-01",
+    "reason": "出典不足",
+    "note": "入荷検知Botの投稿のみ。公式の発表ではない"
+   },
+   {
+    "dedup_key": "fan-hanami-saki-card-game-collabs-2027-01-01",
+    "reason": "個人の話題",
+    "note": "個人の投稿で、新しい発表ではない"
+   },
+   {
+    "dedup_key": "gaku-tvc-commercial-free-pull-gacha-2027",
+    "reason": "既報",
+    "note": "12/26号『引き放題ガシャ、2月1日23時59分まで』で既報。個人投稿"
+   },
+   {
+    "dedup_key": "gaku-hatsuboshi-new-year-fortune-2027",
+    "reason": "その他",
+    "note": "運試し企画は1/1 23:59で終了済み"
+   },
+   {
+    "dedup_key": "gaku-shinshun-undameshi-2027",
+    "reason": "その他",
+    "note": "企画は終了済みで、投稿は個人の結果報告"
+   },
+   {
+    "dedup_key": "gaku-shinnen-hatsuboshi-fortune-2027",
+    "reason": "その他",
+    "note": "企画は終了済み"
+   },
+   {
+    "dedup_key": "gaku-tvcm-unlimited-gacha-2027",
+    "reason": "既報",
+    "note": "12/26号で既報。ログボ・SSR50%ガシャも既報"
+   },
+   {
+    "dedup_key": "gaku-fanart-2139045677644865716",
+    "reason": "個人の話題",
+    "note": "個人のファンアート投稿。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "gaku-fukubukuro-pack-2027",
+    "reason": "既報",
+    "note": "12/22号で既報。新事実なし"
+   },
+   {
+    "dedup_key": "gaku-lalaport-popup-2027",
+    "reason": "既報",
+    "note": "11/7号・12/22号で既報。開催は1/14で3日以内のトリガーではない"
+   },
+   {
+    "dedup_key": "gaku-umebegrazia-figure",
+    "reason": "既報",
+    "note": "12/4号で既報。新事実なし"
+   }
+  ],
+  "cross_brand": []
+ }
+}

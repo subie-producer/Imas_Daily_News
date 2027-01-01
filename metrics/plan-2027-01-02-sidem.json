@@ -1,0 +1,240 @@
+{
+ "decisions": {
+  "sidem-aya-song-guide-2027": {
+   "action": "article",
+   "angle": "アニメイトタイムズが彩のユニット曲全13曲を紹介し、「感嘆の夢」が1月27日発売の月替わりテーマ曲CD『MONTHLY THEME SONG 15 彩』に収録されると伝えた。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 50,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "imas-song-quiz-fan-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "非公式ファン制作クイズ。12/2・12/30号で既報、新事実は個人の遊んだ結果投稿のみ"
+  },
+  "sidem-choshi-inubo-fan-visit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿、具体的な事実なし"
+  },
+  "sidem-railway-police-poster-fan-visit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の訪問報告の投稿で単体記事にしない"
+  },
+  "sidem-animate-disaster-alarm-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31号に価格・発売日・締切1/13まで既報。締切は11日先でトリガー無し"
+  },
+  "fuyumi-jun-birthday-2027": {
+   "action": "article",
+   "angle": "1月2日は冬美旬の誕生日で、SideM公式が豪華な飾り付けやパーティゲームで賑やかな1日になったと祝った。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "sidem-idol-1koma-update-2027-01-02": {
+   "action": "article",
+   "angle": "「315プロダクション エピソード」の「アイドルたちの1コマ」が1月2日に更新され、「2027年もよろしくお願いします！」が公開された。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "roundup成立件数に満たないため単独small"
+  },
+  "imas-interest-survey-2026-results": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "ファン運営サイトの独自アンケート、未確認。SideM単独の話題でもない"
+  },
+  "fuyumi-jun-fan-birthday-posts-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。誕生日は公式投稿の記事に含める"
+  },
+  "sidem-new-year-card-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "nagano-letter-gacha-thanks-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン主催の手紙ガチャ企画の投稿"
+  },
+  "sidem-jubilant-refrain-cd-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "価格・発売日・収録曲・先行券は12/2号に既報。予約受付中の再掲のみでトリガー無し"
+  },
+  "sidem-315pronight-january-2027-broadcast": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1休止・1/8再開・公録出演者は既報。12/31号で2月担当も報じ済み。1/8は6日先でトリガー無し"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-aya-song-guide-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "アニメイトタイムズが彩のユニット曲全13曲を紹介し、「感嘆の夢」が1月27日発売の月替わりテーマ曲CD『MONTHLY THEME SONG 15 彩』に収録されると伝えた。",
+    "purpose": "新情報",
+    "lead_score": 50,
+    "dedup_key": "sidem-aya-song-guide-2027",
+    "candidate_ids": [
+     "202701020225-grok-82"
+    ]
+   },
+   {
+    "slug": "sidem-fuyumi-jun-birthday-2027",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "1月2日は冬美旬の誕生日で、SideM公式が豪華な飾り付けやパーティゲームで賑やかな1日になったと祝った。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "fuyumi-jun-birthday-2027",
+    "candidate_ids": [
+     "202701020225-grok-87"
+    ]
+   },
+   {
+    "slug": "sidem-idol-1koma-update-2027-01-02",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "「315プロダクション エピソード」の「アイドルたちの1コマ」が1月2日に更新され、「2027年もよろしくお願いします！」が公開された。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "sidem-idol-1koma-update-2027-01-02",
+    "candidate_ids": [
+     "202701020225-grok-88"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "reason": "既報",
+    "note": "非公式ファン制作クイズ。12/2・12/30号で既報、新事実は個人の遊んだ結果投稿のみ"
+   },
+   {
+    "dedup_key": "sidem-choshi-inubo-fan-visit-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿、具体的な事実なし"
+   },
+   {
+    "dedup_key": "sidem-railway-police-poster-fan-visit-2027",
+    "reason": "個人の話題",
+    "note": "個人の訪問報告の投稿で単体記事にしない"
+   },
+   {
+    "dedup_key": "sidem-animate-disaster-alarm-goods-2026",
+    "reason": "既報",
+    "note": "12/31号に価格・発売日・締切1/13まで既報。締切は11日先でトリガー無し"
+   },
+   {
+    "dedup_key": "imas-interest-survey-2026-results",
+    "reason": "出典不足",
+    "note": "ファン運営サイトの独自アンケート、未確認。SideM単独の話題でもない"
+   },
+   {
+    "dedup_key": "fuyumi-jun-fan-birthday-posts-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。誕生日は公式投稿の記事に含める"
+   },
+   {
+    "dedup_key": "sidem-new-year-card-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "nagano-letter-gacha-thanks-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン主催の手紙ガチャ企画の投稿"
+   },
+   {
+    "dedup_key": "sidem-jubilant-refrain-cd-2027",
+    "reason": "既報",
+    "note": "価格・発売日・収録曲・先行券は12/2号に既報。予約受付中の再掲のみでトリガー無し"
+   },
+   {
+    "dedup_key": "sidem-315pronight-january-2027-broadcast",
+    "reason": "既報",
+    "note": "1/1休止・1/8再開・公録出演者は既報。12/31号で2月担当も報じ済み。1/8は6日先でトリガー無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

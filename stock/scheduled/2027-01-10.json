@@ -795,5 +795,103 @@
   "src_candidate_id": "202612310219-grok-68",
   "companion_of": "sched-2027-01-10-sidem-animate-disaster-alarm-goods-2026-締切前",
   "src_dedup_key": "sidem-animate-disaster-alarm-goods-2026"
+ },
+ {
+  "id": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前",
+  "dedup_key": "gaku-new-year-login-bonus-2027",
+  "brand": "gaku",
+  "subject": "学マス お正月ログインボーナス受け取り期限まで3日",
+  "kind": "締切前",
+  "note": "10連ガシャチケット×2をもらえる5日ログインの残り日数を確かめられる",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-13",
+  "title": "お正月ログインボーナス",
+  "url": "https://x.com/gkmas_official/status/2138840637210566844",
+  "source_type": "公式",
+  "facts": [
+   "お正月ログインボーナスを実施。",
+   "期間中5日間ログインすると「10連ガシャチケット×2」がもらえる。",
+   "受け取り期間：1/13(水) 4:59まで(予定)",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-13",
+  "src_candidate_id": "202701020225-grok-104"
+ },
+ {
+  "id": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前-src1",
+  "dedup_key": "gaku-new-year-login-bonus-2027",
+  "brand": "gaku",
+  "subject": "学マス お正月ログインボーナス受け取り期限まで3日",
+  "kind": "締切前",
+  "note": "10連ガシャチケット×2をもらえる5日ログインの残り日数を確かめられる",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-13",
+  "title": "1月ミッションパス",
+  "url": "https://x.com/gkmas_official/status/2138841140514205797",
+  "source_type": "公式",
+  "facts": [
+   "2027年1月のミッションパスを告知。",
+   "プレミアム報酬で獲得できる無償ジュエルは最大5,000ジュエル。",
+   "開催期間：2/1 (月) 4:59まで (予定)",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-02-01",
+  "src_candidate_id": "202701020225-grok-102",
+  "companion_of": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前",
+  "src_dedup_key": "gaku-mission-pass-2027-01"
+ },
+ {
+  "id": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前-src2",
+  "dedup_key": "gaku-new-year-login-bonus-2027",
+  "brand": "gaku",
+  "subject": "学マス お正月ログインボーナス受け取り期限まで3日",
+  "kind": "締切前",
+  "note": "10連ガシャチケット×2をもらえる5日ログインの残り日数を確かめられる",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-13",
+  "title": "衣装ショップに「大きめリボン」を追加",
+  "url": "https://x.com/gkmas_official/status/2138840136473563155",
+  "source_type": "公式",
+  "facts": [
+   "1/1(金)より衣装ショップに髪型「大きめリボン」が追加。",
+   "対象アイドル：紫雲清夏。",
+   "対象アイドル：葛城リーリヤ。",
+   "対象アイドル：秦谷美鈴。",
+   "エンゲージメント: 低",
+   "言及アイドル: 紫雲清夏、葛城リーリヤ、秦谷美鈴"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "src_candidate_id": "202701020225-grok-105",
+  "companion_of": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前",
+  "src_dedup_key": "gaku-costume-shop-ribbon-hairstyle-2027-01"
+ },
+ {
+  "id": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前-src3",
+  "dedup_key": "gaku-new-year-login-bonus-2027",
+  "brand": "gaku",
+  "subject": "学マス お正月ログインボーナス受け取り期限まで3日",
+  "kind": "締切前",
+  "note": "10連ガシャチケット×2をもらえる5日ログインの残り日数を確かめられる",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-13",
+  "title": "1月ミッションパスのプレミアム報酬「ぴょこっとリボン」",
+  "url": "https://x.com/gkmas_official/status/2138841643474440553",
+  "source_type": "公式",
+  "facts": [
+   "1月のミッションパスのプレミアム報酬として「ぴょこっとリボン」を紹介。",
+   "詳細はゲーム内で確認するよう案内している。",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202701020225-grok-103",
+  "companion_of": "sched-2027-01-10-gaku-new-year-login-bonus-2027-締切前",
+  "src_dedup_key": "gaku-mission-pass-ribbon-2027-01"
  }
 ]

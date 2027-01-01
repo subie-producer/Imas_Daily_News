@@ -1,0 +1,186 @@
+{
+ "decisions": {
+  "mogulive-vtuber-comments-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号のMoguLive年末企画の記事に同じ内容(DJ・ダンスの抱負)が既出"
+  },
+  "dsva-year-end-space-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31開催済み。12/27・12/31号で記事化済み"
+  },
+  "dsva-nagaretsuiteitarugen": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号「流れついて至る根源」配信開始の記事と同内容"
+  },
+  "dsva-kamizuru-ooo-dance": {
+   "action": "article",
+   "angle": "上水流宇宙が「O.O.O / Kep1er」の踊ってみたショート動画をYouTubeとTikTokで公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "過去の踊ってみたとは別曲の新動画"
+  },
+  "valiv-nagaretsuite-itaru-kongen-streaming-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "ファン投稿で、1/1号の配信開始記事と同じ話題"
+  },
+  "valiv-nagare-tsuitaru-kongen-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号の配信開始記事に作詞作曲Gyr0・NexTone.Linkまで既出。新事実なし"
+  },
+  "valiv-3rd-live-meeting-study-playlist-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンが作った予習用プレイリスト"
+  },
+  "valiv-1stlive-free-stream-2026": {
+   "action": "article",
+   "angle": "vα-liv 1stLIVEの音泉での無料公開が明日1月3日23時59分に終わる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了が3日以内に迫る当日のトリガー"
+  },
+  "valiv-3rdlive-meeting-qonnect-as-one-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出演者・ゲスト・時刻・先着発売は12/15号と12/26〜27号で既出。締切は1/24で3日以内ではない"
+  },
+  "valiv-producer-meeting-2024-limited-screening-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "実体はここ好きランキングの回答募集で、12/27号に記事化済み。締切1/11で3日以内ではない"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-kamizuru-ooo-dance",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "上水流宇宙が「O.O.O / Kep1er」の踊ってみたショート動画をYouTubeとTikTokで公開した。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "dsva-kamizuru-ooo-dance",
+    "candidate_ids": [
+     "202701020225-explore-10",
+     "202701020225-grok-114"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-1stlive-free-stream-2026",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "vα-liv 1stLIVEの音泉での無料公開が明日1月3日23時59分に終わる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "valiv-1stlive-free-stream-2026",
+    "candidate_ids": [
+     "202701020225-grok-111"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "mogulive-vtuber-comments-2026",
+    "reason": "既報",
+    "note": "1/1号のMoguLive年末企画の記事に同じ内容(DJ・ダンスの抱負)が既出"
+   },
+   {
+    "dedup_key": "dsva-year-end-space-2026",
+    "reason": "既報",
+    "note": "12/31開催済み。12/27・12/31号で記事化済み"
+   },
+   {
+    "dedup_key": "dsva-nagaretsuiteitarugen",
+    "reason": "既報",
+    "note": "1/1号「流れついて至る根源」配信開始の記事と同内容"
+   },
+   {
+    "dedup_key": "valiv-nagaretsuite-itaru-kongen-streaming-2027",
+    "reason": "既報",
+    "note": "ファン投稿で、1/1号の配信開始記事と同じ話題"
+   },
+   {
+    "dedup_key": "valiv-nagare-tsuitaru-kongen-2027",
+    "reason": "既報",
+    "note": "1/1号の配信開始記事に作詞作曲Gyr0・NexTone.Linkまで既出。新事実なし"
+   },
+   {
+    "dedup_key": "valiv-3rd-live-meeting-study-playlist-2027",
+    "reason": "同人・ファン主催",
+    "note": "ファンが作った予習用プレイリスト"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-meeting-qonnect-as-one-2027",
+    "reason": "既報",
+    "note": "出演者・ゲスト・時刻・先着発売は12/15号と12/26〜27号で既出。締切は1/24で3日以内ではない"
+   },
+   {
+    "dedup_key": "valiv-producer-meeting-2024-limited-screening-2026",
+    "reason": "既報",
+    "note": "実体はここ好きランキングの回答募集で、12/27号に記事化済み。締切1/11で3日以内ではない"
+   }
+  ],
+  "cross_brand": []
+ }
+}

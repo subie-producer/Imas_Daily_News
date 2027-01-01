@@ -565,6 +565,7 @@ video_channels:
     - aikatsu-academy     # 合議で追加: 他作品アイカツ!の公式CH。アイマス公演出演はコラボ先。相手の公式は誤り
     - whatsupmcdonalds    # 合議で追加: アイマスコラボの販売元・主催者として公式YouTubeで直接発信
   ファン:
+    - 針hari_thumbtack     # 合議で追加: 個人チャンネル。アイマス予習用の再生リストを個人が作成
     - まをう-f5i             # 合議で追加: 個人の解説チャンネル。ゆっくり解説動画を投稿
     - by_the_beat         # 合議で追加: 相手の演者は誤り。IM作品を演じておらず、IM曲カバーはファン創作
     - ui_shig             # 合議で追加: 本人の個人チャンネル。自身のオリジナル曲・ダンスカバーを個人で発信
@@ -846,6 +847,29 @@ x_accounts:
     - imasnews765
     - zutapoke
   ファン:
+    - wild_snail25        # 合議で追加: 個人アカウントによる石神井店舗のキャンペーン報告
+    - tella_miss          # 合議で追加: 個人アカウントによるSideM楽曲当てクイズの挑戦投稿
+    - star_keychain       # 合議で追加: 個人アカウントによるツアマス新春ライブフォト投稿
+    - souge2_WS           # 合議で追加: 個人アカウントによるカードゲームコラボの投稿
+    - snur2022            # 合議で追加: 個人アカウントによる9.5th Anniversary配信への反応
+    - shooterone2019      # 合議で追加: 個人アカウントによるGiGOでのツアマスプレイ報告
+    - secvod              # 合議で追加: 個人アカウントによるシャニマス推し旅の帰省投稿
+    - panusa_dayo         # 合議で追加: 個人アカウントによるデレステ無料キャンペーンの投稿
+    - nekopuchi           # 合議で追加: 個人アカウントによるアイマス絵の活動報告
+    - menndoitarui        # 合議で追加: 個人アカウントによる初星運試しの結果投稿
+    - kansou_houseki      # 合議で追加: 個人アカウントによるSideMの手紙ガチャ感想
+    - haka_kara_suko      # 合議で追加: 個人アカウントによる学マスガシャの投稿
+    - dreieye13ml         # 合議で追加: 個人アカウントによるシャニマスガシャの投稿
+    - d0wndraft           # 合議で追加: 個人アカウントのツアマス景品獲得報告
+    - cvsEtFtBMeJdMrm     # 合議で追加: 個人アカウントによる駅のSideMポスター見学投稿
+    - Vambrace1269        # 合議で追加: 個人アカウントによる大館店舗のキャンペーン確認投稿
+    - Takuma_N_nootk      # 合議で追加: 個人アカウントによる冬美旬の誕生日のファン投稿
+    - SoraMaru0630        # 合議で追加: 個人アカウントのツアマス景品獲得報告
+    - Otaku_no_Tomato     # 合議で追加: 個人アカウントの315プロ年賀状の受取報告
+    - NEni_ovo            # 合議で追加: 個人アカウントの学マスファンアート投稿
+    - KindAI428           # 合議で追加: 個人アカウントによる銚子・犬吠のコラボ痕跡の目撃投稿
+    - HistoryImas         # 合議で追加: 個人運営らしいファンサイトの自前アンケート結果。二次情報の転載ではない
+    - April_Mashimaro     # 合議で追加: 個人アカウントの所恵美模写イラスト投稿
     - zJHuCgjrFy6m3gA     # 合議で追加: 個人による新年初ガシャでの七草にちか獲得報告
     - yktkmgkj            # 合議で追加: 個人によるTVCM記念ガシャ情報の共有
     - wataru012           # 合議で追加: 個人によるプレミアムパス特典の無料10連の共有
@@ -1842,6 +1866,7 @@ x_accounts:
     - procinen1
     - yutaleP
   当事者:
+    - namco_pombashi2     # 合議で追加: 店舗の一人称「当店で」の景品在庫発信。ゲームセンターは当事者
     - kbooks_live         # 合議で追加: K-BOOKSの店舗。SideMグッズの取扱い
     - animatekashiwa      # 合議で追加: アニメイト柏の販売元。CD予約受付の一次発信
     - mira_fignote        # 合議で追加: 春日未来の原型(造形)の初公開、制作側の一次発信と見える
@@ -2029,6 +2054,7 @@ x_accounts:
 # tiktok.com/@…、ch.nicovideo.jp/…、manga.nicovideo.jp/comic/… など。ドメイン(プラットフォーム)では
 # 決まらず、そのパスの主体で決まる。合議が足す(classify_sources.add_paths)。
 path_types:
+  youtube.com/playlist?list=PLdIauKDqV12I: ファン # 機械で追加: 持ち主 @針hari_thumbtack「【予習用】ヴイアラ3rd LIVE & MEETING 【」
   note.com/honey_tea: ファン                      # 合議で追加: 個人アカウントの一人称の感想・レポ。会社概要なし、運営は個人
   note.com/ariaria93: ファン                      # 合議で追加: 個人アカウントの一人称の感想記事。個人に紐づくのでファン
   note.com/keep_9512: ファン                      # 合議で追加: 個人のnoteで、ライブ現地参加の備忘録。運営は個人
@@ -2113,6 +2139,7 @@ x_posts:
 
 # --- リンク元から引き継いだ種別(リンク先1つずつ。キーは pipelib.link_key)。合議がリンク元の告知と関係していると確かめたものだけ(classify_sources.inherit_from_links)。リンク先そのものの種別より強いときだけ効く ---
 link_types:
+  youtube.com/watch?v=E1HBE6YwQZQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/valiv_official/status/2138923197236216077(公式)。リンク元は宇宙のショート動画公開の告知で、リンク先がその動画本体
   youtube.com/watch?v=Bs5tpTqQGqQ: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2138651488863863216(公式)。道明寺歌鈴の1/1誕生日祝いムービーのページ
   youtube.com/watch?v=4XxWhI58mnI: 公式         # リンク元から引き継ぎ(合議で関係を確認): https://x.com/imas_ch/status/2138651488863863216(公式)。鷹富士茄子の1/1誕生日祝いムービーのページ
   asobiticket2.asobistore.jp/receptions/5d5e9387-d1f9-4276-88fc-65cffc036dba: 公式 # リンク元から引き継ぎ(合議で関係を確認): https://idolmaster-official.jp/news/01_20397(公式)。リンク元が挙げる1/11公演の受付URLと一致

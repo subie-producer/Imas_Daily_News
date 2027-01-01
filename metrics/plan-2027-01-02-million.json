@@ -1,0 +1,121 @@
+{
+ "decisions": {
+  "million-hinata-gamer-feature-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "媒体によるキャラ紹介コラムで、新しい発表・当日のトリガーが無い"
+  },
+  "kotobukiya-million-new-year-display-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人のSNS投稿1件のみで未確認。単体では記事にしない"
+  },
+  "million-95th-anniversary-new-year-stream-reactions-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の視聴反応のみ。配信は既報(年越しは過去コミュ上映を配信)"
+  },
+  "million-mitenui-reservation-765-2027": {
+   "action": "article",
+   "angle": "ミリオンライブ！公式が、765プロのアイドル52名が勢揃いする『みてぬい』の予約受付中と告知し、ぬいぐるみとのお出かけ用グッズも用意すると発表した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式告知。既報なし"
+  },
+  "fan-megumi-tokoro-drawing-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "ファン個人の模写投稿。culture は general 面のみ"
+  },
+  "million-idol-photopanel-new-designs-2027": {
+   "action": "article",
+   "angle": "アイドルフォトパネル新柄5種(各5,000円)が本日1月2日から、オフィシャルショップ5店舗で発売される。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(発売)。当日のトリガー"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-mitenui-reservation-765-2027",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリオンライブ！公式が、765プロのアイドル52名が勢揃いする『みてぬい』の予約受付中と告知し、ぬいぐるみとのお出かけ用グッズも用意すると発表した。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "million-mitenui-reservation-765-2027",
+    "candidate_ids": [
+     "202701020225-grok-21"
+    ]
+   },
+   {
+    "slug": "million-idol-photopanel-new-designs-2027",
+    "brand": "million",
+    "rank": "small",
+    "angle": "アイドルフォトパネル新柄5種(各5,000円)が本日1月2日から、オフィシャルショップ5店舗で発売される。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-idol-photopanel-new-designs-2027",
+    "candidate_ids": [
+     "sched-2027-01-02-million-idol-photopanel-new-designs-2027-発売"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-hinata-gamer-feature-2026",
+    "reason": "その他",
+    "note": "媒体によるキャラ紹介コラムで、新しい発表・当日のトリガーが無い"
+   },
+   {
+    "dedup_key": "kotobukiya-million-new-year-display-2027",
+    "reason": "出典不足",
+    "note": "個人のSNS投稿1件のみで未確認。単体では記事にしない"
+   },
+   {
+    "dedup_key": "million-95th-anniversary-new-year-stream-reactions-2026",
+    "reason": "個人の話題",
+    "note": "個人の視聴反応のみ。配信は既報(年越しは過去コミュ上映を配信)"
+   },
+   {
+    "dedup_key": "fan-megumi-tokoro-drawing-2027-01-02",
+    "reason": "個人の話題",
+    "note": "ファン個人の模写投稿。culture は general 面のみ"
+   }
+  ],
+  "cross_brand": []
+ }
+}

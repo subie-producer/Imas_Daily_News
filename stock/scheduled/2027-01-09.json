@@ -2101,5 +2101,82 @@
   "src_candidate_id": "202701010222-grok-77",
   "companion_of": "sched-2027-01-09-shiny-song-for-prism-carrier-payment-campaign-2027-締切前",
   "src_dedup_key": "shiny-fixed-camera-vertical-focus-mission-7-2026"
+ },
+ {
+  "id": "sched-2027-01-09-shiny-new-year-stamp-gacha-2027-締切前",
+  "dedup_key": "shiny-new-year-stamp-gacha-2027",
+  "brand": "shiny",
+  "subject": "NEW YEAR第1弾スタンプガシャ 終了まで3日",
+  "kind": "締切前",
+  "note": "1日1回10連無料スタンプガシャの終了(1月12日11:59)まで残り3日",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-12",
+  "title": "NEW YEARキャンペーン2027第1弾スタンプガシャ",
+  "url": "https://x.com/imassc_official/status/2138803392214335982",
+  "source_type": "公式",
+  "facts": [
+   "「NEW YEARキャンペーン2027 第1弾 SSR確定!!限定入り1日1回10連無料スタンプガシャ」を開催中。",
+   "期間中1日1回、10連ガシャを無料で引け、最大120連無料。",
+   "最後の1枚は限定入りSSR確定。",
+   "スタンプ5個で「NEW YEARキャンペーン2027特別限定入りSSR確定ガシャチケット」を獲得できる。",
+   "スタンプ10個で「NEW YEARキャンペーン2027特別トワコレPアイドル入りSSR確定ガシャチケット」を獲得できる。",
+   "1/12 11:59まで開催。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-12",
+  "src_candidate_id": "202701020225-grok-52"
+ },
+ {
+  "id": "sched-2027-01-09-shiny-new-year-stamp-gacha-2027-締切前-src1",
+  "dedup_key": "shiny-new-year-stamp-gacha-2027",
+  "brand": "shiny",
+  "subject": "NEW YEAR第1弾スタンプガシャ 終了まで3日",
+  "kind": "締切前",
+  "note": "1日1回10連無料スタンプガシャの終了(1月12日11:59)まで残り3日",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-12",
+  "title": "NEW YEARキャンペーン2027無料ガシャスケジュール",
+  "url": "https://x.com/imassc_official/status/2138803644128780477",
+  "source_type": "公式",
+  "facts": [
+   "NEW YEARキャンペーン2027の無料ガシャスケジュールが告知された。",
+   "1月20日まで各種無料ガシャが開催される。",
+   "全期間累計で最大210連を無料で引ける。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "deadline": "2027-01-20",
+  "src_candidate_id": "202701020225-grok-51",
+  "companion_of": "sched-2027-01-09-shiny-new-year-stamp-gacha-2027-締切前",
+  "src_dedup_key": "shiny-new-year-free-gacha-schedule-2027"
+ },
+ {
+  "id": "sched-2027-01-09-shiny-new-year-stamp-gacha-2027-締切前-src2",
+  "dedup_key": "shiny-new-year-stamp-gacha-2027",
+  "brand": "shiny",
+  "subject": "NEW YEAR第1弾スタンプガシャ 終了まで3日",
+  "kind": "締切前",
+  "note": "1日1回10連無料スタンプガシャの終了(1月12日11:59)まで残り3日",
+  "reserved_on": "2027-01-02",
+  "occurs_on": "2027-01-12",
+  "title": "三が日限定SSR確定1日1回無料ガシャ",
+  "url": "https://x.com/imassc_official/status/2138803894901747797",
+  "source_type": "公式",
+  "facts": [
+   "「祝新年!三が日限定 SSR確定!!限定入り1日1回無料ガシャ」を開催中と告知された。",
+   "1日1回無料でSSRアイドルを確定で引ける。",
+   "エンゲージメント: 高"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "event_date": "2027-01-01",
+  "deadline": "2027-01-03",
+  "src_candidate_id": "202701020225-grok-50",
+  "companion_of": "sched-2027-01-09-shiny-new-year-stamp-gacha-2027-締切前",
+  "src_dedup_key": "shiny-new-year-three-day-ssr-gacha-2027"
  }
 ]

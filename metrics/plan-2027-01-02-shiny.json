@@ -1,0 +1,875 @@
+{
+ "decisions": {
+  "shiny-chugai-comiket109-2026": {
+   "action": "article",
+   "angle": "中外鉱業シャニマス新作グッズの通販予約は1月4日23時59分まで(残り2日)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-wallpaper-series-2027": {
+   "action": "roundup",
+   "angle": "2027年は毎月1日にシャニマス壁紙シリーズを配信",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-omikuji-2027": {
+   "action": "roundup",
+   "angle": "1月1日からシャニマスおみくじ(1日1回)が開始",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-release-anniversary-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-8-years-8-months-8-days-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-campaign-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-free-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-stamp-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-three-day-guaranteed-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-song-2027-new-year-login-bonus": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめに掲載済み"
+  },
+  "shiny-fuku-dance-stamp-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の新UR記事で既報"
+  },
+  "shiny-888-anniversary-luck-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-new-year-card-2027": {
+   "action": "roundup",
+   "angle": "年賀状が届いているので受け取りに来るよう公式が案内",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-8-years-8-months-8-days-2027": {
+   "action": "roundup",
+   "angle": "1月1日でリリースから8年8か月8日を迎えた",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-fukubukuro-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日に福袋パッケージ記事あり"
+  },
+  "shiny-new-year-ur-feather-jewel-sale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-feather-jewel-increase-sale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-kimono-idol-select-step-up-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-2026-2027-new-year-card-gacha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-release-8-years-8-months-8-days-step-up-gacha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-release-8-years-8-months-8-days-stamp-gacha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-count-out-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日に開幕記事あり"
+  },
+  "shiny-new-year-pass-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日に販売開始記事あり"
+  },
+  "shiny-match-live-update-2027-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-283-stage-chromatic-shift-luka-2027": {
+   "action": "roundup",
+   "angle": "283ステージのイベントショップにクロマティックシフト斑鳩ルカの衣装が登場",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-9th-goods-preorder-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-10-1th-live-official-goods-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-soniha-revival-jewel-sale-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-new-year-three-day-ssr-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-free-gacha-schedule-2027": {
+   "action": "article",
+   "angle": "NEW YEARキャンペーン2027の無料ガシャは1月20日まで最大210連、三が日限定のSSR確定無料ガシャは1月3日で終了する。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "三が日ガシャ(1月3日終了)を含め同キャンペーンを統合"
+  },
+  "shiny-new-year-campaign-2027-part-1": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-free-gacha-schedule-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-slang-award-title-2026": {
+   "action": "roundup",
+   "angle": "シャニマス流行語大賞2026記念称号を配布中",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-new-year-login-bonus-2027": {
+   "action": "roundup",
+   "angle": "新年特別ログインボーナスで合言葉入力により天井社長の年賀状を入手できる",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-palmier-rain-view-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-noctchill-goods-final-2027": {
+   "action": "article",
+   "angle": "noctchill公演の公式グッズ事前販売ファイナルは1月3日で受注終了(残り1日)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "shiny-noctchill-goods-2027 を統合"
+  },
+  "shiny-song-for-prism-carrier-payment-campaign-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月12日までと1月1日の運営情報まとめで既報"
+  },
+  "shiny-soniha-return-login-gacha-tickets-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "fan-shinymas-travel-return-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投稿"
+  },
+  "shiny-song-2027-new-year-title-bonus": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-tsunagaru-kokoro-stage-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日に開始記事あり"
+  },
+  "shiny-new-year-luck-gasha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-new-year-2027-p-idol-gasha": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-10-1th-live-official-goods-2027": {
+   "action": "article",
+   "angle": "10-1th LIVE(4月17・18日、東京体育館)の公式グッズ事前販売の品目・価格(パンフ4,500円など)と、受注は1月17日まで。",
+   "purpose": "新情報",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "9th事前販売の投稿を統合"
+  },
+  "shiny-live-costume-request-2027": {
+   "action": "article",
+   "angle": "ライブ衣装リクエストのアンケートは1月3日23時59分まで(残り1日)。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-sonic-heart-and-signal-rerun-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月の記事で価格・品目とも既報、期日は1月24日で先"
+  },
+  "shiny-160yen-frame-2027": {
+   "action": "roundup",
+   "angle": "『160円ならあるわ』フレームを公式がプレゼント",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-160yen-pass-2027": {
+   "action": "roundup",
+   "angle": "160円の特別なパスを販売中(最大4,000ジュエル以上)",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-7th-spiral-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月30日の記事で既報、期日は1月11日で先"
+  },
+  "shiny-song-for-prism-noctchill-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1月1日の運営情報まとめで既報"
+  },
+  "shiny-only-maker-tshirt-2027": {
+   "action": "article",
+   "angle": "ONLY MAKERでシャニマスのライブコレクション公式カスタマイズTシャツ(5,500円、歴代286種)を1月24日まで受注。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-goods-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-goods-final-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web-comic-680-2027": {
+   "action": "roundup",
+   "angle": "web4コマ漫画第680話『従者』(七草にちか)を公開",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-grand-fes-coin-shop-hiori-2027": {
+   "action": "roundup",
+   "angle": "グレフェスコインショップに【覗かないでと言ったのに】風野灯織を追加",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-gacha-package-ending-soon-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "12月31日の終了間近の告知で既に終了、詳細もなし"
+  },
+  "shiny-pj-refrac7ions-assembled-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "年末の挨拶投稿で新情報なし"
+  },
+  "shiny-towakore-step-up-gasha-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12月30日の記事で既報、販売は12月31日で終了済み"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-chugai-comiket109-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "中外鉱業シャニマス新作グッズの通販予約は1月4日23時59分まで(残り2日)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "shiny-chugai-comiket109-2026",
+    "candidate_ids": [
+     "update-0909c9b24bcf"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-free-gacha-schedule-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "NEW YEARキャンペーン2027の無料ガシャは1月20日まで最大210連、三が日限定のSSR確定無料ガシャは1月3日で終了する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-new-year-free-gacha-schedule-2027",
+    "candidate_ids": [
+     "202701020225-grok-51",
+     "202701020225-explore-4",
+     "202701020225-grok-66",
+     "202701020225-explore-5",
+     "202701020225-grok-61",
+     "202701020225-explore-6",
+     "202701020225-grok-52",
+     "202701020225-explore-7",
+     "202701020225-grok-50",
+     "202701020225-grok-53"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-final-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "noctchill公演の公式グッズ事前販売ファイナルは1月3日で受注終了(残り1日)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "candidate_ids": [
+     "202701020225-grok-57",
+     "202701020225-grok-137",
+     "202701020225-grok-142",
+     "202701020225-grok-77"
+    ]
+   },
+   {
+    "slug": "shiny-10-1th-live-official-goods-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "10-1th LIVE(4月17・18日、東京体育館)の公式グッズ事前販売の品目・価格(パンフ4,500円など)と、受注は1月17日まで。",
+    "purpose": "新情報",
+    "lead_score": 30,
+    "dedup_key": "shiny-10-1th-live-official-goods-2027",
+    "candidate_ids": [
+     "202701020225-grok-67",
+     "202701020225-grok-48",
+     "202701020225-grok-140"
+    ]
+   },
+   {
+    "slug": "shiny-live-costume-request-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ライブ衣装リクエストのアンケートは1月3日23時59分まで(残り1日)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-live-costume-request-2027",
+    "candidate_ids": [
+     "202701020225-grok-68",
+     "202701020225-grok-73",
+     "202701020225-grok-134",
+     "202701020225-grok-141"
+    ]
+   },
+   {
+    "slug": "shiny-only-maker-tshirt-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ONLY MAKERでシャニマスのライブコレクション公式カスタマイズTシャツ(5,500円、歴代286種)を1月24日まで受注。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-only-maker-tshirt-2027",
+    "candidate_ids": [
+     "202701020225-grok-76",
+     "202701020225-grok-136"
+    ]
+   },
+   {
+    "slug": "shiny-ops-roundup",
+    "brand": "shiny",
+    "rank": "roundup",
+    "angle": "2027年は毎月1日にシャニマス壁紙シリーズを配信",
+    "lead_score": 0,
+    "dedup_key": "shiny-wallpaper-series-2027",
+    "candidate_ids": [
+     "202701020225-explore-1",
+     "202701020225-grok-47",
+     "202701020225-explore-2",
+     "202701020225-grok-46",
+     "202701020225-grok-27",
+     "202701020225-grok-28",
+     "202701020225-grok-44",
+     "202701020225-grok-54",
+     "202701020225-grok-55",
+     "202701020225-grok-71",
+     "202701020225-grok-72",
+     "202701020225-grok-78",
+     "202701020225-grok-79",
+     "202701020225-explore-3"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-song-2027-new-year-login-bonus",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめに掲載済み"
+   },
+   {
+    "dedup_key": "shiny-fuku-dance-stamp-gacha-2027",
+    "reason": "既報",
+    "note": "1月1日の新UR記事で既報"
+   },
+   {
+    "dedup_key": "shiny-888-anniversary-luck-gacha-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-new-year-fukubukuro-2027",
+    "reason": "既報",
+    "note": "1月1日に福袋パッケージ記事あり"
+   },
+   {
+    "dedup_key": "shiny-new-year-ur-feather-jewel-sale-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-feather-jewel-increase-sale-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-kimono-idol-select-step-up-gacha-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-2026-2027-new-year-card-gacha",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-release-8-years-8-months-8-days-step-up-gacha",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-release-8-years-8-months-8-days-stamp-gacha",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-count-out-2027",
+    "reason": "既報",
+    "note": "1月1日に開幕記事あり"
+   },
+   {
+    "dedup_key": "shiny-new-year-pass-2027",
+    "reason": "既報",
+    "note": "1月1日に販売開始記事あり"
+   },
+   {
+    "dedup_key": "shiny-match-live-update-2027-01",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-soniha-revival-jewel-sale-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-noctchill-palmier-rain-view-gasha-2026",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-carrier-payment-campaign-2027",
+    "reason": "既報",
+    "note": "1月12日までと1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-soniha-return-login-gacha-tickets-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "fan-shinymas-travel-return-2027",
+    "reason": "個人の話題",
+    "note": "個人の投稿"
+   },
+   {
+    "dedup_key": "shiny-song-2027-new-year-title-bonus",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-tsunagaru-kokoro-stage-2027",
+    "reason": "既報",
+    "note": "1月1日に開始記事あり"
+   },
+   {
+    "dedup_key": "shiny-new-year-luck-gasha-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-new-year-2027-p-idol-gasha",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-sonic-heart-and-signal-rerun-gasha-2026",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "reason": "既報",
+    "note": "12月の記事で価格・品目とも既報、期日は1月24日で先"
+   },
+   {
+    "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+    "reason": "既報",
+    "note": "12月30日の記事で既報、期日は1月11日で先"
+   },
+   {
+    "dedup_key": "shiny-song-for-prism-noctchill-gacha-2027",
+    "reason": "既報",
+    "note": "1月1日の運営情報まとめで既報"
+   },
+   {
+    "dedup_key": "shiny-gacha-package-ending-soon-2026",
+    "reason": "その他",
+    "note": "12月31日の終了間近の告知で既に終了、詳細もなし"
+   },
+   {
+    "dedup_key": "shiny-pj-refrac7ions-assembled-2026",
+    "reason": "その他",
+    "note": "年末の挨拶投稿で新情報なし"
+   },
+   {
+    "dedup_key": "shiny-towakore-step-up-gasha-2026",
+    "reason": "既報",
+    "note": "12月30日の記事で既報、販売は12月31日で終了済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

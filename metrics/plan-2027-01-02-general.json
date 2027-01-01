@@ -1,0 +1,85 @@
+{
+ "decisions": {
+  "starlit-season-steam-sale-2026-12": {
+   "action": "article",
+   "angle": "スターリットシーズンのSteam版セール(本編70％OFF)は1月5日3時で終了する。終了まで3日を切り、購入できるのは実質あと3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 40,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(12/12号)の本文に無い新事実は無く、終了3日以内のトリガーで記事にする。パッケージ版・PS4版は対象外。"
+  },
+  "imas-fan-art-20th-anniversary-2027": {
+   "action": "article",
+   "angle": "アイマスのイラストを描き始めて2027年春先に20周年を迎えるファンが、今年も好きなものを描くと表明した。元日前後のファンの創作・節目の声とあわせて伝える。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人投稿は単体では扱わず、ファン面の1本にまとめる。投稿者を主役にしない。"
+  },
+  "tours-christmas-fes-2026-makabe-prize-report": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-fan-art-20th-anniversary-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ツアマス初めの景品報告は、ファン面の1本に素材として統合。"
+  },
+  "tours-odate-campaign-card-stock-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人のSNS投稿のみで未確認。一店舗の在庫状況で、読者が取れる行動や公式の発表も無い。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-fan-art-20th-anniversary-2027",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "アイマスのイラストを描き始めて2027年春先に20周年を迎えるファンが、今年も好きなものを描くと表明した。元日前後のファンの創作・節目の声とあわせて伝える。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "imas-fan-art-20th-anniversary-2027",
+    "candidate_ids": [
+     "202701020225-grok-127",
+     "202701020225-grok-120"
+    ]
+   },
+   {
+    "slug": "general-starlit-season-steam-sale-2026-12",
+    "brand": "general",
+    "rank": "small",
+    "angle": "スターリットシーズンのSteam版セール(本編70％OFF)は1月5日3時で終了する。終了まで3日を切り、購入できるのは実質あと3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 40,
+    "dedup_key": "starlit-season-steam-sale-2026-12",
+    "candidate_ids": [
+     "sched-2027-01-02-starlit-season-steam-sale-2026-12-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tours-odate-campaign-card-stock-2027",
+    "reason": "出典不足",
+    "note": "個人のSNS投稿のみで未確認。一店舗の在庫状況で、読者が取れる行動や公式の発表も無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "verdict": "approve",
+ "blockers": [],
+ "comments": [
+  {
+   "file": "-",
+   "issue": "面のバランス: 本日19本のうち shiny が6本(10-1thグッズ・中外鉱業・衣装リクエスト・三が日ガシャ・ノクチルグッズ・ops roundup)と突出している。cg・dsva・gaku・general・joint・sidem は各1〜2本、million は1本、765 は0本。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "candidates に公式発表・締切・開幕があるのに紙面に無い例: 『Phantom Rose Marche』1月16日から開催(cg, 202701020225-explore-0)、TVアニメ『アイドルマスター』全25話のYouTube無料配信(765, 202701010732-explore-6 ほか複数)、アイマス年末感謝祭の視聴者アンケート1月8日まで(joint, update-c2f4049eae54)、学マス『新年初星運試し』キャンペーン(gaku, 202701011233-watch-0)、ヴイアラ3rd LIVE & MEETINGのチケット受付(dsva, 202701020225-grok-113)。いずれも落とされた理由は見えないので確認のみ。",
+   "scope": "paper"
+  },
+  {
+   "file": "-",
+   "issue": "digest に、その日いちばん大きい話題が見当たらない可能性: 765 のTVアニメ全25話無料配信は複数の候補(765 が4件以上)に出ているが、紙面にも digest にも無い。digest の『本日』は冬美旬の誕生日、ミリオンのフォトパネル、ツアマスくじ、SideM 1コマ。",
+   "scope": "paper"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-cg-netkeiba-cg-goods-2026.md",
+   "issue": "R1・R2・R3・R4 照合済み。netkeiba の当事者ページ(shop.netkeiba.com、2027-01-02 03:18 読み直し)の「おすすめ商品」に、2027 ぬいぐるみ福袋(10,000円・20,000円)と2027 アパレル＋雑貨福袋(10,000円・20,000円・30,000円)の計5種があり、いずれも在庫なしと表示されていた。本文の商品名・価格・在庫表示と一致する。出典2件の label は、公式ページ(idolmaster-official.jp/news/01_20651)と当事者ページの題名・日付(2026年12月21日)と合っている。",
+   "scope": "article:2027-01-02-cg-netkeiba-cg-goods-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-cg-netkeiba-cg-goods-2026.md",
+   "issue": "R18 の経緯について(コメント、verdict には影響しない): 前号までに同じコラボグッズの販売(12月25日から、netkeibaSTORE 新宿マルイメン・有楽町マルイ POP UP SHOP など)を報じている。本文は「コラボ告知ページ」と書くだけで、今回の福袋の掲載が前からのコラボグッズ販売の続きであることを書いていない。リードに「12月25日から販売中のコラボグッズの」などを足すと、前の記事を読んでいない読者にも通じやすい。",
+   "scope": "article:2027-01-02-cg-netkeiba-cg-goods-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-cg-netkeiba-cg-goods-2026.md",
+   "issue": "価格について(コメント): netkeiba のページでは各福袋の価格に「セール価格」と付いている。本文の「10,000円」は表示どおりで誤りではないが、読者が通常価格と混同しないよう「セール価格で」と添えると正確になる。",
+   "scope": "article:2027-01-02-cg-netkeiba-cg-goods-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-cg-netkeiba-cg-goods-2026.md",
+   "issue": "分量(コメント): rank は small(目安250字)。本文は商品名と価格の列挙で、素材にある他の事実を足せないため、分量は目安に届きにくい。ページには福袋の中身の説明が無いので、水増しは勧めない。",
+   "scope": "article:2027-01-02-cg-netkeiba-cg-goods-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-cg-deresute-happy-new-year-campaign-2027.md",
+   "issue": "リードの「ガシャストックは条件を満たした場合に限り期間中1回使える」は、何の条件か、ガシャストックが何の機能かが書かれていない。本文の段落2〜3で説明されているので読めるが、リードだけを読んだ読者には分かりにくい。分量や言葉の補足を勧める指摘で、verdict には影響しない。",
+   "scope": "article:2027-01-02-cg-deresute-happy-new-year-campaign-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-kamizuru-ooo-dance.md",
+   "issue": "分量不足(small の目安 250字に対し本文は約120字)。出典にある公式X投稿の告知内容（ヴイアライヴ公式が「ショート動画公開」と告知したこと）や、TikTok 側の投稿者表記などを、一般論を足さずに1文ずつ加えると埋まる。",
+   "scope": "article:2027-01-02-dsva-kamizuru-ooo-dance.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-kamizuru-ooo-dance.md",
+   "issue": "タグに「配信」があるが、記事の中身は踊ってみたショート動画で配信の話は無い。タグの見直しを推奨。",
+   "scope": "article:2027-01-02-dsva-kamizuru-ooo-dance.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-kamizuru-ooo-dance.md",
+   "issue": "「Kep1er」が何のグループ・曲かの説明が無い。R18 の基準では今日の事実（踊ってみた動画）が何かは説明されているためブロックはしないが、本文に一言（例: 韓国の女性グループ Kep1er の楽曲「O.O.O」）を足すと読者に親切。",
+   "scope": "article:2027-01-02-dsva-kamizuru-ooo-dance.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-valiv-1stlive-free-stream-2026.md",
+   "issue": "分量不足(rank small の目安250字に対して本文・リードが短い)。出典にある「12月28日13時から公開開始」「1stLIVEを予習して3rdLIVEや音泉ラジオをより楽しむための企画」「番組は灯里愛夏・上水流宇宙・レトラの3人がパーソナリティー」などを足すと埋まる。",
+   "scope": "article:2027-01-02-dsva-valiv-1stlive-free-stream-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-valiv-1stlive-free-stream-2026.md",
+   "issue": "「vα-liv がすくすく育つラジオ（卵）」が何の番組か(音泉の隔週月曜の番組で3人がパーソナリティー)が本文にない。前から続く話題の経緯は『配信開始を記念した企画』で足りているため通すが、本文に一言あると読者に親切。",
+   "scope": "article:2027-01-02-dsva-valiv-1stlive-free-stream-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-dsva-valiv-1stlive-free-stream-2026.md",
+   "issue": "同じ音泉のURLを、12-28の記事では出典種別「公式」、この記事では「準公式」としている。R5の条件はどちらでも満たすが、種別は揃えたほうがよい。",
+   "scope": "article:2027-01-02-dsva-valiv-1stlive-free-stream-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-gaku-battlespirits-collab-booster-2027.md",
+   "issue": "見出しは「6384円」、リードと本文は「6,384円」で表記が揃っていない。見出しも「6,384円」に揃えるとよい。",
+   "scope": "article:2027-01-02-gaku-battlespirits-collab-booster-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-gaku-battlespirits-collab-booster-2027.md",
+   "issue": "「バトスピ」は初出で何のゲームかが書かれていない。中身の文(1BOX 16パック入り・全104種・1パック6枚入り)で商品の形は分かるので通すが、初出に「トレーディングカードゲーム『バトルスピリッツ』の」と添えると読者に親切。",
+   "scope": "article:2027-01-02-gaku-battlespirits-collab-booster-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-gaku-battlespirits-collab-booster-2027.md",
+   "issue": "Amazonの価格は出品者「グルグル」の販売価格(2027-01-02 03:12 に読んだ版)で、前回の6,300円は別の出品者の価格だった。出品者による価格だと一文入れると、定価との違いが読者に分かる。公式の定価は1パック税込363円(公式商品情報)で、16パックで5,808円になるが、記事はこれに触れていない。",
+   "scope": "article:2027-01-02-gaku-battlespirits-collab-booster-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-general-imas-fan-art-20th-anniversary-2027.md",
+   "issue": "分量が少ない(rank: culture、本文は1段落のみ)。出典の投稿原文(fetch_page.py で確認)には、新年の挨拶・春先に20周年を迎えること・今年も好きなものを描くことしか無く、埋める事実は無い。添付写真は原文の画像で、本文に書ける文字情報はない。そのままで可。",
+   "scope": "article:2027-01-02-general-imas-fan-art-20th-anniversary-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-general-imas-fan-art-20th-anniversary-2027.md",
+   "issue": "R15 の判断を残す: 記事の主役が特定の1人(名前の無い個人ファン)の個人的な新年の投稿で、ファン面の『特定の1人が主役』に当たらないかは読み方が分かれる。アカウント名・ハンドルは本文にも出典のラベルにも無いので、ブロックはしない。rank: culture の扱いとして通すなら問題ない。",
+   "scope": "article:2027-01-02-general-imas-fan-art-20th-anniversary-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-general-imas-fan-art-20th-anniversary-2027.md",
+   "issue": "R11 の判断を残す: 中核は『20周年を迎える』『今年も描き続ける』という個人の新年の抱負で、ニュース性は弱い。culture は『ファン発の現象』を扱う面なので通すが、紙面の他の記事より軽い。",
+   "scope": "article:2027-01-02-general-imas-fan-art-20th-anniversary-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-general-starlit-season-steam-sale-2026-12.md",
+   "issue": "見出し「スタマスSteamセール、1月5日3時終了」の「スタマス」は作品名の略称(公式名は「アイドルマスター スターリットシーズン」)。公式ポータルの記事タイトルも【スタマス】の表記で使うため通すが、見出しでも作品の公式表記に寄せるとよい(リードと本文は公式表記で書けている)。",
+   "scope": "article:2027-01-02-general-starlit-season-steam-sale-2026-12.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-general-starlit-season-steam-sale-2026-12.md",
+   "issue": "本文1段落目の「10月には…5周年を記念したSteamセールが実施され、10月23日2時に終了した。」は終わった前回セールの経緯。今回のセールとの違いを示す文ではないため、削ってもよい(ブロックではない)。",
+   "scope": "article:2027-01-02-general-starlit-season-steam-sale-2026-12.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md",
+   "issue": "分量不足(rank: small の目安250字に対して本文は約110字)。出典の公式X投稿には、キャストの意気込み映像を「本日から」お届けすること、本日の紹介が依田芳乃役の高田憂希であることしかない。埋めるなら、素材の公式サイトの案内や、既報台帳にある合同ライブの開催情報を根拠にして、一般論や推測は入れない。",
+   "scope": "article:2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md",
+   "issue": "R18(コメント): 主題の「デレミリ合同ライブ」が何かを説明する文がない。リードは『デレミリ合同ライブの出演キャスト意気込み映像』と書くだけで、シンデレラガールズとミリオンライブの合同ライブであること、開催日・会場(既報台帳では2027年2月27日・28日、IGアリーナ)が読者に分からない。ブロックするほどではないので、1文足すとよい。",
+   "scope": "article:2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md",
+   "issue": "R12(a)に関わる(コメント): 読者が映像を見る場所が書かれていない。公式X投稿には公式サイト(https://idolmaster-official.jp/live_event/deremilli_clashmatch/)への案内があり、これは今日の読者が行動できる情報なので、本文か出典に足すとよい。",
+   "scope": "article:2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-joint-tours-new-year-sale-lottery-2027.md",
+   "issue": "分量不足(rank small、目安250字)。出典にある内容だけでも、販売開始が店頭開催であること・2026-12-30に告知済みで本日からの開始であることを1文足せば埋まる。一般論での水増しは不要。",
+   "scope": "article:2027-01-02-joint-tours-new-year-sale-lottery-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-joint-tours-new-year-sale-lottery-2027.md",
+   "issue": "前回号(2026-12-31)で告知済みの話題の続報なので、『12月30日のマロンの隠れ家の告知どおり』と経緯を一言入れると、前回を読んでいない読者にも今日の変化が伝わりやすい(R18は満たしているためコメントのみ)。",
+   "scope": "article:2027-01-02-joint-tours-new-year-sale-lottery-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-10-1th-live-official-goods-2027.md",
+   "issue": "同じ公式グッズ事前販売(ASOBI STORE sc9th、受注1月17日まで)は、metrics/stories-before-2027-01-02.yml の既報台帳で 2026-12-23(コメティックTシャツ)・12-24(事前販売・28人のグッズ)・12-27(バッグハンガー)・12-29(シーズのマルチポーチ)に報じられている。今号の新しい事実は全商品の価格一覧だが、見出し・リードは既報と同じ『受注は1月17日まで』で、何が新しいかが読者に伝わりにくい。リードで『全商品と価格が出そろった』ことを示すと、既報との違いが分かる。R10 は新しい事実があるため通すが、R11 の余地として書き添える。",
+   "scope": "article:2027-01-02-shiny-10-1th-live-official-goods-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-10-1th-live-official-goods-2027.md",
+   "issue": "出典ページ(shop.asobistore.jp/feature/sc9th)の上部ナビに『【重要】メンテナンスに伴う商品の受注期間、納品時期及び販売方法変更について』の告知がある。本文の取得では中身を開けず、ページ本文の※は今も『2027年1月17日(日)まで』としている。告知が今回の受注期限に関わるかは確認できていない。",
+   "scope": "article:2027-01-02-shiny-10-1th-live-official-goods-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-chugai-comiket109-2026.md",
+   "issue": "1段落目の「現在の完売情報」は、出典の完売情報が2026/12/31(木) 16:00時点である点を書いていない。「現在」ではなく「12月31日16時時点の完売情報には…」と時点を明記する(2027-01-02 03:14 の再取得でも同じ内容だった)。",
+   "scope": "article:2027-01-02-shiny-chugai-comiket109-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-chugai-comiket109-2026.md",
+   "issue": "完売情報と1月4日の通販予約との関係は書かれていない。出典は会場の完売と通販の受付を別々に案内しているので、書くなら出典の文言どおりに分けて書く(完売が通販の受付に影響するとは書けない)。",
+   "scope": "article:2027-01-02-shiny-chugai-comiket109-2026.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-new-year-free-gacha-schedule-2027.md",
+   "issue": "分量不足(rank: lead の目安 1000 字に対し本文は約 400 字)。出典にある事実を足せば埋まる(例: 公式投稿にある「スタンプ5個・10個で獲得できるガシャチケットの中身」は既に入っているが、「期間中に特別なパッケージやガシャが販売される」(公式投稿 2138803141017751665 の内容)は出典に無い。足すなら同じ url を sources に加えること)。",
+   "scope": "article:2027-01-02-shiny-new-year-free-gacha-schedule-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-new-year-free-gacha-schedule-2027.md",
+   "issue": "「三が日限定のため、開催は1月3日までだ」の『1月3日まで』は、公式投稿(2138803894901747797)の本文には書かれていない。『三が日』の意味から導いた日付で、R1 ではブロックしないが、出典の本文に無い日付なので、読者が疑問を持たないよう『三が日(1月3日まで)』と括弧で明示するか、確かめた経緯を残すとよい。",
+   "scope": "article:2027-01-02-shiny-new-year-free-gacha-schedule-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-shiny-new-year-free-gacha-schedule-2027.md",
+   "issue": "2段落目の「NEW YEARキャンペーン2027」は、無料ガシャが中身だとは書かれているが、キャンペーン全体が何の施策か(ノウハウ継承率・Exスキル獲得率の上昇、特別パッケージの販売など、公式投稿 2138803141017751665 にある内容)は書かれていない。前の記事を読んでいない読者向けに、一言足すとよい(R18 は満たしているためコメントのみ)。",
+   "scope": "article:2027-01-02-shiny-new-year-free-gacha-schedule-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-sidem-fuyumi-jun-birthday-2027.md",
+   "issue": "分量不足(rank: small、目安250字)。見出し・リード・本文を合わせても120字ほどしかない。出典の公式投稿(2027-01-02 00:00 JST、fetch_page.py で原文を確認)は、誕生日のお祝いの文と飾り付け・パーティグッズ・パーティゲームの一言だけで、添付の写真は原文からは読めない。出典にある事実は書き尽くしているので、一般論で水増しする必要はない。",
+   "scope": "article:2027-01-02-sidem-fuyumi-jun-birthday-2027.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-sidem-idol-1koma-update-2027-01-02.md",
+   "issue": "分量不足: rank small(目安250字)に対して本文が1文・約80字と薄い。出典の投稿にある内容(「315プロダクション エピソード」が新しいストーリーを描く企画であること、「アイドルたちの1コマ」を2027年1月2日に更新し315 PASSION CONTENTSで公開中であること)は既に書かれている。更新で何が追加されたかは素材に無いため、推測で埋めないこと。",
+   "scope": "article:2027-01-02-sidem-idol-1koma-update-2027-01-02.md"
+  },
+  {
+   "file": "docs/_posts/2027-01-02-sidem-idol-1koma-update-2027-01-02.md",
+   "issue": "R18の説明は通る(本文に「新しいストーリーを描く企画」と書いてある)が、「アイドルたちの1コマ」が何の形式のものかは書かれていない。素材にある範囲(公式ポータルの新着一覧「2027年もよろしくお願いします！」)で足りるなら添える程度でよい。",
+   "scope": "article:2027-01-02-sidem-idol-1koma-update-2027-01-02.md"
+  }
+ ],
+ "reviewed": [
+  "article:2027-01-02-cg-deresute-happy-new-year-campaign-2027.md",
+  "article:2027-01-02-cg-netkeiba-cg-goods-2026.md",
+  "article:2027-01-02-dsva-kamizuru-ooo-dance.md",
+  "article:2027-01-02-dsva-valiv-1stlive-free-stream-2026.md",
+  "article:2027-01-02-gaku-battlespirits-collab-booster-2027.md",
+  "article:2027-01-02-gaku-ops-roundup.md",
+  "article:2027-01-02-general-imas-fan-art-20th-anniversary-2027.md",
+  "article:2027-01-02-general-starlit-season-steam-sale-2026-12.md",
+  "article:2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md",
+  "article:2027-01-02-joint-tours-new-year-sale-lottery-2027.md",
+  "article:2027-01-02-million-idol-photopanel-new-designs-2027.md",
+  "article:2027-01-02-million-mitenui-reservation-765-2027.md",
+  "article:2027-01-02-shiny-10-1th-live-official-goods-2027.md",
+  "article:2027-01-02-shiny-chugai-comiket109-2026.md",
+  "article:2027-01-02-shiny-live-costume-request-2027.md",
+  "article:2027-01-02-shiny-new-year-free-gacha-schedule-2027.md",
+  "article:2027-01-02-shiny-noctchill-goods-final-2027.md",
+  "article:2027-01-02-shiny-only-maker-tshirt-2027.md",
+  "article:2027-01-02-shiny-ops-roundup.md",
+  "article:2027-01-02-sidem-aya-song-guide-2027.md",
+  "article:2027-01-02-sidem-fuyumi-jun-birthday-2027.md",
+  "article:2027-01-02-sidem-idol-1koma-update-2027-01-02.md",
+  "paper"
+ ],
+ "checked": {
+  "article:2027-01-02-sidem-fuyumi-jun-birthday-2027.md": "1bdb294d4268022774f3347267093ca05bbb57a23eb95a8b52658f53cd96b162",
+  "article:2027-01-02-shiny-live-costume-request-2027.md": "4189fd5520675912728cae3fa3906e688540638246b3bb9020c80a874051c421",
+  "article:2027-01-02-dsva-kamizuru-ooo-dance.md": "b8454e5669a5f57b35dfb76c4823f2e7ad9638f65a5aa9d0b7ea69ee7ad47330",
+  "article:2027-01-02-cg-deresute-happy-new-year-campaign-2027.md": "8ca97b636de71f31a57fc1b3ae5a2e6e832624d575bd7be32a075adbdfc61dc1",
+  "article:2027-01-02-gaku-ops-roundup.md": "f15799354723cd0aafb6156b44b300528966de1b5b7b27874433a953b429dd74",
+  "article:2027-01-02-general-starlit-season-steam-sale-2026-12.md": "3f8ac36d1264789e429cc5e5293295daed3d8f49efba7005deb0f72670e34c20",
+  "article:2027-01-02-gaku-battlespirits-collab-booster-2027.md": "a6b49d6e8056900de007e4525ff19bc11aebf65818c3cb7d79e6ef184c10e310",
+  "article:2027-01-02-sidem-idol-1koma-update-2027-01-02.md": "5b27abbe5630807be59547c76737ae8e39c9b88fe526efbb0b143835600fc06b",
+  "article:2027-01-02-cg-netkeiba-cg-goods-2026.md": "f4a4fb3e9fcadb8787551abe43c401e966d80be68b9bc487e61bc79e76df5120",
+  "article:2027-01-02-shiny-noctchill-goods-final-2027.md": "c3b6661ce69bb93d95a7c840fc0123d2202ec166f251ba5e74ad733815febe5d",
+  "article:2027-01-02-shiny-chugai-comiket109-2026.md": "47677449d3c1c76e4ec078564b96d0990677d967704b316f91c08861f6f6ad98",
+  "article:2027-01-02-general-imas-fan-art-20th-anniversary-2027.md": "8e53911b356a6bd7125e42ea4be0f181f3a9f58634debecdf0388ce6f6534d27",
+  "article:2027-01-02-shiny-10-1th-live-official-goods-2027.md": "162128f41df4462086c833d653971e71fbfbfb4b78a648c750fe989a72c581fd",
+  "paper": "a7e8cd4d618dbcc5e2c5aa482ea1fb7e4b1a91a243c0da01b1503f64d092c5dd",
+  "article:2027-01-02-shiny-ops-roundup.md": "31635a8eb054b3489480dcd65d06cccc9e9e25267526bf15ed69c4d94aac83be",
+  "article:2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md": "5b942f9fb084694dadd8c6a78572ddfe3b488c3581d1c88da36705d7d0ae6de0",
+  "article:2027-01-02-shiny-new-year-free-gacha-schedule-2027.md": "f182df1a363010940ffae7a9b9f242f6f8c1c478101d4aa511ff43a916c3f704",
+  "article:2027-01-02-million-idol-photopanel-new-designs-2027.md": "7b0c978aee800baca8a12290f3e298eebd9e12fb5c88d6cf6a56b8face1288a6",
+  "article:2027-01-02-joint-tours-new-year-sale-lottery-2027.md": "19bcd3e8afa73929489ca2264c41ef96f683bf46e6c767cba144a4a2963e0d2f",
+  "article:2027-01-02-dsva-valiv-1stlive-free-stream-2026.md": "e219e856e33e0c86bd451c24aef6db35aab30bc04b6ea777f221a220a5fa4598"
+ },
+ "hashes": {
+  "docs/_posts/2027-01-02-cg-deresute-happy-new-year-campaign-2027.md": "8ca97b636de71f31a57fc1b3ae5a2e6e832624d575bd7be32a075adbdfc61dc1",
+  "docs/_posts/2027-01-02-cg-netkeiba-cg-goods-2026.md": "f4a4fb3e9fcadb8787551abe43c401e966d80be68b9bc487e61bc79e76df5120",
+  "docs/_posts/2027-01-02-dsva-kamizuru-ooo-dance.md": "b8454e5669a5f57b35dfb76c4823f2e7ad9638f65a5aa9d0b7ea69ee7ad47330",
+  "docs/_posts/2027-01-02-dsva-valiv-1stlive-free-stream-2026.md": "e219e856e33e0c86bd451c24aef6db35aab30bc04b6ea777f221a220a5fa4598",
+  "docs/_posts/2027-01-02-gaku-battlespirits-collab-booster-2027.md": "a6b49d6e8056900de007e4525ff19bc11aebf65818c3cb7d79e6ef184c10e310",
+  "docs/_posts/2027-01-02-gaku-ops-roundup.md": "f15799354723cd0aafb6156b44b300528966de1b5b7b27874433a953b429dd74",
+  "docs/_posts/2027-01-02-general-imas-fan-art-20th-anniversary-2027.md": "8e53911b356a6bd7125e42ea4be0f181f3a9f58634debecdf0388ce6f6534d27",
+  "docs/_posts/2027-01-02-general-starlit-season-steam-sale-2026-12.md": "3f8ac36d1264789e429cc5e5293295daed3d8f49efba7005deb0f72670e34c20",
+  "docs/_posts/2027-01-02-joint-deremilli-cast-message-yoshino-yoda-2027-01-01.md": "5b942f9fb084694dadd8c6a78572ddfe3b488c3581d1c88da36705d7d0ae6de0",
+  "docs/_posts/2027-01-02-joint-tours-new-year-sale-lottery-2027.md": "19bcd3e8afa73929489ca2264c41ef96f683bf46e6c767cba144a4a2963e0d2f",
+  "docs/_posts/2027-01-02-million-idol-photopanel-new-designs-2027.md": "7b0c978aee800baca8a12290f3e298eebd9e12fb5c88d6cf6a56b8face1288a6",
+  "docs/_posts/2027-01-02-shiny-10-1th-live-official-goods-2027.md": "162128f41df4462086c833d653971e71fbfbfb4b78a648c750fe989a72c581fd",
+  "docs/_posts/2027-01-02-shiny-chugai-comiket109-2026.md": "47677449d3c1c76e4ec078564b96d0990677d967704b316f91c08861f6f6ad98",
+  "docs/_posts/2027-01-02-shiny-live-costume-request-2027.md": "4189fd5520675912728cae3fa3906e688540638246b3bb9020c80a874051c421",
+  "docs/_posts/2027-01-02-shiny-new-year-free-gacha-schedule-2027.md": "f182df1a363010940ffae7a9b9f242f6f8c1c478101d4aa511ff43a916c3f704",
+  "docs/_posts/2027-01-02-shiny-noctchill-goods-final-2027.md": "c3b6661ce69bb93d95a7c840fc0123d2202ec166f251ba5e74ad733815febe5d",
+  "docs/_posts/2027-01-02-shiny-ops-roundup.md": "31635a8eb054b3489480dcd65d06cccc9e9e25267526bf15ed69c4d94aac83be",
+  "docs/_posts/2027-01-02-sidem-fuyumi-jun-birthday-2027.md": "1bdb294d4268022774f3347267093ca05bbb57a23eb95a8b52658f53cd96b162",
+  "docs/_posts/2027-01-02-sidem-idol-1koma-update-2027-01-02.md": "5b27abbe5630807be59547c76737ae8e39c9b88fe526efbb0b143835600fc06b",
+  "docs/_editions/2027-01-02.md": "eebcda26cbe6c8d203dc1c20494cc5b2d53dbe2a947c64a1d335dbf881b4181a",
+  "metrics/stories-before-2027-01-02.yml": "e2257980007f2c7c6f45ef75d02ea67f8ad662c9535a63a8acc365140eb831a9"
+ },
+ "run": "20270102T030021.055120"
+}

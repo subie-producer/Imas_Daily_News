@@ -255,5 +255,22 @@
    ],
    "duration_s": 1578
   }
+ ],
+ "recheck": [
+  {
+   "at": "2027-01-02T07:35:12+09:00",
+   "cap": 71,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 1.99,
+   "oldest_age_h": 391.5,
+   "targets": 565,
+   "chosen": 71,
+   "tried": 71,
+   "checked": 67,
+   "changed": 54,
+   "elapsed_s": 146,
+   "cycle_days_actual": 2.11
+  }
  ]
 }

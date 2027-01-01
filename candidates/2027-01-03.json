@@ -1,0 +1,102 @@
+[
+  {
+    "id": "202701020732-explore-0",
+    "title": "公式が「デレマス2027新春くじ」を案内",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_CGofficial",
+    "found_at": "2027-01-02T07:32:22+09:00",
+    "dedup_key": "cg-2027-new-year-lottery",
+    "facts": [
+      "公式アカウントが「デレマス2027新春くじ」のハッシュタグを付けて新年の挨拶を投稿した。",
+      "公式アカウントが、年始めの運試しとして、くじの結果を教えてほしいと呼びかけた。",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "explore",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "年始めの運試し❣どんな結果が出たか教えてくださいね♪"
+    ]
+  },
+  {
+    "id": "202701020732-explore-1",
+    "title": "I'm a Cutie Finderポップアップショップ",
+    "brand": "shiny",
+    "source_type": "二次情報",
+    "url": "https://moca-news.net/artdisp.php?artid=202701020000a04",
+    "found_at": "2027-01-02T07:32:22+09:00",
+    "dedup_key": "shiny-im-a-cutie-finder-popup-2027",
+    "facts": [
+      "開催期間: 2027年1月29日（金）～2027年2月7日（日）",
+      "会場は有楽町マルイ。",
+      "ケモミミがテーマの描き下ろしイラストを使用したオリジナルグッズを販売する。",
+      "商品を税込2,200円購入するごとに、特典ポストカード全16種からランダムで1枚をプレゼントする。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "explore",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-29",
+    "deadline": "2027-02-07",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "会場ではケモミミがテーマの描き下ろしイラストを使用したオリジナルグッズを販売。"
+    ],
+    "periods": [
+      "開催期間: 2027年1月29日（金）～2027年2月7日（日）"
+    ],
+    "archived_at": "2027-01-02T07:32:23+09:00"
+  },
+  {
+    "id": "202701020732-explore-2",
+    "title": "「2択を当て続けろ！初星新年運試し」公開",
+    "brand": "gaku",
+    "source_type": "公式",
+    "url": "https://gakuen.idolmaster-official.jp/shinshun2027/undameshi/",
+    "found_at": "2027-01-02T07:32:22+09:00",
+    "dedup_key": "gaku-shinshun-undameshi-2027",
+    "facts": [
+      "「2択を当て続けろ！初星新年運試し」の特設サイトが公開された。",
+      "2択から正解を当て続けるゲームで、現在の確率は1/1と表示されている。",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "explore",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "2択からどちらかを選んで正解を当て続けよう！あなたの今年の運勢はいかに？"
+    ],
+    "link_from": "https://x.com/gkmas_official",
+    "archived_at": "2027-01-02T07:32:23+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701020732-explore-3",
+    "title": "TVアニメ『アイドルマスター』全25話をYouTubeで無料公開",
+    "brand": "765",
+    "source_type": "報道",
+    "url": "https://news.denfaminicogamer.jp/news/261231d",
+    "found_at": "2027-01-02T07:32:22+09:00",
+    "dedup_key": "765-anime-free-streaming-2026",
+    "facts": [
+      "2026年12月31日に、TVアニメ『アイドルマスター』全25話の無料公開が公式YouTubeチャンネルで始まった。",
+      "無料公開は2027年3月31日まで。",
+      "作品では、天海春香、星井美希、如月千早ら765プロダクション所属アイドルの活躍と成長が描かれる。",
+      "エンゲージメント: 中",
+      "言及アイドル: 天海春香、星井美希、如月千早"
+    ],
+    "origin": "explore",
+    "via": "explore",
+    "verify": "confirmed",
+    "event_date": "2026-12-31",
+    "deadline": "2027-03-31",
+    "published_date": "2026-12-31",
+    "quotes": [
+      "『アイドルマスター』公式は2026年12月31日、アニメ『アイドルマスター』全25話の無料公開を公式YouTubeチャンネルにてスタートした。"
+    ],
+    "archived_at": "2027-01-02T07:32:23+09:00"
+  }
+]

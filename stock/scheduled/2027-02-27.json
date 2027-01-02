@@ -1614,5 +1614,51 @@
   "event_date": "2027-02-27",
   "link_from": "https://x.com/tomo00000526/status/2137201587617497301",
   "src_candidate_id": "202612280230-grok-124"
+ },
+ {
+  "id": "sched-2027-02-27-deremilli-clash-match-cast-message-hirayama-2027-開幕",
+  "dedup_key": "deremilli-clash-match-cast-message-hirayama-2027",
+  "brand": "joint",
+  "subject": "CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!! 初日",
+  "kind": "開幕",
+  "note": "愛知・IGアリーナで合同ライブ初日(開場15:30/開演17:00)",
+  "reserved_on": "2027-01-03",
+  "occurs_on": "2027-02-27",
+  "title": "デレミリ合同ライブ出演キャストの意気込み映像",
+  "url": "https://x.com/imas_official/status/2139194996251042144",
+  "source_type": "公式",
+  "facts": [
+   "アイドルマスター公式はデレミリ合同ライブの出演キャストによる意気込み映像を投稿した。",
+   "この投稿で紹介された出演者は北上麗花役の平山笑美。",
+   "リンク: https://idolmaster-official.jp/live_event/deremilli_clashmatch/",
+   "エンゲージメント: 中",
+   "言及アイドル: 北上麗花",
+   "デレミリ合同ライブの出演キャスト意気込み映像として、北上麗花役の平山笑美の映像を公開した。",
+   "エンゲージメント: 低"
+  ],
+  "via": "grok",
+  "verify": "confirmed",
+  "src_candidate_id": "202701030225-grok-71"
+ },
+ {
+  "id": "sched-2027-02-27-deremilli-clash-match-cast-message-hirayama-2027-開幕-src1",
+  "dedup_key": "deremilli-clash-match-cast-message-hirayama-2027",
+  "brand": "joint",
+  "subject": "CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!! 初日",
+  "kind": "開幕",
+  "note": "愛知・IGアリーナで合同ライブ初日(開場15:30/開演17:00)",
+  "reserved_on": "2027-01-03",
+  "occurs_on": "2027-02-27",
+  "title": "アイドルマスター ポータル「【デレミリ合同ライブ】2027年2月愛知県・IGアリーナにて「THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」開催決定！！本日よりアソビストアプレミアム会員先行スタート！」(2026年8月26日)",
+  "url": "https://idolmaster-official.jp/news/01_19720",
+  "source_type": "公式",
+  "facts": [
+   "公式ニュースは2026年8月26日付で、THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!を2027年2月27日・28日に愛知県・IGアリーナで開催すると案内した。両日とも開場15時30分、開演17時。"
+  ],
+  "via": "verified_fact",
+  "verify": "unconfirmed",
+  "src_candidate_id": "202701030225-grok-71",
+  "companion_of": "sched-2027-02-27-deremilli-clash-match-cast-message-hirayama-2027-開幕",
+  "src_dedup_key": "deremilli-clash-match-cast-message-hirayama-2027"
  }
 ]

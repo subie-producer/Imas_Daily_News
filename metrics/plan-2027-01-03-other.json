@@ -1,0 +1,26 @@
+{
+ "decisions": {
+  "shiny-10-1th-premium-ticket-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "重複",
+   "note": "シャニマス面の shiny-10-1th-live-2027 が、同じプレミアム12か月会員先行(本日23:59締切)を記事にしている。既報の本文にも日程・価格・結果発表・入金期間が全て載っており、新しい事実は無い。"
+  }
+ },
+ "plan": {
+  "articles": [],
+  "dropped": [
+   {
+    "dedup_key": "shiny-10-1th-premium-ticket-2027",
+    "reason": "重複",
+    "note": "シャニマス面の shiny-10-1th-live-2027 が、同じプレミアム12か月会員先行(本日23:59締切)を記事にしている。既報の本文にも日程・価格・結果発表・入金期間が全て載っており、新しい事実は無い。"
+   }
+  ],
+  "cross_brand": []
+ }
+}

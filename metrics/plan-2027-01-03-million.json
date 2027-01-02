@@ -1,0 +1,106 @@
+{
+ "decisions": {
+  "million-10th-anniversary-live-2027": {
+   "action": "article",
+   "angle": "ミリシタ10thLIVEのアソビストアプレミアム12か月会員先行は、明日1月4日23時59分が申込締切。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "締切が翌日で当日のトリガーあり。既報の内容を期日として伝え直す"
+  },
+  "million-image-color-quiz-post-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿で未確認。単体では記事にしない"
+  },
+  "million-12th-day2-fan-report-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の感想投稿で未確認。終了済み公演の話題"
+  },
+  "million-shinshun-prayer-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の初詣投稿で未確認"
+  },
+  "million-mitenui-reservation-765-2027": {
+   "action": "article",
+   "angle": "ミリオンライブ！公式が、765プロのアイドル52名が揃うぬいぐるみ「みてぬい」と、お出かけ向けグッズの予約受付中を告知した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式告知で既報なし。carriedだが通常の基準で採用"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "million-10th-anniversary-live-2027",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリシタ10thLIVEのアソビストアプレミアム12か月会員先行は、明日1月4日23時59分が申込締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "million-10th-anniversary-live-2027",
+    "candidate_ids": [
+     "202701030225-grok-11",
+     "202701030225-grok-102"
+    ]
+   },
+   {
+    "slug": "million-mitenui-reservation-765-2027",
+    "brand": "million",
+    "rank": "small",
+    "angle": "ミリオンライブ！公式が、765プロのアイドル52名が揃うぬいぐるみ「みてぬい」と、お出かけ向けグッズの予約受付中を告知した。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "million-mitenui-reservation-765-2027",
+    "candidate_ids": [
+     "202701020225-grok-21"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "million-image-color-quiz-post-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿で未確認。単体では記事にしない"
+   },
+   {
+    "dedup_key": "million-12th-day2-fan-report-2027",
+    "reason": "個人の話題",
+    "note": "個人の感想投稿で未確認。終了済み公演の話題"
+   },
+   {
+    "dedup_key": "million-shinshun-prayer-2027",
+    "reason": "個人の話題",
+    "note": "個人の初詣投稿で未確認"
+   }
+  ],
+  "cross_brand": []
+ }
+}

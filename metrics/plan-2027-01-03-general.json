@@ -1,0 +1,45 @@
+{
+ "decisions": {
+  "imas-song-awards-2026": {
+   "action": "article",
+   "angle": "ファン企画「アイマス楽曲大賞 in 2026」の投票が1月31日まで受付中で、2026年発売・配信の175曲から最大20曲を選ぶ。企画は10周年を迎え、過去10年のトップ10メドレーも制作中。",
+   "purpose": "新情報",
+   "rank": "culture",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "ファン主催の投票企画だが界隈の現象としてファン面で扱う。出典は未確認なので執筆・校閲で確認。"
+  },
+  "765as-cosplay-performance-2027-01": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "imas-song-awards-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "個人投稿のコスプレ動画。単体記事にせず、ファン面の1本に束ねる。"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "general-imas-song-awards-2026",
+    "brand": "general",
+    "rank": "culture",
+    "angle": "ファン企画「アイマス楽曲大賞 in 2026」の投票が1月31日まで受付中で、2026年発売・配信の175曲から最大20曲を選ぶ。企画は10周年を迎え、過去10年のトップ10メドレーも制作中。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "imas-song-awards-2026",
+    "candidate_ids": [
+     "202701021232-explore-13",
+     "202701030225-grok-3"
+    ]
+   }
+  ],
+  "dropped": [],
+  "cross_brand": []
+ }
+}

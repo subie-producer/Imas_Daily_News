@@ -1,0 +1,770 @@
+{
+ "decisions": {
+  "shiny-im-a-cutie-finder-popup-2027": {
+   "action": "article",
+   "angle": "有楽町マルイで1月29日〜2月7日、ケモミミ描き下ろしグッズのポップアップショップが開かれ、2,200円ごとにポストカード1枚がもらえる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-omikuji-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号の運営情報に掲載済み"
+  },
+  "shiny-new-year-campaign-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-new-year-free-gachas-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/20まで最大210連は1/2号に掲載済み"
+  },
+  "shiny-new-year-stamp-gacha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み。締切は1/12で当日のトリガーなし"
+  },
+  "shiny-new-year-three-days-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-new-year-three-day-ssr-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ三が日無料ガシャ"
+  },
+  "shiny-wallpaper-series-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-anniversary-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "8年8か月8日記念は1/1号の記念パス記事で既報。新事実なし"
+  },
+  "shiny-new-year-login-bonus-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-count-out-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号に開幕・日程・報酬を掲載済み"
+  },
+  "shiny-fuku-ga-kirite-maiodoru-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号「新URにちか・夏葉」で同じガシャを既報。締切は1/20で当日のトリガーなし"
+  },
+  "shiny-new-year-pass-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号に掲載済み"
+  },
+  "shiny-count-out-fan-stream-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の配信告知"
+  },
+  "fan-ai-stray-cat-luka-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面は general 面の担当"
+  },
+  "fan-asakura-tooru-post-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-shinysong-screenshots-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-luka-post-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "fan-shiny-live-costume-request-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿"
+  },
+  "shiny-live-costume-request-fan-votes-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の投票内容の投稿"
+  },
+  "shiny-9th-official-goods-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/31号と1/2号に受注1/17までを掲載済み。新事実なし、締切は3日以内でない"
+  },
+  "shiny-noctchill-goods-final-2027": {
+   "action": "article",
+   "angle": "ノクチル仙台公演の公式グッズ事前販売ファイナルは本日1月3日が受注最終日で、ASOBI STOREで注文できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-7th-spiral-blu-ray-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/30号に受注1/11までを掲載済み。締切は3日以内でない"
+  },
+  "shiny-ur-nichika-new-wind-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号「新URにちか・夏葉」で既報"
+  },
+  "shiny-count-out-reward-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "報酬アイドルは1/1号に掲載済み"
+  },
+  "shiny-live-costume-request-2027": {
+   "action": "article",
+   "angle": "ライブ衣装リクエストは本日1月3日23:59が最終日で、未着用のユニット衣装と理由をフォームから回答できる(コメティック追加分は再投票も可)。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web4koma-681-2027": {
+   "action": "article",
+   "angle": "web4コマ漫画第681話『光陰矢の如し』が公開され、有栖川夏葉が登場する。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-gacha-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-song-for-prism-noctchill-gacha-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じノクチルガシャ"
+  },
+  "shiny-still-blue-memorial-goods-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/21・12/22号に掲載済み。締切は1/24で3日以内でない"
+  },
+  "shiny-onlymaker-live-tshirt-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carried。12/21号の受注案内と同じ内容で、新事実もトリガーも無い"
+  },
+  "shiny-160yen-frame-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-160yen-pass-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-song-for-prism-noctchill-gacha-2027": {
+   "action": "article",
+   "angle": "シャニソンでノクチルガシャが開催中で、新衣装「パルミエーレインビュー」を着たノクチルが期間限定で登場している。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-web-comic-680-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に第680話を掲載済み"
+  },
+  "shiny-grand-fes-coin-shop-hiori-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号に掲載済み"
+  },
+  "shiny-still-blue-ticket-share-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のチケット共有リンクの投稿"
+  },
+  "fan-chiyuki-swimsuit-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿。ファン面は general 面の担当"
+  },
+  "shiny-10-1th-live-2027": {
+   "action": "article",
+   "angle": "10-1th LIVE「つまりは光、そして踊り場」のプレミアム会員最速先行は本日1月3日23:59が申込最終日で、対象は12か月会員。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-costume-request": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-costume-request-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ衣装リクエスト"
+  },
+  "noctchill-283-live-2027-goods-final": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-goods-final-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ事前販売ファイナル"
+  },
+  "shiny-live-costume-request-cometic-add-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-costume-request-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ衣装リクエスト(コメティック追加分)"
+  },
+  "shiny-party-december-2026": {
+   "action": "article",
+   "angle": "シャニソン「シャイニーパーティ in December」は本日23:59で開催終了。アイテムの受取・交換は1月6日11:59まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-live-costume-request-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-live-costume-request-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ衣装リクエスト"
+  },
+  "shiny-new-year-three-day-ssr-gacha-2027": {
+   "action": "article",
+   "angle": "「三が日限定 SSR確定 限定入り1日1回無料ガシャ」は本日1月3日が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": ""
+  },
+  "shiny-noctchill-official-goods-final-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "shiny-noctchill-goods-final-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じグッズ事前販売ファイナル"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "shiny-im-a-cutie-finder-popup-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "有楽町マルイで1月29日〜2月7日、ケモミミ描き下ろしグッズのポップアップショップが開かれ、2,200円ごとにポストカード1枚がもらえる。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "shiny-im-a-cutie-finder-popup-2027",
+    "candidate_ids": [
+     "202701020732-explore-1"
+    ]
+   },
+   {
+    "slug": "shiny-noctchill-goods-final-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "ノクチル仙台公演の公式グッズ事前販売ファイナルは本日1月3日が受注最終日で、ASOBI STOREで注文できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "candidate_ids": [
+     "202701030225-grok-24",
+     "202701030225-grok-103",
+     "202701030225-grok-111",
+     "sched-2027-01-03-shiny-noctchill-goods-final-2027-締切",
+     "sched-2027-01-03-shiny-noctchill-goods-final-2027-締切-src1",
+     "sched-2027-01-03-noctchill-283-live-2027-goods-final-締切",
+     "sched-2027-01-03-shiny-noctchill-official-goods-final-2027-締切"
+    ]
+   },
+   {
+    "slug": "shiny-live-costume-request-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "ライブ衣装リクエストは本日1月3日23:59が最終日で、未着用のユニット衣装と理由をフォームから回答できる(コメティック追加分は再投票も可)。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "shiny-live-costume-request-2027",
+    "candidate_ids": [
+     "202701030225-grok-28",
+     "202701030225-grok-32",
+     "202701030225-grok-106",
+     "202701030225-grok-108",
+     "sched-2027-01-03-shiny-live-costume-request-2027-締切",
+     "sched-2027-01-03-shiny-live-costume-request-締切",
+     "sched-2027-01-03-shiny-live-costume-request-cometic-add-2026-締切",
+     "sched-2027-01-03-shiny-live-costume-request-cometic-add-2026-締切-src1",
+     "sched-2027-01-03-shiny-live-costume-request-cometic-add-2026-締切-src2",
+     "sched-2027-01-03-shiny-live-costume-request-2026-締切"
+    ]
+   },
+   {
+    "slug": "shiny-web4koma-681-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "web4コマ漫画第681話『光陰矢の如し』が公開され、有栖川夏葉が登場する。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "shiny-web4koma-681-2027",
+    "candidate_ids": [
+     "202701030225-grok-29"
+    ]
+   },
+   {
+    "slug": "shiny-song-for-prism-noctchill-gacha-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソンでノクチルガシャが開催中で、新衣装「パルミエーレインビュー」を着たノクチルが期間限定で登場している。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "shiny-song-for-prism-noctchill-gacha-2027",
+    "candidate_ids": [
+     "202701030225-grok-38",
+     "202701030225-grok-30"
+    ]
+   },
+   {
+    "slug": "shiny-10-1th-live-2027",
+    "brand": "shiny",
+    "rank": "medium",
+    "angle": "10-1th LIVE「つまりは光、そして踊り場」のプレミアム会員最速先行は本日1月3日23:59が申込最終日で、対象は12か月会員。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "shiny-10-1th-live-2027",
+    "candidate_ids": [
+     "sched-2027-01-03-shiny-10-1th-live-2027-締切",
+     "sched-2027-01-03-shiny-10-1th-live-2027-締切-src1"
+    ]
+   },
+   {
+    "slug": "shiny-party-december-2026",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "シャニソン「シャイニーパーティ in December」は本日23:59で開催終了。アイテムの受取・交換は1月6日11:59まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-party-december-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-shiny-party-december-2026-終了",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src1",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src2",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src3",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src4",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src5",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src6",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src7",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src8",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src9",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src10",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src11",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src12",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src13",
+     "sched-2027-01-03-shiny-party-december-2026-終了-src14"
+    ]
+   },
+   {
+    "slug": "shiny-new-year-three-day-ssr-gacha-2027",
+    "brand": "shiny",
+    "rank": "small",
+    "angle": "「三が日限定 SSR確定 限定入り1日1回無料ガシャ」は本日1月3日が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "shiny-new-year-three-day-ssr-gacha-2027",
+    "candidate_ids": [
+     "sched-2027-01-03-shiny-new-year-three-day-ssr-gacha-2027-終了",
+     "sched-2027-01-03-shiny-new-year-three-day-ssr-gacha-2027-終了-src1",
+     "sched-2027-01-03-shiny-new-year-three-day-ssr-gacha-2027-終了-src2",
+     "202701021232-explore-5"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "shiny-omikuji-2027",
+    "reason": "既報",
+    "note": "1/2号の運営情報に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-new-year-campaign-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-new-year-free-gachas-2027",
+    "reason": "既報",
+    "note": "1/20まで最大210連は1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-new-year-stamp-gacha-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み。締切は1/12で当日のトリガーなし"
+   },
+   {
+    "dedup_key": "shiny-wallpaper-series-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-anniversary-2027",
+    "reason": "既報",
+    "note": "8年8か月8日記念は1/1号の記念パス記事で既報。新事実なし"
+   },
+   {
+    "dedup_key": "shiny-new-year-login-bonus-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-count-out-2027",
+    "reason": "既報",
+    "note": "1/1号に開幕・日程・報酬を掲載済み"
+   },
+   {
+    "dedup_key": "shiny-fuku-ga-kirite-maiodoru-2027",
+    "reason": "既報",
+    "note": "1/1号「新URにちか・夏葉」で同じガシャを既報。締切は1/20で当日のトリガーなし"
+   },
+   {
+    "dedup_key": "shiny-new-year-pass-2027",
+    "reason": "既報",
+    "note": "1/1号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-count-out-fan-stream-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人の配信告知"
+   },
+   {
+    "dedup_key": "fan-ai-stray-cat-luka-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面は general 面の担当"
+   },
+   {
+    "dedup_key": "fan-asakura-tooru-post-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-shinysong-screenshots-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-luka-post-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "fan-shiny-live-costume-request-2027-01-02",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿"
+   },
+   {
+    "dedup_key": "shiny-live-costume-request-fan-votes-2027",
+    "reason": "個人の話題",
+    "note": "個人の投票内容の投稿"
+   },
+   {
+    "dedup_key": "shiny-9th-official-goods-2027",
+    "reason": "既報",
+    "note": "12/31号と1/2号に受注1/17までを掲載済み。新事実なし、締切は3日以内でない"
+   },
+   {
+    "dedup_key": "shiny-7th-spiral-blu-ray-2027",
+    "reason": "既報",
+    "note": "12/30号に受注1/11までを掲載済み。締切は3日以内でない"
+   },
+   {
+    "dedup_key": "shiny-ur-nichika-new-wind-2027",
+    "reason": "既報",
+    "note": "1/1号「新URにちか・夏葉」で既報"
+   },
+   {
+    "dedup_key": "shiny-count-out-reward-2027",
+    "reason": "既報",
+    "note": "報酬アイドルは1/1号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-still-blue-memorial-goods-2026",
+    "reason": "既報",
+    "note": "12/21・12/22号に掲載済み。締切は1/24で3日以内でない"
+   },
+   {
+    "dedup_key": "shiny-onlymaker-live-tshirt-2027",
+    "reason": "既報",
+    "note": "carried。12/21号の受注案内と同じ内容で、新事実もトリガーも無い"
+   },
+   {
+    "dedup_key": "shiny-160yen-frame-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-160yen-pass-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-web-comic-680-2027",
+    "reason": "既報",
+    "note": "1/2号に第680話を掲載済み"
+   },
+   {
+    "dedup_key": "shiny-grand-fes-coin-shop-hiori-2027",
+    "reason": "既報",
+    "note": "1/2号に掲載済み"
+   },
+   {
+    "dedup_key": "shiny-still-blue-ticket-share-2027",
+    "reason": "個人の話題",
+    "note": "個人のチケット共有リンクの投稿"
+   },
+   {
+    "dedup_key": "fan-chiyuki-swimsuit-2027-01-02",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿。ファン面は general 面の担当"
+   }
+  ],
+  "cross_brand": []
+ }
+}

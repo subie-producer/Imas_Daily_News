@@ -1,0 +1,193 @@
+{
+ "decisions": {
+  "imas-song-quiz-fan-site-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作の非公式クイズの日替わり投稿。既報(12/2・12/30)に新機能も無い"
+  },
+  "sidem-fan-collab-schedule-app-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "個人制作アプリの私的な投稿。出典も未確認"
+  },
+  "sidem-fan-nagano-collab-visit-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の旅行報告で、SNS投稿は単体記事にしない"
+  },
+  "fuyumi-jun-birthday-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号で同内容を記事化済み。新事実はお祝いムービー公開のみで当日のトリガーも無い"
+  },
+  "sidem-fan-nanno-tane-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン制作ゲームの個人投稿"
+  },
+  "sidem-fan-icon-decoration-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンのアイコン装飾投稿"
+  },
+  "sidem-idol-1koma-update-2027-01-02": {
+   "action": "article",
+   "angle": "SideM「315プロダクション エピソード」の「アイドルたちの1コマ」が1月3日に再び更新され、315 PASSION CONTENTSで公開中。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式投稿(1/3 0時ごろ)は1/2更新とは別の更新。事実は少なく短い記事"
+  },
+  "sidem-aya-song-guide-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carriedの理由どおり。CD発売や既存曲の紹介で、新発表も当日のトリガーも無い"
+  },
+  "sidem-mfes-label-cans-2026": {
+   "action": "article",
+   "angle": "Mフェスのラベル缶は1月6日までで、販売終了まで残り3日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。終了3日以内のトリガー。販売場所は専用自販機マップで確認"
+  },
+  "sidem-oyayubi-props-design": {
+   "action": "article",
+   "angle": "SideMデザインの親指プロップス全6種の受注販売は、本日1月3日23時59分が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。当日が申込締切。発送は2月下旬頃から順次"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "sidem-idol-1koma-update-2027-01-02",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideM「315プロダクション エピソード」の「アイドルたちの1コマ」が1月3日に再び更新され、315 PASSION CONTENTSで公開中。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "sidem-idol-1koma-update-2027-01-02",
+    "candidate_ids": [
+     "202701030225-grok-112",
+     "202701030225-grok-113"
+    ]
+   },
+   {
+    "slug": "sidem-mfes-label-cans-2026",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "Mフェスのラベル缶は1月6日までで、販売終了まで残り3日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 25,
+    "dedup_key": "sidem-mfes-label-cans-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-sidem-mfes-label-cans-2026-締切前"
+    ]
+   },
+   {
+    "slug": "sidem-oyayubi-props-design",
+    "brand": "sidem",
+    "rank": "small",
+    "angle": "SideMデザインの親指プロップス全6種の受注販売は、本日1月3日23時59分が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "sidem-oyayubi-props-design",
+    "candidate_ids": [
+     "sched-2027-01-03-sidem-oyayubi-props-design-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "imas-song-quiz-fan-site-2026",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作の非公式クイズの日替わり投稿。既報(12/2・12/30)に新機能も無い"
+   },
+   {
+    "dedup_key": "sidem-fan-collab-schedule-app-2027",
+    "reason": "同人・ファン主催",
+    "note": "個人制作アプリの私的な投稿。出典も未確認"
+   },
+   {
+    "dedup_key": "sidem-fan-nagano-collab-visit-2027",
+    "reason": "個人の話題",
+    "note": "個人の旅行報告で、SNS投稿は単体記事にしない"
+   },
+   {
+    "dedup_key": "fuyumi-jun-birthday-2027",
+    "reason": "既報",
+    "note": "1/2号で同内容を記事化済み。新事実はお祝いムービー公開のみで当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "sidem-fan-nanno-tane-2027-01-03",
+    "reason": "同人・ファン主催",
+    "note": "ファン制作ゲームの個人投稿"
+   },
+   {
+    "dedup_key": "sidem-fan-icon-decoration-2027-01-03",
+    "reason": "同人・ファン主催",
+    "note": "ファンのアイコン装飾投稿"
+   },
+   {
+    "dedup_key": "sidem-aya-song-guide-2027",
+    "reason": "既報",
+    "note": "carriedの理由どおり。CD発売や既存曲の紹介で、新発表も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

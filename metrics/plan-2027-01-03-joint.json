@@ -1,0 +1,221 @@
+{
+ "decisions": {
+  "tourmas-new-year-lottery-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "店舗の未確認投稿のみ。日時・条件の事実が無い。1/2に新春くじ記事済み"
+  },
+  "tourmas-card-showcase-osu-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "店舗のショーケース紹介で、新しい発表・期日が無い"
+  },
+  "tours-mas-card-trade-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のカード交換募集"
+  },
+  "tours-mas-shibuya-rin-sos-2027-01-03": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人の未確認SNS投稿で、公式の裏付けが無い"
+  },
+  "tourmas-fullcomp-akihabara-new-year-oripa-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "店舗の未確認投稿のみ。内容・価格などの事実が無い"
+  },
+  "tourmas-fullcomp-akihabara-500-gacha-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "店舗の未確認投稿のみ。内容の事実が無い"
+  },
+  "tours-prime-match-fes-round-6-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "tours-prime-match-fes-match-6-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ第6回マッチングの告知"
+  },
+  "deremilli-clash-match-cast-message-hirayama-2027": {
+   "action": "article",
+   "angle": "デレミリ合同ライブの意気込み映像に、北上麗花役の平山笑美が登場した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "1/2号は高田憂希の回。平山の映像は新しい事実"
+  },
+  "tours-new-year-photo-2027": {
+   "action": "article",
+   "angle": "ツアマス公式が「新年のツアマスを写そう」と呼びかけ、#ツアマス #新年もツアマス の投稿を募っている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 5,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式の企画告知。事実は少ないので短い記事にする"
+  },
+  "sidem-tableware-produce-2026-12": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "カードフォリオ再販は12/24号で報道済み。新しい事実も当日のトリガーも無い"
+  },
+  "deremilli-cast-message-yoshino-yoda-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号で高田憂希の映像を報道済み"
+  },
+  "tours-prime-match-fes-match-6-2026": {
+   "action": "article",
+   "angle": "プライムマッチフェス第6回マッチングは本日25時59分(4日1時59分)で終了し、ツアーモードでプラフェスPtを集められる最後の日になる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当日のトリガー(終了日)。round-6-2027 を統合"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "joint-deremilli-clash-match-cast-message-hirayama-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "デレミリ合同ライブの意気込み映像に、北上麗花役の平山笑美が登場した。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "deremilli-clash-match-cast-message-hirayama-2027",
+    "candidate_ids": [
+     "202701030225-grok-71"
+    ]
+   },
+   {
+    "slug": "joint-tours-new-year-photo-2027",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "ツアマス公式が「新年のツアマスを写そう」と呼びかけ、#ツアマス #新年もツアマス の投稿を募っている。",
+    "purpose": "新情報",
+    "lead_score": 5,
+    "dedup_key": "tours-new-year-photo-2027",
+    "candidate_ids": [
+     "202701030225-grok-72"
+    ]
+   },
+   {
+    "slug": "joint-tours-prime-match-fes-match-6-2026",
+    "brand": "joint",
+    "rank": "small",
+    "angle": "プライムマッチフェス第6回マッチングは本日25時59分(4日1時59分)で終了し、ツアーモードでプラフェスPtを集められる最後の日になる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "tours-prime-match-fes-match-6-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-tours-prime-match-fes-match-6-2026-締切",
+     "sched-2027-01-03-tours-prime-match-fes-match-6-2026-終了",
+     "202701030225-grok-70"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "tourmas-new-year-lottery-2027",
+    "reason": "出典不足",
+    "note": "店舗の未確認投稿のみ。日時・条件の事実が無い。1/2に新春くじ記事済み"
+   },
+   {
+    "dedup_key": "tourmas-card-showcase-osu-2027",
+    "reason": "その他",
+    "note": "店舗のショーケース紹介で、新しい発表・期日が無い"
+   },
+   {
+    "dedup_key": "tours-mas-card-trade-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人のカード交換募集"
+   },
+   {
+    "dedup_key": "tours-mas-shibuya-rin-sos-2027-01-03",
+    "reason": "個人の話題",
+    "note": "個人の未確認SNS投稿で、公式の裏付けが無い"
+   },
+   {
+    "dedup_key": "tourmas-fullcomp-akihabara-new-year-oripa-2027",
+    "reason": "出典不足",
+    "note": "店舗の未確認投稿のみ。内容・価格などの事実が無い"
+   },
+   {
+    "dedup_key": "tourmas-fullcomp-akihabara-500-gacha-2027-01-02",
+    "reason": "出典不足",
+    "note": "店舗の未確認投稿のみ。内容の事実が無い"
+   },
+   {
+    "dedup_key": "sidem-tableware-produce-2026-12",
+    "reason": "既報",
+    "note": "カードフォリオ再販は12/24号で報道済み。新しい事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "deremilli-cast-message-yoshino-yoda-2027-01-01",
+    "reason": "既報",
+    "note": "1/2号で高田憂希の映像を報道済み"
+   }
+  ],
+  "cross_brand": []
+ }
+}

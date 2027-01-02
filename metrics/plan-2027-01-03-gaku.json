@@ -1,0 +1,360 @@
+{
+ "decisions": {
+  "gaku-shinshun-undameshi-2027": {
+   "action": "article",
+   "angle": "「2択を当て続けろ！初星新年運試し」の特設サイトが公開され、#新年初星運試し の投稿から抽選50名に手帳とパンフレットのセットが当たる。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "gakumas-shinshun-undameshi-2027 を統合"
+  },
+  "gaku-3rd-period-becoming-2027-premium-lottery": {
+   "action": "article",
+   "angle": "学マス3rd Period BeComing;のプレミアム12か月会員先行抽選は本日23時59分が申込締切。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 75,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "出典の更新と、DAY1の席種・料金の素材を統合。続報予約(締切)"
+  },
+  "gaku-battlespirits-collab-booster-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "6,384円は1/2号で報道済み。出典の変化は表示の差で、新しい事実は無い"
+  },
+  "gaku-new-year-panel-mission-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "2/1 10:59への延長まで1/1号で報道済み。終了も遠く、新しい事実は無い"
+  },
+  "gaku-unit-select-pickup-gasha-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号で報道済み。終了は1/13で3日以内ではない"
+  },
+  "gaku-lucky-bag-packs-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で報道済み。販売期間は2/1までで、新しい事実も当日のトリガーも無い"
+  },
+  "gaku-new-year-jewel-gift-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号で報道済み。配布終了は1/7 4:59で3日以内ではない"
+  },
+  "gaku-agitato-release-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "配信開始は2026年10月11日で報道済み。今回の掲載に新しい事実は無い"
+  },
+  "gakumas-shinshun-undameshi-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-shinshun-undameshi-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ運試し企画"
+  },
+  "gaku-3rd-period-day1-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-3rd-period-becoming-2027-premium-lottery",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ先行抽選の席種・料金。既報の範囲で、新しい事実は無い"
+  },
+  "gakumasu-misuzu-review-2027-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のレビュー・考察記事。公式の発表ではない"
+  },
+  "misuzu-cosplay-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "コスプレ投稿はgaku面では扱わず、general面の culture の話題。個人の投稿"
+  },
+  "fan-gakuen-cosplay-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "コスプレ投稿はgeneral面の culture の話題"
+  },
+  "fan-rinwa-cosplay-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "面違い",
+   "note": "コスプレ投稿はgeneral面の culture の話題"
+  },
+  "gaku-battlespirits-sleeves-2027": {
+   "action": "article",
+   "angle": "バトルスピリッツのオフィシャルコラボスリーブ「学園アイドルマスター」(2種セット、計100枚入り)が2月27日に発売予定。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "当事者の商品ページ。価格の表示は無い"
+  },
+  "gakuen-saki-20th-anniv-plamodel": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "個人のSNS投稿のみで公式の確認が無く、単体では記事にしない"
+  },
+  "gaku-fukubukuro-pack-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/22号で報道済み。新しい事実も当日のトリガーも無い。gaku-lucky-bag-packs-2027 と重複"
+  },
+  "gaku-steampunk-gearbeat-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "gaku-gearbeat-concerto-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じGearbeat Concertoの上海会場最終日(続報予約の千秋楽)"
+  },
+  "gaku-gearbeat-concerto-2026": {
+   "action": "article",
+   "angle": "Gearbeat Concertoの上海会場(新世界城4F)は本日が最終日で、ポップアップに行けるのは今日まで。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 30,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了・千秋楽)。日本各店は1/11まで続く"
+  },
+  "gaku-wednesday-gacha-ticket-2026-12-30": {
+   "action": "article",
+   "angle": "学マ水曜日ガシャチケットの配布は1月6日4時59分まで。ログインで「ガラクタロードことね・佑芽ガシャ」を1回引ける。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。終了まで3日"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "gaku-shinshun-undameshi-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "「2択を当て続けろ！初星新年運試し」の特設サイトが公開され、#新年初星運試し の投稿から抽選50名に手帳とパンフレットのセットが当たる。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "gaku-shinshun-undameshi-2027",
+    "candidate_ids": [
+     "202701020732-explore-2",
+     "202701030225-explore-2"
+    ]
+   },
+   {
+    "slug": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "brand": "gaku",
+    "rank": "medium",
+    "angle": "学マス3rd Period BeComing;のプレミアム12か月会員先行抽選は本日23時59分が申込締切。",
+    "purpose": "期日の知らせ",
+    "lead_score": 75,
+    "dedup_key": "gaku-3rd-period-becoming-2027-premium-lottery",
+    "candidate_ids": [
+     "update-a54da32bfa99",
+     "sched-2027-01-03-gaku-3rd-period-becoming-2027-premium-lottery-締切",
+     "sched-2027-01-03-gaku-3rd-period-becoming-2027-premium-lottery-締切-src1",
+     "202701030225-grok-51"
+    ]
+   },
+   {
+    "slug": "gaku-battlespirits-sleeves-2027",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "バトルスピリッツのオフィシャルコラボスリーブ「学園アイドルマスター」(2種セット、計100枚入り)が2月27日に発売予定。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "gaku-battlespirits-sleeves-2027",
+    "candidate_ids": [
+     "202701020225-grok-97"
+    ]
+   },
+   {
+    "slug": "gaku-gearbeat-concerto-2026",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "Gearbeat Concertoの上海会場(新世界城4F)は本日が最終日で、ポップアップに行けるのは今日まで。",
+    "purpose": "期日の知らせ",
+    "lead_score": 30,
+    "dedup_key": "gaku-gearbeat-concerto-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-gaku-gearbeat-concerto-2026-終了",
+     "sched-2027-01-03-gaku-gearbeat-concerto-2026-終了-src1",
+     "sched-2027-01-03-gaku-gearbeat-concerto-2026-終了-src2",
+     "sched-2027-01-03-gaku-steampunk-gearbeat-goods-2026-千秋楽",
+     "sched-2027-01-03-gaku-steampunk-gearbeat-goods-2026-千秋楽-src1",
+     "sched-2027-01-03-gaku-steampunk-gearbeat-goods-2026-千秋楽-src2"
+    ]
+   },
+   {
+    "slug": "gaku-wednesday-gacha-ticket-2026-12-30",
+    "brand": "gaku",
+    "rank": "small",
+    "angle": "学マ水曜日ガシャチケットの配布は1月6日4時59分まで。ログインで「ガラクタロードことね・佑芽ガシャ」を1回引ける。",
+    "purpose": "期日の知らせ",
+    "lead_score": 10,
+    "dedup_key": "gaku-wednesday-gacha-ticket-2026-12-30",
+    "candidate_ids": [
+     "sched-2027-01-03-gaku-wednesday-gacha-ticket-2026-12-30-締切前"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "gaku-battlespirits-collab-booster-2027",
+    "reason": "既報",
+    "note": "6,384円は1/2号で報道済み。出典の変化は表示の差で、新しい事実は無い"
+   },
+   {
+    "dedup_key": "gaku-new-year-panel-mission-2027",
+    "reason": "既報",
+    "note": "2/1 10:59への延長まで1/1号で報道済み。終了も遠く、新しい事実は無い"
+   },
+   {
+    "dedup_key": "gaku-unit-select-pickup-gasha-2027",
+    "reason": "既報",
+    "note": "1/1号で報道済み。終了は1/13で3日以内ではない"
+   },
+   {
+    "dedup_key": "gaku-lucky-bag-packs-2027",
+    "reason": "既報",
+    "note": "12/22号で報道済み。販売期間は2/1までで、新しい事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "gaku-new-year-jewel-gift-2027",
+    "reason": "既報",
+    "note": "1/1号で報道済み。配布終了は1/7 4:59で3日以内ではない"
+   },
+   {
+    "dedup_key": "gaku-agitato-release-2027",
+    "reason": "既報",
+    "note": "配信開始は2026年10月11日で報道済み。今回の掲載に新しい事実は無い"
+   },
+   {
+    "dedup_key": "gakumasu-misuzu-review-2027-01",
+    "reason": "個人の話題",
+    "note": "個人のレビュー・考察記事。公式の発表ではない"
+   },
+   {
+    "dedup_key": "misuzu-cosplay-2027-01-02",
+    "reason": "面違い",
+    "note": "コスプレ投稿はgaku面では扱わず、general面の culture の話題。個人の投稿"
+   },
+   {
+    "dedup_key": "fan-gakuen-cosplay-2027-01-02",
+    "reason": "面違い",
+    "note": "コスプレ投稿はgeneral面の culture の話題"
+   },
+   {
+    "dedup_key": "fan-rinwa-cosplay-2027-01-02",
+    "reason": "面違い",
+    "note": "コスプレ投稿はgeneral面の culture の話題"
+   },
+   {
+    "dedup_key": "gakuen-saki-20th-anniv-plamodel",
+    "reason": "出典不足",
+    "note": "個人のSNS投稿のみで公式の確認が無く、単体では記事にしない"
+   },
+   {
+    "dedup_key": "gaku-fukubukuro-pack-2027",
+    "reason": "既報",
+    "note": "12/22号で報道済み。新しい事実も当日のトリガーも無い。gaku-lucky-bag-packs-2027 と重複"
+   }
+  ],
+  "cross_brand": []
+ }
+}

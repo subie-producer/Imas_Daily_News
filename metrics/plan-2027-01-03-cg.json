@@ -1,0 +1,425 @@
+{
+ "decisions": {
+  "cg-2027-new-year-lottery": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "新年の挨拶とハッシュタグ投稿のみで、くじの内容・期日などの事実が無い"
+  },
+  "cg-new-year-campaign-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号「デレステ無料10連、1月20日まで」と同内容。締切は1/20で3日以内でもない"
+  },
+  "deresute-happy-new-year-campaign-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "prior(1/2号)に同じ事実。新事実も当日のトリガーも無い"
+  },
+  "deresute-title-screens-roundup-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "過年度",
+   "note": "ファンサイトによる2015〜2022年のタイトル画面の振り返りで、新しい発表ではない"
+  },
+  "cg-free-ten-pull-sharing-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人のSNS投稿による結果共有。キャンペーン自体は既報"
+  },
+  "murakami-tomoe-birthday-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "nonomura-sora-murakami-tomo-birthday-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ誕生日の話題。個人投稿なので公式告知の記事へ統合"
+  },
+  "cg-memory-pict-10th-pict-march-2026": {
+   "action": "article",
+   "angle": "メモリーピクト10th Pict. Marchの対象に二宮飛鳥と森久保乃々が告知され、受注は1月12日まで。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "公式告知。受注期間12/23〜1/12、価格4種あり"
+  },
+  "cg-popn-toybox-archive-revival-2027": {
+   "action": "article",
+   "angle": "Pop'n ToyBox!!の8月13日・14日公演の配信アーカイブが、ASOBI STAGEで再販売されている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 10,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ告知の3主題を1本に。過去の記事本文に無く当日のトリガーも無いので、書けなければ校閲で判断"
+  },
+  "cinderella-cardfolio-vol4-6-limited-sale": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/12号に1月17日まで・各5,000円と既出。締切まで14日で新事実無し"
+  },
+  "jan-3-birthday-character-list-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "個人の話題",
+   "note": "個人投稿の他作品を含む一覧。誕生日は公式告知の記事で扱う"
+  },
+  "cg-birthdays-2027-01-01": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/1号「茄子・歌鈴の誕生日、アイマスchが動画案内」と同内容"
+  },
+  "nonomura-sora-murakami-tomo-birthday-2027": {
+   "action": "article",
+   "angle": "アイマスchが野々村そらと村上巴の誕生日を祝い、お祝いムービー2本を公開した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 15,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "村上巴役は15周年オケDAY1(1/11)出演の花井美春。ファン投稿の話題も統合"
+  },
+  "deresute-10th-tour-final-bd-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/20号などに3月24日発売・収録内容が既出。PVは12/18公開済みで新事実無し"
+  },
+  "cg-15th-orchestra-general-ticket-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-15th-orchestra-ticket-general-sale-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ現地一般販売(先着)の締切の告知"
+  },
+  "cg-phantom-rose-marche-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "carried理由のとおり12/23付の既報と同内容。開催は1/16で3日以内でもない"
+  },
+  "cg-popn-toybox-revival-archive-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-archive-revival-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信アーカイブ再販売の告知"
+  },
+  "deresute-service-resumed-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/28再開と補てん内容は12/29号などに既出。新事実無し"
+  },
+  "popn-toybox-archive-replay-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-archive-revival-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ配信アーカイブ再販売の告知"
+  },
+  "cg-15th-anniversary-label-can-2026": {
+   "action": "article",
+   "angle": "15周年記念ラベル缶の全国販売は1月6日まで。終了まで3日で、自販機の場所はマップで確認できる。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。EC販売は無い点、在庫は前日時点の情報である点を伝える"
+  },
+  "cinderella-pop-n-toybox-revival-goods-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-revival-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催記念グッズ・ノベルの最終日"
+  },
+  "popn-toybox-again-goods-novel-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "cg-popn-toybox-revival-goods-2026",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ開催記念グッズ・ノベルの最終日"
+  },
+  "cg-yokohama-cosmoworld-air-cabin-2026-mailorder": {
+   "action": "article",
+   "angle": "よこはまコスモワールド・AIR CABINコラボの事後通販は1月6日23時59分まで。締切まで3日で、一部は数量限定。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切前)。THEキャラ オンラインストア。グッズ受注なので他と別記事"
+  },
+  "cg-15th-orchestra-ticket-general-sale-2026": {
+   "action": "article",
+   "angle": "15周年オーケストラコンサートの現地一般販売(先着)は本日23時59分まで。予定枚数に達し次第終了する。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 70,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(締切)。DAY1 1/11・DAY2 1/12。配信チケットは1/20まで別途"
+  },
+  "cg-popn-toybox-revival-goods-2026": {
+   "action": "article",
+   "angle": "「Pop'n ToyBox!! もういっかい！」開催記念グッズと一部再受注品、ノベルの受付は本日1月3日が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "medium",
+   "lead_score": 55,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "続報予約(終了)。3主題を統合。アソビストアで購入可"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "cg-memory-pict-10th-pict-march-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "メモリーピクト10th Pict. Marchの対象に二宮飛鳥と森久保乃々が告知され、受注は1月12日まで。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-memory-pict-10th-pict-march-2026",
+    "candidate_ids": [
+     "202701030225-grok-6"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-archive-revival-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "Pop'n ToyBox!!の8月13日・14日公演の配信アーカイブが、ASOBI STAGEで再販売されている。",
+    "purpose": "新情報",
+    "lead_score": 10,
+    "dedup_key": "cg-popn-toybox-archive-revival-2027",
+    "candidate_ids": [
+     "202701030225-grok-7",
+     "202701020225-grok-13",
+     "202701010222-grok-31"
+    ]
+   },
+   {
+    "slug": "cg-nonomura-sora-murakami-tomo-birthday-2027",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "アイマスchが野々村そらと村上巴の誕生日を祝い、お祝いムービー2本を公開した。",
+    "purpose": "新情報",
+    "lead_score": 15,
+    "dedup_key": "nonomura-sora-murakami-tomo-birthday-2027",
+    "candidate_ids": [
+     "202701030225-grok-90",
+     "202701030225-grok-5"
+    ]
+   },
+   {
+    "slug": "cg-15th-anniversary-label-can-2026",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "15周年記念ラベル缶の全国販売は1月6日まで。終了まで3日で、自販機の場所はマップで確認できる。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-15th-anniversary-label-can-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-cg-15th-anniversary-label-can-2026-締切前"
+    ]
+   },
+   {
+    "slug": "cg-yokohama-cosmoworld-air-cabin-2026-mailorder",
+    "brand": "cg",
+    "rank": "small",
+    "angle": "よこはまコスモワールド・AIR CABINコラボの事後通販は1月6日23時59分まで。締切まで3日で、一部は数量限定。",
+    "purpose": "期日の知らせ",
+    "lead_score": 20,
+    "dedup_key": "cg-yokohama-cosmoworld-air-cabin-2026-mailorder",
+    "candidate_ids": [
+     "sched-2027-01-03-cg-yokohama-cosmoworld-air-cabin-2026-mailorder-締切前"
+    ]
+   },
+   {
+    "slug": "cg-15th-orchestra-ticket-general-sale-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "15周年オーケストラコンサートの現地一般販売(先着)は本日23時59分まで。予定枚数に達し次第終了する。",
+    "purpose": "期日の知らせ",
+    "lead_score": 70,
+    "dedup_key": "cg-15th-orchestra-ticket-general-sale-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-cg-15th-orchestra-ticket-general-sale-2026-締切",
+     "sched-2027-01-03-cg-15th-orchestra-ticket-general-sale-2026-締切-src1",
+     "202701030225-grok-101"
+    ]
+   },
+   {
+    "slug": "cg-popn-toybox-revival-goods-2026",
+    "brand": "cg",
+    "rank": "medium",
+    "angle": "「Pop'n ToyBox!! もういっかい！」開催記念グッズと一部再受注品、ノベルの受付は本日1月3日が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 55,
+    "dedup_key": "cg-popn-toybox-revival-goods-2026",
+    "candidate_ids": [
+     "sched-2027-01-03-cg-popn-toybox-revival-goods-2026-締切",
+     "sched-2027-01-03-cg-popn-toybox-revival-goods-2026-締切-src1",
+     "sched-2027-01-03-cg-popn-toybox-revival-goods-2026-締切-src2",
+     "sched-2027-01-03-cinderella-pop-n-toybox-revival-goods-2026-終了",
+     "sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切",
+     "sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切-src1",
+     "sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切-src2"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "cg-2027-new-year-lottery",
+    "reason": "出典不足",
+    "note": "新年の挨拶とハッシュタグ投稿のみで、くじの内容・期日などの事実が無い"
+   },
+   {
+    "dedup_key": "cg-new-year-campaign-2027",
+    "reason": "既報",
+    "note": "1/2号「デレステ無料10連、1月20日まで」と同内容。締切は1/20で3日以内でもない"
+   },
+   {
+    "dedup_key": "deresute-happy-new-year-campaign-2027",
+    "reason": "既報",
+    "note": "prior(1/2号)に同じ事実。新事実も当日のトリガーも無い"
+   },
+   {
+    "dedup_key": "deresute-title-screens-roundup-2027",
+    "reason": "過年度",
+    "note": "ファンサイトによる2015〜2022年のタイトル画面の振り返りで、新しい発表ではない"
+   },
+   {
+    "dedup_key": "cg-free-ten-pull-sharing-2027",
+    "reason": "個人の話題",
+    "note": "個人のSNS投稿による結果共有。キャンペーン自体は既報"
+   },
+   {
+    "dedup_key": "cinderella-cardfolio-vol4-6-limited-sale",
+    "reason": "既報",
+    "note": "12/12号に1月17日まで・各5,000円と既出。締切まで14日で新事実無し"
+   },
+   {
+    "dedup_key": "jan-3-birthday-character-list-2027",
+    "reason": "個人の話題",
+    "note": "個人投稿の他作品を含む一覧。誕生日は公式告知の記事で扱う"
+   },
+   {
+    "dedup_key": "cg-birthdays-2027-01-01",
+    "reason": "既報",
+    "note": "1/1号「茄子・歌鈴の誕生日、アイマスchが動画案内」と同内容"
+   },
+   {
+    "dedup_key": "deresute-10th-tour-final-bd-2026",
+    "reason": "既報",
+    "note": "12/20号などに3月24日発売・収録内容が既出。PVは12/18公開済みで新事実無し"
+   },
+   {
+    "dedup_key": "cg-phantom-rose-marche-2027",
+    "reason": "既報",
+    "note": "carried理由のとおり12/23付の既報と同内容。開催は1/16で3日以内でもない"
+   },
+   {
+    "dedup_key": "deresute-service-resumed-2026",
+    "reason": "既報",
+    "note": "12/28再開と補てん内容は12/29号などに既出。新事実無し"
+   }
+  ],
+  "cross_brand": []
+ }
+}

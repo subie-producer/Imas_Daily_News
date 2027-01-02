@@ -1,0 +1,355 @@
+{
+ "decisions": {
+  "valiv-onsen-1stlive-free-release": {
+   "action": "article",
+   "angle": "音泉でのvα-liv 1stLIVE無料公開は本日23時59分が最終日。",
+   "purpose": "期日の知らせ",
+   "rank": "small",
+   "lead_score": 60,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "終了・締切の続報予約。3主題を統合"
+  },
+  "valiv-radio-egg-episode-3-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ音泉無料公開の最終日"
+  },
+  "valiv-1stlive-free-stream-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-onsen-1stlive-free-release",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ音泉無料公開の最終日"
+  },
+  "valiv-1stlive-disc-version-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "ファン個人の投稿のみで公式の裏付けが無い"
+  },
+  "valiv-nagaretsuiteitarukongen-2027": {
+   "action": "article",
+   "angle": "「流れついて至る根源」がOTOTOYで配信中で、Instrumental併録の2曲(各3分45秒)、1,100円、24bit/48kHzと判明した。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 25,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(1/1)に無い配信形態・価格・音源形式が新しい事実"
+  },
+  "valiv-nagaretsuite-itaru-kongen-release-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagaretsuiteitarukongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ楽曲の配信"
+  },
+  "dsva-song-nagaretsuite-itaru-kongen": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagaretsuiteitarukongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じ楽曲の配信"
+  },
+  "valiv-producer-meeting-2024-limited-screening-2026": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "valiv-nagaretsuiteitarukongen-2027",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "facts は楽曲の配信開始で、同じ出来事"
+  },
+  "dsva-voice-products-2027-01": {
+   "action": "article",
+   "angle": "vα-liv公式BOOTHのボイス商品に、メンバーとの寝落ち通話や全員集合のシチュエーションボイスがあり、ドラマvol.3のメイキングボイスも収録されている。",
+   "purpose": "新情報",
+   "rank": "small",
+   "lead_score": 20,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "既報(12/27)に無いシチュエーションボイスが新しい事実"
+  },
+  "dsva-voice-gift-2027": {
+   "action": "merge",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "dsva-voice-products-2027-01",
+   "claimed_slug": "",
+   "reason": "",
+   "note": "同じBOOTHボイス商品の告知"
+  },
+  "valiv-new-year-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "出典不足",
+   "note": "挨拶投稿のみで未確認、読者に伝える新事実が無い"
+  },
+  "valiv-cosmo-ooo-dance-short-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号で記事化済み、新事実なし"
+  },
+  "dsva-kamizuru-ooo-dance": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "1/2号で記事化済み、新事実なし"
+  },
+  "valiv-qonnect-as-one-updates-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "その他",
+   "note": "変更後はサイト共通のナビ文言のみで、読者に関わる変更が確認できない"
+  },
+  "valiv-3rdlive-nagoya-kokosuki-survey": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号などで報じ済み。締切は1月11日で3日以内でない"
+  },
+  "valiv-kokosuki-ranking-nagoya-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号で報じ済み、締切は1月11日"
+  },
+  "valiv-qonnect-here-like-ranking-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号で報じ済み、締切は1月11日"
+  },
+  "valiv-december-activity-survey-2026": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "12/27号で報じ済み、締切は1月11日"
+  },
+  "fan-va-liv-prep-playlist-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファン作成のプレイリスト"
+  },
+  "valiv-crystalline-fan-cover-2027-01-02": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "同人・ファン主催",
+   "note": "ファンの歌ってみた"
+  },
+  "valiv-3rdlive-meeting-qonnect-as-one-2027": {
+   "action": "drop",
+   "angle": "",
+   "purpose": "",
+   "rank": "",
+   "lead_score": 0,
+   "merge_into": "",
+   "claimed_slug": "",
+   "reason": "既報",
+   "note": "出演者・時刻・名古屋一般発売(1/24まで)は12/27号などで報じ済み。新事実も当日のトリガーも無い"
+  }
+ },
+ "plan": {
+  "articles": [
+   {
+    "slug": "dsva-valiv-nagaretsuiteitarukongen-2027",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "「流れついて至る根源」がOTOTOYで配信中で、Instrumental併録の2曲(各3分45秒)、1,100円、24bit/48kHzと判明した。",
+    "purpose": "新情報",
+    "lead_score": 25,
+    "dedup_key": "valiv-nagaretsuiteitarukongen-2027",
+    "candidate_ids": [
+     "202701022333-explore-5",
+     "202701021232-explore-11",
+     "202701030225-grok-56",
+     "202701030225-grok-83",
+     "202701030225-grok-114"
+    ]
+   },
+   {
+    "slug": "dsva-voice-products-2027-01",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "vα-liv公式BOOTHのボイス商品に、メンバーとの寝落ち通話や全員集合のシチュエーションボイスがあり、ドラマvol.3のメイキングボイスも収録されている。",
+    "purpose": "新情報",
+    "lead_score": 20,
+    "dedup_key": "dsva-voice-products-2027-01",
+    "candidate_ids": [
+     "202701030225-grok-52",
+     "202701030225-grok-59"
+    ]
+   },
+   {
+    "slug": "dsva-valiv-onsen-1stlive-free-release",
+    "brand": "dsva",
+    "rank": "small",
+    "angle": "音泉でのvα-liv 1stLIVE無料公開は本日23時59分が最終日。",
+    "purpose": "期日の知らせ",
+    "lead_score": 60,
+    "dedup_key": "valiv-onsen-1stlive-free-release",
+    "candidate_ids": [
+     "sched-2027-01-03-valiv-onsen-1stlive-free-release-終了",
+     "sched-2027-01-03-valiv-onsen-1stlive-free-release-締切",
+     "sched-2027-01-03-valiv-onsen-1stlive-free-release-締切-src1",
+     "sched-2027-01-03-valiv-onsen-1stlive-free-release-締切-src2",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src1",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src2",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src3",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src4",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src5",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src6",
+     "sched-2027-01-03-valiv-radio-egg-episode-3-2026-終了-src7",
+     "sched-2027-01-03-valiv-1stlive-free-stream-2026-締切"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "dedup_key": "valiv-new-year-2027",
+    "reason": "出典不足",
+    "note": "挨拶投稿のみで未確認、読者に伝える新事実が無い"
+   },
+   {
+    "dedup_key": "valiv-cosmo-ooo-dance-short-2027",
+    "reason": "既報",
+    "note": "1/2号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "valiv-qonnect-as-one-updates-2026",
+    "reason": "その他",
+    "note": "変更後はサイト共通のナビ文言のみで、読者に関わる変更が確認できない"
+   },
+   {
+    "dedup_key": "dsva-kamizuru-ooo-dance",
+    "reason": "既報",
+    "note": "1/2号で記事化済み、新事実なし"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-nagoya-kokosuki-survey",
+    "reason": "既報",
+    "note": "12/27号などで報じ済み。締切は1月11日で3日以内でない"
+   },
+   {
+    "dedup_key": "fan-va-liv-prep-playlist-2027",
+    "reason": "同人・ファン主催",
+    "note": "ファン作成のプレイリスト"
+   },
+   {
+    "dedup_key": "valiv-crystalline-fan-cover-2027-01-02",
+    "reason": "同人・ファン主催",
+    "note": "ファンの歌ってみた"
+   },
+   {
+    "dedup_key": "valiv-qonnect-here-like-ranking-2027",
+    "reason": "既報",
+    "note": "12/27号で報じ済み、締切は1月11日"
+   },
+   {
+    "dedup_key": "valiv-december-activity-survey-2026",
+    "reason": "既報",
+    "note": "12/27号で報じ済み、締切は1月11日"
+   },
+   {
+    "dedup_key": "valiv-1stlive-disc-version-2027",
+    "reason": "出典不足",
+    "note": "ファン個人の投稿のみで公式の裏付けが無い"
+   },
+   {
+    "dedup_key": "valiv-kokosuki-ranking-nagoya-2027",
+    "reason": "既報",
+    "note": "12/27号で報じ済み、締切は1月11日"
+   },
+   {
+    "dedup_key": "valiv-3rdlive-meeting-qonnect-as-one-2027",
+    "reason": "既報",
+    "note": "出演者・時刻・名古屋一般発売(1/24まで)は12/27号などで報じ済み。新事実も当日のトリガーも無い"
+   }
+  ],
+  "cross_brand": []
+ }
+}

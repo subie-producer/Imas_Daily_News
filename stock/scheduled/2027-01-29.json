@@ -675,5 +675,30 @@
   "src_candidate_id": "202701020225-grok-103",
   "companion_of": "sched-2027-01-29-gaku-mission-pass-2027-01-締切前",
   "src_dedup_key": "gaku-mission-pass-ribbon-2027-01"
+ },
+ {
+  "id": "sched-2027-01-29-shiny-im-a-cutie-finder-popup-2027-開幕",
+  "dedup_key": "shiny-im-a-cutie-finder-popup-2027",
+  "brand": "shiny",
+  "subject": "I'm a Cutie Finder POPUP SHOP 有楽町マルイ",
+  "kind": "開幕",
+  "note": "初日。有楽町マルイ8Fでグッズ購入とポストカード特典を受け取れる",
+  "reserved_on": "2027-01-03",
+  "occurs_on": "2027-01-29",
+  "title": "I'm a Cutie Finderポップアップショップ",
+  "url": "https://moca-news.net/artdisp.php?artid=202701020000a04",
+  "source_type": "二次情報",
+  "facts": [
+   "開催期間: 2027年1月29日（金）～2027年2月7日（日）",
+   "会場は有楽町マルイ。",
+   "ケモミミがテーマの描き下ろしイラストを使用したオリジナルグッズを販売する。",
+   "商品を税込2,200円購入するごとに、特典ポストカード全16種からランダムで1枚をプレゼントする。",
+   "エンゲージメント: 中"
+  ],
+  "via": "explore",
+  "verify": "unconfirmed",
+  "event_date": "2027-01-29",
+  "deadline": "2027-02-07",
+  "src_candidate_id": "202701020732-explore-1"
  }
 ]

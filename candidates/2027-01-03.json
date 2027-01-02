@@ -63,7 +63,9 @@
       "エンゲージメント: 高",
       "2択から選び、正解を当て続ける運試し企画。",
       "「#新年初星運試し」を付けてポストした人の中から抽選で50名に手帳とパンフレットのセットをプレゼント。",
-      "エンゲージメント: 中"
+      "エンゲージメント: 中",
+      "2択から選び、正解を当て続ける「2択を当て続けろ！初星新年運試し」を実施。",
+      "「#新年初星運試し」を付けてポストした人の中から、抽選で50名に手帳とパンフレットのセットをプレゼント。"
     ],
     "origin": "explore",
     "via": "explore",
@@ -73,7 +75,7 @@
       "2択からどちらかを選んで正解を当て続けよう！あなたの今年の運勢はいかに？"
     ],
     "link_from": "https://x.com/gkmas_official",
-    "archived_at": "2027-01-02T12:32:59+09:00",
+    "archived_at": "2027-01-03T02:25:19+09:00",
     "split_page": true
   },
   {
@@ -282,7 +284,11 @@
       "キャンペーン期間は2027年1月1日（金）0:00から1月20日（水）23:59まで。",
       "期間中、プラチナオーディションガシャを1日1回、10連無料で引ける。",
       "無料10連のほか、育成強化キャンペーンとマニーショップの期間限定アイテム販売も同時に実施されている。",
-      "エンゲージメント: 中"
+      "エンゲージメント: 中",
+      "キャンペーン期間: 2027年1月1日0:00から1月20日23:59まで",
+      "期間中、プラチナオーディションガシャを1日1回、10連無料で引ける",
+      "育成強化キャンペーンとマニーショップの期間限定アイテム販売も同時に実施されている",
+      "エンゲージメント: 低"
     ],
     "origin": "explore",
     "via": "explore",
@@ -292,7 +298,7 @@
     "quotes": [
       "キャンペーン期間は2027年1月1日0:00から1月20日23:59までで、無料10連のほかに育成強化キャンペーンと、マニーショップの期間限定アイテム販売も同時に行われています。"
     ],
-    "archived_at": "2027-01-02T12:32:51+09:00"
+    "archived_at": "2027-01-03T02:25:18+09:00"
   },
   {
     "id": "202701021232-explore-1",
@@ -1227,5 +1233,2635 @@
       ]
     },
     "archived_at": "2027-01-02T23:37:19+09:00"
+  },
+  {
+    "id": "202701030225-explore-2",
+    "title": "学マス「新年初星運試し」",
+    "brand": "gaku",
+    "source_type": "公式",
+    "url": "https://gakuen.idolmaster-official.jp/shinshun2027/undameshi/",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "gakumas-shinshun-undameshi-2027",
+    "facts": [
+      "「2択を当て続けろ！初星新年運試し」は、2択から選んで正解を当て続ける企画。",
+      "「#新年初星運試し」を付けてポストした人の中から抽選で50名に、手帳とパンフレットのセットをプレゼントする。",
+      "運試しの結果画像を保存し、Xの投稿画面に添付してポストする方法が案内されている。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "explore",
+    "verify": "confirmed",
+    "quotes": [
+      "2択からどちらかを選んで正解を当て続けよう！あなたの今年の運勢はいかに？"
+    ],
+    "archived_at": "2027-01-03T02:25:20+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701030225-grok-3",
+    "title": "765AS 13人のコスプレパフォーマンス動画が公開",
+    "brand": "general",
+    "source_type": "未確認",
+    "url": "https://x.com/momoya_moya_shi/status/2139375863758286865",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "765as-cosplay-performance-2027-01",
+    "facts": [
+      "投稿は、楽曲「THE IDOLM@STER」のコスプレパフォーマンス動画を紹介している。",
+      "投稿は、765AS 13人が揃ったコスプレパフォーマンスだとしている。",
+      "投稿は、初期振り付けとミリシタ振り付けで構成したとしている。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "765AS 13人揃ってのコスパフォ🌟 初期振り付けとミリシタ振り付けで構成しました！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-4",
+    "title": "デレステ無料10連の結果共有",
+    "brand": "cg",
+    "source_type": "未確認",
+    "url": "https://x.com/sumi_aikurushii/status/2139405345550434668",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-free-ten-pull-sharing-2027",
+    "facts": [
+      "デレステのプラチナオーディションガシャで1日1回10連無料キャンペーン中だとする投稿があった。",
+      "投稿者が無料10連の当日の結果を共有した。",
+      "別の投稿者も同じキャンペーンの当日の結果を共有した。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "デレステでプラチナオーディションガシャ1日1回10連無料キャンペーン中!! すみ＠あいくるしいさんの本日の結果はこちら!!"
+    ]
+  },
+  {
+    "id": "202701030225-grok-5",
+    "title": "村上巴の誕生日を祝う投稿",
+    "brand": "cg",
+    "source_type": "未確認",
+    "url": "https://x.com/tsugaru_kaikyo/status/2139381644251574562",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "murakami-tomoe-birthday-2027",
+    "facts": [
+      "村上巴の誕生日を祝う投稿があった。",
+      "投稿者は1月11日の「シンデレラの演奏会」を楽しみにしていると書いた。",
+      "別の投稿者も村上巴の誕生日を祝い、来週の「シンデレラの演奏会」を楽しみにしていると書いた。",
+      "別の投稿者は、昨年のシンデレラ15thPartyで披露された「シンデレラNo.1」のソロパートに触れ、「シンデレラの演奏会」での歌唱を楽しみにしていると書いた。",
+      "エンゲージメント: 低",
+      "言及アイドル: 村上巴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "お嬢…村上巴さん㊗️お誕生日🎉おめでとう🎊ございます💓 次の1年の活躍も期待しています❗️ まずは11日「シンデレラの演奏会」ですね、とても楽しみです😊"
+    ]
+  },
+  {
+    "id": "202701030225-grok-6",
+    "title": "Memory Pict. 10th Pict. March 森久保乃々の受注告知",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_CGofficial/status/2139285570295832886",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-memory-pict-10th-pict-march-2026",
+    "facts": [
+      "受注期間: 2026.12.23 WED～2027.1.12 TUE",
+      "10th Pict. Marchの対象アイドルとして二宮飛鳥と森久保乃々が告知された。",
+      "公式メモリーピクトBOXはアクリルスタンド・アクリルパネル・ブロマイド・オーロラ缶バッジの4点入り。",
+      "公式メモリーピクトBOXの価格は5,900円(税込)。",
+      "公式オーロラ缶バッジの価格は500円(税込)。",
+      "公式B2タペストリーの価格は5,000円(税込)。",
+      "公式キャラファイングラフの価格は16,000円(税込)。",
+      "リンク: https://shop.asobistore.jp/feature/cg_mp",
+      "エンゲージメント: 中",
+      "言及アイドル: 二宮飛鳥、森久保乃々",
+      "商品名: THE IDOLM@STER CINDERELLAGIRLS MemoryPict. March",
+      "受注期間: 2026年12月23日〜2027年1月12日",
+      "公式メモリーピクトBOXの価格: 5,900円(税込)",
+      "公式メモリーピクトBOXのセット内容: アクリルスタンド、アクリルパネル、ブロマイド、オーロラ缶バッジ",
+      "公式オーロラ缶バッジの価格: 500円(税込)",
+      "公式B2タペストリーの価格: 5,000円(税込)",
+      "公式キャラファイングラフの価格: 16,000円(税込)",
+      "発送時期: 2027年3月上旬以降順次発送予定",
+      "商品の再販: 販売終了後、ASOBI STOREまたはそれ以外の店舗などで再販する場合がある",
+      "生産予定数を超過した場合、注文受付を途中終了したり発売日を変更したりする場合がある",
+      "他の商品とあわせて注文した場合、全商品が揃ってから発送される",
+      "受注期間等のスケジュールは予告なく変更になる場合がある",
+      "言及アイドル: 森久保乃々"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-12",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "でもプロデューサーさんに支えてもらったおかげで、キメくぼをキープして、何とかやり遂げられました……。ど、どうでした…？"
+    ]
+  },
+  {
+    "id": "202701030225-grok-7",
+    "title": "Pop'n ToyBox!! 配信アーカイブ再販売",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_CGofficial/status/2139210072937160731",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-popn-toybox-archive-revival-2027",
+    "facts": [
+      "Pop'n ToyBox!!の配信アーカイブが再販売中と告知された。",
+      "8月13日・14日の夕方・昼・夜公演を視聴できると告知された。",
+      "リンク: https://asobistage.asobistore.jp/event/cinderella_cg_ptb_revival/information",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "8月13日・14日の夕方・昼・夜公演が見られる配信アーカイブ再販売中💞"
+    ]
+  },
+  {
+    "id": "202701030225-grok-9",
+    "title": "アイドルマスター カードフォリオ シンデレラガールズ ver. vol.4～6 特別販売",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_CGofficial/status/2139164772620816738",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-cardfolio-vol-4-6-special-sale-2027",
+    "facts": [
+      "シンデレラカードフォリオVOL.4・5・6の限定数量特別販売が告知された。",
+      "受付は1月17日まで。",
+      "アイドルマスター カードフォリオ シンデレラガールズ ver. vol.4【BOX】の価格は5,000円(税込)。",
+      "アイドルマスター カードフォリオ シンデレラガールズ ver. vol.5【BOX】の価格は5,000円(税込)。",
+      "アイドルマスター カードフォリオ シンデレラガールズ ver. vol.6【BOX】の価格は5,000円(税込)。",
+      "投稿ではMRやMR＋を必ず入手するよう案内している。",
+      "リンク: https://shop.asobistore.jp/category/imas_cardfolio_cg04_06",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-17",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "シンデレラカードフォリオ VOL. 4.5.6の限定数量特別販売中🌈"
+    ]
+  },
+  {
+    "id": "202701030225-grok-11",
+    "title": "ミリシタ10th LIVE アソビストアプレミアム会員先行",
+    "brand": "million",
+    "source_type": "公式",
+    "url": "https://x.com/imasml_765PRO/status/2138832616405012820",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "million-theater-days-10th-asobistore-premium-advance-2027",
+    "facts": [
+      "告知名: #ミリシタ10thLIVE アソビストアプレミアム会員先行",
+      "現地チケットのお申し込みは【1/4(日)】まで",
+      "DAY1出演者はこちらとして案内されている",
+      "リンク: https://asobiticket2.asobistore.jp/receptions/8eedb0e4-6dd8-4c12-b2a8-b5eb135aa1dc",
+      "リンク: https://idolmaster-official.jp/live_event/million_theater10th/",
+      "エンゲージメント: 中",
+      "公式投稿は「THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS」のアソビストアプレミアム会員先行について、現地チケット申込期限が1月4日と告知した。",
+      "受付情報ページの受付期間: 2026年12月7日(月) 21:00 〜 2027年1月4日(月) 23:59",
+      "受付情報ページの結果発表: 2027年1月16日(土) 13:00",
+      "受付情報ページの入金期間: 2027年1月16日(土) 13:00 〜 2027年1月20日(水) 23:59",
+      "この受付はアソビストアプレミアム12か月会員のみ申込可能。1か月会員は対象外。",
+      "申込から当落発表までの間にアソビストアプレミアム12か月会員を退会すると抽選対象外。",
+      "チケット申込にはバンダイナムコIDと本人情報の登録が必要。",
+      "申込時に同行者を登録する。",
+      "会場で本人確認をする場合があり、来場時は身分証を持参する。",
+      "開場・開演時間と出演者は諸事情により変更になる場合がある。変更に伴うチケット代・交通費等の払戻しはない。",
+      "諸事情によりチケット販売内容・座席レイアウトが急遽変更となる可能性がある。",
+      "座席によってはステージや演出の一部が見えない、または見えにくい場合がある。",
+      "2枚申込の場合でも、状況により同行者と隣同士にならない場合がある。",
+      "申込者・同行者それぞれがスマートフォンまたはタブレットでデジタルチケットを表示して入場する。両者とも端末を持っていない場合は入場できない。",
+      "抽選受付では受付期間終了後に同行者を変更できない。",
+      "同じ公演に申込者・同行者を入れ替えて申し込むことはできず、申込者または同行者として1回申し込んだ場合は同じ公演に再度申し込めない。",
+      "同行者もバンダイナムコIDの登録が必要。",
+      "チケット料金: SPラウンジ席 70,000円（税込）",
+      "チケット料金: バルコニー席 17,000円（税込）",
+      "チケット料金: 全席指定席 14,000円（税込）",
+      "チケット料金: 着席指定席 14,000円（税込）",
+      "未就学児入場不可。",
+      "枚数制限: お一人様1公演につき2枚まで（複数公演申込可）。",
+      "各公演の席種は第4希望まで申込可能。選んだ順番で第1希望から決まる。",
+      "同じ公演で複数の席種を希望する場合は同じ同行者を登録する。受付期間終了後は同行者を変更できない。",
+      "決済方法: クレジットカード、コンビニエンスストア、ペイジー。",
+      "手数料: システム利用料は1枚につき220円（税込）。",
+      "手数料: 決済サービス料は1枚につき550円（税込）。チケット代とは別に発生する。",
+      "チケット受取り方法・入場方法: デジタルチケット発券。",
+      "デジタルチケット発券: 各公演3日前15:00～。",
+      "座席番号は公演当日、入場口で発券される座席券で案内される。座席番号は事前抽選で決まり、先着順ではない。",
+      "2027年6月26日(土)、Kアリーナ横浜で開催。OPEN 15:30 / START 17:00。",
+      "2027年6月27日(日)、Kアリーナ横浜で開催。OPEN 15:30 / START 17:00。",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-04",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "現地チケットのお申し込みは【1/4(日)】まで✨ DAY1出演者はこちら♪"
+    ]
+  },
+  {
+    "id": "202701030225-grok-12",
+    "title": "ミリオンライブ！イメージカラー4択クイズの結果投稿",
+    "brand": "million",
+    "source_type": "未確認",
+    "url": "https://x.com/iviryu/status/2139404058893144172",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "million-image-color-quiz-post-2027-01-03",
+    "facts": [
+      "投稿者がミリオンライブ！のイメージカラー4択クイズで15問中13問正解したと投稿した",
+      "投稿に記載された称号: ペンライトの匠",
+      "クイズURL: https://kusogea4.github.io/kusoge-no-yakata/games/color-all.html",
+      "リンク: https://kusogea4.github.io/kusoge-no-yakata/games/color-all.html",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "イメージカラー 4択クイズ（ミリオンライブ！）13/15問正解 称号：ペンライトの匠"
+    ]
+  },
+  {
+    "id": "202701030225-grok-14",
+    "title": "ミリオンライブ12th DAY2完走のファン投稿",
+    "brand": "million",
+    "source_type": "未確認",
+    "url": "https://x.com/majibunya/status/2139402812996088302",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "million-12th-day2-fan-report-2027",
+    "facts": [
+      "投稿者はミリオンライブ12th DAY2を完走したと投稿した。",
+      "投稿者は担当アイドルの主演公演を最高だったと述べた。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "ミリオンライブ12thDAY2完走 担当アイドルの主演公演最高でした"
+    ]
+  },
+  {
+    "id": "202701030225-grok-15",
+    "title": "ミリシタの早期復活を願った初詣の投稿",
+    "brand": "million",
+    "source_type": "未確認",
+    "url": "https://x.com/consumelect/status/2139362775201898794",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "million-shinshun-prayer-2027",
+    "facts": [
+      "投稿者は初詣でミリシタの早期復活を願ったと投稿した。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "初詣でミリシタ君の早期復活を願ってきました。"
+    ]
+  },
+  {
+    "id": "202701030225-grok-16",
+    "title": "シャニマス「count out」配信予定",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/aotin_IBUQ/status/2139357519718076642",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-count-out-fan-stream-2027-01-03",
+    "facts": [
+      "投稿者は、翌日にイベントコミュ「count out」を読む配信を行うと投稿した。",
+      "YouTube: https://www.youtube.com/live/vbAcZb64I-o?si=_smUoR5_GNLyTX8A",
+      "リンク: https://www.youtube.com/live/vbAcZb64I-o?si=_smUoR5_GNLyTX8A",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "やりたいこと右往左往してたら明日で休み終わりらしいので明日は絶対やる"
+    ]
+  },
+  {
+    "id": "202701030225-grok-17",
+    "title": "斑鳩ルカを題材にしたAI生成の野良猫画像",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/mon_sukey/status/2139406436543381787",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-ai-stray-cat-luka-2027-01-03",
+    "facts": [
+      "投稿者が『AIで作った野良猫』として画像を投稿し、斑鳩ルカとシャニマスのハッシュタグを付けた。",
+      "エンゲージメント: 低",
+      "言及アイドル: 斑鳩ルカ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "AIで作った野良猫 #斑鳩ルカ #シャニマス #シャニマスイラスト"
+    ]
+  },
+  {
+    "id": "202701030225-grok-18",
+    "title": "浅倉透の画像投稿",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/Gakuto_Mbosgo/status/2139399377060077933",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-asakura-tooru-post-2027-01-03",
+    "facts": [
+      "投稿本文に『浅倉透』と記載し、シャニマスのハッシュタグを付けて写真1件を投稿した。",
+      "エンゲージメント: 低",
+      "言及アイドル: 浅倉透"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "浅倉透 #シャニマス"
+    ]
+  },
+  {
+    "id": "202701030225-grok-19",
+    "title": "シャニソンのスクリーンショット投稿",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/kd3Ec1NvtDra9jD/status/2139397180112937292",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-shinysong-screenshots-2027-01-03",
+    "facts": [
+      "投稿者が『#シャニソン』『#シャニソンスクショ』のハッシュタグを付けて写真12件を投稿した。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "#シャニソン　#シャニソンスクショ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-20",
+    "title": "斑鳩ルカを題材にした投稿",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/mesehere_freeze/status/2139393020638458292",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-luka-post-2027-01-03",
+    "facts": [
+      "投稿者が『星よ、灯火を運ぶ翼となって』と投稿し、シャニソンと斑鳩ルカのハッシュタグを付けて写真1件を添付した。",
+      "エンゲージメント: 低",
+      "言及アイドル: 斑鳩ルカ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "星よ、灯火を運ぶ翼となって #シャニソン #斑鳩ルカ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-21",
+    "title": "シャニマスのライブ衣装リクエストを提出",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/azunabul283/status/2139375065305391379",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-shiny-live-costume-request-2027-01-02",
+    "facts": [
+      "投稿者がライブ衣装の案を決めて提出すると投稿し、『#シャニマスライブ衣装リクエスト』を付けた。",
+      "投稿には写真8件が添付されている。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "めちゃくちゃ迷った末にようやく決まった これで提出します #シャニマスライブ衣装リクエスト"
+    ]
+  },
+  {
+    "id": "202701030225-grok-22",
+    "title": "シャニマスのライブ衣装リクエストにファンが投票",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/yura5unp/status/2139220901451469048",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-live-costume-request-fan-votes-2027",
+    "facts": [
+      "投稿者はイルミネに「トゥインクリーチアフル」を希望した。",
+      "投稿者はストレイに「魑魅魍魎シムスティーム」を希望した。",
+      "投稿者はノクチルに「パンチュールピッカウト」を希望した。",
+      "投稿者は、衣装をどう立体化するのか気になることを主な理由として挙げた。",
+      "投稿者は「ヒロイックシーフV」だけ曲とセットで希望した。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "「これをどう立体化させるのか気になるから」が基本理由"
+    ]
+  },
+  {
+    "id": "202701030225-grok-23",
+    "title": "シャニマス9th公式グッズ事前販売",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2139300674798051776",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-9th-official-goods-2027",
+    "facts": [
+      "#シャニマス9thの公式グッズ事前販売を実施中。",
+      "各ユニットが考案した日常でも使いやすいアイテムをラインナップしている。",
+      "UNIT PRODUCE GOODSについて七草にちかからコメントが寄せられている。",
+      "パンフレットには新全体衣装「ひとひら・ダンザンテ」を着用したキャスト28名の撮りおろし写真を掲載。",
+      "受注は1/17(日)まで。",
+      "リンク: https://shop.asobistore.jp/feature/sc9th",
+      "エンゲージメント: 中",
+      "言及アイドル: 七草にちか"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-17",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "各ユニットが考案したグッズを販売中！日常でも使いやすいアイテムをラインナップ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-24",
+    "title": "283 Production LIVE Performance noctchill公式グッズ事前販売ファイナル",
+    "brand": "shiny",
+    "source_type": "準公式",
+    "url": "https://shop.asobistore.jp/feature/283_noctchill",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "facts": [
+      "受注期間: 2027年1月3日(日)まで。",
+      "公式マルチカラーライトは数量限定、3,400円（税込）。出演アイドル・ユニットのイメージカラーに合わせた全6色に点灯し、本公演ロゴ入りの筒に入れて届ける。",
+      "公式制服風ジャケットは数量限定、14,000円（税込）、M・L・XLサイズ。胸元に本イベント用校章をデザイン。",
+      "公式校章ピンズは数量限定、1,500円（税込）。",
+      "公式パンフレットは2,200円（税込）。",
+      "公式TシャツはS・M・L・XLサイズ、3,600円（税込）。",
+      "公式タオルは2,200円（税込）。",
+      "公式ショッピングバッグは500円（税込）。",
+      "公式キーホルダーは数量限定、1,800円（税込）。",
+      "公式クリアリストバンドは1,000円（税込）。",
+      "公式トレーディングアクリルカード【全12種】は500円（税込）。",
+      "公式ミラーアクリルジオラマ台座は2,500円（税込）。",
+      "公式名刺ケースは3,200円（税込）。",
+      "公式パーカー 283プロ ノクチルはS・M・L・XLサイズ、7,500円（税込）。",
+      "公式缶バッジ 283プロ ノクチルは400円（税込）。",
+      "公式トートバッグ 283プロ ノクチルは2,000円（税込）。",
+      "公式アクリルパネルは6,000円（税込）。",
+      "公式A3タペストリーは2,000円（税込）。",
+      "公式ラバーマットは5,000円（税込）。",
+      "ノクチルの浅倉透、樋口円香、福丸小糸、市川雛菜の公式リングライトは数量限定で各1,100円（税込）。",
+      "ノクチルの公式トレーディングスクエア缶バッジは全4種、400円（税込）。",
+      "ノクチルの公式アクリルスタンドは1,900円（税込）。",
+      "ノクチルの公式フルグラフィックタオルは3,000円（税込）。",
+      "ノクチルの公式φ75mmグリッター缶バッジは700円（税込）。",
+      "ノクチルの公式フルグラフィックTシャツは数量限定、M・L・XLサイズ、6,500円（税込）。",
+      "ノクチルの公式ステッカーセットは1,500円（税込）。",
+      "公式リングライト各種と公式フルグラフィックTシャツ各種も数量限定。",
+      "事前販売商品はイベント開催前の2027年3月中旬以降順次発送予定。",
+      "エンゲージメント: 中",
+      "言及アイドル: 浅倉透、樋口円香、福丸小糸、市川雛菜",
+      "受注期間：2027年1月3日(日)まで。",
+      "イベント開催前の2027年3月中旬以降順次発送予定。",
+      "公式マルチカラーライトは数量限定、3,400円(税込)、全6色に点灯。",
+      "公式制服風ジャケットは数量限定、M・L・XLサイズ、14,000円(税込)。",
+      "公式校章ピンズは数量限定、1,500円(税込)。",
+      "公式パンフレットは2,200円(税込)。",
+      "公式TシャツはS・M・L・XLサイズ、3,600円(税込)。",
+      "公式タオルは2,200円(税込)。",
+      "公式ショッピングバッグは500円(税込)。",
+      "公式キーホルダーは数量限定、1,800円(税込)。",
+      "公式クリアリストバンドは1,000円(税込)。",
+      "公式トレーディングアクリルカード【全12種】は500円(税込)。",
+      "公式ミラーアクリルジオラマ台座は2,500円(税込)。",
+      "公式名刺ケースは3,200円(税込)。",
+      "公式パーカー 283プロ ノクチルはS・M・L・XLサイズ、7,500円(税込)。",
+      "公式缶バッジ 283プロ ノクチルは400円(税込)。",
+      "公式トートバッグ 283プロ ノクチルは2,000円(税込)。",
+      "公式アクリルパネルは6,000円(税込)。",
+      "公式A3タペストリーは2,000円(税込)。",
+      "公式ラバーマットは5,000円(税込)。",
+      "公式リングライトは数量限定、1,100円(税込)。",
+      "公式トレーディングスクエア缶バッジ（全4種）は400円(税込)。",
+      "公式アクリルスタンドは1,900円(税込)。",
+      "公式フルグラフィックタオルは3,000円(税込)。",
+      "公式φ75mmグリッター缶バッジは700円(税込)。",
+      "公式フルグラフィックTシャツは数量限定、M・L・XLサイズ、6,500円(税込)。",
+      "公式ステッカーセットは1,500円(税込)。",
+      "公式リングライト、公式フルグラフィックTシャツを含む記載の一部商品は数量限定で、そのほかの商品は受注販売。",
+      "販売終了後、ASOBI STOREまたはそれ以外の店舗などで再販する場合がある。"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-03",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "283 Production LIVE Performance noctchill 公式グッズ事前販売ファイナル"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2139285581536366892",
+    "periods": [
+      "受注期間: 2027.1.3"
+    ],
+    "archived_at": "2027-01-03T02:25:49+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701030225-grok-25",
+    "title": "シャニマス7th LIVE TOUR螺旋 Blu-ray",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-7th-spiral-bluray-2027",
+    "facts": [
+      "受注は1/11(月)まで。",
+      "Blu-rayは「7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」DAY1・DAY2のライブ本編を収録。",
+      "初回生産限定版にはメイキング、オーディオコメンタリー、4Pリーフレット、外箱を付属。",
+      "アソビストア特装版の特典に、現地チケットBlu-ray先行抽選、ライブ音源CD、「THE IDOLM@STER SHINY COLORS -Shiny Party- in Shanghai 2025」ステージ映像を含む。",
+      "初回生産限定版特典に7th UNITLIVE TOUR 円環 -Halo around- first quadrantからfourth quadrantのDAY2本編・オーディオコメンタリー、各DAY1の「Migratory Echoes」歌唱本編、円環メイキング、螺旋フォトカード（ソロ28種＋ユニット8種＋全体1種）、円環フォト＆ツアー設定＆解説本を含む。",
+      "発売日: 2027年3月17日（水）予定。",
+      "ダイジェスト動画: YouTube: https://youtu.be/6RIHPgpKs4Q",
+      "エンゲージメント: 中",
+      "商品名は「シャニマス 7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」Blu-ray【初回生産限定版】アソビストア特装版。",
+      "販売価格は77,000円(税込)。",
+      "発売日：2027年3月17日（水）予定。",
+      "Blu-ray収録内容は7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes” DAY1、DAY2ライブ本編。",
+      "初回生産限定版仕様はDAY1＋DAY2ライブ本編、メイキング、オーディオコメンタリー、4Pリーフレット、外箱。",
+      "初回生産限定版特典に、7th UNITLIVE TOUR 円環 first quadrant DAY2本編・オーディオコメンタリーとDAY1「Migratory Echoes (アンティーカVer.)」本編を収録。",
+      "初回生産限定版特典に、円環 second quadrant DAY2本編・オーディオコメンタリーとDAY1「Migratory Echoes (ストレイライトVer.)」を収録。",
+      "初回生産限定版特典に、円環 third quadrant DAY2本編・オーディオコメンタリーとDAY1「Migratory Echoes (アルストロメリアVer.)」を収録。",
+      "初回生産限定版特典に、円環 fourth quadrant DAY2本編・オーディオコメンタリーとDAY1「Migratory Echoes (ノクチルVer.)」を収録。",
+      "初回生産限定版特典に、7th UNITLIVE TOUR 円環メイキング、螺旋フォトカード（ソロ28種＋ユニット8種＋全体1種）、円環フォト＆ツアー設定＆解説本が付く。",
+      "アソビストア特装版特典に「shiny, the first REFRAC7IONS “Still blue”」現地チケット先行抽選、7th LIVE TOUR 螺旋ライブ音源CD、THE IDOLM@STER SHINY COLORS -Shiny Party- in Shanghai 2025ステージ映像が付く。",
+      "現地チケット先行抽選は、2026年6月16日(火)23:59までに対象Blu-rayを購入した人のみ申込み可能。期間後の申込みは無効。",
+      "アソビストア店舗特典は公演キービジュアルのブロマイド5枚セット（W127×89mm）。",
+      "投稿では受注は1月11日(月)までと案内している。",
+      "生産の都合により発売日が変更となる可能性がある。",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "deadline": "2027-01-11",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "「シャニマス 7th LIVE TOUR 螺旋 -Halo around- “The origin on the axes”」が映像商品化！"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2139270477361324523",
+    "periods": [
+      "発売日: 2027年3月17日（水）予定"
+    ],
+    "archived_at": "2027-01-03T02:25:48+09:00",
+    "unbacked_facts": [
+      "1月11日"
+    ]
+  },
+  {
+    "id": "202701030225-grok-26",
+    "title": "URプロデュースアイドル【迎春！new WinD】七草にちか登場紹介",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2139240522237558885",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-ur-nichika-new-wind-2027",
+    "facts": [
+      "URプロデュースアイドル【迎春！new WinD】七草にちかの登場時の動画を公式が紹介。",
+      "エンゲージメント: 中",
+      "言及アイドル: 七草にちか"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "URプロデュースアイドル【迎春！new WinD】七草 にちかさん登場時の動画を特別にご紹介します～♪"
+    ]
+  },
+  {
+    "id": "202701030225-grok-27",
+    "title": "シナリオイベントcount outの報酬アイドル",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2139240276027711597",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-count-out-reward-2027",
+    "facts": [
+      "シナリオイベント「count out」のイベント報酬アイドルはSSRサポートアイドル【ホームワーク】七草にちか。",
+      "エンゲージメント: 中",
+      "言及アイドル: 七草にちか"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "シナリオイベント「count out」のイベント報酬アイドルをご紹介します。"
+    ]
+  },
+  {
+    "id": "202701030225-grok-28",
+    "title": "シャニマスライブ衣装リクエスト募集",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://forms.cloud.microsoft/r/R0gA0uLWp7",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-live-costume-request-2027",
+    "facts": [
+      "募集期間：2027年1月3日(日)23:59まで。",
+      "今後開催予定のライブでキャストに着てほしい衣装を募集するアンケート。",
+      "投票対象はこれまでのライブで着用したことがないユニット衣装。",
+      "フォームに掲載された対象衣装から、ライブで見たい衣装を選び、選んだ理由を回答する。",
+      "ライブの詳細は今後案内予定。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-03",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "今後開催予定のライブでキャストの皆さんに来てほしい衣装を大募集！！"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2139194984868016202",
+    "archived_at": "2027-01-03T02:25:37+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701030225-grok-29",
+    "title": "web4コマ漫画第681話『光陰矢の如し』",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2139194981520912862",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-web4koma-681-2027",
+    "facts": [
+      "web4コマ漫画第681話『光陰矢の如し』を公開。",
+      "有栖川夏葉の話。",
+      "エンゲージメント: 低",
+      "言及アイドル: 有栖川夏葉"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "第681話 『光陰矢の如し』を公開しました～！今回は「有栖川 夏葉」さんのお話です！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-30",
+    "title": "ノクチルガシャ開催中",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_prism/status/2139194980124209453",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-noctchill-gacha-2027",
+    "facts": [
+      "シャニソン公式が「ノクチルガシャ開催中」と告知。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "ノクチルガシャ開催中✨"
+    ]
+  },
+  {
+    "id": "202701030225-grok-31",
+    "title": "REFRAC7IONS開催記念グッズの受注販売",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://shop.asobistore.jp/feature/sc_refrac7ions_still_blue_memorial",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-refrac7ions-memorial-goods-2027",
+    "facts": [
+      "開催記念グッズは受注販売で、2027年1月24日(日)まで販売する。",
+      "商品は2027年4月上旬以降順次お届け予定。",
+      "公式アクリルスタンドは1,900円(税込)。『PJ: REFRAC7IONS』のアナザー衣装姿の描きおろしイラストを使用。",
+      "公式φ75mmグリッター缶バッジは700円(税込)。『PJ: REFRAC7IONS』のアナザー衣装姿の描きおろしイラストを使用。",
+      "公式アクリルブロックは2,500円(税込)。通常カラー衣装とアナザー衣装の描きおろしイラストを一緒に飾れる。",
+      "公式トレーディングアクリルカード【全14種】は500円(税込)。『アイドルマスター シャイニーカラーズ Song for Prism』のMV背景をあしらい、背景デザインはユニットごとに異なる。",
+      "公式CD型キーホルダーは1,500円(税込)。『アイドルマスター シャイニーカラーズ Song for Prism』のジャケットと、公演内で披露された楽曲をあしらう。掲載楽曲は「カウントダウンラブ」「Karma」「ボーダーレス・ノンストレス」「SUPER DUPER DREAMER」「Ring Ring Ringの魔法」「散花-sanka-」「Tokyo自由系*ガール」。",
+      "販売終了後、ASOBI STOREまたはそれ以外の店舗などで再販する場合がある。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-24",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "「PJ: REFRAC7IONS」のアナザー衣装姿の描きおろしイラストをお部屋に飾って楽しめるアクリルスタンドです。"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2138938291953311999",
+    "archived_at": "2027-01-03T02:25:37+09:00"
+  },
+  {
+    "id": "202701030225-grok-32",
+    "title": "シャニマスライブ衣装リクエスト募集",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=q7kiOCyrIE-ozavmrJhsN7Xo70AL1htBl0YLyOneN9FUMkxHS0M4Vlc4WVg3MTVTUTZFR1RTN1BZQi4u&route=shorturl",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-live-costume-request-2027",
+    "facts": [
+      "今後開催予定のライブでキャストに着てほしい衣装のリクエストを募集するアンケート。",
+      "投票対象は「これまでのライブで着用したことがないユニット衣装」。",
+      "アンケートフォームに掲載された対象衣装から、ライブで見たい衣装を選び、選んだ理由も回答する。",
+      "募集期間：2027年1月3日(日)23:59まで。",
+      "コメント内容とプロデューサー名は、今後の展開・他施策等で使用する場合があり、その際に必要な抜粋や調整を行う場合がある。",
+      "本名（フルネーム）、電話番号、メールアドレス、住所、個人サイトURLなど個人を特定できる詳細情報の投稿は控えるよう案内している。",
+      "アンケート回答の採用状況や質問そのものに対する問い合わせには回答しない。",
+      "コメント内容の修正には対応しない。",
+      "対象ユニットはイルミネーションスターズ、アンティーカ、放課後クライマックスガールズ、アルストロメリア、ストレイライト、ノクチル、シーズ、コメティック。",
+      "ストレイライトの衣装選択肢はエナジーデシデラータ、魑魅魍魎シムスティーム、インターダスプロール、アイスブレイキンシェイクス。",
+      "ノクチルの衣装選択肢はアクアリオディーパー、パンチュールピッカウト、ミズアカリプロフォンド、フェアウェル・グッバイ。",
+      "コメティックの衣装選択肢はエクステンデッドクロース、シナジェティクスオービット、オールオアナッシングバット、スタグネイトクリーンアップ。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-03",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "今後開催予定のライブでキャストの皆さんに来てほしい衣装を大募集！！"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2138923204429451706",
+    "archived_at": "2027-01-03T02:25:42+09:00"
+  },
+  {
+    "id": "202701030225-grok-34",
+    "title": "ONLY MAKER シャニマス公式カスタマイズTシャツ",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://shop.asobistore.jp/feature/onlymaker",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-onlymaker-live-tshirt-2027",
+    "facts": [
+      "アイドルマスター シャイニーカラーズのライブコレクション公式カスタマイズTシャツ。",
+      "1stLIVE～リフラクションズライブの歴代描きおろしイラストを選べる。",
+      "受注期間：2026年12月20日～2027年1月24日。",
+      "商品はホワイト／ブラック、5,500円（税込）。",
+      "ONLY MAKER by ASOBI STOREは、好きな絵柄やデザインを組み合わせて自分だけのグッズを作れるサービス。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-24",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "アイドルマスター シャイニーカラーズ から、1stLIVE～リフラクションズライブの歴代描きおろしイラストが選べる公式カスタマイズTシャツが登場！"
+    ],
+    "link_from": "https://x.com/shinyc_official/status/2138908083002962183",
+    "periods": [
+      "受注期間: 2026年12月20日～2027年1月24日"
+    ],
+    "archived_at": "2027-01-03T02:25:48+09:00"
+  },
+  {
+    "id": "202701030225-grok-36",
+    "title": "『160円ならあるわ』フレームプレゼント",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2138930982506098958",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-160yen-frame-2027",
+    "facts": [
+      "公式アカウントが『160円ならあるわ』フレームのプレゼントを告知した。",
+      "画像を作成した人に引用リポストで知らせるよう呼びかけている。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "『160円ならあるわ』フレームプレゼント！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-37",
+    "title": "160円の特別なパス販売",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2138930733406113854",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-160yen-pass-2027",
+    "facts": [
+      "160円の特別なパスが販売中。",
+      "パスで最大4,000ジュエル以上が手に入ると告知している。",
+      "浅倉透からひとことがあると告知している。",
+      "エンゲージメント: 中",
+      "言及アイドル: 浅倉透"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "最大4,000ジュエル以上が手に入る特別なパスを160円で販売中です♪"
+    ]
+  },
+  {
+    "id": "202701030225-grok-38",
+    "title": "ノクチルガシャのアナザー衣装紹介",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_prism/status/2138908088421802213",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-song-for-prism-noctchill-gacha-2027",
+    "facts": [
+      "ノクチルガシャ開催中と告知。",
+      "新衣装「パルミエーレインビュー」を着用したノクチルが期間限定で登場中と告知。",
+      "エンゲージメント: 中",
+      "言及アイドル: 浅倉透、樋口円香、福丸小糸、市川雛菜"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "新衣装【パルミエーレインビュー】を着用したノクチルのみなさんが期間限定で登場中ですよ～！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-39",
+    "title": "web4コマ漫画 第680話『従者』公開",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2138882915698352341",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-web-comic-680-2027",
+    "facts": [
+      "web4コマ漫画の第680話『従者』を公開。",
+      "今回の話は七草にちかのお話と告知。",
+      "エンゲージメント: 低",
+      "言及アイドル: 七草にちか"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "第680話 『従者』を公開しました～！今回は「七草 にちか」さんのお話です！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-40",
+    "title": "グレフェスコインショップのラインナップ更新",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/imassc_official/status/2138877894013370459",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-grefes-coin-shop-hiori-2027",
+    "facts": [
+      "グレフェスコインショップのラインナップを更新。",
+      "メルヘンライブラリシリーズ「S-SSR【覗かないでと言ったのに】風野 灯織」を追加。",
+      "「S-SSR【覗かないでと言ったのに】風野 灯織」にはコミュがない。",
+      "エンゲージメント: 中",
+      "言及アイドル: 風野灯織"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "新たに、メルヘンライブラリシリーズ「S-SSR【覗かないでと言ったのに】風野 灯織」を追加しました！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-41",
+    "title": "「Still blue」公演のチケット共有リンクが投稿",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/neochiruno/status/2139374534801379816",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-still-blue-ticket-share-2027",
+    "facts": [
+      "X投稿にASOBI STAGEのチケット共有ページへのリンクが掲載された",
+      "X投稿に「シャニマス_リフラクションズライブ」のハッシュタグが付いている",
+      "リンク: https://asobistage.asobistore.jp/event/shinycolors_refrac7ions_sb/my_ticket/share/4cd5cbae",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "https://asobistage.asobistore.jp/event/shinycolors_refrac7ions_sb/my_ticket/share/4cd5cbae #シャニマス_リフラクションズライブ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-42",
+    "title": "SideM楽曲当てクイズ（1月3日）",
+    "brand": "sidem",
+    "source_type": "ファン",
+    "url": "https://x.com/Amashio_1204/status/2139382670786429174",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-song-quiz-2027-01-03",
+    "facts": [
+      "Xに「アイマス楽曲当てクイズ 今日の1曲 01/03 SideM」と投稿された。",
+      "投稿者は5回で正解したと記している。",
+      "リンク: https://famiellie.github.io/imas-song-quiz/",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "アイマス楽曲当てクイズ 今日の1曲 01/03 SideM 5回で正解！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-43",
+    "title": "SideM楽曲当てクイズ（1月2日）",
+    "brand": "sidem",
+    "source_type": "ファン",
+    "url": "https://x.com/tella_miss/status/2139321147015774711",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-song-quiz-2027-01-02",
+    "facts": [
+      "Xに「アイマス楽曲当てクイズ 今日の1曲 01/02 SideM」と投稿された。",
+      "投稿者は6回で正解したと記している。",
+      "リンク: https://famiellie.github.io/imas-song-quiz/",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-02",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "アイマス楽曲当てクイズ 今日の1曲 01/02 SideM 6回で正解！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-44",
+    "title": "SideMコラボ予定を通知するファン制作アプリ",
+    "brand": "sidem",
+    "source_type": "未確認",
+    "url": "https://x.com/_iiuiu/status/2139402551695221017",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-fan-collab-schedule-app-2027",
+    "facts": [
+      "投稿者はSideMのコラボだけを登録するスケジュールアプリを作っている。",
+      "投稿者はアプリから毎日、翌日のコラボ予定の通知を受け取っている。",
+      "投稿者は投稿時点で、Wのコラボだけが続いていると述べている。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "SideMのコラボだけを登録するスケジュールアプリを作ってるのでそれから毎日次の日のコラボの予定が通知で来る"
+    ]
+  },
+  {
+    "id": "202701030225-grok-45",
+    "title": "SideMファンが長野のコラボ店などを訪問",
+    "brand": "sidem",
+    "source_type": "ファン",
+    "url": "https://x.com/supowt93/status/2139357631194243340",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-fan-nagano-collab-visit-2027",
+    "facts": [
+      "投稿者は新年に友人と長野を訪れたと報告した。",
+      "投稿者は善光寺に初詣したと報告した。",
+      "投稿者はコラボ店で食事をし、本を選んだと報告した。",
+      "投稿者はSideMの『だぶるお仕事』に感謝を述べた。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-02",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "新年からえだめあさんとながます行ってきた⚽️舞い散るエトランゼェェ〜の雪の中善光寺の初詣してコラボのお店で沢山美味しいもの食べて本選んで"
+    ]
+  },
+  {
+    "id": "202701030225-grok-48",
+    "title": "冬美旬の誕生日を祝う公式投稿",
+    "brand": "sidem",
+    "source_type": "公式",
+    "url": "https://x.com/SideM_official/status/2139013795720700157",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-fuyumi-jun-birthday-2027",
+    "facts": [
+      "SideM公式アカウントが「#冬美旬BD2027」を付けてHappy Birthdayと投稿した。",
+      "投稿では、豪華な飾り付け、パーティグッズ、パーティゲームのある賑やかな誕生日だったと伝えている。",
+      "投稿日時: 2027-01-02 00:00（日本時間）。",
+      "リンク: https://idolmaster-official.jp/sidem",
+      "エンゲージメント: 中",
+      "言及アイドル: 冬美旬"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-02",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "豪華な飾り付けにパーティグッズ、それにパーティゲーム……今年の誕生日も賑やかな1日になりました。"
+    ]
+  },
+  {
+    "id": "202701030225-grok-49",
+    "title": "SideMの名前から植物を生やすファン投稿",
+    "brand": "sidem",
+    "source_type": "未確認",
+    "url": "https://x.com/FF9TOE/status/2139392166648828206",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-fan-nanno-tane-2027-01-03",
+    "facts": [
+      "投稿者は「アイドルマスターSideM」を植えたところ「トップアイドルソウ」が生えたと投稿した。",
+      "投稿者は花言葉を「光合成もレッスンのうち」と記した。",
+      "投稿者は植物ではなく自分たちがペンライトを振っていたと記した。",
+      "投稿内のゲームURL: https://nanno-tane.pages.dev/",
+      "投稿日時: 2027-01-03 01:03（日本時間）。",
+      "リンク: https://nanno-tane.pages.dev/",
+      "リンク: https://t.co/jhKw2eU80l",
+      "エンゲージメント: 低",
+      "リンク: https://x.com/yl5acr/status/2138934716460052852"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "「アイドルマスターSideM」を植えたら「トップアイドルソウ」が生えた 花言葉は「光合成もレッスンのうち」"
+    ]
+  },
+  {
+    "id": "202701030225-grok-50",
+    "title": "桜庭薫のデコレーションでアイコンを飾る投稿",
+    "brand": "sidem",
+    "source_type": "未確認",
+    "url": "https://x.com/483kura/status/2139386000162041877",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-fan-icon-decoration-2027-01-03",
+    "facts": [
+      "投稿者は「乱入する桜庭」でアイコンをデコレーションしたと投稿した。",
+      "投稿に記載されたデコレーションページ: https://icondecotter.jp/?f=14117",
+      "投稿日時: 2027-01-03 00:39（日本時間）。",
+      "リンク: https://icondecotter.jp/?f=14117",
+      "エンゲージメント: 低",
+      "言及アイドル: 桜庭薫"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "アイコンを[乱入する桜庭]でデコりました。 #sideM"
+    ]
+  },
+  {
+    "id": "202701030225-grok-51",
+    "title": "学園アイドルマスター The 3rd Period DAY1",
+    "brand": "gaku",
+    "source_type": "未確認",
+    "url": "https://x.com/MIRIYARU/status/2139406775480971652",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "gaku-3rd-period-day1-2027",
+    "facts": [
+      "公演名: 学園アイドルマスター The 3rd Period DAY1",
+      "公演日: 2027-06-12",
+      "会場: Ｋアリーナ横浜",
+      "アソビストアプレミアム会員先行: 2026-12-21 21:00〜2027-01-03 23:59 (日本時間)",
+      "SPラウンジ席 (アソビストアプレミアム会員先行): 70,000円 (税込)",
+      "SPラウンジ席 (アソビストアプレミアム会員先行): VIPエリアの個室・観覧席利用、限定グッズ付き",
+      "バルコニー席 (アソビストアプレミアム会員先行): 17,000円 (税込)",
+      "バルコニー席 (アソビストアプレミアム会員先行): ミドルスタンド前方エリア",
+      "全席指定席 (アソビストアプレミアム会員先行): 14,000円 (税込)",
+      "アソビストアプレミアム会員先行: 抽選",
+      "アソビストアプレミアム会員先行: 当選発表 2027-01-20 13:00",
+      "アソビストアプレミアム会員先行: 入金期限 2027-01-24 23:59",
+      "申込条件: アソビストアプレミアム12か月会員限定 (1か月会員は対象外)",
+      "リンク: https://eventermap.com/e/40eb3165-8543-46f5-bd6d-3e516bcbb34e",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-06-12",
+    "deadline": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "学園アイドルマスター The 3rd Period DAY1"
+    ]
+  },
+  {
+    "id": "202701030225-grok-52",
+    "title": "vα-liv公式BOOTHでボイス商品を期間限定販売",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/imas_official/status/2139313068098338924",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "dsva-voice-products-2027-01",
+    "facts": [
+      "アイドルマスター公式は、vα-liv公式BOOTHでボイス商品を期間限定販売中と告知した。",
+      "差し入れボイスでは、メンバーのイベントへの意気込みを聞ける。",
+      "差し入れボイスの売上の一部は差し入れに還元される。",
+      "オーディオドラマvol.3には、IWSF打ち上げのメイキングボイスが含まれる。",
+      "オーディオドラマvol.3の特別ゲストとして日高愛と玲音が登場する。",
+      "シチュエーションボイスには、メンバーとの寝落ち通話がある。",
+      "シチュエーションボイスには、全員集合ボイスもある。",
+      "購入先として https://va-liv.booth.pm/items が案内されている。",
+      "リンク: https://t.co/lMZnZ00x9O",
+      "エンゲージメント: 中",
+      "言及アイドル: 日高愛、玲音",
+      "アイドルマスター公式が、公式BOOTHで「ヴイアラ 差し入れボイス」を期間限定販売中と告知した。",
+      "告知では、メンバーのイベントへの意気込みが聴きどころとされている。",
+      "告知では、売上の一部が差し入れに還元されるとされている。",
+      "販売ページは https://va-liv.booth.pm/items。取得時点でショップは非公開中と表示され、価格・販売期間の具体的な日付は確認できなかった。",
+      "エンゲージメント: 低",
+      "リンク: https://va-liv.booth.pm/items",
+      "アイドルマスター公式が、公式BOOTHで「オーディオドラマvol.3」を期間限定販売中と告知した。",
+      "告知では、「IWSF」打ち上げのメイキングボイスが収録内容として紹介されている。",
+      "特別ゲストとして日高愛と玲音が登場すると告知されている。",
+      "アイドルマスター公式が、公式BOOTHで「シチュエーションボイス」を期間限定販売中と告知した。",
+      "告知では、メンバーとの寝落ち通話と全員集合ボイスが聴きどころとして紹介されている。",
+      "アイドルマスター公式は公式BOOTHでヴイアラ関連のボイス商品を期間限定販売中と告知した。",
+      "販売商品として「ヴイアラ 差し入れボイス」を挙げ、メンバーのイベントへの意気込みが収録されると案内した。",
+      "差し入れボイスの売上の一部は差し入れに還元されると案内した。",
+      "販売商品として「オーディオドラマvol.3」を挙げ、IWSF打ち上げのメイキングボイスと特別ゲストの日高愛、玲音が登場すると案内した。",
+      "販売商品としてシチュエーションボイスを挙げ、メンバーとの寝落ち通話と全員集合ボイスがあると案内した。",
+      "購入先として https://va-liv.booth.pm/items を案内した。",
+      "アイドルマスター公式が、ヴイアラ公式BOOTHでボイス商品を期間限定販売中と告知した。",
+      "「ヴイアラ 差し入れボイス」はメンバーのイベントへの意気込みを収録する。",
+      "「ヴイアラ 差し入れボイス」は売上の一部が差し入れに還元される。",
+      "「オーディオドラマvol.3」はIWSF打ち上げのメイキングボイスを収録する。",
+      "「オーディオドラマvol.3」に特別ゲストとして日高愛と玲音が登場する。",
+      "「シチュエーションボイス」はメンバーとの寝落ち通話を収録する。",
+      "「シチュエーションボイス」には全員集合ボイスもある。",
+      "言及アイドル: 日高愛、玲音、灯里愛夏、上水流宇宙、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "公式BOOTHにて期間限定販売中！【オーディオドラマvol.3】IWSF打ち上げのメイキングボイス！特別ゲストに日高愛と玲音が登場！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-56",
+    "title": "ヴイアライヴ新曲「流れついて至る根源」配信開始",
+    "brand": "dsva",
+    "source_type": "当事者",
+    "url": "http://nex-tone.link/K7fkNFRHu",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "dsva-song-nagaretsuite-itaru-kongen",
+    "facts": [
+      "NexTone.Linkのページタイトルは「流れついて至る根源」。",
+      "876プロ新人ライバーアイドル PROJECT IM@S vα-livの灯里愛夏、上水流宇宙、レトラの3人によるロックユニット「#ヴイアラ」の楽曲。",
+      "Gyr0が制作を担当した「流れついて至る根源」の配信が開始された。",
+      "エンゲージメント: 中",
+      "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-01",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "876プロ新人ライバーアイドル PROJECT IM@S vα-liv 灯里愛夏、上水流宇宙、レトラの3人によるロックユニット「#ヴイアラ」Gyr0が制作を担当した「流れついて至る根源」を配信開始！"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2138914703569306009",
+    "archived_at": "2027-01-03T02:26:17+09:00"
+  },
+  {
+    "id": "202701030225-grok-57",
+    "title": "上水流宇宙の「O.O.O」踊ってみたショート動画",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/valiv_official/status/2138923197236216077",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "dsva-cosmo-ooo-dance-short-2027",
+    "facts": [
+      "vα-liv公式が上水流宇宙のショート動画を公開したと告知。",
+      "動画は「O.O.O / Kep1er」の踊ってみた。",
+      "YouTube: https://youtube.com/shorts/E1HBE6YwQZQ",
+      "TikTok: https://www.tiktok.com/@valiv_official/video/7725111885992938770",
+      "リンク: https://www.youtube.com/shorts/E1HBE6YwQZQ",
+      "リンク: https://www.tiktok.com/@valiv_official/video/7725111885992938770",
+      "リンク: https://x.com/KamizuruCosmo",
+      "エンゲージメント: 低",
+      "言及アイドル: 上水流宇宙"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-01",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "宇宙さんのショート動画を公開しました！ぜひチェック！━━━━━━━━━━━【踊ってみた】「O.O.O / Kep1er」"
+    ]
+  },
+  {
+    "id": "202701030225-grok-58",
+    "title": "プロミ名古屋公演企画と活動フィードバックのアンケート募集",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/valiv_official/status/2139220661080117287",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "dsva-surveys-promi-nagoya-and-feedback-2027",
+    "facts": [
+      "プロミ名古屋公演企画として「ここ好き\"ランキングアンケート」を案内。",
+      "プロミ名古屋公演企画として「音楽にまつわるマシュマロ募集」を案内。",
+      "活動のフィードバックとして「26年度第3回中間能力評価」を案内。",
+      "活動のフィードバックとして「12月度アンケート」を案内。",
+      "投稿には各募集のリンクが掲載されている。",
+      "リンク: https://docs.google.com/forms/d/e/1FAIpQLSdVIIm4wk6BFklfwP41CgMk01vtZOlKKot9qBkozaflrB1iaw/viewform",
+      "リンク: https://marshmallow-qa.com/cmdwumv8rod8u4j?t=DpiUQp&utm_medium=url_text&utm_source=promotion",
+      "リンク: https://t.co/qQkCMHXR8P",
+      "リンク: https://t.co/y7w3pVcGAY",
+      "エンゲージメント: 低",
+      "リンク: https://idolmaster-official.jp/va-liv/vote",
+      "リンク: https://forms.gle/hSBtf9Lj7HkmbGqFA",
+      "vα-liv公式が「26年度第3回中間能力評価」を実施中と案内した",
+      "案内投稿は投票ページへのリンクを掲載している",
+      "募集テーマ: 音楽",
+      "名古屋プロミ当日にマシュマロ裁きを行う",
+      "言及アイドル: 上水流宇宙、灯里愛夏、レトラ",
+      "実施中の活動フィードバックとして、26年度第3回中間能力評価を案内"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "【プロミ名古屋公演企画】✅ここ好き\"ランキングアンケート！✅音楽にまつわるマシュマロ募集！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-59",
+    "title": "ヴイアラ差し入れボイスを期間限定販売中",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/valiv_official/status/2139312732566589643",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "dsva-voice-gift-2027",
+    "facts": [
+      "公式BOOTHにて「ヴイアラ 差し入れボイス」を期間限定販売中と告知。",
+      "メンバーのイベントへの意気込みを収録。",
+      "売上の一部が差し入れに還元される。",
+      "投稿に記載された購入先: https://va-liv.booth.pm/items",
+      "リンク: https://t.co/xIG78pS4SL",
+      "エンゲージメント: 低",
+      "公式BOOTHにて「オーディオドラマvol.3」を期間限定販売中と告知。",
+      "IWSF打ち上げのメイキングボイスを収録。",
+      "特別ゲストとして日高愛と玲音が登場。",
+      "言及アイドル: 日高愛、玲音",
+      "公式BOOTHにて「シチュエーションボイス」を期間限定販売中と告知。",
+      "メンバーとの寝落ち通話を内容として紹介。",
+      "全員集合ボイスもあると紹介。",
+      "vα-liv公式は公式BOOTHで期間限定販売中と告知した。",
+      "差し入れボイスはメンバーのイベントへの意気込みを収録し、売上の一部が差し入れに還元されると告知された。",
+      "オーディオドラマvol.3はIWSF打ち上げのメイキングボイスで、特別ゲストとして日高愛と玲音が登場すると告知された。",
+      "シチュエーションボイスはメンバーとの寝落ち通話と全員集合ボイスを含むと告知された。",
+      "商品ページ: https://va-liv.booth.pm/items",
+      "エンゲージメント: 中",
+      "言及アイドル: 日高愛、玲音、灯里愛夏、上水流宇宙、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "✅【 #ヴイアラ 差し入れボイス】　　▼見どころ👀✨メンバーのイベントへの意気込み！✨売上の一部が差し入れに還元！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-62",
+    "title": "ヴイアライヴ・デミカツ・電音部の予習用動画プレイリスト",
+    "brand": "dsva",
+    "source_type": "ファン",
+    "url": "https://x.com/hariP_thumbtack/status/2138956214763745754",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-va-liv-prep-playlist-2027",
+    "facts": [
+      "ファンがヴイアラ、デミカツ、電音部（アキバ）の全楽曲、コラボや互いのコンテンツに触れているもの、個人的おすすめ動画をまとめたプレイリストを案内。",
+      "YouTube: https://youtube.com/playlist?list=PLdIauKDqV12I&si=Tb4iblGqDzlOkfdv",
+      "リンク: https://www.youtube.com/playlist?list=PLdIauKDqV12I&si=Tb4iblGqDzlOkfdv",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "・ヴイアラ、デミカツ、電音部(アキバ)の全楽曲・コラボ、互いのコンテンツに触れてるもの・それぞれの個人的おすすめ動画まとめてます"
+    ]
+  },
+  {
+    "id": "202701030225-grok-63",
+    "title": "フルコンプ横浜店でツアマス正月くじ販売",
+    "brand": "joint",
+    "source_type": "未確認",
+    "url": "https://x.com/fullcomp_yoko/status/2139178219559645514",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tourmas-new-year-lottery-2027",
+    "facts": [
+      "フルコンプ横浜店が正月くじを各タイトルで販売中と告知した。",
+      "販売中の正月くじのタイトルにツアマスが含まれる。",
+      "投稿は2027年1月2日付。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "正月くじ、各タイトル販売中です！！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-64",
+    "title": "フルアヘッド大須1号店がツアマスカードのショーケースを紹介",
+    "brand": "joint",
+    "source_type": "当事者",
+    "url": "https://x.com/fullahead_osu/status/2139175011118391653",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tourmas-card-showcase-osu-2027",
+    "facts": [
+      "フルアヘッド大須1号店がアイマスツアーズのショーケースを紹介した。",
+      "投稿は、お気に入りのアイドルのカードを探すよう呼びかけている。",
+      "気になるカードについてスタッフに声をかけるよう案内している。",
+      "投稿は2027年1月2日付。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "ショーケースをご紹介です📸🌟 プロデューサーの皆さま、お気に入りのアイドルのカードを探してみませんか？👀💖"
+    ]
+  },
+  {
+    "id": "202701030225-grok-65",
+    "title": "ツアマスカードの交換募集",
+    "brand": "joint",
+    "source_type": "未確認",
+    "url": "https://x.com/wrb_hnb_tkb_/status/2139393013239738520",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tours-mas-card-trade-2027-01-03",
+    "facts": [
+      "投稿者は『櫻木真乃 TSSR ミッドナイトウィッチ』のカードを交換に出している。",
+      "投稿者は画像2枚目のカードを求めており、よりレア度の高いカードがあれば優先するとしている。",
+      "投稿者は315プロのアイドルが映っているカードについても連絡を受け付けている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 櫻木真乃"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "【交換】ツアマス アイドルマスターツアーズ 譲▶︎画像1枚目 櫻木真乃 TSSR ミッドナイトウィッチ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-66",
+    "title": "ツアマスで渋谷凛に『SOS』を踊らせられるとの投稿",
+    "brand": "joint",
+    "source_type": "未確認",
+    "url": "https://x.com/TMT66810396/status/2139387578046652769",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tours-mas-shibuya-rin-sos-2027-01-03",
+    "facts": [
+      "投稿者は、ツアマスで渋谷凛に『SOS』を踊らせることができるようになったと述べている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 渋谷凛"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "ツアマスくん 渋谷凛にSOS踊らせることが出来るようになったの革命だろ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-67",
+    "title": "フルコンプ秋葉原でツアマスの正月オリパ販売中",
+    "brand": "joint",
+    "source_type": "未確認",
+    "url": "https://x.com/fullcompaki/status/2139202480294789549",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tourmas-fullcomp-akihabara-new-year-oripa-2027",
+    "facts": [
+      "2027年1月2日12時時点で、フルコンプ秋葉原店がアイドルマスターツアーズのオリパを販売中と告知した。",
+      "購入希望者にフルコンプ秋葉原店への来店を案内している。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "1/2　12時時点 #アイドルマスターツアーズ  販売中オリパ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-68",
+    "title": "フルコンプ秋葉原がツアマス500ガチャを新規作成",
+    "brand": "joint",
+    "source_type": "未確認",
+    "url": "https://x.com/fullcompaki/status/2139183356579627026",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tourmas-fullcomp-akihabara-500-gacha-2027-01-02",
+    "facts": [
+      "フルコンプ秋葉原店が「ツアマス500ガチャ」を新規作成したと告知した。",
+      "購入希望者にフルコンプ秋葉原店への来店を案内している。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "「ツアマス500ガチャ」を新規作成いたしました‼"
+    ]
+  },
+  {
+    "id": "202701030225-grok-70",
+    "title": "ツアマス プライムマッチフェス第6回マッチング期間",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://x.com/TOURS_imas/status/2139240273448460397",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tours-prime-match-fes-round-6-2027",
+    "facts": [
+      "ツアマス公式は、プライムマッチフェス第6回のマッチング期間が1月3日(日)25:59までと告知した。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-04",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "プライムマッチフェスの第6回マッチング期間は1月3日(日)25:59まで‼️ ランク昇格圏内を目指しましょう🔥"
+    ]
+  },
+  {
+    "id": "202701030225-grok-71",
+    "title": "デレミリ合同ライブ出演キャストの意気込み映像",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://x.com/imas_official/status/2139194996251042144",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "deremilli-clash-match-cast-message-hirayama-2027",
+    "facts": [
+      "アイドルマスター公式はデレミリ合同ライブの出演キャストによる意気込み映像を投稿した。",
+      "この投稿で紹介された出演者は北上麗花役の平山笑美。",
+      "リンク: https://idolmaster-official.jp/live_event/deremilli_clashmatch/",
+      "エンゲージメント: 中",
+      "言及アイドル: 北上麗花",
+      "デレミリ合同ライブの出演キャスト意気込み映像として、北上麗花役の平山笑美の映像を公開した。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "出演キャストの皆さんからいただいた意気込み映像をお届け🎁 本日は 北上 麗花 役 平山 笑美さんです♪"
+    ]
+  },
+  {
+    "id": "202701030225-grok-72",
+    "title": "ツアマス公式が新年の写真を呼びかけ",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://x.com/TOURS_imas/status/2139194982783152268",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "tours-new-year-photo-2027",
+    "facts": [
+      "ツアマス公式は「新年のツアマスを写そう」と投稿し、#ツアマス と #新年もツアマス を付けた。",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "⚡2027ツアマス⚡ 新年のツアマスを写そう✨ #ツアマス #新年もツアマス"
+    ]
+  },
+  {
+    "id": "202701030225-grok-73",
+    "title": "カードフォリオ MOIW2025プレミアムパック数量限定再販売",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://x.com/imas_official/status/2138908091668144623",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "moiw2025-cardfolio-premium-resale-2027",
+    "facts": [
+      "アイドルマスター公式は「アイドルマスター カードフォリオ MOIW2025 プレミアムパック」を数量限定で再販売すると告知した。",
+      "懐かしのイラストや特別なデザインのカードも多数収録されると告知した。",
+      "購入先として https://shop.asobistore.jp/category/imas_cardfolio_moiw2025 を案内した。",
+      "リンク: https://shop.asobistore.jp/category/imas_cardfolio_moiw2025",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "#アイマスMOIW2025 プレミアムパックが数量限定で再販売‼ 懐かしのイラストや特別なデザインのカードも多数収録✨"
+    ]
+  },
+  {
+    "id": "202701030225-grok-74",
+    "title": "1月3日誕生日キャラクター一覧に村上巴・野々村そら",
+    "brand": "cg",
+    "source_type": "ファン",
+    "url": "https://x.com/miyabi0702x/status/2139383503284326735",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "jan-3-birthday-character-list-2027",
+    "facts": [
+      "投稿者が「1月3日が誕生日と確認できた212キャラクター」の一覧を投稿した。",
+      "一覧に村上巴（アイドルマスター シンデレラガールズ）が記載されている。",
+      "一覧に野々村そら（アイドルマスター シンデレラガールズ）が記載されている。",
+      "リンク: https://genshin.hoyoverse.com/en/news/detail/26063",
+      "リンク: https://www.tbs.co.jp/anime/oregairu/character/chara02.html",
+      "リンク: https://www.kenshin-tv.com/ruroken/chara/teki.html",
+      "リンク: https://one-piece.com/character/Iceberg/index.html",
+      "リンク: https://t.co/N1n8iEaDEx",
+      "リンク: https://t.co/aIWQFCNxlS",
+      "リンク: https://t.co/8kN3wHQ0C8",
+      "リンク: https://t.co/whBkeLIOve",
+      "リンク: https://t.co/07lgXAEZPH",
+      "リンク: https://t.co/m5dIbuDadz",
+      "リンク: https://t.co/QOCU4QRBnc",
+      "リンク: https://t.co/g0abyS5KsH",
+      "リンク: https://t.co/ba3rancxGn",
+      "リンク: https://t.co/nM3CW3EzUy",
+      "リンク: https://t.co/KPpn5WKJbf",
+      "リンク: https://t.co/2nH7YDOFyp",
+      "リンク: https://t.co/uVNAZMYhz8",
+      "リンク: https://t.co/Yt3AB4Qmly",
+      "リンク: https://t.co/WZXXupNzoV",
+      "リンク: https://t.co/OtM5aWcEdf",
+      "リンク: https://t.co/kLEIx60Se6",
+      "リンク: https://t.co/2q4HPQ8kOk",
+      "リンク: https://t.co/wJApL81S80",
+      "リンク: https://t.co/bDVINJ21bD",
+      "リンク: https://t.co/9VhkZ7akLM",
+      "リンク: https://t.co/Yhxow9B5IA",
+      "リンク: https://t.co/NNicCQqzlY",
+      "リンク: https://t.co/vHu36PgcxF",
+      "リンク: https://t.co/V0Q15t0cZc",
+      "リンク: https://t.co/sVyN9dnTAe",
+      "リンク: https://t.co/S5lfA9QvOi",
+      "リンク: https://t.co/2BohSVQUPL",
+      "リンク: https://t.co/zw46hnac0U",
+      "リンク: https://t.co/MVUxsRfDhE",
+      "リンク: https://t.co/449Bk23wPV",
+      "リンク: https://t.co/CsBFaZ4RP0",
+      "リンク: https://t.co/bNa4XkWPTh",
+      "リンク: https://t.co/JVAdDVjRTt",
+      "リンク: https://t.co/aIg3YxORB6",
+      "リンク: https://t.co/7WFO3COYGL",
+      "リンク: https://t.co/CZLxaCumyp",
+      "リンク: https://t.co/SVqpH0klEx",
+      "リンク: https://t.co/KjbG9kjjCs",
+      "リンク: https://t.co/OmbbkY2Tkl",
+      "リンク: https://t.co/1fC4VEuEaK",
+      "リンク: https://t.co/RXQeEfboxt",
+      "リンク: https://t.co/TViQrcgdGM",
+      "リンク: https://t.co/QK2jshFUU8",
+      "リンク: https://t.co/7POnuzIgLj",
+      "リンク: https://t.co/DtqOm0X0aj",
+      "エンゲージメント: 低",
+      "言及アイドル: 村上巴、野々村そら",
+      "リンク: https://www.shonenjump.com/j/rensai/roboko/",
+      "リンク: https://bluearchive.jp/news/newsJump/348",
+      "リンク: https://www.jp.square-enix.com/ffviii/character/laguna.html",
+      "リンク: https://www.sakura-taisen.com/characters/4/",
+      "リンク: https://www.nbcuni.co.jp/rondorobe/anime/danganronpa/contents/hp0011/index00220003.html",
+      "リンク: https://naruto-official.com/anime/naruto2/list/01_609",
+      "リンク: https://www.marv.jp/special/yona/video_01.html",
+      "リンク: https://one-piece.com/character/Aisa/index.html",
+      "リンク: https://jp.finalfantasy.com/titles/finalfantasy6/",
+      "リンク: https://www.toei-anim.co.jp/tv/wt/wt02/news/2021091601.php",
+      "リンク: https://www.tennimu.com/cast/tennimu/fourth/hy_kabaji/",
+      "リンク: https://www.tennimu.com/cast/tennimu2/first/U-17_mori/",
+      "リンク: https://geass.jp/r2/chara_24.html",
+      "リンク: https://highcard-anime.jp/character.html",
+      "リンク: https://www.nhk-character.com/chara/iruma/character",
+      "リンク: https://witchwatch-anime.com/topics/1174/",
+      "リンク: https://cinderellagirls.idolmaster-official.jp/idol/tomoe/",
+      "リンク: https://kamuy-anime.com/story/07.html",
+      "リンク: https://www.tv-tokyo.co.jp/anime/kaminomi3/sp/chara/index.html",
+      "リンク: https://priconne-redive.jp/character/misaki/",
+      "リンク: https://senrankagura.marv.jp/series/burst_re/sp/character/homura.html",
+      "リンク: https://arknights.jp/news/2333",
+      "リンク: https://www.nintendo.com/jp/switch/acbaa/namelist/ahiru.html",
+      "リンク: https://komisan-official.com/character/",
+      "リンク: https://store.steampowered.com/app/2067780/Your_Turn_To_Die_Death_Game_By_Majority/?cc=us&l=japanese",
+      "リンク: https://www.toei-anim.co.jp/tv/wt/wt02/news/2022080402.php",
+      "リンク: https://cinderellagirls.idolmaster-official.jp/idol/sora/",
+      "リンク: https://www.bnfw.co.jp/eye/works/726/",
+      "リンク: https://www.otomate.jp/bc/pb/chara/index13.php",
+      "リンク: https://bsp-prize.jp/character/CH00008442/",
+      "リンク: https://key.visualarts.gr.jp/product/air/character/",
+      "リンク: https://pgr.kurogames.com/jp/news/520",
+      "リンク: https://www.shinkalion.com/series3/character/kaiji/",
+      "リンク: https://arknights.jp/news/5542",
+      "リンク: https://idolypride.jp/character/haruko-saeki/",
+      "リンク: https://endfield.gryphline.com/ja-jp/operator",
+      "リンク: https://anime.shadowverse.jp/news/detail/0357/",
+      "リンク: https://pierrot.jp/fushigi30th/chara.html",
+      "リンク: https://www.hakuoki.jp/smp/clockzero/chara.php",
+      "リンク: https://www.gamecity.ne.jp/corda2ff/characters10.html",
+      "リンク: https://www.gamecity.ne.jp/haruka5/kazahanaki/m/c05.htm",
+      "リンク: https://www.tbs.co.jp/anime/BAKUMATSU/character/chara03.html",
+      "リンク: https://ikemen.cybird.ne.jp/title/bakumatsu/chara/ryoma_sakamoto/",
+      "リンク: https://otome.operahouse.co.jp/title/tsuyagirl/",
+      "リンク: https://store.jp.square-enix.com/estore/g/gMWZ0259/",
+      "リンク: https://surgeon-elise.com/chara/chara_008.html"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "1月3日が誕生日と確認できた212キャラクター。村上巴、アイドルマスター シンデレラガールズ。野々村そら、アイドルマスター シンデレラガールズ。"
+    ]
+  },
+  {
+    "id": "202701030225-grok-75",
+    "title": "秦谷美鈴のレビュー＆考察記事が掲載",
+    "brand": "gaku",
+    "source_type": "報道",
+    "url": "https://www.animatetimes.com/news/details.php?id=1798589992&utm_source=twitter&utm_medium=social",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "gakumasu-misuzu-review-2027-01",
+    "facts": [
+      "記事掲載日時: 2027-01-02 13:00",
+      "記事は『学園アイドルマスター』の秦谷美鈴についてのレビュー＆考察。",
+      "記事本文は秦谷美鈴を初星学園高等部一年生として紹介している。",
+      "記事本文は美鈴のアイドルとしての願望を、ファンの目を自らに向けさせ『秦谷美鈴』を渇望させることと説明している。",
+      "エンゲージメント: 中",
+      "言及アイドル: 秦谷美鈴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "『学園アイドルマスター』心地の良い“傲慢”が世界にたったひとつ存在する──秦谷美鈴に喜んでひれ伏してしまうのは我々が“そういう癖”だからなのか、それとも【担当アイドルへ愛を叫ぶレビュー＆考察】"
+    ],
+    "link_from": "https://x.com/animatetimes/status/2139210088388964787",
+    "archived_at": "2027-01-03T02:26:18+09:00"
+  },
+  {
+    "id": "202701030225-grok-76",
+    "title": "秦谷美鈴のコスプレ投稿",
+    "brand": "gaku",
+    "source_type": "ファン",
+    "url": "https://x.com/mi_cos/status/2139205934517997709",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "misuzu-cosplay-2027-01-02",
+    "facts": [
+      "投稿者が『学園アイドルマスター』の秦谷美鈴のコスプレを投稿した。",
+      "投稿には『Agitato』と記載されている。",
+      "投稿には『アイムハングリー』と記載されている。",
+      "投稿には #c109 と #c109_cos のハッシュタグが付いている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 秦谷美鈴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "cosplay 学園アイドルマスター Agitato ¦ 秦谷美鈴 “アイムハングリー”"
+    ]
+  },
+  {
+    "id": "202701030225-grok-78",
+    "title": "vα-liv楽曲『クリスタライン』の歌ってみた動画",
+    "brand": "dsva",
+    "source_type": "未確認",
+    "url": "https://x.com/kaiP1022/status/2139194989284671783",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-crystalline-fan-cover-2027-01-02",
+    "facts": [
+      "投稿者はvα-livの『クリスタライン』を歌った動画を公開すると告知した。",
+      "YouTube: https://www.youtube.com/watch?v=sVSW8BNsK90&feature=youtu.be",
+      "投稿では動画を同日19時からと案内している。",
+      "エンゲージメント: 低",
+      "投稿者がvα-livの「クリスタライン」を歌った動画を、2027年1月2日19時から公開すると告知した。",
+      "YouTube: https://youtu.be/sVSW8BNsK90",
+      "リンク: https://www.youtube.com/watch?v=sVSW8BNsK90&feature=youtu.be"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "今回はvα-livの クリスタラインを歌いました！！"
+    ]
+  },
+  {
+    "id": "202701030225-grok-79",
+    "title": "ヴイアラここ好きランキング募集",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdVIIm4wk6BFklfwP41CgMk01vtZOlKKot9qBkozaflrB1iaw/viewform",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-qonnect-here-like-ranking-2027",
+    "facts": [
+      "企画コーナー名: ヴイアラここ好きランキングクイズ",
+      "開催日: 2027年1月30日(土)",
+      "会場: 愛知県芸術劇場 大ホール",
+      "公演名: PROJECT IM@S vα-liv PRODUCER MEETING QONNECT AS ONE in NAGOYA",
+      "募集内容: ヴイアライヴの好きなところ、メンバーに共通して感じる魅力など",
+      "実施期間: 2027年1月11日(月)23:59まで",
+      "集まった意見からランキングを作成し、当日発表する",
+      "記載内容は今後「PROJECT IM@S vα-liv」の配信やイベント等で紹介される場合がある",
+      "投稿した意見が必ず採用されるわけではない",
+      "企画の結果は当日のイベント内での発表をもって代える",
+      "企画・選定内容・順位等に関する問い合わせは受け付けない",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-30",
+    "deadline": "2027-01-11",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "2027年1月30日(土)に愛知県芸術劇場 大ホールにて開催される「PROJECT IM@S vα-liv PRODUCER MEETING QONNECT AS ONE in NAGOYA」にて、企画コーナー「ヴイアラここ好きランキングクイズ」を実施いたします！"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2139220661080117287",
+    "archived_at": "2027-01-03T02:26:18+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701030225-grok-82",
+    "title": "ヴイアラ12月度活動アンケート",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_O2z7AAozacqh1P4ZsFeAu4_iysZTNcHJFcn1UZgccRQI6g/viewform?usp=send_form",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-december-activity-survey-2026",
+    "facts": [
+      "アンケート名: 【12月度】プロジェクト活動アンケート",
+      "募集内容: 12月の活動に関する意見",
+      "ご回答期間: ～1月11日23:59まで",
+      "回答項目: 灯里愛夏の12月度の活動の中で特によかったコンテンツとその理由",
+      "回答項目: 上水流宇宙の12月度の活動の中で特によかったコンテンツとその理由",
+      "回答項目: レトラの12月度の活動の中で特によかったコンテンツとその理由",
+      "回答項目: プロジェクトの運営やコンテンツに関する意見",
+      "回答コメントの一部は配信等で紹介される場合がある",
+      "エンゲージメント: 低",
+      "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "deadline": "2027-01-11",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "ライバーアイドルたちの更なる成長やプロジェクトの発展に向けて12月の活動に関するご協力をお願いいたします。"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2139220661080117287",
+    "archived_at": "2027-01-03T02:26:24+09:00"
+  },
+  {
+    "id": "202701030225-grok-83",
+    "title": "vα-liv新曲「流れついて至る根源」配信開始",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/valiv_official/status/2138914703569306009",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-nagaretsuite-itaru-kongen-2027",
+    "facts": [
+      "2027年1月1日に新曲「流れついて至る根源」をリリースした。",
+      "NexTone.Linkの曲ページは、灯里愛夏、上水流宇宙、レトラの3人によるロックユニット「#ヴイアラ」の楽曲として紹介している。",
+      "NexTone.Linkの曲ページにはGyr0が制作を担当したと記載されている。",
+      "配信先URL: https://nex-tone.link/K7fkNFRHu",
+      "リンク: https://www.youtube.com/watch?v=n0Frnyc7STg&feature=youtu.be",
+      "リンク: https://t.co/cOLKzgnFBS",
+      "リンク: https://t.co/OEc6JoVTZE",
+      "リンク: https://t.co/oPttHVkDWo",
+      "リンク: https://t.co/ZyJdI77FWY",
+      "エンゲージメント: 中",
+      "言及アイドル: 灯里愛夏、上水流宇宙、レトラ",
+      "リンク: https://youtu.be/vvNMv4F1v2U",
+      "リンク: https://www.onsen.ag/program/va-liv",
+      "リンク: https://idolmaster-official.jp/va-liv/event/3rd_live",
+      "リンク: https://x.com/i/spaces/1JQNmrEavlLLAe/peek?s=20"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-01",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "🍆本日新曲リリース！🍆"
+    ]
+  },
+  {
+    "id": "202701030225-grok-85",
+    "title": "音泉のvα-liv 1stLIVE映像が円盤版に差し替わったとの投稿",
+    "brand": "dsva",
+    "source_type": "ファン",
+    "url": "https://x.com/serio_765/status/2138671166290293046",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-1stlive-disc-version-2027",
+    "facts": [
+      "投稿者は、音泉で公開中のvα-liv 1stLIVE映像がアーカイブ版から円盤版に差し替わり、「はみ出し宇宙」が見られるようになったと投稿した。",
+      "投稿者が案内した番組ページ: https://www.onsen.ag/program/va-liv/",
+      "リンク: https://www.onsen.ag/program/va-liv/",
+      "エンゲージメント: 低",
+      "言及アイドル: 上水流宇宙"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-01-01",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "音泉に上がってるヴイアラ1stの映像がアーカイブ版から円盤版に挿し変わってるからはみ出し宇宙が見れるようになってます"
+    ]
+  },
+  {
+    "id": "202701030225-grok-86",
+    "title": "1月1日の誕生日祝い投稿",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_ch/status/2138651488863863216",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "imas-birthday-greetings-2027-01-01",
+    "facts": [
+      "アイドルマスターチャンネルが2027年1月1日に誕生日を祝う投稿をした。",
+      "投稿には鷹富士茄子さんと道明寺歌鈴さんの名前が記載されている。",
+      "投稿には鷹富士茄子さんのお祝いムービーとして https://youtube.com/shorts/4XxWhI58mnI が掲載されている。",
+      "投稿には道明寺歌鈴さんのお祝いムービーとして https://youtube.com/shorts/Bs5tpTqQGqQ が掲載されている。",
+      "リンク: https://www.youtube.com/shorts/4XxWhI58mnI",
+      "リンク: https://www.youtube.com/shorts/Bs5tpTqQGqQ",
+      "エンゲージメント: 低",
+      "言及アイドル: 鷹富士茄子、道明寺歌鈴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-01",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "1/1 鷹富士茄子さん 道明寺歌鈴さん お誕生日おめでとうございます🎂"
+    ]
+  },
+  {
+    "id": "202701030225-grok-87",
+    "title": "水着姿の千雪を描いたファン投稿",
+    "brand": "shiny",
+    "source_type": "未確認",
+    "url": "https://x.com/mugen_5214/status/2139353519497085055",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-chiyuki-swimsuit-2027-01-02",
+    "facts": [
+      "投稿本文に「水着千雪」と記載され、桑山千雪を題材にした画像4件が添付されている。",
+      "投稿本文には「#アイドルマスターシャイニーカラーズ」と記載されている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 桑山千雪"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "水着千雪 #桑山千雪 #アイドルマスターシャイニーカラーズ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-88",
+    "title": "学園アイドルマスターのコスプレ投稿",
+    "brand": "gaku",
+    "source_type": "未確認",
+    "url": "https://x.com/gngn_P/status/2139291625314812357",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-gakuen-cosplay-2027-01-02",
+    "facts": [
+      "投稿本文に学園アイドルマスターの秦谷美鈴のコスプレと記載され、写真3件が添付されている。",
+      "投稿本文に「#C109_コスプレ」「#C109」と記載されている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 秦谷美鈴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "学園アイドルマスター 秦谷美鈴 #C109_コスプレ #C109"
+    ]
+  },
+  {
+    "id": "202701030225-grok-89",
+    "title": "学園アイドルマスターのコスプレ投稿",
+    "brand": "gaku",
+    "source_type": "ファン",
+    "url": "https://x.com/cosplay_neu/status/2139231169673925034",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fan-rinwa-cosplay-2027-01-02",
+    "facts": [
+      "投稿本文に学園アイドルマスターの賀陽燐羽、極月学園制服のコスプレと記載され、写真1件が添付されている。",
+      "投稿本文に「#C109_コスプレ」と記載されている。",
+      "エンゲージメント: 低",
+      "言及アイドル: 賀陽燐羽"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "学園アイドルマスター 賀陽燐羽 極月学園制服🦋 #C109_コスプレ"
+    ]
+  },
+  {
+    "id": "202701030225-grok-90",
+    "title": "野々村そら・村上巴の誕生日祝い動画",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_ch/status/2139376180058898496",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "nonomura-sora-murakami-tomo-birthday-2027",
+    "facts": [
+      "アイマスchが1月3日付で野々村そらと村上巴の誕生日を祝った。",
+      "野々村そらのお祝いムービーを公開した。YouTube: https://youtube.com/shorts/s3FLTgnF_28",
+      "村上巴のお祝いムービーを公開した。YouTube: https://youtube.com/shorts/JA3Fmq7Eo2M",
+      "リンク: https://www.youtube.com/shorts/s3FLTgnF_28",
+      "リンク: https://www.youtube.com/shorts/JA3Fmq7Eo2M",
+      "エンゲージメント: 低",
+      "言及アイドル: 野々村そら、村上巴"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "野々村そらさん\n村上 巴さん\nお誕生日おめでとうございます🎂"
+    ]
+  },
+  {
+    "id": "202701030225-grok-93",
+    "title": "冬美旬の誕生日祝い動画",
+    "brand": "sidem",
+    "source_type": "公式",
+    "url": "https://x.com/imas_ch/status/2139013777794511211",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "fuyumi-jun-birthday-2027",
+    "facts": [
+      "アイマスchが1月2日付で冬美旬の誕生日を祝った。",
+      "冬美旬のお祝いムービーを公開した。YouTube: https://youtube.com/shorts/X2f8xCEQTwA",
+      "リンク: https://www.youtube.com/shorts/X2f8xCEQTwA",
+      "エンゲージメント: 低",
+      "言及アイドル: 冬美旬"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-02",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "冬美 旬さん\nお誕生日おめでとうございます🎂"
+    ]
+  },
+  {
+    "id": "202701030225-grok-94",
+    "title": "デレステ10thツアー千秋楽Blu-ray BOXのライブPV",
+    "brand": "cg",
+    "source_type": "準公式",
+    "url": "https://x.com/imas_columbia/status/2138923433102626825",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "deresute-10th-final-bluray-2027",
+    "facts": [
+      "デレステ10thツアー千秋楽Blu-ray BOXは2027年3月24日発売。",
+      "Day1、Day2の全曲を収録する。",
+      "オーディオコメンタリーを収録する。",
+      "舞台裏メイキングを収録する。",
+      "シンデレラバンド密着映像を収録する。",
+      "衣装紹介映像などを収録する。",
+      "ライブPVを公開中。YouTube: https://youtu.be/9_aPqal6h84",
+      "リンク: https://www.youtube.com/watch?v=9_aPqal6h84&feature=youtu.be",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "event_date": "2027-03-24",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "Day1、Day2全曲収録。\nオーディオコメンタリー、舞台裏メイキング、\nシンデレラバンド密着、衣装紹介映像など収録。"
+    ]
+  },
+  {
+    "id": "202701030225-grok-95",
+    "title": "カードフォリオ MOIW2025 プレミアムパック再販売",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://shop.asobistore.jp/category/imas_cardfolio_moiw2025",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cardfolio-moiw2025-premium-pack-restock-2027",
+    "facts": [
+      "アソビストアの商品一覧に【DAY2】アイドルマスター カードフォリオ MOIW2025 プレミアムパック【DAY2】【BOX】が掲載されている。",
+      "【DAY2】の商品価格は6,000円（税込）。",
+      "アソビストアの商品一覧に【DAY1】アイドルマスター カードフォリオ MOIW2025 プレミアムパック【DAY1】【BOX】が掲載されている。",
+      "【DAY1】の商品価格は6,000円（税込）。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "アイドルマスター カードフォリオ MOIW2025 プレミアムパック"
+    ],
+    "link_from": "https://x.com/imas_official/status/2138908091668144623",
+    "archived_at": "2027-01-03T02:26:24+09:00"
+  },
+  {
+    "id": "202701030225-grok-96",
+    "title": "依田芳乃役・高田憂希の合同ライブ意気込み映像",
+    "brand": "joint",
+    "source_type": "公式",
+    "url": "https://x.com/imas_official/status/2138832604694745295",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "deremilli-cast-message-takada-yuki-2027",
+    "facts": [
+      "デレミリ合同ライブの出演キャスト意気込み映像として、依田芳乃役の高田憂希の映像を公開した。",
+      "公式アカウントは、1月1日から出演キャストの意気込み映像を届けると告知した。",
+      "リンク: https://idolmaster-official.jp/live_event/deremilli_clashmatch/",
+      "エンゲージメント: 低",
+      "言及アイドル: 依田芳乃"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01",
+    "quotes": [
+      "本日は、依田 芳乃 役 高田 憂希さんです♪"
+    ]
+  },
+  {
+    "id": "202701030225-grok-97",
+    "title": "ヴイアラここ好きランキングの回答募集",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdVIIm4wk6BFklfwP41CgMk01vtZOlKKot9qBkozaflrB1iaw/viewform",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-kokosuki-ranking-nagoya-2027",
+    "facts": [
+      "企画名: ヴイアラここ好きランキングクイズ",
+      "開催日: 2027年1月30日(土)",
+      "会場: 愛知県芸術劇場 大ホール",
+      "イベント名: PROJECT IM@S vα-liv PRODUCER MEETING QONNECT AS ONE in NAGOYA",
+      "実施期間: 2027年1月11日(月)23:59まで",
+      "募集内容: ヴイアライヴの好きなところ、メンバーに共通して感じる魅力など",
+      "回答からランキングを作成し、当日発表する",
+      "記載内容は今後PROJECT IM@S vα-livの配信やイベント等で紹介される場合がある",
+      "記載内容が必ずしも採用されるわけではない",
+      "企画の結果は当日のイベント内での発表をもって代える",
+      "企画・選定内容・順位等に関する問い合わせは受け付けない",
+      "エンゲージメント: 中",
+      "言及アイドル: 上水流宇宙、灯里愛夏、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "event_date": "2027-01-30",
+    "deadline": "2027-01-11",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "2027年1月30日(土)に愛知県芸術劇場 大ホールにて開催される「PROJECT IM@S vα-liv PRODUCER MEETING QONNECT AS ONE in NAGOYA」にて、企画コーナー「ヴイアラここ好きランキングクイズ」を実施いたします！"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2139220661080117287",
+    "archived_at": "2027-01-03T02:26:25+09:00",
+    "split_page": true
+  },
+  {
+    "id": "202701030225-grok-100",
+    "title": "12月度プロジェクト活動アンケート",
+    "brand": "dsva",
+    "source_type": "未確認",
+    "url": "https://forms.gle/hSBtf9Lj7HkmbGqFA",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-december-project-survey-2026",
+    "facts": [
+      "アンケート名: 【12月度】プロジェクト活動アンケート",
+      "依頼内容: 12月の活動に関する協力",
+      "回答期間: ～1月11日23:59まで",
+      "回答したコメントの一部は配信等で紹介される場合がある",
+      "質問対象: 灯里愛夏の12月度の活動で特によかったコンテンツとその理由",
+      "質問対象: 上水流宇宙の12月度の活動で特によかったコンテンツとその理由",
+      "質問対象: レトラの12月度の活動で特によかったコンテンツとその理由",
+      "質問対象: プロジェクトの運営やコンテンツに関する意見",
+      "エンゲージメント: 低",
+      "言及アイドル: 灯里愛夏、上水流宇宙、レトラ"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "unconfirmed",
+    "deadline": "2027-01-11",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "ライバーアイドルたちの更なる成長やプロジェクトの発展に向けて12月の活動に関するご協力をお願いいたします。"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2139220661080117287",
+    "archived_at": "2027-01-03T02:26:26+09:00"
+  },
+  {
+    "id": "202701030225-grok-101",
+    "title": "シンデレラガールズ15周年オーケストラ 現地チケット一般販売",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://x.com/imas_CGofficial/status/2139194983509020689",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-15th-orchestra-general-ticket-2027",
+    "facts": [
+      "／／",
+      "🎺#デレマスオーケストラ🎻",
+      "現地チケットの販売は明日まで‼",
+      "＼＼",
+      "2027年の幕開けを飾る「シンデレラの演奏会」✨",
+      "シンデレラガールズが誇る名曲の数々をフルオーケストラの演奏をぜひ会場でお楽しみください♪",
+      "🎫詳細はこちら！",
+      "リンク: https://idolmaster-official.jp/live_event/cg_15th_orchestra/ticket/"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-102",
+    "title": "ミリシタ10th LIVE アソビストアプレミアム会員先行",
+    "brand": "million",
+    "source_type": "公式",
+    "url": "https://x.com/imasml_765PRO/status/2139194990676869497",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "million-theater-days-10th-asobistore-premium-advance-2027",
+    "facts": [
+      "📢あと2日！",
+      "⋯⋯⋯⋯⋯⋯✧🦋✧⋯⋯⋯⋯⋯⋯",
+      "#ミリシタ10thLIVE",
+      "アソビストアプレミアム会員先行",
+      "⋯⋯⋯⋯⋯⋯✧🦋✧⋯⋯⋯⋯⋯⋯",
+      "現地チケットのお申し込みは【1/4(日)】まで✨",
+      "DAY2出演者はこちら♪",
+      "🎫ASOBI TICKET",
+      "✅公式サイト",
+      "リンク: https://asobiticket2.asobistore.jp/receptions/8eedb0e4-6dd8-4c12-b2a8-b5eb135aa1dc",
+      "リンク: https://idolmaster-official.jp/live_event/million_theater10th/"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-103",
+    "title": "283 Production LIVE Performance noctchill公式グッズ事前販売ファイナル",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2139285581536366892",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "facts": [
+      "283 Production LIVE Performance noctchill",
+      "🔷グッズ事前販売ファイナルは明日まで！🔷",
+      "描きおろしキービジュアルを使用したグッズが登場中！",
+      "卒業式でおなじみのあの筒に入ったマルチカラーライトや、",
+      "校章ピンズ・制服風ジャケットなど、イベントにぴったりなアイテムが登場！",
+      "一部グッズは数量限定となりますので、お見逃しなく！",
+      "⏰受注：明日1/3(日)まで",
+      "✅特設サイト",
+      "#ノクチル_さよなら透明",
+      "リンク: https://shop.asobistore.jp/feature/283_noctchill"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-104",
+    "title": "シャニマス7th LIVE TOUR螺旋 Blu-ray",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2139270477361324523",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-7th-spiral-bluray-2027",
+    "facts": [
+      "◤￣￣￣￣￣￣￣￣￣￣￣￣◥",
+      "#シャニマス7thTOUR螺旋",
+      "✧ Blu-ray受注中 ✧",
+      "◣＿＿＿＿＿＿＿＿＿＿＿＿◢",
+      "「円環 -Halo around-」公演を記念した",
+      "2ユニットでのコラボ曲の模様も収録✨",
+      "💿受注は【1/11(月)】まで！",
+      "📺ダイジェスト",
+      "リンク: https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+      "リンク: https://youtu.be/6RIHPgpKs4Q"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-105",
+    "title": "シャニマス9th公式グッズ事前販売",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2139240271493869676",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-9th-official-goods-2027",
+    "facts": [
+      "𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵",
+      "#シャニマス9th",
+      "公式グッズ事前販売",
+      "𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵𓏵",
+      "パンフ撮影時のオフショットを公開📷",
+      "9周年記念の新全体衣装「ひとひら・ダンザンテ」を着用した",
+      "キャスト28名の撮りおろし写真をたっぷり掲載✨",
+      "お見逃しなく！",
+      "◆受注は1/17(日)まで！",
+      "リンク: https://shop.asobistore.jp/feature/sc9th"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-106",
+    "title": "シャニマスライブ衣装リクエスト募集",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2139194984868016202",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-live-costume-request-2027",
+    "facts": [
+      "／",
+      "#シャニマスライブ衣装リクエスト",
+      "回答は明日【1/3(日)】まで！👗🪽",
+      "＼",
+      "ライブで着てほしい衣装のリクエストを募集中✨",
+      "対象のユニット衣装からお好きな衣装を選んでください♪",
+      "選んだ理由もぜひ教えてくださいね！",
+      "📝アンケートフォームはこちら！",
+      "リンク: https://forms.cloud.microsoft/r/R0gA0uLWp7"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-107",
+    "title": "REFRAC7IONS開催記念グッズの受注販売",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2138938291953311999",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-refrac7ions-memorial-goods-2027",
+    "facts": [
+      "#シャニマス_リフラクションズライブ",
+      "⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯✛🚀",
+      "✦ ✧ 開催記念グッズ受注中！✧ ✦",
+      "「PJ: REFRAC7IONS」アナザー衣装を着た",
+      "アイドルたちのアクリルスタンド！",
+      "振り付けをイメージしたポーズにもご注目ください👀✨",
+      "🚀受注は1/24(日)まで！",
+      "リンク: https://shop.asobistore.jp/feature/sc_refrac7ions_still_blue_memorial"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01"
+  },
+  {
+    "id": "202701030225-grok-108",
+    "title": "シャニマスライブ衣装リクエスト募集",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2138923204429451706",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-live-costume-request-2027",
+    "facts": [
+      "#シャニマスライブ衣装リクエスト 実施中🪽",
+      "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
+      "【⏰募集期間：1/3(日)まで】",
+      "コメティックの皆さんに",
+      "ライブで着てほしい衣装はどれですか？👀",
+      "アンケートフォームで教えてください♪",
+      "📝回答はこちら✨",
+      "リンク: https://forms.cloud.microsoft/r/R0gA0uLWp7"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01"
+  },
+  {
+    "id": "202701030225-grok-109",
+    "title": "シャニマス7th LIVE TOUR螺旋 Blu-ray",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2138923203942895928",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-7th-spiral-bluray-2027",
+    "facts": [
+      "#シャニマス7thTOUR螺旋",
+      "💿Blu-ray受注中✨",
+      "✧⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯✧",
+      "「螺旋 -Halo around-」セットリストはこちら♪",
+      "アソビストア特装版には「円環 -Halo around-」の一部公演も収録！",
+      "💿受注は【1/11(月)】まで！",
+      "📺ダイジェスト",
+      "リンク: https://shop.asobistore.jp/products/detail/239052-00-00-0t_as_sp",
+      "リンク: https://youtu.be/6RIHPgpKs4Q"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01"
+  },
+  {
+    "id": "202701030225-grok-110",
+    "title": "ONLY MAKER シャニマス公式カスタマイズTシャツ",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2138908083002962183",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-onlymaker-live-tshirt-2027",
+    "facts": [
+      "／",
+      "ONLY MAKER By ASOBISTORE に",
+      "#シャニマス のカスタマイズTシャツが登場👕✨",
+      "＼",
+      "1stLIVE～リフラクションズライブまでの",
+      "歴代衣装ビジュアル 合計286種が登場✨",
+      "お好きなアイドルを選んで",
+      "あなただけのTシャツをプロデュースしてください🌄🐑🎍",
+      "🌟受注は1/24(日)まで",
+      "リンク: https://shop.asobistore.jp/feature/onlymaker"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01"
+  },
+  {
+    "id": "202701030225-grok-111",
+    "title": "283 Production LIVE Performance noctchill公式グッズ事前販売ファイナル",
+    "brand": "shiny",
+    "source_type": "公式",
+    "url": "https://x.com/shinyc_official/status/2138892994434506825",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "shiny-noctchill-goods-final-2027",
+    "facts": [
+      "283 Production LIVE Performance noctchill",
+      "🔷公式グッズ事前販売ファイナル実施中🔷",
+      "ノクチルの描きおろしイラストやカードイラストをあしらった",
+      "公式トレーディングアクリルカードが登場！",
+      "ぜひお手に取ってみてください！",
+      "⏰受注：1/3(日)まで",
+      "✅特設サイト",
+      "#ノクチル_さよなら透明",
+      "リンク: https://shop.asobistore.jp/feature/283_noctchill"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-01"
+  },
+  {
+    "id": "202701030225-grok-112",
+    "title": "『アイドルたちの1コマ』更新（2027年1月3日）",
+    "brand": "sidem",
+    "source_type": "公式",
+    "url": "https://x.com/SideM_official/status/2139376171666292985",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-ippun-2027-01-03",
+    "facts": [
+      "【ストーリー】",
+      "新しいストーリーを描く｢315プロダクション エピソード｣の",
+      "｢アイドルたちの1コマ｣を更新いたしました♪",
+      "🌟315 PASSION CONTENTSにて公開中🌟",
+      "#SideM #315プロエピ #SideM1コマ",
+      "リンク: https://idolmaster-official.jp/sidem"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-03"
+  },
+  {
+    "id": "202701030225-grok-113",
+    "title": "『アイドルたちの1コマ』更新（2027年1月3日）",
+    "brand": "sidem",
+    "source_type": "公式",
+    "url": "https://x.com/SideM_official/status/2139013787839844428",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-ippun-2027-01-03",
+    "facts": [
+      "【ストーリー】",
+      "新しいストーリーを描く｢315プロダクション エピソード｣の",
+      "｢アイドルたちの1コマ｣を更新いたしました♪",
+      "🌟315 PASSION CONTENTSにて公開中🌟",
+      "#SideM #315プロエピ #SideM1コマ",
+      "リンク: https://idolmaster-official.jp/sidem"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2027-01-02"
+  },
+  {
+    "id": "202701030225-grok-114",
+    "title": "vα-liv新曲「流れついて至る根源」配信開始",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://x.com/imas_official/status/2138501641930506242",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-nagaretsuite-itaru-kongen-2027",
+    "facts": [
+      "◤◢◤アーカイブ無料公開中！◢◤◢",
+      "📢まもなく公開終了！是非チェック！",
+      "〇━━━━━━━━━━━✦",
+      "『#ヴイアラプロミ2024』",
+      "🔥全編上映🔥",
+      "☀️昼公演⚠️本日まで",
+      "🌙夜公演",
+      "この機会に是非ご覧ください！👀",
+      "✦━━━━━━━━━━━〇",
+      "▼音泉にて1stLIVE限定公開中！📻",
+      "▽現地チケット発売中！3rdLIVE＆MEETING",
+      "#ヴイアラ",
+      "リンク: http://youtu.be/n0Frnyc7STg",
+      "リンク: http://youtu.be/vvNMv4F1v2U",
+      "リンク: https://www.onsen.ag/program/va-liv",
+      "リンク: https://idolmaster-official.jp/va-liv/event/3rd_live"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "confirmed",
+    "published_date": "2026-12-31"
+  },
+  {
+    "id": "202701030225-grok-8",
+    "title": "シンデレラガールズ15周年オーケストラ 現地チケット一般販売",
+    "brand": "cg",
+    "source_type": "公式",
+    "url": "https://idolmaster-official.jp/live_event/cg_15th_orchestra/ticket/",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "cg-15th-orchestra-general-ticket-2027",
+    "facts": [
+      "一般販売(先着)の受付対象席種はS席スペシャルシートとA席全席指定。",
+      "S席スペシャルシートは20,000円(税込)。前方席確約・限定お土産グッズ付き。",
+      "A席全席指定は12,000円(税込)。",
+      "受付期間: 2026年12月19日(土)12:00～2027年1月3日(日)23:59",
+      "枚数制限: お一人様1公演につき2枚まで（複数公演申込可）",
+      "先着順で、予定枚数に達し次第受付終了。",
+      "2026年12月31日(木)00:00以降の支払いはクレジットカードのみ。",
+      "未就学児入場不可。",
+      "申し込みはデジタルチケットのみ。",
+      "限定お土産グッズは当日会場にて渡され、後日発送等には対応しない。",
+      "全席着席での鑑賞を案内している。",
+      "エンゲージメント: 高"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "failed",
+    "deadline": "2027-01-03",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "現地チケットの販売は明日まで‼"
+    ],
+    "link_from": "https://x.com/imas_CGofficial/status/2139194983509020689",
+    "periods": [
+      "受付期間: 2026年12月19日(土)12:00～2027年1月3日(日)23:59",
+      "受付期間: 2026年12月19日(土)15:00～2027年1月4日(月)9:59",
+      "受付期間: 2026年11月13日(金)12:00～2026年11月29日(日)23:59",
+      "受付期間: 2026年10月14日(水)12:00～2026年10月25日(日)23:59",
+      "受付期間: 2026年9月16日(水)12:00～2026年9月27日(日)23:59",
+      "当落発表: 2026年12月11日(金)13:00～",
+      "当落発表: 2026年11月7日(土)13:00～",
+      "当落発表: 2026年10月8日(木)13:00～",
+      "入金期間: 2026年12月11日(金)13:00～2026年12月15日(火)23:59",
+      "入金期間: 2026年11月7日(土)13:00～2026年11月11日(水)23:59",
+      "入金期間: 2026年10月8日(木)13:00～2026年10月12日(月･祝)23:59"
+    ],
+    "archived_at": "2027-01-03T02:25:30+09:00",
+    "verify_note": "写しが出典の本文に無い(URL の取り違えの疑い): 現地チケットの販売は明日まで‼"
+  },
+  {
+    "id": "202701030225-grok-46",
+    "title": "『アイドルたちの1コマ』更新（2027年1月3日）",
+    "brand": "sidem",
+    "source_type": "公式",
+    "url": "https://idolmaster-official.jp/sidem",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "sidem-ippun-2027-01-03",
+    "facts": [
+      "SideM公式ポータルのスケジュールに「アイドルたちの1コマ 更新」と掲載されている。",
+      "スケジュール上の時刻は0:00。",
+      "公式ポータルの新着欄に「【アイドルたちの１コマ】お正月にもケンカして」と掲載されている。",
+      "新着欄の日付は2027.01.03。",
+      "SideM公式Xは「315プロダクション エピソード」の「アイドルたちの1コマ」を更新したと投稿している。",
+      "SideM公式X投稿日時: 2027-01-03 00:00（日本時間）。",
+      "エンゲージメント: 中"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "failed",
+    "event_date": "2027-01-03",
+    "published_date": "2027-01-03",
+    "quotes": [
+      "新しいストーリーを描く｢315プロダクション エピソード｣の｢アイドルたちの1コマ｣を更新いたしました♪"
+    ],
+    "link_from": "https://x.com/SideM_official/status/2139376171666292985",
+    "archived_at": "2027-01-03T02:26:01+09:00",
+    "verify_note": "写しが出典の本文に無い(URL の取り違えの疑い): 新しいストーリーを描く｢315プロダクション エピソード｣の｢アイドルたちの1コマ｣を更新いたしました♪"
+  },
+  {
+    "id": "202701030225-grok-80",
+    "title": "ヴイアラ公式への音楽関連マシュマロ募集",
+    "brand": "dsva",
+    "source_type": "公式",
+    "url": "https://marshmallow-qa.com/cmdwumv8rod8u4j?t=DpiUQp&utm_medium=url_text&utm_source=promotion",
+    "found_at": "2027-01-03T02:25:18+09:00",
+    "dedup_key": "valiv-nagoya-music-marshmallow-2027",
+    "facts": [
+      "vα-liv公式が音楽にまつわるメッセージを募集している",
+      "リンク先ではヴイアラ公式へ匿名でメッセージを送信できる",
+      "エンゲージメント: 低"
+    ],
+    "origin": "explore",
+    "via": "grok",
+    "verify": "failed",
+    "published_date": "2027-01-02",
+    "quotes": [
+      "【プロミ名古屋公演企画】✅ここ好き\"ランキングアンケート！✅音楽にまつわるマシュマロ募集！"
+    ],
+    "link_from": "https://x.com/valiv_official/status/2139220661080117287",
+    "archived_at": "2027-01-03T02:26:24+09:00",
+    "verify_note": "写しが出典の本文に無い(URL の取り違えの疑い): 【プロミ名古屋公演企画】✅ここ好き\"ランキングアンケート！✅音楽にまつわるマシュマロ募集！"
   }
 ]

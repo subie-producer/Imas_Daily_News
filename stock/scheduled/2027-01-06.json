@@ -749,9 +749,9 @@
   "id": "sched-2027-01-06-cg-15th-anniversary-label-can-2026-締切",
   "dedup_key": "cg-15th-anniversary-label-can-2026",
   "brand": "cg",
-  "subject": "シンデレラ15周年記念ラベル缶 全国販売最終日",
+  "subject": "シンデレラ15周年記念ラベル缶の全国販売",
   "kind": "締切",
-  "note": "販売最終日。全国の自販機で買える最後の日",
+  "note": "販売最終日。自販機でラベル缶を買える最後の日",
   "reserved_on": "2027-01-03",
   "occurs_on": "2027-01-06",
   "title": "15th ANNIVERSARY PARTY記念オリジナルラベル缶の全国販売",
@@ -778,5 +778,36 @@
   "deadline": "2027-01-06",
   "link_from": "https://x.com/imas_official/status/2125514843583381660",
   "src_candidate_id": "sched-2027-01-03-cg-15th-anniversary-label-can-2026-締切前"
+ },
+ {
+  "id": "sched-2027-01-06-sidem-mfes-label-cans-2026-締切",
+  "dedup_key": "sidem-mfes-label-cans-2026",
+  "brand": "sidem",
+  "subject": "SideM Mフェス オリジナルラベル缶の販売最終日",
+  "kind": "締切",
+  "note": "全国の専用自販機でラベル缶を買える最終日",
+  "reserved_on": "2027-01-03",
+  "occurs_on": "2027-01-06",
+  "title": "SideM Mフェス オリジナルラベル缶を全国販売",
+  "url": "https://x.com/TAGLIVELABEL/status/2123325407139365173",
+  "source_type": "当事者",
+  "facts": [
+   "アイドルマスター SideM Mフェスのオリジナルラベル缶を全国の専用自販機で販売。",
+   "販売期間: 12月1日(火)～1月6日(水)。",
+   "SDキャラのアクリルキーホルダーが当たる場合がある。",
+   "2層構造のラベルは剥がしてステッカーとして利用できる。",
+   "全国約50台で音自販機が登場し、W・神速一魂・C.FIRSTが歌う「Season’s Greetings Party！」を聴ける。",
+   "専用自販機MAPには在庫表記がない。",
+   "音が鳴らない場合、商品交換・返金対応は不可。",
+   "音自販機はMAP内で施設名に♪が付いたもの。",
+   "自販機MAP: https://www.google.com/maps/d/viewer?mid=1oLR4rz1OqefYD7DiLM2teP0lNmJSKrw&ll=35.53037550734204%2C135.45038510000003&z=5",
+   "リンク: https://t.co/GABGhQaOYM",
+   "エンゲージメント: 中"
+  ],
+  "via": "grok",
+  "verify": "unconfirmed",
+  "event_date": "2026-12-01",
+  "deadline": "2027-01-06",
+  "src_candidate_id": "sched-2027-01-03-sidem-mfes-label-cans-2026-締切前"
  }
 ]

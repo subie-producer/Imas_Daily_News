@@ -118,5 +118,44 @@
    "left_s": 1113,
    "elapsed_s": 127
   }
+ ],
+ "compose": [
+  {
+   "at": "2027-01-03T03:29:32+09:00",
+   "edition": "2027-01-03",
+   "rounds": 4,
+   "approved": true,
+   "lint_green": true,
+   "planned": 32,
+   "written": 26,
+   "roundups": 0,
+   "dropped": 0,
+   "coverage": {
+    "subjects": 140,
+    "covered": 140,
+    "missing": 0,
+    "missing_keys": []
+   },
+   "dropped_by_review": [],
+   "stages_min": {
+    "選定": 1.6112348675727843,
+    "執筆": 9.715593751271566,
+    "出典の判定": 0.40035510857899986,
+    "組版": 1.0032730897267659,
+    "校閲": 0.6598764101664225,
+    "校閲1波": 0.6598764101664225
+   },
+   "target_min": 60,
+   "over_target": false,
+   "aborted": [
+    "dsva-voice-products-2027-01",
+    "gaku-battlespirits-sleeves-2027",
+    "cg-memory-pict-10th-pict-march-2026",
+    "cg-popn-toybox-archive-revival-2027",
+    "million-mitenui-reservation-765-2027",
+    "shiny-song-for-prism-noctchill-gacha-2027"
+   ],
+   "duration_s": 1751
+  }
  ]
 }

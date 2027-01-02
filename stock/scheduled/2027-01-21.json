@@ -1035,50 +1035,5 @@
   "src_candidate_id": "update-f4e8bb49418a",
   "companion_of": "sched-2027-01-21-cg-yamanashi-walk-wander-2026-締切前",
   "src_dedup_key": "cg-yamanashi-walk-wander-2026"
- },
- {
-  "id": "sched-2027-01-21-million-mitenui-reservation-765-2027-締切前",
-  "dedup_key": "million-mitenui-reservation-765-2027",
-  "brand": "million",
-  "subject": "ミリオン「みてぬい」受注",
-  "kind": "締切前",
-  "note": "受注締切の3日前。アソビストアでまだ注文できる",
-  "reserved_on": "2027-01-03",
-  "occurs_on": "2027-01-24",
-  "title": "765プロダクションの『みてぬい』予約受付中",
-  "url": "https://x.com/imasml_765PRO/status/2138802407479906544",
-  "source_type": "公式",
-  "facts": [
-   "アイドルマスター ミリオンライブ！【公式】が『みてぬい』の予約受付中と告知した。",
-   "「みてぬい」に765プロダクションのアイドル52名が勢揃いすると告知した。",
-   "ぬいぐるみとのお出かけに役立つグッズも用意していると告知した。",
-   "特設サイト: https://mitenui.idolmaster-official.jp",
-   "リンク: https://mitenui.idolmaster-official.jp",
-   "エンゲージメント: 中"
-  ],
-  "via": "grok",
-  "verify": "confirmed",
-  "src_candidate_id": "202701020225-grok-21"
- },
- {
-  "id": "sched-2027-01-21-million-mitenui-reservation-765-2027-締切前-src1",
-  "dedup_key": "million-mitenui-reservation-765-2027",
-  "brand": "million",
-  "subject": "ミリオン「みてぬい」受注",
-  "kind": "締切前",
-  "note": "受注締切の3日前。アソビストアでまだ注文できる",
-  "reserved_on": "2027-01-03",
-  "occurs_on": "2027-01-24",
-  "title": "アイドルマスター ポータル「『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ」(2026年12月24日)",
-  "url": "https://idolmaster-official.jp/news/01_20511",
-  "source_type": "公式",
-  "facts": [
-   "アイドルマスター ポータルの2026年12月24日付告知は、765ミリオンオールスターズの「みてぬい」の受注期間を2026年12月24日21時から2027年1月24日までとしている。"
-  ],
-  "via": "verified_fact",
-  "verify": "unconfirmed",
-  "src_candidate_id": "202701020225-grok-21",
-  "companion_of": "sched-2027-01-21-million-mitenui-reservation-765-2027-締切前",
-  "src_dedup_key": "million-mitenui-reservation-765-2027"
  }
 ]

@@ -368,6 +368,21 @@
    "changed": 54,
    "elapsed_s": 146,
    "cycle_days_actual": 2.11
+  },
+  {
+   "at": "2027-01-02T12:37:59+09:00",
+   "cap": 71,
+   "parallel": 5,
+   "runs_per_day": 4,
+   "cycle_days": 1.99,
+   "oldest_age_h": 396.6,
+   "targets": 565,
+   "chosen": 71,
+   "tried": 71,
+   "checked": 68,
+   "changed": 50,
+   "elapsed_s": 204,
+   "cycle_days_actual": 2.08
   }
  ]
 }

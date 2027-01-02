@@ -21,7 +21,12 @@ sources:
 - label: OTOTOY「#ヴイアラ, vα-liv / 流れついて至る根源 - OTOTOY」
   url: https://ototoy.jp/_/default/p/4628917
   type: 当事者
-event_date: "2027-01-01"
+- label: NexTone.Link「流れついて至る根源」(2027-01-01)
+  url: https://nex-tone.link/K7fkNFRHu
+  type: 公式
+- label: "Spotify「流れついて至る根源 - song and lyrics by #ヴイアラ, vα-liv」(2027-01-01)"
+  url: https://open.spotify.com/track/5GMKfRxoRHWtpJV7uJJXM5?si=4G95ev84Q3-m4z-Oh3E1tg&utm_source=copy-link&sci=spotify%3Acard-config%3A38vRmHg9KePXNkI1NBQ6gF
+  type: 当事者
 title_fact_ids:
 - F4
 - F6
@@ -29,8 +34,14 @@ lede_fact_ids:
 - F4
 - F6
 - F8
+verified_facts:
+- id: N1
+  text: Spotifyに「流れついて至る根源」が掲載されており、楽曲の長さは3分45秒と表示されている。
+  url: https://open.spotify.com/track/5GMKfRxoRHWtpJV7uJJXM5?si=4G95ev84Q3-m4z-Oh3E1tg&utm_source=copy-link&sci=spotify%3Acard-config%3A38vRmHg9KePXNkI1NBQ6gF
 ---
 灯里愛夏、上水流宇宙、レトラの3人によるロックユニット「#ヴイアラ」の楽曲で、Gyr0が制作を担当した。OTOTOYの配信ページから購入できる。 <!-- F15 F16 F6 -->
+
+「流れついて至る根源」は1月1日に配信が始まり、NexTone.LinkとSpotifyでも配信されている。今回、OTOTOYではInstrumental版とともに購入できる。 <!-- F1 F16 N1 F4 -->
 
 ## OTOTOYで配信中の内容 <!-- F3 F4 F5 F6 F7 F8 -->
 

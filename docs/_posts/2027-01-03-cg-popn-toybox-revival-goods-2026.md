@@ -14,7 +14,7 @@ candidate_ids:
 - sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切
 - sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切-src1
 - sched-2027-01-03-popn-toybox-again-goods-novel-2026-締切-src2
-title: シンデレラ「トイボ」記念グッズ、きょう最終日
+title: シンデレラ「Pop'n ToyBox!! もういっかい！」記念グッズ、きょう最終日
 lede: 『Pop'n ToyBox!! もういっかい！』開催記念グッズと一部再受注品、公式ノベルのアソビストアでの購入受付は本日1月3日までだ。
 tags:
 - シンデレラガールズ
